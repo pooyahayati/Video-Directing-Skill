@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "group": "editing",
+  "title": "Sound perspective, voice, music and silence",
+  "levels": [
+    "sequence",
+    "scene",
+    "join"
+  ],
+  "targets": [
+    "script",
+    "audio",
+    "edit"
+  ],
+  "guide": "Identify what a listener should attend to, where that sound originates, when it enters relative to picture and whether words are allowed. Nonverbal, narration-free, music-free and completely silent are different briefs. Write separate tracks or cue-sheet rows for dialogue, environment, effects and score when they need independent control.",
+  "cards": [
+    {
+      "id": "production-sound",
+      "name": "Production sound",
+      "aliases": [
+        "Direct sound",
+        "location sound"
+      ],
+      "meaning": "Sound captured with the pictured event records voices, space and timing together.",
+      "choose_when": "An authentic gesture, performance or location is valuable evidence.",
+      "switch_when": "When the source is noisy, inspect intelligibility and supplement selected elements without mislabeling a new recording.",
+      "direction": "Keep the soft page turn from the actual take as the paper rises.",
+      "check": "The chosen portion is usable, synchronized and free of a distracting interruption."
+    },
+    {
+      "id": "dubbing",
+      "name": "Dubbing",
+      "meaning": "New speech replaces or revoices existing timed dialogue, often in another language.",
+      "choose_when": "A finished scene must remain intelligible to a new audience.",
+      "switch_when": "If no original speech exists, commission narration instead. With short windows, adapt the line before speeding it up.",
+      "direction": "Match the speaker's intention and entrance cue. Leave space for the visible breath before the last word.",
+      "check": "Speaker, meaning, timing, pronunciation and important lip closures fit the picture.",
+      "cues": {
+        "audio": "Record the target line for the same speaker and thought, keeping the stressed word inside the visible mouth-open interval.",
+        "edit": "Align the target breath, stressed syllable and release to the observed line window, then listen at normal speed."
+      }
+    },
+    {
+      "id": "foley",
+      "name": "Foley",
+      "meaning": "Performed sound recreates specific synchronized physical actions.",
+      "choose_when": "Existing sound misses a small gesture needed for tactile clarity.",
+      "switch_when": "If a salient source is already clean, use that recording to avoid a doubled impact.",
+      "direction": "Add one dry paper peel following the exact speed of the lifted corner.",
+      "check": "The sound starts at contact, changes with the movement and stops at release.",
+      "cues": {
+        "audio": "Perform a light cloth rub and a short metal click separately, in time with the sleeve passing the latch.",
+        "edit": "Place the first cloth contact at sleeve movement and align the separate click with the moment the latch seats."
+      }
+    },
+    {
+      "id": "ambience",
+      "name": "Ambience",
+      "aliases": [
+        "Ambient sound",
+        "atmosphere"
+      ],
+      "meaning": "A sustained bed establishes acoustic space and continuity.",
+      "choose_when": "Cuts between angles need one credible room, street or field.",
+      "switch_when": "For a subjective drop to silence, deliberately shape the departure from the bed.",
+      "direction": "Carry the quiet workshop air beneath the changing close views.",
+      "check": "Room character stays consistent until the location changes."
+    },
+    {
+      "id": "sound-design",
+      "name": "Sound design",
+      "meaning": "Selected or constructed sonic events express perception or define an unseen world.",
+      "choose_when": "Picture alone leaves an important offscreen event or emotional turn unclear.",
+      "switch_when": "If layers obscure dialogue or manufacture a false documentary event, simplify or disclose reconstruction.",
+      "direction": "Let the soft mechanical hum thin out as the reader notices the missing page.",
+      "check": "The viewer can identify the intended attention shift without losing essential information."
+    },
+    {
+      "id": "music-led-structure",
+      "name": "Music-led structure",
+      "aliases": [
+        "Music-led"
+      ],
+      "meaning": "Musical phrases, accents and changes organize picture timing.",
+      "choose_when": "A supplied track or performance is the backbone of the piece.",
+      "switch_when": "For a speech-led explanation, reserve musical space around words and important pauses.",
+      "direction": "Map the phrase change before drawing shots. Reveal the completed print at the first return of the melody.",
+      "check": "The picture turn lands on a verified musical cue."
+    },
+    {
+      "id": "effects-led-structure",
+      "name": "Effects-led structure",
+      "aliases": [
+        "SFX-led",
+        "effect-led"
+      ],
+      "meaning": "A chain of identifiable effects organizes time or action.",
+      "choose_when": "Objects, movement or physical rhythm carry a nonverbal story.",
+      "switch_when": "If too many equal accents compete, feature one foreground event per beat.",
+      "direction": "Build the sequence from the roller pass, the palm pressing, then the clean paper release.",
+      "check": "Each sound maps to an event or a deliberate offscreen cue."
+    },
+    {
+      "id": "asmr-close-sound",
+      "name": "ASMR close sound",
+      "aliases": [
+        "ASMR"
+      ],
+      "meaning": "Close, detailed low-level textures invite focused tactile listening.",
+      "choose_when": "Material handling or a quiet process is the experience.",
+      "switch_when": "If music masks the texture or contact peaks are harsh, reduce competing layers and tame peaks.",
+      "direction": "Record the slow brush across coarse paper close enough to hear the fibers.",
+      "check": "Quiet detail remains audible without startling level spikes."
+    },
+    {
+      "id": "spatial-audio",
+      "name": "Spatial audio",
+      "meaning": "Sound direction or movement is rendered within a defined playback space.",
+      "choose_when": "An offscreen cue or immersive field needs directional placement.",
+      "switch_when": "For unknown or mono playback preserve essential cues through level, tone or timing as well.",
+      "direction": "Place the first bell toward the doorway and let the next approach the listener's center.",
+      "check": "Direction is consistent with the scene and the story still works in the fallback mix."
+    },
+    {
+      "id": "nonverbal-storytelling",
+      "name": "Nonverbal storytelling",
+      "aliases": [
+        "Wordless storytelling"
+      ],
+      "meaning": "Action, sound and image communicate without spoken words.",
+      "choose_when": "The audience should follow across languages or a no-speech brief.",
+      "switch_when": "If the user requested complete silence, carry meaning visually and remove all audio.",
+      "direction": "Show the hand hesitate, hear the latch release, then see the open doorway.",
+      "check": "The beat can be understood without spoken explanation."
+    },
+    {
+      "id": "silence",
+      "name": "Silence",
+      "meaning": "A chosen interval or entire deliverable has no audible content.",
+      "choose_when": "Absence or silent playback is a deliberate condition.",
+      "switch_when": "When the request only excludes voice, ask or infer whether ambience is welcome instead of erasing it by default.",
+      "direction": "Leave the final held image completely silent after the door closes.",
+      "check": "The intended interval contains no music, dialogue or ambient leakage.",
+      "cues": {
+        "audio": "Leave all sound layers empty for the requested interval, including generated ambience and residual music.",
+        "edit": "Mute or remove every track over the specified window and listen to the actual export for tails."
+      }
+    },
+    {
+      "id": "room-tone",
+      "name": "Room tone",
+      "meaning": "A low-level recording of a specific location fills gaps between edited lines or takes.",
+      "choose_when": "An edit creates distracting holes in the acoustic bed.",
+      "switch_when": "If the location changes on purpose, retain that change instead of masking it.",
+      "direction": "Bridge the breath edit with the same room's steady tone under the next word.",
+      "check": "There is no obvious change of noise floor at the edit.",
+      "cues": {
+        "audio": "Use a real empty-room recording from the same location and capture setup if available.",
+        "edit": "Carry the matched quiet room bed through the dialogue join so the noise floor does not jump."
+      }
+    },
+    {
+      "id": "sound-perspective",
+      "name": "Sound perspective",
+      "meaning": "Distance, occlusion and reflections locate a source relative to the listener.",
+      "choose_when": "The shot moves from outside to inside or approaches a source.",
+      "switch_when": "If an intimate voice-over is intentionally outside the scene, keep its perspective stable.",
+      "direction": "Let the bell sound muffled behind the door, then clearer when the door opens.",
+      "check": "A listener can infer the change of distance or obstruction."
+    },
+    {
+      "id": "music-spotting",
+      "name": "Music spotting",
+      "aliases": [
+        "Cue spotting",
+        "score brief"
+      ],
+      "meaning": "Score entries, exits and accents are mapped to dramatic events.",
+      "choose_when": "A composer or generator needs a brief tied to the edit.",
+      "switch_when": "If the score merely repeats emotion or competes with a reveal, leave a gap or move the accent.",
+      "direction": "Start a sparse plucked pulse after the first reach, leave space for the peel and resolve on the held print.",
+      "check": "Cue boundaries, texture and final tail fit the actual cut.",
+      "cues": {
+        "audio": "Begin with a sparse pulse, leave room for the contact sound and let one sustained note enter on release.",
+        "edit": "Anchor the cue's change to the actual release frame and adjust its entry or phrasing after the picture edit."
+      }
+    },
+    {
+      "id": "audio-ducking",
+      "name": "Audio ducking",
+      "aliases": [
+        "Ducking"
+      ],
+      "meaning": "A competing track is reduced under important speech or effects.",
+      "choose_when": "Narration or a delicate action needs intelligibility over music.",
+      "switch_when": "If continuous pumping is noticeable, automate fewer targeted changes or simplify the arrangement.",
+      "direction": "Ease the score down before the quiet line and restore it after the breath.",
+      "check": "Words remain intelligible and the level recovery sounds intentional.",
+      "cues": {
+        "audio": "Let the music recede smoothly under the quiet line and rise after the last word has cleared.",
+        "edit": "Ride the music around the full phrase. Listen for the first consonant, the line ending and audible pumping."
+      }
+    }
+  ]
+}

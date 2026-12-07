@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "group": "camera",
+  "title": "Facial expression and performance beats",
+  "levels": [
+    "shot"
+  ],
+  "targets": [
+    "script",
+    "board",
+    "still",
+    "video"
+  ],
+  "guide": "Direct a response to a stimulus, not an emotion label alone. Name the eyeline and one readable physical change. In stills choose the one instant. In motion state what causes the change and how long it settles. If the face is out of frame, move the dramatic beat into posture, hands, pacing or sound.",
+  "cards": [
+    {
+      "id": "neutral-attentive-face",
+      "name": "Neutral attentive face",
+      "aliases": [
+        "Neutral",
+        "calm expression"
+      ],
+      "meaning": "Resting features with attention carried mainly by gaze and posture.",
+      "choose_when": "A reaction is being withheld or a baseline is needed.",
+      "switch_when": "If neutral reads vacant, give the eyes a specific task.",
+      "direction": "Keep the mouth at rest while the eyes track the visitor reaching for a chair.",
+      "check": "The subject seems present and focused without a premature emotional cue.",
+      "cues": {
+        "still": "The listener's mouth rests closed and their eyes settle on the other person's hand.",
+        "video": "The listener tracks the reaching hand with their eyes, keeping the mouth at rest until the hand stops."
+      },
+      "checks": {
+        "still": "The eyes have a clear target and the mouth is relaxed."
+      }
+    },
+    {
+      "id": "gentle-smile",
+      "name": "Gentle smile",
+      "aliases": [
+        "Subtle smile"
+      ],
+      "meaning": "A small lift in mouth and cheeks registers restrained warmth.",
+      "choose_when": "Recognition, relief or a quiet welcome should read without broad comedy.",
+      "switch_when": "If the character is hiding a reaction, reduce it to one corner or retain the held breath.",
+      "direction": "After recognizing the handwriting, let the cheeks lift into a small closed-mouth smile.",
+      "check": "The smile starts after recognition and does not change facial identity.",
+      "cues": {
+        "still": "One corner of the mouth has lifted slightly. The eyes soften toward the finished drawing.",
+        "video": "Recognition reaches the eyes first, then a small smile settles without widening into a grin."
+      },
+      "checks": {
+        "still": "The slight change at the mouth and eyes reads as a small private smile."
+      }
+    },
+    {
+      "id": "laughter",
+      "name": "Laughter",
+      "aliases": [
+        "Laughing",
+        "open laugh"
+      ],
+      "meaning": "A released breath and changing cheeks, jaw and posture communicate laughter.",
+      "choose_when": "The beat needs an unguarded response to a specific stimulus.",
+      "switch_when": "For a quiet inward reaction, choose a restrained smile.",
+      "direction": "An offscreen joke lands. The shoulders loosen, breath escapes and the mouth opens into a laugh.",
+      "check": "The laugh grows from the cue and the body participates naturally.",
+      "cues": {
+        "still": "The shoulders are lifted at the top of a laugh, the eyes creased and the jaw naturally open.",
+        "video": "The held breath breaks into one laugh, shoulders rising and releasing before the character looks back at their friend."
+      },
+      "checks": {
+        "still": "The eyes, jaw and shoulders agree on the same instant of laughter."
+      }
+    },
+    {
+      "id": "confident-smirk",
+      "name": "Confident smirk",
+      "aliases": [
+        "Smirk"
+      ],
+      "meaning": "An asymmetric half smile signals private amusement or self-assurance.",
+      "choose_when": "A character believes they have gained an advantage.",
+      "switch_when": "If sincerity matters, use a balanced smile or direct gaze instead.",
+      "direction": "Hold eye contact as one corner of the mouth lifts before the reply.",
+      "check": "The asymmetry is small enough to preserve a believable face.",
+      "cues": {
+        "still": "One corner of the mouth rises while the eyes hold the opponent's gaze.",
+        "video": "The character glances at the winning move, lifts one corner of the mouth and returns their gaze to the opponent."
+      },
+      "checks": {
+        "still": "The asymmetry in the mouth is legible while the gaze remains steady."
+      }
+    },
+    {
+      "id": "serious-concentration",
+      "name": "Serious concentration",
+      "aliases": [
+        "Focused",
+        "serious",
+        "determined"
+      ],
+      "meaning": "Stillness, a set gaze and economical facial movement show attention.",
+      "choose_when": "A delicate task or commitment demands focus.",
+      "switch_when": "For uncertainty, let the eyes search instead of fixing on a mark.",
+      "direction": "Keep the eyes on the needle tip and the lips lightly pressed until the stitch catches.",
+      "check": "The gaze tracks the actual task.",
+      "cues": {
+        "still": "The brow draws slightly inward. The gaze holds precisely on the point where thread meets the needle.",
+        "video": "The eyes follow the thread toward the needle, pause at contact and release their tension when it passes through."
+      },
+      "checks": {
+        "still": "The brow tension and gaze refer to the specific needle contact point."
+      }
+    },
+    {
+      "id": "thoughtful-expression",
+      "name": "Thoughtful expression",
+      "aliases": [
+        "Pensive",
+        "thoughtful"
+      ],
+      "meaning": "A pause and slight shift of gaze suggest active consideration.",
+      "choose_when": "The viewer needs time to see the person decide.",
+      "switch_when": "If the decision has no external sign, give it a follow-through action.",
+      "direction": "Let the gaze leave the letter for a beat, then return to the signature line.",
+      "check": "The pause leads to a changed action or response.",
+      "cues": {
+        "still": "The gaze rests just above the letter. Lips part slightly as if a word has been interrupted.",
+        "video": "The reader looks away from the last line, holds a short thinking pause and returns to a particular word."
+      },
+      "checks": {
+        "still": "The gaze has left the page and the mouth rests in a believable thinking pause."
+      }
+    },
+    {
+      "id": "serene-expression",
+      "name": "Serene expression",
+      "aliases": [
+        "Serenity",
+        "serene"
+      ],
+      "meaning": "Relaxed brow, slow breath and easy facial posture suggest calm.",
+      "choose_when": "A held moment should release accumulated tension.",
+      "switch_when": "During a hazardous or urgent event, quiet attention may fit better than closed eyes.",
+      "direction": "Let the shoulders drop on an exhale while the face stays turned toward the warm window.",
+      "check": "The pose reads restful without turning into sleep unless intended.",
+      "cues": {
+        "still": "The shoulders rest low and the eyes are open and quiet in the window light.",
+        "video": "A slow exhale lowers the shoulders. The subject remains alert to the view outside."
+      },
+      "checks": {
+        "still": "The shoulders and eyes read as at rest while the subject remains awake."
+      }
+    },
+    {
+      "id": "surprise",
+      "name": "Surprise",
+      "aliases": [
+        "Surprised"
+      ],
+      "meaning": "A brief intake of breath, widening gaze or halted motion registers unexpected information.",
+      "choose_when": "The reveal has just arrived in the character's field of perception.",
+      "switch_when": "For a small discovery, suppress exaggerated mouth and brow movement.",
+      "direction": "The latch clicks. Her eyes stop on the door and her lips part before she turns.",
+      "check": "The reaction follows the sound or sight that caused it.",
+      "cues": {
+        "still": "The hand is suspended above the latch, eyes slightly widened at the unexpected sound.",
+        "video": "At the sound, the hand stops first, the eyes widen briefly, then the character locates its source."
+      },
+      "checks": {
+        "still": "The stopped hand and widened eyes support the same discovery."
+      }
+    },
+    {
+      "id": "concern",
+      "name": "Concern",
+      "aliases": [
+        "Worried",
+        "worry"
+      ],
+      "meaning": "Gaze checks, brow tension and a held breath indicate anticipation of trouble.",
+      "choose_when": "The outcome is still uncertain.",
+      "switch_when": "If the outcome is already lost, use grief or resignation instead.",
+      "direction": "Let the eyes flick from the loose thread to the moving kite while the jaw tightens slightly.",
+      "check": "The eyeline connects two sources of concern.",
+      "cues": {
+        "still": "A faint crease gathers between the brows as the gaze stays on the unsteady cup.",
+        "video": "The eyes follow the cup's wobble. The brow tightens and a steadying hand begins to reach."
+      },
+      "checks": {
+        "still": "The gaze and brow point toward the object that might fall."
+      }
+    },
+    {
+      "id": "melancholy",
+      "name": "Melancholy",
+      "aliases": [
+        "Melancholic",
+        "quiet sadness"
+      ],
+      "meaning": "Downward or distant attention and softened effort indicate lingering sadness.",
+      "choose_when": "An absence is more important than a burst of grief.",
+      "switch_when": "If the story needs immediate action, express sadness through a task rather than freezing the scene.",
+      "direction": "Trace the empty cup rim once, then let the gaze settle on the opposite chair.",
+      "check": "The emotion has an object and a readable duration.",
+      "cues": {
+        "still": "The gaze rests on the empty seat. The mouth is still and the chin has lowered slightly.",
+        "video": "On noticing the empty seat the gaze drops, holds, then returns to the doorway without a forced tear."
+      },
+      "checks": {
+        "still": "The posture and gaze direct attention to the empty seat."
+      }
+    },
+    {
+      "id": "anger",
+      "name": "Anger",
+      "aliases": [
+        "Angry",
+        "restrained anger"
+      ],
+      "meaning": "A tightened jaw, controlled breath or narrowed gaze communicates confrontation.",
+      "choose_when": "An obstacle forces a character to choose between restraint and reaction.",
+      "switch_when": "If shouting contradicts the character, retain tension in the hands and jaw.",
+      "direction": "Hold the reply for one breath, keeping the jaw set and eyes steady on the listener.",
+      "check": "Intensity builds without uncontrolled facial distortions.",
+      "cues": {
+        "still": "The jaw is set and the lips press together while the eyes stay fixed on the broken latch.",
+        "video": "After the accusation the speaker pauses, tightens the jaw and lets the reply out on a controlled breath."
+      },
+      "checks": {
+        "still": "The set jaw and fixed gaze communicate the specified intensity."
+      }
+    },
+    {
+      "id": "playful-wink",
+      "name": "Playful wink",
+      "aliases": [
+        "Wink"
+      ],
+      "meaning": "One intentional eyelid closure signals complicity or play.",
+      "choose_when": "The receiver or viewer shares a joke.",
+      "switch_when": "For a serious or unfamiliar relationship, substitute a knowing glance.",
+      "direction": "Meet the partner's eyes, give one quick wink and return to the work.",
+      "check": "Only the intended eye closes and the gesture has a recipient.",
+      "cues": {
+        "still": "One eyelid is deliberately shut, the other eye stays on the friend and the mouth barely smiles.",
+        "video": "After the friend's glance, close one eye briefly, reopen it and return to the shared task."
+      },
+      "checks": {
+        "still": "One eyelid is shut and the open eye still addresses the intended person."
+      }
+    },
+    {
+      "id": "mid-sentence-expression",
+      "name": "Mid-sentence expression",
+      "aliases": [
+        "Mid-sentence",
+        "speaking"
+      ],
+      "meaning": "Mouth, gaze and breath are caught at a natural point in speech.",
+      "choose_when": "A host or character needs a believable speaking beat.",
+      "switch_when": "For silent footage or exact dubbed lines, avoid random mouth motion. Plan sync against the recording.",
+      "direction": "Turn slightly to the listener as the short line begins and settle the mouth on the final pause.",
+      "check": "Lip motion and pause match the actual speech when sound is present.",
+      "cues": {
+        "still": "The mouth is caught on a believable syllable with the eyes addressing the listener.",
+        "video": "Keep the mouth and breath in time with the supplied performance. Let the gesture settle when the phrase ends."
+      },
+      "checks": {
+        "still": "The mouth shape is physically plausible for the indicated speech moment."
+      }
+    }
+  ]
+}

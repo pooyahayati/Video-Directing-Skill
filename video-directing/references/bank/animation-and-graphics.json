@@ -1,0 +1,717 @@
+{
+  "schema_version": 1,
+  "group": "production",
+  "title": "Animation, stop motion, dimensional layers and graphics",
+  "levels": [
+    "sequence",
+    "shot"
+  ],
+  "targets": [
+    "script",
+    "board",
+    "video",
+    "edit"
+  ],
+  "guide": "Choose a process separately from the rendered look. Describe what moves, what stays registered, how the material bears weight and how frames are timed. Mark an AI emulation as an emulation if the user cares how the work was made. Set exact typography, data values and logos from authoritative assets.",
+  "cards": [
+    {
+      "id": "2d-animation",
+      "name": "2D animation",
+      "aliases": [
+        "Two-dimensional animation"
+      ],
+      "meaning": "Characters and elements are drawn or constructed primarily on a picture plane.",
+      "choose_when": "Silhouette, timing and designed shapes carry the story.",
+      "switch_when": "For complex rotation or spatial inspection consider multiple drawings or a 3D reference.",
+      "direction": "Stage the action in clean silhouettes and plan contact poses before the in-betweens.",
+      "check": "Key poses read clearly and the design stays on model.",
+      "cues": {
+        "still": "A drawn key pose shows the character bracing the near foot, fingers just short of the handle, in a clear silhouette.",
+        "video": "Hold the braced pose briefly, shift weight onto the foot, then extend the arm into a clean contact pose."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The hand, handle and supporting foot read unambiguously in the held key pose."
+      }
+    },
+    {
+      "id": "hand-drawn-animation",
+      "name": "Hand-drawn animation",
+      "aliases": [
+        "Frame-by-frame animation",
+        "hand-drawn / frame-by-frame"
+      ],
+      "meaning": "Successive drawings create movement with deliberate variation between poses.",
+      "choose_when": "Performance, organic deformation or mark-making needs frame-level design.",
+      "switch_when": "For repeated mechanical movement a rig or cycle may be easier to keep consistent.",
+      "direction": "Draw the anticipation, contact and recovery poses of the reach, then space the in-betweens to favor contact.",
+      "check": "The movement has readable weight and consistent proportions.",
+      "cues": {
+        "still": "A hand-drawn pose uses one consistent contour style. The shoulder and near hand are clearly separated.",
+        "video": "Animate the reach through drawn poses with consistent volume and mild line variation, then settle the wrist at contact."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The drawn shoulder and near hand are separated and the line style is consistent."
+      }
+    },
+    {
+      "id": "cel-animation",
+      "name": "Cel animation",
+      "aliases": [
+        "Traditional cel animation"
+      ],
+      "meaning": "Separate transparent layers carry moving drawings over held backgrounds.",
+      "choose_when": "A layered hand-painted or historically grounded production method is intended.",
+      "switch_when": "For a merely similar 3D appearance, specify cel shading instead.",
+      "direction": "Keep the background held while the arm and sleeve move on separate drawn layers.",
+      "check": "Layer registration and occlusion remain coherent.",
+      "cues": {
+        "still": "An inked character with flat painted color stands on a distinct, more detailed background layer.",
+        "video": "Move the painted figure across the held background while keeping ink contours and layer registration consistent."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The foreground cel and painted setting have a coherent overlap and registration."
+      }
+    },
+    {
+      "id": "vector-animation",
+      "name": "Vector animation",
+      "meaning": "Paths and fills can be transformed or interpolated as resolution-independent shapes.",
+      "choose_when": "Clean icons or explanatory geometry need crisp scalable movement.",
+      "switch_when": "For irregular line boil or material deformation choose drawn frames or textured layers.",
+      "direction": "Morph the approved outline through three recognizable shapes with consistent stroke weight.",
+      "check": "Paths retain clean edges and do not collapse into unintended self-intersections.",
+      "cues": {
+        "still": "Clean vector shapes define the forearm, blue ring and peg with an unambiguous stacking order.",
+        "video": "Slide the ring along a controlled arc, preserving clean curves and stable joins between vector shapes."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "Vector edges and stacking show where arm, ring and peg meet."
+      }
+    },
+    {
+      "id": "digital-cutout",
+      "name": "Digital cutout",
+      "meaning": "Separate flat parts move in relation to pivots or layered joints.",
+      "choose_when": "A graphic figure can be animated economically with articulated pieces.",
+      "switch_when": "For a sweeping rotation that exposes an unseen side, redraw the part or change viewpoint.",
+      "direction": "Pivot the forearm at the drawn elbow while keeping the paper-shaped sleeve overlap intact.",
+      "check": "No gaps, inverted layers or impossible pivots appear.",
+      "cues": {
+        "still": "Separate flat paper-like pieces overlap clearly at the shoulder and elbow. The joint rests at a plausible pivot.",
+        "video": "Rotate the forearm around the established elbow pivot and keep the layer order intact at the wrist."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The elbow pivot is plausible and the cutout layers overlap correctly."
+      }
+    },
+    {
+      "id": "2d-rigged-animation",
+      "name": "2D rigged animation",
+      "aliases": [
+        "2D rigging"
+      ],
+      "meaning": "Controls drive reusable flat character parts or meshes.",
+      "choose_when": "A recurring character needs consistent repeated actions.",
+      "switch_when": "If the rig cannot support a profile turn, use an alternate view or fresh drawing.",
+      "direction": "Set the shoulder, elbow and wrist controls to lead the lift in sequence.",
+      "check": "The joint chain preserves form and the pose stays recognizable.",
+      "cues": {
+        "still": "The character's elbow and hand lie on a clean articulated silhouette ready to grasp the handle.",
+        "video": "Bend the arm through the established joints, ending on contact without stretching the hand off model."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The posed elbow bends coherently and the hand can plausibly reach the handle."
+      }
+    },
+    {
+      "id": "3d-animation",
+      "name": "3D animation",
+      "aliases": [
+        "CGI animation",
+        "computer animation"
+      ],
+      "meaning": "Modeled geometry is animated and viewed through a virtual camera.",
+      "choose_when": "A subject needs repeatable volume, rotations or relighting.",
+      "switch_when": "If no evidence supports hidden geometry, secure a design reference or constrain the camera.",
+      "direction": "Keep one approved model for every angle and animate the handle around its actual pivot.",
+      "check": "Silhouette, scale and moving joints stay coherent in changing views.",
+      "cues": {
+        "still": "A solid character is lit from one side, with its feet grounded and a clear separation between hand and latch.",
+        "video": "Animate a weight shift from the rear foot forward, then let the hand meet the latch with coherent volume."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The feet contact the ground and the gap between hand and latch remains visible."
+      }
+    },
+    {
+      "id": "keyframe-animation",
+      "name": "Keyframe animation",
+      "meaning": "Authored values at important times are interpolated between poses.",
+      "choose_when": "A motion needs precise timings, holds and easing.",
+      "switch_when": "If interpolation produces floating contacts, add breakdown poses or constrain the contact point.",
+      "direction": "Hold the hand on the handle before setting the next key at the top of the lift.",
+      "check": "Contact points stay put during holds and easing fits the intended weight."
+    },
+    {
+      "id": "motion-capture",
+      "name": "Motion capture",
+      "aliases": [
+        "Mocap"
+      ],
+      "meaning": "Recorded performer movement drives an animated skeleton.",
+      "choose_when": "Physical timing or repeatable full-body performance matters.",
+      "switch_when": "When skeleton proportions differ, retarget and fix feet or hand contacts before accepting.",
+      "direction": "Retain the performer's weight transfer while pinning the animated foot during its planted interval.",
+      "check": "Retargeted feet and props do not slide."
+    },
+    {
+      "id": "performance-capture",
+      "name": "Performance capture",
+      "meaning": "Recorded facial and body performance inform a digital character together.",
+      "choose_when": "An actor's timing and expression should survive translation to a model.",
+      "switch_when": "If the character rig lacks the expression range, simplify or hand-adjust the critical beat.",
+      "direction": "Carry the brow lift and delayed shoulder release from the same reference performance.",
+      "check": "Face, gaze and body cues occur together as in the intended performance."
+    },
+    {
+      "id": "procedural-animation",
+      "name": "Procedural animation",
+      "meaning": "Rules generate movement from constraints, forces or repeatable behaviors.",
+      "choose_when": "Many related elements move with a shared rule and individual variation.",
+      "switch_when": "For an emotional acting beat, author the decisive poses and leave secondary motion procedural.",
+      "direction": "Let the paper strips bend more near the gust source and settle at slightly different times.",
+      "check": "Variation follows a common cause without identical looping."
+    },
+    {
+      "id": "simulation",
+      "name": "Simulation",
+      "meaning": "A physical or approximate solver evolves material behavior under constraints.",
+      "choose_when": "Fluid, cloth or particles must respond to geometry or motion.",
+      "switch_when": "If an unconstrained sim obscures the story, guide the primary action and simulate only the secondary response.",
+      "direction": "Pin the scarf at the collar and allow the loose end to respond after the turn.",
+      "check": "Material respects attachment and contact without visible penetration."
+    },
+    {
+      "id": "stop-motion",
+      "name": "Stop motion",
+      "meaning": "Physical subjects are incrementally repositioned and photographed frame by frame.",
+      "choose_when": "Tactile objects and deliberate stepped motion support the piece.",
+      "switch_when": "For a smooth real-time human performance use live action or plan an intentional pixilation effect.",
+      "direction": "Register the set and move the figure a measured distance per exposure, easing into the final pose.",
+      "check": "Set and lighting stay stable except for intended material movement.",
+      "cues": {
+        "still": "A tangible miniature figure pauses just before contact with the cup. Shadows sit beneath both on the tabletop set.",
+        "video": "Advance the hand toward the cup in deliberate incremental poses, preserving registration of the miniature set."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The miniature figure, cup and tabletop shadows occupy the same constructed space."
+      }
+    },
+    {
+      "id": "clay-animation",
+      "name": "Clay animation",
+      "aliases": [
+        "Claymation"
+      ],
+      "meaning": "Malleable clay is reshaped or repositioned between exposures.",
+      "choose_when": "Squash, fingerprints and a tactile transformation matter.",
+      "switch_when": "If exact rigid geometry is required, use a puppet, object animation or a constrained model.",
+      "direction": "Compress the clay shape at contact and let small finger impressions remain on the surface.",
+      "check": "Volume and contact remain believable despite deformation.",
+      "cues": {
+        "still": "Soft thumbprints mark the clay figure beside a clearly shaped clay cup.",
+        "video": "Lift the clay cup in deliberate increments, preserving the cup's basic volume and a little hand-shaped variation."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The cup shape and the figure's small impressions read consistently as clay."
+      }
+    },
+    {
+      "id": "puppet-animation",
+      "name": "Puppet animation",
+      "meaning": "A physical puppet holds successive poses, often using an internal armature.",
+      "choose_when": "Repeated character poses and tactile clothing should share one physical form.",
+      "switch_when": "Fine uncontrolled fabric flutter may distract. Secure loose parts or animate their changes deliberately.",
+      "direction": "Plant the puppet's heel and rotate its arm toward the prop on successive frames.",
+      "check": "Feet, costume and eye direction remain stable through the action.",
+      "cues": {
+        "still": "A jointed puppet is balanced on its near foot with the elbow visibly bent beside the table.",
+        "video": "Shift the puppet's weight over the supporting foot before the free hand reaches for the table."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The support foot can bear the posed figure's weight and the elbow is readable."
+      }
+    },
+    {
+      "id": "object-animation",
+      "name": "Object animation",
+      "meaning": "Everyday objects are moved incrementally as performers.",
+      "choose_when": "A nonhuman object should express intention through timing and orientation.",
+      "switch_when": "If object identity changes between frames, use the same physical asset or a locked reference.",
+      "direction": "Let the spool hesitate at the edge, roll forward twice and settle against the folded sheet.",
+      "check": "Motion follows a legible intention while the object stays the same.",
+      "cues": {
+        "still": "Two ordinary keys rest apart on a real table. Their distinct shapes make them read as separate characters.",
+        "video": "Let the shorter key turn toward the long one in small increments, with believable table contact."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The two physical keys have recognizable silhouettes and grounded contact."
+      }
+    },
+    {
+      "id": "paper-cutout-animation",
+      "name": "Paper cutout animation",
+      "meaning": "Physical flat paper shapes are moved or replaced in layers.",
+      "choose_when": "Planar silhouettes, seams and paper shadows are part of the look.",
+      "switch_when": "If the camera must move around an object, build additional views or a dimensional version.",
+      "direction": "Slide the cut paper hand under the flap and swap to the open pose on contact.",
+      "check": "Layer order and visible paper edges remain consistent.",
+      "cues": {
+        "still": "Two cut-paper arms overlap at the elbow with visible cut edges and gentle contact shadows.",
+        "video": "Rotate the cutout forearm from the paper elbow and preserve the layered shadows at every position."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "Edges and shadows show which paper arm piece sits above the other."
+      }
+    },
+    {
+      "id": "silhouette-animation",
+      "name": "Silhouette animation",
+      "meaning": "Opaque shapes and backlighting describe action through outlines.",
+      "choose_when": "A story can be read through gesture, overlap and negative space.",
+      "switch_when": "If facial or internal surface information is essential, add a separate view or switch to lit detail.",
+      "direction": "Turn the profile and separate both hands from the torso before the offer.",
+      "check": "The action is recognizable from solid shapes alone.",
+      "cues": {
+        "still": "The character, handle and open space between them read as separate dark outlines against light.",
+        "video": "Animate the reaching hand in profile so its silhouette remains distinct from the face until it meets the handle."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "Hand, handle and face are distinct without interior detail."
+      }
+    },
+    {
+      "id": "pixilation",
+      "name": "Pixilation",
+      "meaning": "Real people are repositioned between still exposures as stop-motion subjects.",
+      "choose_when": "Playful discontinuous movement or impossible glides are intentional.",
+      "switch_when": "For natural walking or exact speech sync use live action.",
+      "direction": "Keep the performer's stance fixed while shifting them across the floor in successive stills.",
+      "check": "The stepped spatial progression is deliberate and stable.",
+      "cues": {
+        "still": "A real actor holds a sharply posed off-balance step beside a stationary chair.",
+        "video": "Move the actor across the room in deliberate pose-to-pose increments, keeping the chair fixed between exposures."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The human pose is physically possible and the chair provides a reliable set reference."
+      }
+    },
+    {
+      "id": "experimental-animation",
+      "name": "Experimental animation",
+      "meaning": "An explicit material or timing rule produces nonstandard animated motion.",
+      "choose_when": "A story is carried by transformation of the medium itself.",
+      "switch_when": "If arbitrary effects compete, choose one material rule and a visible change.",
+      "direction": "Make each new form grow only by erasing part of the last mark.",
+      "check": "The relation between successive frames is perceptible."
+    },
+    {
+      "id": "sand-animation",
+      "name": "Sand animation",
+      "meaning": "Sand is redistributed on a lit surface to draw changing shapes.",
+      "choose_when": "Transformation by removal and accumulation is central.",
+      "switch_when": "For an invariant fine diagram use a more stable medium or a separate exact overlay.",
+      "direction": "Sweep a channel through the grains until the pale line becomes a river shape.",
+      "check": "Grains visibly migrate and the changing silhouette stays readable.",
+      "cues": {
+        "still": "Backlit sand forms a face with a dark eye shape and a visible track where sand was swept aside.",
+        "video": "Sweep sand away from the face so the old marks become the outline of a new object."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The face is recognizable in the sand and swept areas have a coherent edge."
+      }
+    },
+    {
+      "id": "paint-on-glass-animation",
+      "name": "Paint-on-glass animation",
+      "aliases": [
+        "Paint on glass"
+      ],
+      "meaning": "Wet paint is manipulated on glass between exposures.",
+      "choose_when": "Smearing, erasure and continuous transformation carry emotional texture.",
+      "switch_when": "For crisp repeatable character proportions, preserve reference boundaries or choose a rig.",
+      "direction": "Pull wet blue pigment outward from the coat until it becomes the sky of the next scene.",
+      "check": "Visible paint movement connects one image to the next.",
+      "cues": {
+        "still": "Translucent paint on glass forms a curled hand. The previous wiped edge remains faintly visible.",
+        "video": "Smear the wet paint from fist to open palm, letting traces of the earlier pose remain as part of the treatment."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "Translucent pigment and the wiped trace belong to a continuous glass surface."
+      }
+    },
+    {
+      "id": "direct-animation",
+      "name": "Direct animation",
+      "aliases": [
+        "Direct-on-film",
+        "drawn-on-film"
+      ],
+      "meaning": "Marks are made directly on the film strip or an explicitly emulated frame surface.",
+      "choose_when": "Frame material and rhythmic marks are the subject.",
+      "switch_when": "For conventional perspective continuity choose photographed or drawn scenes instead.",
+      "direction": "Repeat a scratched line across successive frames and widen it on the musical accent.",
+      "check": "The marks change rhythmically at frame scale."
+    },
+    {
+      "id": "animated-collage",
+      "name": "Animated collage",
+      "meaning": "Clipped materials from different sources move or transform in layers.",
+      "choose_when": "The relationship between fragments creates meaning.",
+      "switch_when": "When differing origins imply factual equivalence or rights are unclear, verify sources or use original pieces.",
+      "direction": "Slide the original map fragment beneath the hand-drawn route while retaining its torn edge.",
+      "check": "Layer boundaries, origin and reading order stay intelligible.",
+      "cues": {
+        "still": "A cut photographic hand overlaps a drawn envelope, with a consistent cut edge and a common baseline.",
+        "video": "Slide the photographic hand toward the drawn envelope, maintaining layer order, edge character and the common baseline."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The photographic hand and drawn envelope share a credible baseline and layer order."
+      }
+    },
+    {
+      "id": "abstract-animation",
+      "name": "Abstract animation",
+      "meaning": "Shape, color and timing evolve without a literal subject.",
+      "choose_when": "Music, rhythm or a perceptual idea supplies the structure.",
+      "switch_when": "If viewers must perform a real task, switch to a concrete demonstration for that segment.",
+      "direction": "Let thin parallel lines bunch on the pulse and expand into a quiet plane between phrases.",
+      "check": "The changes form a discernible temporal rule.",
+      "cues": {
+        "still": "A large dark circle and a thin pale bar are separated by a small, tense gap.",
+        "video": "Close the gap on a deliberate beat and change the spacing of the remaining shapes in response."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The size and gap of the two shapes communicate the intended starting tension."
+      }
+    },
+    {
+      "id": "rotoscoping",
+      "name": "Rotoscoping",
+      "meaning": "A drawn or isolated contour follows actual filmed motion frame by frame.",
+      "choose_when": "Live performance timing must survive translation to a drawn treatment.",
+      "switch_when": "Without a real moving reference, use keyframed or imagined animation and label the route correctly.",
+      "direction": "Trace the actual shoulder and hand motion, keeping the line style constant as the paper rises.",
+      "check": "Edges follow the reference without unintended wobble or missed occlusion."
+    },
+    {
+      "id": "2-5d-animation",
+      "name": "2.5D animation",
+      "aliases": [
+        "2.5D",
+        "layered parallax"
+      ],
+      "meaning": "Flat layers at different depths simulate limited spatial travel.",
+      "choose_when": "A still illustration can support a modest sense of depth.",
+      "switch_when": "A wide orbit reveals missing surfaces. Reduce travel or use a true spatial model.",
+      "direction": "Separate foreground curtain, figure and wall. Slide the camera slightly so the curtain travels fastest.",
+      "check": "Layer edges reveal no empty holes or impossible hidden geometry.",
+      "cues": {
+        "still": "Flat artwork is arranged in separate near, middle and far layers with overlap and clear silhouettes.",
+        "video": "Move laterally past the flat layers so the near edge travels fastest, without exposing unfinished layer boundaries."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "Overlaps establish near, middle and far layers without exposed unfinished edges."
+      }
+    },
+    {
+      "id": "parallax",
+      "name": "Parallax",
+      "meaning": "A change of viewpoint makes nearby forms shift more than distant forms.",
+      "choose_when": "A restrained move should communicate depth in a layered or real scene.",
+      "switch_when": "For a single flat reference without separated layers, use a crop or acquire depth information.",
+      "direction": "Slide laterally so the close window frame passes faster than the hillside.",
+      "check": "Relative motion agrees with near-to-far order."
+    },
+    {
+      "id": "motion-graphics",
+      "name": "Motion graphics",
+      "meaning": "Designed graphic elements move to communicate information or identity.",
+      "choose_when": "Typography, symbols or diagrams are the main visual material.",
+      "switch_when": "For a material process needing evidence, combine graphics with actual footage.",
+      "direction": "Show one state change in the diagram each time the explanation introduces a new relation.",
+      "check": "Motion clarifies structure rather than competing with the information.",
+      "cues": {
+        "still": "The first clean keyframe shows a small labeled dot at the entrance of a clearly defined path.",
+        "video": "Move the dot along the path and reveal its label at arrival, leaving time to read."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The entrance dot, path and label are individually legible in the chosen frame."
+      }
+    },
+    {
+      "id": "kinetic-typography",
+      "name": "Kinetic typography",
+      "meaning": "Timing, scale or position of text gives words visual emphasis.",
+      "choose_when": "Exact words and rhythm are central and on-screen text is permitted.",
+      "switch_when": "For a no-text or reading-constrained brief, convey rhythm through images or sound.",
+      "direction": "Bring the approved phrase on in meaningful units, then hold the full line before clearing it.",
+      "check": "Spelling, reading direction and hold time are correct."
+    },
+    {
+      "id": "logo-animation",
+      "name": "Logo animation",
+      "meaning": "An approved mark moves or assembles under brand constraints.",
+      "choose_when": "An identity reveal or closing signature is requested.",
+      "switch_when": "Avoid inventing logo geometry or changing letterforms. Use the approved vector or raster mark.",
+      "direction": "Assemble the supplied components into the exact approved lockup and hold it steady.",
+      "check": "Final mark, proportions, clear space and colors match the master."
+    },
+    {
+      "id": "animated-infographic",
+      "name": "Animated infographic",
+      "meaning": "Graphic marks explain relationships or a process over time.",
+      "choose_when": "A concept is easier to understand in stages.",
+      "switch_when": "If a diagram compresses essential distinctions, slow the reveal or split into separate views.",
+      "direction": "Introduce the input, then its connecting arrow, then the changed output.",
+      "check": "Labels and visual encoding maintain the same meaning through the sequence.",
+      "cues": {
+        "still": "The highlighted bar and its label can be read together at the final comparison point.",
+        "video": "Build the bars from a shared baseline with a consistent scale. Hold the labels after the motion settles."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "The highlighted bar and comparison label can be read at the same moment."
+      }
+    },
+    {
+      "id": "data-visualization",
+      "name": "Data visualization",
+      "aliases": [
+        "Data animation"
+      ],
+      "meaning": "Values from a known dataset control visible marks, positions or scales.",
+      "choose_when": "The audience needs a defensible comparison or trend.",
+      "switch_when": "Without verified values, use a clearly illustrative diagram rather than a quantitative chart.",
+      "direction": "Plot the actual series on a labeled scale and hold the final comparison after the animation.",
+      "check": "Displayed values, units, scale and source agree with the data.",
+      "cues": {
+        "still": "Two values use a common scaled axis and distinguishable labels with the unit visible.",
+        "video": "Animate from the first observed value to the second using the stated scale. Keep the actual numbers readable."
+      },
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "checks": {
+        "still": "Both values reference the same labeled scale and the unit is visible."
+      }
+    },
+    {
+      "id": "title-sequence",
+      "name": "Title sequence",
+      "meaning": "A timed sequence introduces the work, credits or core mood.",
+      "choose_when": "An opening can establish a motif and give required credits legible space.",
+      "switch_when": "For a very short direct piece, move a compact title to a quieter point if allowed.",
+      "direction": "Introduce the folded-paper motif between approved credit lines and land on the opening scene.",
+      "check": "Names, order, contrast and time on screen are correct."
+    },
+    {
+      "id": "ui-motion",
+      "name": "UI motion",
+      "aliases": [
+        "Interface motion"
+      ],
+      "meaning": "Movement communicates interface states, hierarchy and feedback.",
+      "choose_when": "Showing a genuine product interaction or an explicitly proposed design.",
+      "switch_when": "If the actual interface differs, capture the real build or label the sequence as a concept.",
+      "direction": "Show the pressed control, its intermediate state and the resulting confirmation in sequence.",
+      "check": "The motion matches what the user can actually do or is clearly proposed."
+    },
+    {
+      "id": "fluid-simulation",
+      "name": "Fluid simulation",
+      "aliases": [
+        "liquid simulation"
+      ],
+      "meaning": "The motion of liquid follows a modeled flow, collision surfaces and gravity through time.",
+      "choose_when": "The way a pour, spill or wave travels around an object carries the beat.",
+      "switch_when": "For a brief distant splash where real flow is unnecessary, a drawn effect or a practical plate may give tighter timing.",
+      "direction": "Pour a narrow stream into a tilted clear cup. Let the pool rise against its lower rim before a small overflow.",
+      "check": "Liquid stays inside the cup until it reaches the rim. The overflow follows the tilt and continues across adjacent frames."
+    },
+    {
+      "id": "cloth-simulation",
+      "name": "Cloth simulation",
+      "aliases": [
+        "fabric simulation"
+      ],
+      "meaning": "A deforming fabric surface responds to pinned points, contact, weight and air.",
+      "choose_when": "A hem catching the wind or cloth revealing an object must move believably.",
+      "switch_when": "For a rigid sign or a deliberately graphic cutout, keyframe the whole shape to preserve the intended silhouette.",
+      "direction": "Pin the flag only at the two ties on its left edge. One gust lifts the free corner, sends a fold back along the fabric, then subsides.",
+      "check": "The tied points stay fixed, folds travel coherently and fabric does not pass through its support."
+    },
+    {
+      "id": "particle-simulation",
+      "name": "Particle simulation",
+      "aliases": [
+        "particle system"
+      ],
+      "meaning": "Many small elements follow an emission rule, motion field and lifetime, producing a collective visible event.",
+      "choose_when": "The viewer must see dust, sparks or drifting seeds emerge from a definite source and disperse.",
+      "switch_when": "For a few individually meaningful objects, animate their distinct paths so the audience can track each.",
+      "direction": "When the drawer stops, release a short burst of dust at its rear edge. Particles slow and drift through the side light.",
+      "check": "Particles originate at the impact point, persist across frames for appropriate lifetimes, and settle or fade coherently."
+    }
+  ]
+}

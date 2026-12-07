@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "group": "camera",
+  "title": "Lens, focus, depth of field and camera body",
+  "levels": [
+    "shot"
+  ],
+  "targets": [
+    "board",
+    "still",
+    "video",
+    "capture"
+  ],
+  "guide": "For a synthetic shot, describe the field of view, actual camera distance, sharp planes, highlight behavior and texture. Body or lens names are optional references. A focal length without capture format does not fix angle of view. Camera distance governs perspective. Moving to preserve framing changes that perspective. Match reference footage before proposing optical flourishes.",
+  "cards": [
+    {
+      "id": "wide-angle-lens",
+      "name": "Wide-angle lens",
+      "aliases": [
+        "Wide-angle",
+        "wide lens"
+      ],
+      "meaning": "A broad field of view fits much of the scene at a given position.",
+      "choose_when": "Foreground and environment need to coexist in a tight space.",
+      "switch_when": "If a close face becomes distorted by very near placement, step back and reframe.",
+      "direction": "Place the camera near the doorway and include both the foreground handle and distant table.",
+      "check": "The expanded view preserves useful geometry and believable facial proportions.",
+      "cues": {
+        "still": "The nearby handle appears large beside the maker farther down the hall. Straight edges and scale anchor the room.",
+        "video": "Start close to the handle and move past it. Foreground crosses quickly against the distant maker."
+      },
+      "checks": {
+        "still": "The handle is large relative to the far person and the corridor still has credible geometry."
+      }
+    },
+    {
+      "id": "normal-lens",
+      "name": "Normal lens",
+      "aliases": [
+        "Standard lens"
+      ],
+      "meaning": "A moderate angle of view balances subject and surroundings without conspicuous optical emphasis.",
+      "choose_when": "A scene needs stable naturalistic coverage.",
+      "switch_when": "In a tiny room or very distant subject position choose a more suitable angle of view.",
+      "direction": "Observe the two chairs from conversational distance with a moderately wide field of view.",
+      "check": "The relationship reads without crowding the edges.",
+      "cues": {
+        "still": "At a conversational distance the face and nearby workbench feel proportionate, with readable context.",
+        "video": "Walk beside the subject at an even natural viewing distance while the workbench slips behind."
+      },
+      "checks": {
+        "still": "The person and bench have believable proportions at the stated viewing distance."
+      }
+    },
+    {
+      "id": "telephoto-lens",
+      "name": "Telephoto lens",
+      "aliases": [
+        "Long lens",
+        "telephoto"
+      ],
+      "meaning": "A narrow field of view isolates distant subjects. Distant camera placement reduces perceived depth differences.",
+      "choose_when": "A subject must be framed from far away or separated from clutter.",
+      "switch_when": "For a close relationship to foreground space, move closer and use a wider view.",
+      "direction": "Frame the distant walker tightly with the layers of hillside stacked behind them.",
+      "check": "The narrower view and distance agree with the compressed appearance.",
+      "cues": {
+        "still": "From a distant viewpoint the runner and far doorway fill the narrow frame and appear close together in depth.",
+        "video": "Track the distant runner in a tight field while background landmarks drift slowly past."
+      },
+      "checks": {
+        "still": "The distant viewpoint, framing and apparent spacing of the background agree."
+      }
+    },
+    {
+      "id": "macro-lens",
+      "name": "Macro lens",
+      "aliases": [
+        "Macro",
+        "close focusing"
+      ],
+      "meaning": "A close-focusing setup magnifies a very small subject or surface.",
+      "choose_when": "A tiny stitch or texture carries the beat.",
+      "switch_when": "Where the viewer needs orientation, start wider or show a known-scale reference.",
+      "direction": "Fill the frame with the crossing fibers of the thread, keeping the knot plane sharp.",
+      "check": "The enlarged detail is recognizable and the intended plane is in focus.",
+      "cues": {
+        "still": "The ring's tiny seam and the frayed edge beside it fill the frame with a clear plane of sharp detail.",
+        "video": "Hold on the seam as one fingertip rotates the ring a fraction. Keep the critical edge in focus."
+      },
+      "checks": {
+        "still": "The tiny seam and its relevant edge lie within the visible plane of focus."
+      }
+    },
+    {
+      "id": "fisheye-lens",
+      "name": "Fisheye lens",
+      "aliases": [
+        "Fisheye"
+      ],
+      "meaning": "An extremely wide projection typically curves straight lines away from the center.",
+      "choose_when": "An immersive or deliberately distorted viewpoint motivates bending space.",
+      "switch_when": "For straight architectural records use a rectilinear view.",
+      "direction": "Let the skater fill the center while the edges of the bowl curve around the frame.",
+      "check": "Curvature is consistent and critical faces avoid unintended edge stretch.",
+      "cues": {
+        "still": "From the center of the skate bowl the enclosing rail bows strongly near the frame edges.",
+        "video": "Let the skater pass close to the fixed low lens. Distortion increases toward the curved edges of the view."
+      },
+      "checks": {
+        "still": "Peripheral lines show deliberate curvature and the intended subject remains recognizable."
+      }
+    },
+    {
+      "id": "anamorphic-lens",
+      "name": "Anamorphic lens",
+      "aliases": [
+        "Anamorphic"
+      ],
+      "meaning": "An anamorphic capture or emulation can create specific bokeh, flare or edge characteristics after desqueeze.",
+      "choose_when": "A matched visual system needs one recognizable optical characteristic.",
+      "switch_when": "A wide aspect ratio alone does not establish anamorphic optics. Use neutral optics if only shape matters.",
+      "direction": "Keep the distant lamps softly oval while the foreground face stays clean and consistently proportioned.",
+      "check": "The image has correct proportions and the chosen optical cue stays controlled.",
+      "cues": {
+        "still": "Across a wide composition the distant lights are soft vertical ovals while the subject's proportions remain believable.",
+        "video": "Move past the practical lamp in the wide frame, retaining consistent oval bokeh and restrained source-motivated flare."
+      },
+      "checks": {
+        "still": "The wide view and oval highlights support the intended look while faces retain coherent proportions."
+      }
+    },
+    {
+      "id": "prime-lens",
+      "name": "Prime lens",
+      "aliases": [
+        "Prime"
+      ],
+      "meaning": "A fixed focal length encourages consistent viewpoint and deliberate repositioning.",
+      "choose_when": "A sequence should share coverage geometry and perspective habits.",
+      "switch_when": "When position is fixed and several framings are essential, allow a zoom or alternate coverage.",
+      "direction": "Choose the same field of view for both portraits and move to equivalent subject distance.",
+      "check": "Cuts preserve scale and do not imply an unexplained viewpoint shift.",
+      "cues": {
+        "still": "A single field of view includes the seated maker and the tool within arm's reach.",
+        "video": "Keep the field of view constant while the maker leans nearer, letting distance change the apparent scale."
+      },
+      "checks": {
+        "still": "Verify that the chosen field of view includes the subject and required tool at this position."
+      }
+    },
+    {
+      "id": "zoom-lens",
+      "name": "Zoom lens",
+      "aliases": [
+        "Variable focal length"
+      ],
+      "meaning": "A variable focal-length lens permits several framings without relocating the camera.",
+      "choose_when": "An unrepeated event requires flexible coverage from one position.",
+      "switch_when": "When parallax is the story, move the camera rather than only changing focal length.",
+      "direction": "Cover the event from the same riser and tighten optically for the reaction.",
+      "check": "New framing retains the viewpoint established by the wider shot.",
+      "cues": {
+        "still": "From the fixed balcony position the runner is tightly isolated against the far row of seats.",
+        "video": "From that same balcony position tighten the field of view on the runner. Keep foreground/background geometry consistent."
+      },
+      "checks": {
+        "still": "The tight field includes the runner from the specified balcony viewpoint."
+      }
+    },
+    {
+      "id": "shallow-depth-of-field",
+      "name": "Shallow depth of field",
+      "aliases": [
+        "Shallow focus",
+        "selective focus"
+      ],
+      "meaning": "A narrow depth band appears acceptably sharp.",
+      "choose_when": "One plane must claim attention while surroundings remain soft.",
+      "switch_when": "If two hands at different distances both carry essential information, align them or deepen focus.",
+      "direction": "Hold the reader's near eye sharp while the shelves soften into color.",
+      "check": "The intended feature stays sharp through the usable movement.",
+      "cues": {
+        "still": "The near eye is sharply resolved while the shelves behind blend into broad soft shapes.",
+        "video": "Hold sharpness on the near eye as the actor sways slightly. Leave the distant shelves soft."
+      },
+      "checks": {
+        "still": "The intended near eye is distinctly sharper than the shelves behind."
+      }
+    },
+    {
+      "id": "deep-focus",
+      "name": "Deep focus",
+      "aliases": [
+        "Deep depth of field",
+        "deep focus photography"
+      ],
+      "meaning": "Near and distant story planes remain acceptably sharp at once.",
+      "choose_when": "Meaning depends on simultaneous foreground and background action.",
+      "switch_when": "For cluttered frames remove distractions or select a shallower plane.",
+      "direction": "Keep the near hand and the waiting figure beyond the doorway equally legible.",
+      "check": "Both actions can be read at the final display size.",
+      "cues": {
+        "still": "The thread at the near edge and the open doorway behind it are both legible in the same frame.",
+        "video": "Keep both planes legible as the hand lifts the thread and the second person appears in the doorway."
+      },
+      "checks": {
+        "still": "Inspect both the near thread and the far doorway for the required readable detail."
+      }
+    },
+    {
+      "id": "rack-focus",
+      "name": "Rack focus",
+      "aliases": [
+        "Focus pull",
+        "shift focus"
+      ],
+      "meaning": "Focus deliberately transfers between distinct depth planes within one shot.",
+      "choose_when": "Attention changes after a sound, gesture or discovery.",
+      "switch_when": "If there is no separation in depth, change blocking or cut instead.",
+      "direction": "Hold on the key in the foreground, then shift focus to the person reaching for it beyond.",
+      "check": "The shift lands on the intended subject at its cue and does not drift back.",
+      "cues": {
+        "still": "The foreground key is sharp. The reader's face at the far desk is present as a soft outline.",
+        "video": "Begin sharp on the key and shift once to the face behind it when the reader recognizes the sound."
+      },
+      "checks": {
+        "still": "Only the starting focus state belongs to this image. The key is sharp and the far face is identifiable as a soft shape.",
+        "video": "Play through the transfer. Focus begins on the key and arrives on the far face at the intended recognition beat."
+      }
+    },
+    {
+      "id": "moderate-depth-of-field",
+      "name": "Moderate depth of field",
+      "aliases": [
+        "Balanced focus"
+      ],
+      "meaning": "A useful band of focus keeps adjacent action clear while distant clutter softens.",
+      "choose_when": "A face and nearby object both need legibility.",
+      "switch_when": "When the two critical planes are far apart, stage them closer together or use deeper focus.",
+      "direction": "Keep the hands and spool clear while letting the far workshop soften.",
+      "check": "Both important surfaces stay legible through the gesture.",
+      "cues": {
+        "still": "Both fingertips and the knot read clearly while the farther shelves stay gently softened.",
+        "video": "Keep the fingers and knot within usable focus as the hands draw slightly together."
+      },
+      "checks": {
+        "still": "Fingertips and knot are both legible, with gentle separation from the distant shelves."
+      }
+    },
+    {
+      "id": "smartphone-camera",
+      "name": "Smartphone camera",
+      "aliases": [
+        "Phone camera",
+        "mobile camera body"
+      ],
+      "meaning": "A phone recording reference can imply broad field of view, processing and operator handling.",
+      "choose_when": "A new view must intercut with actual user-supplied phone footage.",
+      "switch_when": "A model label alone will not reproduce that footage. Match its visible exposure, motion and color.",
+      "direction": "Match the phone clip's broad view and slightly clipped window highlights.",
+      "check": "The join feels like the same recording situation without arbitrary lens effects.",
+      "cues": {
+        "still": "A near, wide, eye-height view includes the speaker's face and the real doorway just behind.",
+        "video": "Keep the arm's-length framing and allow a small natural correction as the speaker turns to show the doorway."
+      },
+      "checks": {
+        "still": "The speaker and doorway fit a plausible arm's-length framing."
+      }
+    },
+    {
+      "id": "dslr-camera",
+      "name": "DSLR camera",
+      "aliases": [
+        "DSLR"
+      ],
+      "meaning": "An interchangeable-lens still camera reference implies a chosen photographic setup, not one universal look.",
+      "choose_when": "A still or clip needs to match photographs actually made with the setup.",
+      "switch_when": "If the lens, light and image characteristics are unknown, describe what the reference shows.",
+      "direction": "Match the controlled still portrait's eye detail and quiet background falloff.",
+      "check": "The reference look, rather than a guessed camera brand, drives the result.",
+      "cues": {
+        "still": "An eye-height portrait has a gently separated background and credible skin detail in window light.",
+        "video": "Keep the eye sharp through a small lean, with the framing and background treatment consistent with the chosen lens."
+      },
+      "checks": {
+        "still": "The eye, background separation and skin detail agree with the intended lens and lighting."
+      }
+    },
+    {
+      "id": "full-frame-mirrorless-camera",
+      "name": "Full-frame mirrorless camera",
+      "aliases": [
+        "Mirrorless camera"
+      ],
+      "meaning": "A full-frame digital capture system combines a sensor format with a chosen lens and setup.",
+      "choose_when": "Matching framing or depth characteristics of a known source setup matters.",
+      "switch_when": "Sensor size alone does not establish blur or color. Specify position, field of view and planes.",
+      "direction": "Keep the same camera distance and match the reference portrait's framing and background softness.",
+      "check": "Facial proportions and focused planes match the source shot.",
+      "cues": {
+        "still": "At the selected framing the near eye is sharp, and soft lamps separate from the figure in the background.",
+        "video": "Follow the slow approach while holding the eye and the chosen background separation."
+      },
+      "checks": {
+        "still": "The near eye is sharp and the background lamps remain distinct from the face."
+      }
+    },
+    {
+      "id": "medium-format-camera",
+      "name": "Medium-format camera",
+      "aliases": [
+        "Medium format"
+      ],
+      "meaning": "A larger-format still capture reference can guide framing or tonal rendering with suitable optics.",
+      "choose_when": "A controlled editorial still set needs a coordinated capture character.",
+      "switch_when": "For moving reportage, specify the required action clarity rather than importing a studio assumption.",
+      "direction": "Match the reference's fine fabric detail and gentle tonal transitions across the face.",
+      "check": "Detail and tone serve the subject at the final reproduction size.",
+      "cues": {
+        "still": "A carefully staged still-life view preserves fine paper fibers, gradual tones and a clearly selected plane of focus.",
+        "video": "Hold a deliberate, stable composition while the hand turns the paper. Keep its fine surface detail coherent."
+      },
+      "checks": {
+        "still": "Fine paper fibers and tonal transitions read at the intended viewing size."
+      }
+    },
+    {
+      "id": "rangefinder-camera",
+      "name": "Rangefinder camera",
+      "aliases": [
+        "Rangefinder"
+      ],
+      "meaning": "A compact still-camera reference often used for discreet street observation.",
+      "choose_when": "A scene calls for an unobtrusive observer at human distance.",
+      "switch_when": "If the visual goal is merely candidness, direct behavior and viewpoint rather than a named body.",
+      "direction": "Observe from the pavement at standing height as the passerby enters the patch of light.",
+      "check": "The spontaneous framing and distance feel physically possible.",
+      "cues": {
+        "still": "A small candid street gesture is framed from beside the stall, with context visible around the subject.",
+        "video": "Observe the exchange from a discreet fixed position and allow the participants to cross the chosen frame."
+      },
+      "checks": {
+        "still": "The candid viewpoint retains the useful street context around the central gesture."
+      }
+    },
+    {
+      "id": "cinema-camera",
+      "name": "Cinema camera",
+      "aliases": [
+        "Digital cinema camera"
+      ],
+      "meaning": "A motion-picture capture reference tied to a specific imaging and exposure workflow.",
+      "choose_when": "Intercutting with a known film shoot requires matched highlight, grain and motion behavior.",
+      "switch_when": "When no reference exists, define those qualities directly instead of claiming a camera look.",
+      "direction": "Keep highlight transitions gentle on the window and preserve the reference walking cadence.",
+      "check": "Motion and highlight behavior agree on both sides of the cut.",
+      "cues": {
+        "still": "The bright doorway outside and the shaded face inside both retain intentional texture and tonal separation.",
+        "video": "Hold controlled exposure as the actor passes from the doorway into the room, preserving the planned tonal transition."
+      },
+      "checks": {
+        "still": "The doorway and face both preserve the specific tonal details needed by the scene."
+      }
+    },
+    {
+      "id": "disposable-camera",
+      "name": "Disposable camera",
+      "aliases": [
+        "Single-use camera"
+      ],
+      "meaning": "A simple fixed-lens film-camera reference associated with limited control and often direct flash.",
+      "choose_when": "A deliberately informal memory still fits the story.",
+      "switch_when": "For precise reproduction of color or fine detail use a controlled camera reference.",
+      "direction": "Render the party snapshot with close flash, a dim far wall and modest grain.",
+      "check": "The image reads as a plausible single casual exposure.",
+      "cues": {
+        "still": "A close party portrait has a small frontal flash shadow, coarse grain and modest corner sharpness.",
+        "video": "For a sequence of deliberate snapshot moments, keep the same close flash character and grain between positions."
+      },
+      "checks": {
+        "still": "Frontal flash, grain and corner behavior are coherent across this snapshot."
+      }
+    },
+    {
+      "id": "instant-film-camera",
+      "name": "Instant film camera",
+      "aliases": [
+        "Instant camera",
+        "instant film"
+      ],
+      "meaning": "A camera producing physical instant prints suggests a particular print surface and tonal response.",
+      "choose_when": "The photographed print is a prop or a memory object.",
+      "switch_when": "For evidentiary detail keep an unaltered source alongside any stylization.",
+      "direction": "Show the small print in the hand with soft midtones and a visible paper edge.",
+      "check": "Print surface and border stay attached to the physical object.",
+      "cues": {
+        "still": "A small-framed instant-print look gives the faded curtain gentle color and soft local contrast.",
+        "video": "Retain the same soft print character across the slow change of pose. Keep the subject's outlines recognizable."
+      },
+      "checks": {
+        "still": "The print treatment retains the outline and useful detail of the subject."
+      }
+    },
+    {
+      "id": "phone-flash-at-night",
+      "name": "Phone flash at night",
+      "aliases": [
+        "Night phone flash"
+      ],
+      "meaning": "Direct phone flash illuminates the nearby subject much more than the distant background.",
+      "choose_when": "A candid night still or motivated flash event is desired.",
+      "switch_when": "For a continuous moonlit walk keep the established source instead.",
+      "direction": "Light the near subject with a quick frontal flash and let the distant street fall away.",
+      "check": "Near-to-far falloff and hard shadow fit a close flash source.",
+      "cues": {
+        "still": "A nearby face catches direct flash while the distant street falls almost black behind it.",
+        "video": "Let the close subject move into the phone light against a dark background, with falloff tied to distance."
+      },
+      "checks": {
+        "still": "The nearby face and dark distance show plausible falloff from a small near-camera light."
+      }
+    }
+  ]
+}

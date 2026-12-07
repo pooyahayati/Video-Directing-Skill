@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "group": "narrative",
+  "title": "Commercial, brand and organizational formats",
+  "levels": [
+    "project",
+    "sequence"
+  ],
+  "targets": [
+    "brief",
+    "script"
+  ],
+  "guide": "Derive each claim from supplied facts or inspected evidence. Separate the viewer's question from the action the organization hopes they take. If the audience needs visual proof, name the specific shot and repeatable conditions. Use a call to action only when the brief calls for one.",
+  "cards": [
+    {
+      "id": "commercial",
+      "name": "Commercial",
+      "aliases": [
+        "Video ad",
+        "advertisement"
+      ],
+      "meaning": "A paid or promotional message connects a viewer need, offer and memorable proof.",
+      "choose_when": "A specific audience should remember a benefit or take an action.",
+      "switch_when": "For open-ended brand familiarity, use a brand film and avoid forcing a conversion ending.",
+      "direction": "Open on the viewer's real friction, show one supported benefit in use and close on the agreed action.",
+      "check": "The benefit, evidence and next step agree with the brief."
+    },
+    {
+      "id": "brand-film",
+      "name": "Brand film",
+      "meaning": "A story communicates an organization's character through choices and behavior.",
+      "choose_when": "Affinity, values or distinctive practice is the main outcome.",
+      "switch_when": "If immediate feature proof matters more, use a demo or a case study.",
+      "direction": "Follow the repairer returning to the same worn item rather than replacing it, then reveal the workshop behind the choice.",
+      "check": "A viewer can infer the brand value from an observed action."
+    },
+    {
+      "id": "teaser",
+      "name": "Teaser",
+      "meaning": "A brief invitation creates a specific unanswered question about a later reveal.",
+      "choose_when": "A launch or story has a real payoff beyond the teaser.",
+      "switch_when": "When timing or follow-up is unknown, avoid promising a date or answer. Offer a self-contained glimpse.",
+      "direction": "Show the unusual shadow, hold back the object and finish on the confirmed reveal cue.",
+      "check": "Curiosity has a defined subject and any promised follow-up is supported."
+    },
+    {
+      "id": "product-launch",
+      "name": "Product launch",
+      "meaning": "A reveal introduces a new offering, who it serves and its distinguishing change.",
+      "choose_when": "A release needs a clear before-to-after understanding.",
+      "switch_when": "If the product is only a concept, identify that state and avoid implying availability.",
+      "direction": "Begin with the familiar task, reveal the new control and show the result it enables.",
+      "check": "The difference is visible and release facts match supplied information."
+    },
+    {
+      "id": "product-showcase",
+      "name": "Product showcase",
+      "meaning": "Designed detail views introduce appearance, material and proportions.",
+      "choose_when": "Viewers need to inspect what something looks like.",
+      "switch_when": "If the main question is how it works, switch to a working demonstration.",
+      "direction": "Move from a full silhouette to the one surface junction that distinguishes this model.",
+      "check": "Shape, color and identifying details match the reference at every scale."
+    },
+    {
+      "id": "product-demo",
+      "name": "Product demo",
+      "meaning": "A real or clearly represented operation proves a concrete capability.",
+      "choose_when": "A viewer needs to understand input, action and result.",
+      "switch_when": "If behavior cannot be verified, label the proposed demonstration and avoid faking performance.",
+      "direction": "Show the initial state, a single press and the changed result in readable coverage.",
+      "check": "A viewer can identify exactly what changed and which action caused it."
+    },
+    {
+      "id": "unboxing",
+      "name": "Unboxing",
+      "meaning": "Opening layers of a package reveals actual contents in order.",
+      "choose_when": "Packaging, inclusions or first handling matters.",
+      "switch_when": "For an already-unpacked item, use a labeled contents layout or a reconstruction with known order.",
+      "direction": "Keep the unopened package and every newly revealed item accounted for on the table.",
+      "check": "No item appears early or vanishes and the final contents match the supplied set."
+    },
+    {
+      "id": "review",
+      "name": "Review",
+      "meaning": "An evaluator weighs actual experience, evidence and limitations against stated criteria.",
+      "choose_when": "The viewer needs a reasoned judgment rather than only promotion.",
+      "switch_when": "If the reviewer has no direct experience, provide a sourced overview and label unknowns.",
+      "direction": "Show one task that went well and one limitation under comparable conditions.",
+      "check": "The conclusion can be traced to observed tests and stated priorities."
+    },
+    {
+      "id": "comparison",
+      "name": "Comparison",
+      "aliases": [
+        "Side-by-side comparison"
+      ],
+      "meaning": "Two or more options are evaluated on a shared question and controlled variables.",
+      "choose_when": "Choosing between alternatives is the viewer's task.",
+      "switch_when": "When variants differ on several uncontrolled factors, state those factors instead of attributing the result to one.",
+      "direction": "Show the same paper, pressure and lighting for both impressions.",
+      "check": "The viewer can see what was held constant and what varied."
+    },
+    {
+      "id": "before-and-after",
+      "name": "Before and after",
+      "aliases": [
+        "Before & after"
+      ],
+      "meaning": "Matched states before and after a defined intervention reveal a change.",
+      "choose_when": "The change is visible, genuine and material to the goal.",
+      "switch_when": "If lens, angle or light would exaggerate the change, match them or explain the difference.",
+      "direction": "Hold the table and camera positions constant and reveal the cleaned half next to the original.",
+      "check": "The comparison cannot be explained solely by framing or lighting changes."
+    },
+    {
+      "id": "testimonial",
+      "name": "Testimonial",
+      "aliases": [
+        "Customer testimonial"
+      ],
+      "meaning": "A real participant describes a personally experienced outcome.",
+      "choose_when": "A supplied, attributable account adds firsthand evidence.",
+      "switch_when": "When no genuine quote exists, request one or make a demonstration instead.",
+      "direction": "Let the customer describe one concrete situation in their own verified words, then show relevant evidence.",
+      "check": "The quotation, speaker and scope of the claim are accurate."
+    },
+    {
+      "id": "case-study",
+      "name": "Case study",
+      "meaning": "A particular situation, intervention and outcome are linked with context and evidence.",
+      "choose_when": "A viewer needs to judge whether another case is relevant to theirs.",
+      "switch_when": "Without outcome evidence, present the work as a process story or work in progress.",
+      "direction": "Introduce the starting constraint, document the change and show the observed result with its timeframe.",
+      "check": "The audience can distinguish observation from attribution."
+    },
+    {
+      "id": "direct-response-ad",
+      "name": "Direct-response ad",
+      "aliases": [
+        "Direct response ad"
+      ],
+      "meaning": "One supported proposition leads to a specific immediate action.",
+      "choose_when": "The brief names a destination, offer and viewer action.",
+      "switch_when": "If the offer or destination is unknown, clarify it before drafting a final call.",
+      "direction": "Give one visible reason to act, then hold the approved next step long enough to read.",
+      "check": "The action is unambiguous and every offer term is verified."
+    },
+    {
+      "id": "corporate-profile",
+      "name": "Corporate profile",
+      "meaning": "People and operations explain what an organization does and for whom.",
+      "choose_when": "A new audience needs concrete orientation.",
+      "switch_when": "Generic offices and mission slogans alone provide little evidence. Follow a real workflow.",
+      "direction": "Trace one request from reception through production to delivery and identify each role.",
+      "check": "The viewer can describe the organization using specific actions."
+    },
+    {
+      "id": "executive-message",
+      "name": "Executive message",
+      "meaning": "An accountable speaker addresses a defined audience about a decision or event.",
+      "choose_when": "Leadership presence and precise approved wording matter.",
+      "switch_when": "For technical instruction, delegate the demonstration to someone who can show it.",
+      "direction": "Begin with the decision, explain its consequence for the audience and state the agreed next step.",
+      "check": "Claims, timing and speaker attribution match the approved message."
+    },
+    {
+      "id": "recruitment-video",
+      "name": "Recruitment video",
+      "meaning": "A role or workplace is represented through real work, people and expectations.",
+      "choose_when": "Prospective applicants need to imagine daily fit.",
+      "switch_when": "If uncommon moments make the role look misleading, show a representative ordinary task.",
+      "direction": "Follow one team member solving a typical problem with a colleague.",
+      "check": "The portrayal and application information are grounded in the actual role."
+    },
+    {
+      "id": "onboarding-video",
+      "name": "Onboarding video",
+      "meaning": "Newcomers learn the first actions, people and resources needed to start.",
+      "choose_when": "The audience needs orientation and an immediate practical next step.",
+      "switch_when": "For a later specialized task, create a separate training module.",
+      "direction": "Show where the new arrival goes, who greets them and what they should have ready.",
+      "check": "A newcomer can complete the first handoff after viewing."
+    },
+    {
+      "id": "impact-video",
+      "name": "Impact video",
+      "aliases": [
+        "Performance report video"
+      ],
+      "meaning": "A body of work is explained through sourced outcomes and human context.",
+      "choose_when": "Stakeholders need to understand change over a stated period.",
+      "switch_when": "Avoid implying cause from correlation. Identify what the available evidence actually supports.",
+      "direction": "Pair the verified result and date range with one specific participant's experience.",
+      "check": "Numbers have sources and the individual story is not presented as a universal outcome."
+    },
+    {
+      "id": "public-service-announcement",
+      "name": "Public service announcement",
+      "aliases": [
+        "PSA"
+      ],
+      "meaning": "A short public-interest message directs attention to an actionable issue.",
+      "choose_when": "The audience can take a clear, appropriate action supported by authoritative guidance.",
+      "switch_when": "For sensitive or changing advice, verify the approved wording and local context before asserting it.",
+      "direction": "Show the specific situation, the approved response and where the viewer can find the stated service.",
+      "check": "A viewer knows what action to take and the stated resource is correct."
+    }
+  ]
+}

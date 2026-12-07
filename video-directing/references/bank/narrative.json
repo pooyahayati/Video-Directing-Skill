@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "group": "narrative",
+  "title": "Narrative order, viewpoint, engine and form",
+  "levels": [
+    "project",
+    "sequence",
+    "scene"
+  ],
+  "targets": [
+    "brief",
+    "script"
+  ],
+  "guide": "Choose one organizing question per sequence. Order, viewpoint and engine are independent. Write what the audience knows at the beginning, which event changes it and what remains open at the cut. Anchor testimony and documentary claims to their source.",
+  "cards": [
+    {
+      "id": "linear-narrative",
+      "name": "Linear narrative",
+      "aliases": [
+        "Linear",
+        "chronological order"
+      ],
+      "meaning": "Events are presented in the order they happen.",
+      "choose_when": "A novice must follow a process or causal chain.",
+      "switch_when": "For a mystery whose outcome is the hook, start at the discovery and orient the return.",
+      "direction": "Follow the empty bowl through mixing, shaping and the first baked loaf.",
+      "check": "Every step gives the next step its reason to happen."
+    },
+    {
+      "id": "nonlinear-narrative",
+      "name": "Nonlinear narrative",
+      "aliases": [
+        "Nonlinear"
+      ],
+      "meaning": "Presentation order departs from event order.",
+      "choose_when": "New context changes the meaning of something already seen.",
+      "switch_when": "If chronology itself is instructional, retain the sequence and use an insert for context.",
+      "direction": "Open on a returned letter. A change of season takes us back to its writing.",
+      "check": "A viewer can place the time shift before having to interpret the next decision."
+    },
+    {
+      "id": "reverse-chronology",
+      "name": "Reverse chronology",
+      "meaning": "Successive scenes step backward through causes.",
+      "choose_when": "The endpoint is clear and the question is how it happened.",
+      "switch_when": "For an instructional procedure, show chronological actions or separate the reverse-order prologue.",
+      "direction": "Begin with the mural unveiled, then visit the overnight work, then the blank wall.",
+      "check": "Each earlier scene explains a specific detail of the later one."
+    },
+    {
+      "id": "circular-narrative",
+      "name": "Circular narrative",
+      "meaning": "The ending revisits the opening situation with changed meaning.",
+      "choose_when": "A repeated image can measure an emotional change.",
+      "switch_when": "If the return adds no new information, finish on the consequence.",
+      "direction": "Begin and end at the same bus stop. On the return she leaves the seat free for someone else.",
+      "check": "The audience can name what has changed inside the repeated frame."
+    },
+    {
+      "id": "frame-narrative",
+      "name": "Frame narrative",
+      "aliases": [
+        "Framed story"
+      ],
+      "meaning": "An outer situation motivates a story told within it.",
+      "choose_when": "The identity or need of the listener changes how a tale is heard.",
+      "switch_when": "When the framing scene only delays the premise, enter the inner story directly.",
+      "direction": "An apprentice asks about the dented bell. The maker starts the story, then returns to the apprentice's decision.",
+      "check": "Both the entrance into the inner story and the return have an identifiable cue."
+    },
+    {
+      "id": "episodic-narrative",
+      "name": "Episodic narrative",
+      "aliases": [
+        "Episodic"
+      ],
+      "meaning": "Self-contained incidents accumulate around a theme, place or character.",
+      "choose_when": "Several encounters reveal different sides of one subject.",
+      "switch_when": "If the incidents depend tightly on each other, use a causal chain.",
+      "direction": "Visit the same bench at three hours. Each encounter changes who offers the seat.",
+      "check": "Each episode has its own turn and contributes a different observation."
+    },
+    {
+      "id": "first-person-narration",
+      "name": "First-person narration",
+      "aliases": [
+        "First-person"
+      ],
+      "meaning": "One participant tells or filters the story through personal experience.",
+      "choose_when": "Limited knowledge or subjective memory matters.",
+      "switch_when": "If a key event is unknowable to the narrator, show it as conjecture or change perspective.",
+      "direction": "Stay with what the courier can see and hear behind the closed door.",
+      "check": "Information beyond the teller's access has a credible source."
+    },
+    {
+      "id": "third-person-narration",
+      "name": "Third-person narration",
+      "aliases": [
+        "Third-person"
+      ],
+      "meaning": "A storyteller observes characters from outside their own accounts.",
+      "choose_when": "The audience must see the gap between someone's words and behavior.",
+      "switch_when": "When intimacy depends on private experience, restrict the viewpoint to one character.",
+      "direction": "Watch the visitor smile at the desk, then grip the envelope out of sight.",
+      "check": "The chosen degree of access to each character remains legible."
+    },
+    {
+      "id": "multiple-perspectives",
+      "name": "Multiple perspectives",
+      "aliases": [
+        "Multiple viewpoints"
+      ],
+      "meaning": "Different observers supply partial accounts of the same situation.",
+      "choose_when": "One action has consequentially different interpretations.",
+      "switch_when": "When nobody adds new evidence, stay with the clearest point of view.",
+      "direction": "Replay the missed wave from the platform, then from inside the crowded carriage.",
+      "check": "Each return reveals information previously inaccessible."
+    },
+    {
+      "id": "unreliable-narrator",
+      "name": "Unreliable narrator",
+      "meaning": "A teller's account conflicts with perceptible evidence.",
+      "choose_when": "The audience should reassess a character's interpretation.",
+      "switch_when": "In factual instruction, distinguish a mistake from verified fact or choose a reliable guide.",
+      "direction": "Let the speaker insist the room is untouched while a wet footprint dries beside the door.",
+      "check": "The contradiction is visible before the story asks us to reinterpret it."
+    },
+    {
+      "id": "direct-address",
+      "name": "Direct address",
+      "meaning": "A speaker acknowledges and speaks directly to the audience.",
+      "choose_when": "An invitation, confession or instruction gains force from eye contact.",
+      "switch_when": "For an unobserved private moment, keep the eyeline inside the scene.",
+      "direction": "Look into the lens for the invitation, then turn to the table to demonstrate.",
+      "check": "The shift between addressing us and acting inside the scene is clear."
+    },
+    {
+      "id": "character-driven-story",
+      "name": "Character-driven story",
+      "aliases": [
+        "Character-driven"
+      ],
+      "meaning": "A want, choice and consequence move the story.",
+      "choose_when": "The emotional change matters more than an external event.",
+      "switch_when": "If the viewer needs a reproducible procedure, organize around the action steps.",
+      "direction": "Let the apprentice notice the uneven print and choose to show it to the teacher.",
+      "check": "A visible choice changes what happens next."
+    },
+    {
+      "id": "plot-driven-story",
+      "name": "Plot-driven story",
+      "aliases": [
+        "Plot-driven"
+      ],
+      "meaning": "An external chain of events creates obstacles and responses.",
+      "choose_when": "A deadline, discovery or reversal propels action.",
+      "switch_when": "If the sequence feels mechanical, anchor one event in a character's choice.",
+      "direction": "The power goes out before the last page prints. The waiting visitor offers the handwritten original.",
+      "check": "Each new event follows from the preceding change."
+    },
+    {
+      "id": "problem-solution",
+      "name": "Problem–solution",
+      "aliases": [
+        "Problem-solution"
+      ],
+      "meaning": "An observable difficulty is followed by an intervention and evidence.",
+      "choose_when": "Viewers recognize a friction point and need proof of improvement.",
+      "switch_when": "If no verified result exists, present an experiment with an open outcome.",
+      "direction": "Show two sheets slipping, fit the paper guide, then repeat the same move.",
+      "check": "The comparison controls the condition that supposedly improved."
+    },
+    {
+      "id": "question-and-answer",
+      "name": "Question and answer",
+      "aliases": [
+        "Q&A narrative"
+      ],
+      "meaning": "A question establishes the information the next evidence must resolve.",
+      "choose_when": "A viewer's doubt can be expressed in one precise sentence.",
+      "switch_when": "If the answer comes only as a claim, use a demonstration or acknowledge the gap.",
+      "direction": "Ask how the two colors line up, then show the registration corners in use.",
+      "check": "The answer addresses the actual question with a visible or audible example."
+    },
+    {
+      "id": "process-driven-narrative",
+      "name": "Process-driven narrative",
+      "aliases": [
+        "Process-driven"
+      ],
+      "meaning": "Ordered transformations of a subject provide the story's spine.",
+      "choose_when": "The interest lies in how something comes into being.",
+      "switch_when": "If repetitive middle steps add no new understanding, compress them with a montage.",
+      "direction": "Carry the same sheet from blank stock to inked impression to drying rack.",
+      "check": "The material state before and after each meaningful step is clear."
+    },
+    {
+      "id": "progressive-reveal",
+      "name": "Progressive reveal",
+      "meaning": "Information is withheld until a staged discovery.",
+      "choose_when": "Anticipation improves attention and the reveal repays it.",
+      "switch_when": "For a learner who needs a reference result first, show a preview before the process.",
+      "direction": "Keep the printed side hidden until the lifted corner turns toward us.",
+      "check": "The decisive detail becomes readable at the intended moment."
+    },
+    {
+      "id": "comparative-narrative",
+      "name": "Comparative narrative",
+      "aliases": [
+        "Comparative"
+      ],
+      "meaning": "Matched observations expose a meaningful difference.",
+      "choose_when": "Viewers need to choose or understand tradeoffs.",
+      "switch_when": "When conditions differ in essential ways, declare the differences or show each case separately.",
+      "direction": "Show the same paper and ink on two blocks, then compare the edges of the impressions.",
+      "check": "The viewer can identify the comparison variable."
+    },
+    {
+      "id": "voice-over",
+      "name": "Voice-over",
+      "aliases": [
+        "Narration",
+        "VO"
+      ],
+      "targets": [
+        "script",
+        "audio",
+        "edit"
+      ],
+      "meaning": "An off-camera voice adds interpretation, facts or a personal counterpoint.",
+      "choose_when": "Images can carry the action while speech adds meaning.",
+      "switch_when": "For a silent brief, give that information to a legible action or approved caption.",
+      "direction": "Let the hand hesitate before the cut. The voice admits what the maker feared losing.",
+      "check": "Speech adds information and leaves time to see the action."
+    },
+    {
+      "id": "dialogue-driven-narrative",
+      "name": "Dialogue-driven narrative",
+      "aliases": [
+        "Dialogue-driven"
+      ],
+      "meaning": "An exchange changes what two or more people want, know or will do.",
+      "choose_when": "Conflicting intentions can play through response and silence.",
+      "switch_when": "If dialogue merely describes what is plainly visible, let the action carry it.",
+      "direction": "The visitor asks to borrow the key. Hold the owner's hand closing around it before the reply.",
+      "check": "Each exchange changes the next line or action."
+    },
+    {
+      "id": "visual-led-narrative",
+      "name": "Visual-led narrative",
+      "aliases": [
+        "Visual storytelling"
+      ],
+      "meaning": "Physical action, staging and cuts carry meaning.",
+      "choose_when": "A silent or multilingual audience must follow the progression.",
+      "switch_when": "When a fact is invisible and essential, add a sourced caption or another visible demonstration.",
+      "direction": "Show the seat reserved, the child waiting, then a stranger moving their bag.",
+      "check": "A viewer watching without sound can explain the change."
+    },
+    {
+      "id": "text-led-narrative",
+      "name": "Text-led narrative",
+      "aliases": [
+        "Text-led narrative",
+        "visual / text-led narrative"
+      ],
+      "targets": [
+        "script",
+        "board",
+        "edit"
+      ],
+      "meaning": "Readable on-screen words guide the unfolding image sequence.",
+      "choose_when": "Exact terms, steps or an inner monologue need to be read.",
+      "switch_when": "If on-screen type is disallowed or reading competes with the key action, use visual evidence or voice.",
+      "direction": "Hold the instruction over a quiet margin, then clear it before the decisive movement.",
+      "check": "Text can be read at the intended size and pace."
+    },
+    {
+      "id": "screenlife",
+      "name": "Screenlife",
+      "meaning": "Story action unfolds through a character's digital screens.",
+      "choose_when": "Navigation, delayed replies or competing windows reveal choices.",
+      "switch_when": "When the key event occurs outdoors, motivate a screen view or leave the device frame.",
+      "direction": "A cursor hovers over Send, returns to the draft, then closes the window.",
+      "check": "Each screen change is motivated and readable at delivery size."
+    },
+    {
+      "id": "found-footage-fiction",
+      "name": "Found-footage fiction",
+      "meaning": "A fictional recording has a believable in-world operator or recording source.",
+      "choose_when": "Restricted coverage can intensify a character's uncertainty.",
+      "switch_when": "For real evidentiary claims use authenticated footage and distinguish reconstructions.",
+      "direction": "Stay with the caretaker's phone when it tilts down to free a hand.",
+      "check": "Camera placement and recording continuity have an in-story reason."
+    },
+    {
+      "id": "mockumentary",
+      "name": "Mockumentary",
+      "meaning": "Fiction borrows interview and observational documentary conventions.",
+      "choose_when": "Humor comes from the gap between testimony and behavior.",
+      "switch_when": "If viewers might mistake invented claims for fact, frame the fictional premise clearly.",
+      "direction": "Cut a confident interview answer against the same person fumbling the practical task.",
+      "check": "The fictional convention stays intelligible and the cut earns its irony."
+    },
+    {
+      "id": "docudrama",
+      "name": "Docudrama",
+      "meaning": "Evidence-based events are partly staged for the camera.",
+      "choose_when": "A documented event has gaps in film coverage.",
+      "switch_when": "If a reconstructed action lacks support, mark it as interpretation or stay with testimony.",
+      "direction": "Keep the recorded account in its own voice and identify the accompanying staged reconstruction.",
+      "check": "Viewers can distinguish source evidence from dramatization."
+    }
+  ]
+}

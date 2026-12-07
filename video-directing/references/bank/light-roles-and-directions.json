@@ -1,0 +1,532 @@
+{
+  "schema_version": 1,
+  "group": "look",
+  "title": "Lighting roles, directions and facial patterns",
+  "levels": [
+    "scene",
+    "shot"
+  ],
+  "targets": [
+    "board",
+    "still",
+    "video",
+    "capture"
+  ],
+  "guide": "Start with the practical reason the light exists. Choose a main direction, relative source size and shadow detail. Read eyes, cast shadows and specular reflections separately. Match the light's world position across reversed camera angles. A modifier name helps only when you can describe its visible effect.",
+  "cards": [
+    {
+      "id": "key-light",
+      "name": "Key light",
+      "aliases": [
+        "Main light"
+      ],
+      "meaning": "The dominant light that establishes the direction and shape of the subject.",
+      "choose_when": "The scene needs a readable source direction.",
+      "switch_when": "If several sources compete, choose the source motivated by the setting and lower or redirect the others.",
+      "direction": "Let the high window on camera left model the near cheek and throw the nose shadow down-right.",
+      "check": "Nose, hand and prop shadows agree on the key direction.",
+      "cues": {
+        "still": "A high window at frame left lights the maker's near cheek. The nose shadow falls down and right.",
+        "video": "The maker leans toward the handle. The cheek grows brighter as it approaches the same left window. Keep the shadow rooted to that source."
+      },
+      "checks": {
+        "still": "Trace the nose and hand shadows back to the same window side."
+      }
+    },
+    {
+      "id": "fill-light",
+      "name": "Fill light",
+      "aliases": [
+        "Fill"
+      ],
+      "meaning": "Additional or reflected light lifts shadows set by the key.",
+      "choose_when": "Shadow-side action or expression must stay legible.",
+      "switch_when": "Where volume disappears, reduce the fill or move it farther from the subject.",
+      "direction": "Bounce a little light into the dark cheek while preserving a clear difference between sides.",
+      "check": "Shadow detail opens while the key still defines shape.",
+      "cues": {
+        "still": "A soft glimmer of reflected light shows the far eye while the window-facing cheek stays brighter.",
+        "video": "As the subject looks down, the shadowed eye stays readable without losing the left-to-right modeling."
+      },
+      "checks": {
+        "still": "Check for detail in the far eye and a visible brightness difference between cheeks."
+      }
+    },
+    {
+      "id": "negative-fill",
+      "name": "Negative fill",
+      "aliases": [
+        "Subtracting fill"
+      ],
+      "meaning": "A dark surface removes bounce from the shadow side.",
+      "choose_when": "A white room washes out facial or object contours.",
+      "switch_when": "If the far eye is already unreadable, introduce gentle fill instead.",
+      "direction": "Darken the camera-right cheek by taking away the room's reflected light on that side.",
+      "check": "The shadow deepens without moving the key shadow.",
+      "cues": {
+        "still": "The cheek away from the window falls into a deep, clean shadow. The window-side eye remains bright.",
+        "video": "The performer takes one small step toward the dark wall. The far cheek darkens while the near cheek keeps its window light."
+      },
+      "checks": {
+        "still": "The shadow cheek is deep while the near eye stays clear and the key retains its direction."
+      }
+    },
+    {
+      "id": "backlight",
+      "name": "Backlight",
+      "aliases": [
+        "Back light",
+        "rear light"
+      ],
+      "meaning": "Light behind the subject, directed toward its back or toward camera.",
+      "choose_when": "A figure needs separation or transmitted detail from behind.",
+      "switch_when": "For readable front detail, add a motivated front bounce or change angle.",
+      "direction": "Let the doorway behind the walker light the back of their coat as they enter.",
+      "check": "The source is plausibly behind the figure and front visibility matches the intention.",
+      "cues": {
+        "still": "Window glow from behind the reader separates the head from the room. The face still has soft detail.",
+        "video": "The reader steps between the window and camera. The glow remains behind the head as the shoulders settle."
+      },
+      "checks": {
+        "still": "The light reads as coming from behind the head and the face retains the agreed level of detail."
+      }
+    },
+    {
+      "id": "rim-light",
+      "name": "Rim light",
+      "aliases": [
+        "Edge light"
+      ],
+      "meaning": "A thin lit contour separates a subject from adjacent tones.",
+      "choose_when": "Dark fabric merges into a dark wall.",
+      "switch_when": "If the outline looks like an artificial halo, narrow it or let it fall away naturally.",
+      "direction": "Draw a slender highlight across the outer shoulder where it faces the open door.",
+      "check": "The edge follows three-dimensional form and does not outline every surface equally.",
+      "cues": {
+        "still": "A narrow pale line traces the outer right shoulder of a dark jacket against the wall.",
+        "video": "As the shoulder turns, the slim highlight slides along its outer edge without spreading across the front of the jacket."
+      },
+      "checks": {
+        "still": "The bright line stays on the outer edge, leaving the jacket front distinct."
+      }
+    },
+    {
+      "id": "kicker",
+      "name": "Kicker",
+      "aliases": [
+        "Back-side accent"
+      ],
+      "meaning": "A rear three-quarter accent wraps farther around a cheek or shoulder than a thin rim.",
+      "choose_when": "The profile needs a defined plane or glancing highlight.",
+      "switch_when": "For an unmotivated glossy cheek, soften or flag the source.",
+      "direction": "Catch a small bright plane on the far cheekbone as the face turns toward the hall.",
+      "check": "The highlight lands on the source-facing plane and tracks the turn.",
+      "cues": {
+        "still": "An oblique patch of light from behind catches the far cheekbone and a small part of the collar.",
+        "video": "The head turns toward the desk. The rear-side highlight briefly picks up the cheekbone, then settles on the collar."
+      },
+      "checks": {
+        "still": "The highlight touches a cheek or shoulder plane from behind and to the side."
+      }
+    },
+    {
+      "id": "hair-light",
+      "name": "Hair light",
+      "meaning": "A directed light picks out the crown or strands.",
+      "choose_when": "Hair disappears into a similarly dark background.",
+      "switch_when": "If it lights the forehead or creates a distracting hotspot, flag or move the source.",
+      "direction": "Skim the braid from above and behind, keeping the forehead in the window key.",
+      "check": "Individual strands separate from the background without a bright scalp patch.",
+      "cues": {
+        "still": "Fine dark curls separate from the charcoal wall through a soft highlight across their upper edge.",
+        "video": "The subject lowers their head. The light travels over the crown and leaves the forehead at its previous brightness."
+      },
+      "checks": {
+        "still": "Individual curls separate at the top without a competing bright patch on the forehead."
+      }
+    },
+    {
+      "id": "background-light",
+      "name": "Background light",
+      "meaning": "A light aimed primarily at the set behind the subject.",
+      "choose_when": "Room depth or location detail is disappearing.",
+      "switch_when": "If the wall becomes the brightest distraction, dim or shape its pool.",
+      "direction": "Give the far plaster wall a quiet oval of light behind the seated reader.",
+      "check": "The wall gains depth without changing the face's key direction.",
+      "cues": {
+        "still": "A pool of warm light sits on the plaster behind the chair. The subject's cheek keeps a cooler tone.",
+        "video": "Keep the warm wall patch fixed while the subject crosses in front and uncovers it."
+      },
+      "checks": {
+        "still": "The pool belongs to the wall at the intended position and the subject keeps its own light."
+      }
+    },
+    {
+      "id": "accent-light",
+      "name": "Accent light",
+      "meaning": "A localized pool or reflection directs attention to a particular detail.",
+      "choose_when": "A story clue must be noticed at a precise moment.",
+      "switch_when": "If the clue is meant to stay hidden, delay the accent or reveal it with blocking.",
+      "direction": "Catch a small glint on the clasp only when the hand turns it toward the lamp.",
+      "check": "The intended detail is legible and nearby clutter stays secondary.",
+      "cues": {
+        "still": "A small gleam isolates the scratched latch on the otherwise quiet cabinet front.",
+        "video": "As the fingers approach, the latch remains the brightest small detail until the hand briefly interrupts its gleam."
+      },
+      "checks": {
+        "still": "The eye lands on the latch without a brighter accidental accent nearby."
+      }
+    },
+    {
+      "id": "eye-light",
+      "name": "Eye light",
+      "aliases": [
+        "Catchlight source"
+      ],
+      "meaning": "A small source or reflector places a readable catchlight in an eye.",
+      "choose_when": "The eyes need life under a shadowed brow.",
+      "switch_when": "If a second reflection conflicts with a single-window setup, reposition the bounce.",
+      "direction": "Leave one small window-shaped catchlight high in the eye while preserving the cheek shadow.",
+      "check": "Catchlights stay on consistent sides as the head moves.",
+      "cues": {
+        "still": "A restrained reflection near the top of each iris reveals the eyes inside the otherwise shadowed face.",
+        "video": "When the actor raises their gaze, a small matching glint becomes visible in each eye without brightening both cheeks."
+      },
+      "checks": {
+        "still": "The eyes remain readable in the shadowed face and the added glint is restrained."
+      }
+    },
+    {
+      "id": "catchlight",
+      "name": "Catchlight",
+      "meaning": "Visible reflection of a source on the curved eye surface.",
+      "choose_when": "Eye direction or the shape of the apparent source matters.",
+      "switch_when": "If a stylized ring is unmotivated, use a small soft rectangle matching the window.",
+      "direction": "Let the window appear as a faint rectangular reflection in both eyes.",
+      "check": "Reflection size and placement respond to gaze without painting over the iris.",
+      "cues": {
+        "still": "A soft rectangular window reflection is visible high on the near iris.",
+        "video": "As the gaze shifts toward the doorway, let the reflected window move naturally across the curved eye."
+      },
+      "checks": {
+        "still": "The reflection shape and location agree with the visible or established window."
+      }
+    },
+    {
+      "id": "ambient-light",
+      "name": "Ambient light",
+      "meaning": "The general illumination present throughout a space.",
+      "choose_when": "A scene needs a consistent base level between the pools of directed light.",
+      "switch_when": "If all depth disappears, reduce general spill and retain directional accents.",
+      "direction": "Keep a cool sky base through the room, with the lamp creating the warm local pool.",
+      "check": "Objects outside the key pool remain in the same ambient world.",
+      "cues": {
+        "still": "The shaded courtyard has gentle cool light from the open sky, including beneath the table.",
+        "video": "As the walker crosses the courtyard shade, the cool base remains stable between brighter openings."
+      },
+      "checks": {
+        "still": "The underside of the table has plausible base illumination and soft contact shadows."
+      }
+    },
+    {
+      "id": "practical-light",
+      "name": "Practical light",
+      "aliases": [
+        "Practical lamp"
+      ],
+      "meaning": "A visible source belongs to the pictured environment.",
+      "choose_when": "A table lamp, sign or screen can motivate local illumination.",
+      "switch_when": "If the prop burns out before it lights the face, supplement with a matching off-camera source.",
+      "direction": "Keep the shaded desk lamp in frame and a warm pool immediately around the paper.",
+      "check": "Visible source, color and falloff form a credible relationship.",
+      "cues": {
+        "still": "A table lamp is visible beside the envelope. Its warm pool reaches the paper and fades toward the wall.",
+        "video": "The reader presses the lamp switch. The shade glows and the pool spreads over the envelope at that instant."
+      },
+      "checks": {
+        "still": "The lamp and its local warm pool occupy compatible positions."
+      }
+    },
+    {
+      "id": "motivated-lighting",
+      "name": "Motivated lighting",
+      "meaning": "Designed illumination appears to originate from a plausible story source.",
+      "choose_when": "Light should explain time, place or a character's movement.",
+      "switch_when": "For an openly theatrical scene, declare the stylized lighting logic instead.",
+      "direction": "As the person approaches the doorway, let the window side of the face grow brighter.",
+      "check": "The apparent direction and color match a source the viewer can infer.",
+      "cues": {
+        "still": "A visible doorway at right admits a long stripe of light over the worker's sleeve. Shadows point back toward its opening.",
+        "video": "The door opens wider. The stripe broadens across the sleeve from the direction of that same doorway."
+      },
+      "checks": {
+        "still": "The sleeve highlight and cast shadows can be traced to the pictured or established doorway."
+      }
+    },
+    {
+      "id": "front-light",
+      "name": "Front light",
+      "meaning": "Light comes from close to the camera axis and reduces visible relief.",
+      "choose_when": "Clarity of surface color or frontal expression matters.",
+      "switch_when": "To reveal relief or wrinkles in a surface, move the source to the side.",
+      "direction": "Light the notice nearly head-on so the black lettering stays even.",
+      "check": "Shadows fall largely behind the subject and the writing remains legible.",
+      "cues": {
+        "still": "The notice faces the light and camera. Its creases cast little visible shadow and all handwriting reads.",
+        "video": "As the notice is held up, its face stays turned toward the frontal light so the small handwriting remains legible."
+      },
+      "checks": {
+        "still": "The notice reads evenly and most of its cast shadow falls behind it."
+      }
+    },
+    {
+      "id": "three-quarter-light",
+      "name": "Three-quarter light",
+      "aliases": [
+        "Front three-quarter light"
+      ],
+      "meaning": "A source off the front axis reveals a lit plane and a shadow plane.",
+      "choose_when": "A face needs both shape and readability.",
+      "switch_when": "If the far eye sinks into a dark socket, lower or soften the key.",
+      "direction": "Light the speaker from high front-left so both eyes remain readable and the far cheek turns darker.",
+      "check": "A distinct but readable far side survives the head turn.",
+      "cues": {
+        "still": "Soft light arrives from in front and to the side of the seated reader, shaping one cheek and leaving both eyes readable.",
+        "video": "As the reader lifts their chin, hold the front-side direction and let the nose shadow shift down the far cheek."
+      },
+      "checks": {
+        "still": "Both eyes read while the cheek and nose have a coherent side-to-side gradation."
+      }
+    },
+    {
+      "id": "side-light",
+      "name": "Side light",
+      "meaning": "Light crosses the subject from one side.",
+      "choose_when": "Texture or sculptural depth carries story information.",
+      "switch_when": "If side-shadow hides an essential label, use a gentler front-quarter angle.",
+      "direction": "Let the light from the side reveal the ridges of the folded map.",
+      "check": "The relief reads in the direction opposite the incoming light.",
+      "cues": {
+        "still": "A window beside the subject lights one side of the face. The far cheek falls gently into shade.",
+        "video": "The actor turns toward the side window. The previously dark cheek gradually receives more light."
+      },
+      "checks": {
+        "still": "The brightest facial plane faces the window and the opposite cheek carries the shadow."
+      }
+    },
+    {
+      "id": "grazing-light",
+      "name": "Grazing light",
+      "aliases": [
+        "Raking light"
+      ],
+      "meaning": "Light travels almost parallel to a surface and throws small relief shadows.",
+      "choose_when": "Embossing, shallow grooves or fibers are the subject.",
+      "switch_when": "For a flat color comparison, use broader frontal illumination.",
+      "direction": "Skim the paper from its left edge so each embossed ridge casts a fine line.",
+      "check": "Small bumps gain relief without long shadows hiding nearby details.",
+      "cues": {
+        "still": "Low light skims the embossed paper, leaving short shadows behind each raised letter.",
+        "video": "The paper slides beneath the fixed low source. Letters emerge in relief as they reach the bright strip."
+      },
+      "checks": {
+        "still": "Raised letter edges cast small consistent shadows on the paper."
+      }
+    },
+    {
+      "id": "back-three-quarter-light",
+      "name": "Back three-quarter light",
+      "aliases": [
+        "Rear three-quarter light"
+      ],
+      "meaning": "A source behind and off to one side catches the edge and part of the near plane.",
+      "choose_when": "A subject crossing a doorway needs depth and separation.",
+      "switch_when": "If it strikes the lens and veils important detail, flag it or shift the angle.",
+      "direction": "Place the street glow behind the runner's left shoulder so it catches the side of the jaw.",
+      "check": "The lit strip wraps around one side only.",
+      "cues": {
+        "still": "Light from behind the subject and to the left grazes one cheek edge and the back of the coat.",
+        "video": "As the coat rotates, keep the rear shoulder brighter than the chest and let the cheek edge fall out of the beam."
+      },
+      "checks": {
+        "still": "The rear shoulder and part of the near contour catch the source while the chest stays quieter."
+      }
+    },
+    {
+      "id": "top-light",
+      "name": "Top light",
+      "aliases": [
+        "Overhead light"
+      ],
+      "meaning": "Illumination falls chiefly from above.",
+      "choose_when": "A workbench or ceiling fixture establishes a clear pool.",
+      "switch_when": "If deep eye sockets hide the performance, add a low bounce or move the key forward.",
+      "direction": "Pool light on the work surface and shoulders, with a soft lift under the brow.",
+      "check": "Cast shadows fall down from protruding forms.",
+      "cues": {
+        "still": "The crown and shoulders sit beneath a pool of light. Brows and the underside of the chin carry downward shadows.",
+        "video": "The actor steps beneath the overhead source. The top of the head brightens before the chest."
+      },
+      "checks": {
+        "still": "The crown and shoulders receive light from above and the chin casts downward shadow."
+      }
+    },
+    {
+      "id": "underlighting",
+      "name": "Underlighting",
+      "aliases": [
+        "Underlight",
+        "bottom light"
+      ],
+      "meaning": "Light rises from below the subject.",
+      "choose_when": "A screen, low fire or reflected pool motivates upward shadows.",
+      "switch_when": "Without a low source it can read as horror. Move the key to eye level for a neutral portrait.",
+      "direction": "Let the tablet lift the chin and throw a soft shadow upward beside the nose.",
+      "check": "Upward shadows agree with the tablet's position.",
+      "cues": {
+        "still": "The phone screen lights the chin and nostrils from below. The upward nose shadow is visible on the cheek.",
+        "video": "The actor lowers the lit phone from chin to chest. Its upward glow weakens while the background stays dark."
+      },
+      "checks": {
+        "still": "The brightest planes face the phone and the nose shadow angles upward."
+      }
+    },
+    {
+      "id": "cross-lighting",
+      "name": "Cross lighting",
+      "meaning": "Lights aimed across the scene from opposing directions model different faces or planes.",
+      "choose_when": "Two speakers turn toward each other across a table.",
+      "switch_when": "If both faces acquire multiple hard nose shadows, isolate the cross keys or soften one.",
+      "direction": "Let each speaker catch a separate rear three-quarter key across the table.",
+      "check": "Each speaker has a clear dominant side through the exchange.",
+      "cues": {
+        "still": "Across the table, light from opposing sides outlines each reader's far shoulder without flattening their faces.",
+        "video": "Keep the two light directions fixed while the two readers lean in. Each remains separated from the background."
+      },
+      "checks": {
+        "still": "Each figure separates from the background and both source directions make sense across the table."
+      }
+    },
+    {
+      "id": "loop-lighting",
+      "name": "Loop lighting",
+      "meaning": "A slightly elevated side key casts a small nose shadow separate from the cheek shadow.",
+      "choose_when": "A near-frontal speaking portrait needs gentle modeling.",
+      "switch_when": "If the nose shadow joins the cheek unintentionally, move the key closer to camera.",
+      "direction": "Form a small downward side shadow under the nose, leaving a gap before the cheek shadow.",
+      "check": "The shadow remains separate in the intended pose.",
+      "cues": {
+        "still": "A short nose shadow curls downward to the side and ends before the cheek shadow begins.",
+        "video": "During a small nod, maintain a visible gap between the nose shadow and the shaded cheek."
+      },
+      "checks": {
+        "still": "A visible sliver of light separates the nose shadow from the cheek shadow.",
+        "video": "Watch that small separation during the intended nod, checking at the most oblique position."
+      }
+    },
+    {
+      "id": "rembrandt-lighting",
+      "name": "Rembrandt lighting",
+      "meaning": "A side key joins nose and cheek shadows, leaving a small lit triangle on the far cheek.",
+      "choose_when": "An intimate portrait needs sculpted shadow with a readable far eye.",
+      "switch_when": "For a moving full profile, follow with a broader side key rather than forcing the triangle.",
+      "direction": "Angle the face toward the high side window until a small triangle of light sits below the far eye.",
+      "check": "The triangle appears on the shadow cheek and the eye still reads.",
+      "cues": {
+        "still": "A small triangle of light sits below the far eye, surrounded by cheek and nose shadow. The eye itself holds detail.",
+        "video": "The actor pauses three-quarters toward the window. Let the nose and cheek shadows join around a small lit triangle, then change naturally when the actor turns."
+      },
+      "checks": {
+        "still": "A small triangle of light is enclosed on the shadow cheek and the eye above it remains readable.",
+        "video": "At the designed three-quarter pause the triangle appears. When the actor turns farther, it changes with the face."
+      }
+    },
+    {
+      "id": "split-lighting",
+      "name": "Split lighting",
+      "meaning": "A side key divides the face into predominantly lit and shadow halves.",
+      "choose_when": "A frontal portrait needs a stark divide or hidden expression.",
+      "switch_when": "For an instructional host, open the dark side if their mouth or eye becomes unreadable.",
+      "direction": "Run the division close to the bridge of the nose with one cheek falling into shadow.",
+      "check": "The split follows the planes of the face and survives the held pose.",
+      "cues": {
+        "still": "One half of the nearly frontal face is lit from the side. The other half falls into shade along the bridge of the nose.",
+        "video": "The character holds the midpoint of the face at the edge of side light, then turns into it so the dark cheek begins to open."
+      },
+      "checks": {
+        "still": "The face has two distinctly modeled halves and the shadow boundary falls near its midline.",
+        "video": "At the starting pose the face is divided. Turning toward the source opens the previously dark cheek."
+      }
+    },
+    {
+      "id": "butterfly-lighting",
+      "name": "Butterfly lighting",
+      "aliases": [
+        "Paramount lighting"
+      ],
+      "meaning": "A high frontal key makes a centered shadow beneath the nose.",
+      "choose_when": "A near-frontal portrait needs symmetric cheek modeling.",
+      "switch_when": "For a sustained side turn use a motivated side key. If eye sockets empty, lower the source.",
+      "direction": "Place a soft key above the lens. Shape a short centered nose shadow and keep light in both eyes.",
+      "check": "At the intended frontal pose the nose shadow sits below the nose and both eyes remain readable. A turn changes the pattern in accordance with the fixed source.",
+      "cues": {
+        "still": "A high light centered in front of the nearly frontal face leaves a short symmetrical shadow beneath the nose and light in both eyes.",
+        "video": "Hold the high frontal light fixed. Begin with the nose shadow centered. As the face turns into profile let the shadow move toward one cheek."
+      },
+      "checks": {
+        "still": "In the nearly frontal pose a short centered nose shadow and readable eyes are visible.",
+        "video": "At the frontal beat the shadow lies beneath the nose. On the turn it moves toward one cheek while the high source stays fixed."
+      }
+    },
+    {
+      "id": "clamshell-lighting",
+      "name": "Clamshell lighting",
+      "meaning": "A high frontal key and lower fill bracket the face vertically.",
+      "choose_when": "A close portrait needs open shadows under chin and eyes.",
+      "switch_when": "If the face looks lit from below, reduce the lower source.",
+      "direction": "Let the upper soft source model the cheeks and the low reflector gently open the chin shadow.",
+      "check": "The upper source remains dominant and chin contour is visible.",
+      "cues": {
+        "still": "A soft upper reflection and a weaker lower reflection open the eyes. A gentle shadow still defines the chin.",
+        "video": "Keep the upper light dominant while the subject lifts their face slightly. Lower fill softens the chin shadow without reversing its direction."
+      },
+      "checks": {
+        "still": "The upper reflection dominates and the chin keeps gentle downward modeling despite fill from below."
+      }
+    },
+    {
+      "id": "broad-lighting",
+      "name": "Broad lighting",
+      "meaning": "In a turned face the side more visible to camera receives the key.",
+      "choose_when": "The nearer cheek needs prominence or an open expression.",
+      "switch_when": "If the lit near cheek dominates, turn the face or favor the narrower far side.",
+      "direction": "Turn the face slightly away and light the wider camera-facing cheek.",
+      "check": "The larger visible cheek plane is the brighter one.",
+      "cues": {
+        "still": "The cheek showing the most surface to camera is lit. The narrower far cheek stays in shadow.",
+        "video": "The actor pauses in three-quarter view with the broad visible cheek in light, then looks farther away and changes its apparent width."
+      },
+      "checks": {
+        "still": "The larger visible cheek is brighter than the narrow far cheek.",
+        "video": "At the intended three-quarter moment check which cheek looks broader and confirm it is also the lit cheek."
+      }
+    },
+    {
+      "id": "short-lighting",
+      "name": "Short lighting",
+      "meaning": "In a turned face the narrower, farther cheek receives the key.",
+      "choose_when": "A portrait calls for sculpted depth across the near cheek.",
+      "switch_when": "When the near eye or expression disappears, introduce fill or rotate toward camera.",
+      "direction": "Light the narrow far cheek from the window and let the wider near cheek fall softly away.",
+      "check": "The far cheek carries the key and both eyelines remain legible.",
+      "cues": {
+        "still": "The narrow far cheek catches the light while the larger cheek nearer the camera falls into shade.",
+        "video": "Hold the light on the far side of the face during the listening beat. Track when the head turn changes which cheek faces camera."
+      },
+      "checks": {
+        "still": "The narrow far cheek is brighter and the larger cheek nearer camera is shaded.",
+        "video": "At the intended three-quarter moment check that the far, narrower cheek receives the main light."
+      }
+    }
+  ]
+}

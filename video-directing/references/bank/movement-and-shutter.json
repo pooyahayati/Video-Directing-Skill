@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "group": "camera",
+  "title": "Camera path, subject motion and shutter rendering",
+  "levels": [
+    "shot"
+  ],
+  "targets": [
+    "board",
+    "video",
+    "capture"
+  ],
+  "guide": "Decide the subject's path, the camera's displacement or rotation, and how movement appears within each frame. Identify starting scale, direction, speed, endpoint and what must remain readable. Exposure time affects blur. Slow motion changes playback time. Use measured settings only in a system that supports them.",
+  "cards": [
+    {
+      "id": "locked-off-shot",
+      "name": "Locked-off shot",
+      "aliases": [
+        "Locked camera",
+        "static camera",
+        "tripod shot"
+      ],
+      "meaning": "The viewpoint remains stationary while action occurs within frame.",
+      "choose_when": "An operation, comparison or composition must stay stable.",
+      "switch_when": "If a subject exits the usable view before the change, reblock the action or follow it.",
+      "direction": "Lock the overhead view while the hand lifts the spool once.",
+      "check": "Background anchors and framing remain fixed through the action."
+    },
+    {
+      "id": "handheld-camera",
+      "name": "Handheld camera",
+      "aliases": [
+        "Handheld"
+      ],
+      "meaning": "An operator-held viewpoint carries small human corrections and body movement.",
+      "choose_when": "An observer is reacting to a changing situation.",
+      "switch_when": "When text, a face or a comparison needs stability, steady the frame or cut to a locked insert.",
+      "direction": "Follow one step behind with small corrections each time the walker changes pace.",
+      "check": "Movement reacts to the subject and preserves useful legibility."
+    },
+    {
+      "id": "gimbal-tracking",
+      "name": "Gimbal tracking",
+      "aliases": [
+        "Gimbal"
+      ],
+      "meaning": "Motorized stabilization smooths rotation while an operator travels.",
+      "choose_when": "A glide through a space needs freedom of movement.",
+      "switch_when": "For a perfectly repeatable straight translation use a mounted track or static cut.",
+      "direction": "Glide from the doorway to the table at walking speed, finishing level with the seated reader.",
+      "check": "The horizon holds and the traversed space changes with believable parallax."
+    },
+    {
+      "id": "steadicam-tracking",
+      "name": "Steadicam tracking",
+      "aliases": [
+        "Steadicam"
+      ],
+      "meaning": "An operator-supported stabilized rig can float through space with human pacing.",
+      "choose_when": "A sustained move follows a performer through connected rooms.",
+      "switch_when": "If the path is cramped or the exact final mark cannot be held, shorten the move or split coverage.",
+      "direction": "Float with the guide around the corner and settle as she stops.",
+      "check": "Travel feels continuous and comes to rest with the performer."
+    },
+    {
+      "id": "pan",
+      "name": "Pan",
+      "meaning": "The camera rotates horizontally from a fixed position.",
+      "choose_when": "Reveal a second subject along a shared spatial line.",
+      "switch_when": "If relative foreground parallax is essential, track sideways instead.",
+      "direction": "Start on the waiting reader and pan right to the opening door, ending on its handle.",
+      "check": "The viewpoint stays planted and the landing reveals new information."
+    },
+    {
+      "id": "tilt",
+      "name": "Tilt",
+      "meaning": "The camera rotates vertically from a fixed position.",
+      "choose_when": "A vertical relationship is discovered in one view.",
+      "switch_when": "To change viewing height and perspective, lift the camera instead.",
+      "direction": "Tilt from the empty spool up the thread toward the kite.",
+      "check": "The rotation connects lower and upper subjects without a vertical camera translation."
+    },
+    {
+      "id": "dolly-in",
+      "name": "Dolly in",
+      "aliases": [
+        "Push in",
+        "dolly-in"
+      ],
+      "meaning": "The camera physically approaches the subject and changes perspective.",
+      "choose_when": "A realization or detail should gradually occupy more of the frame.",
+      "switch_when": "If only a fixed image is available and geometry must remain exact, use a crop or cut closer.",
+      "direction": "Move one measured step toward the seated listener and stop when the eyes fill the upper frame.",
+      "check": "Foreground shifts relative to background as the distance decreases."
+    },
+    {
+      "id": "dolly-out",
+      "name": "Dolly out",
+      "aliases": [
+        "Pull back",
+        "dolly-out"
+      ],
+      "meaning": "The camera physically retreats and reveals surrounding space.",
+      "choose_when": "Context changes the meaning of an initially intimate detail.",
+      "switch_when": "When revealing unverified surroundings would invent facts, hold the close frame or use existing wide coverage.",
+      "direction": "Pull back from the single lit chair to reveal the empty rehearsal room.",
+      "check": "The widening context becomes legible at the intended beat."
+    },
+    {
+      "id": "truck-or-slide",
+      "name": "Truck or slide",
+      "aliases": [
+        "Truck",
+        "slide",
+        "lateral tracking"
+      ],
+      "meaning": "The viewpoint translates sideways along a line.",
+      "choose_when": "Depth, parallel action or a reveal around a foreground edge matters.",
+      "switch_when": "For a flat distant scene with no parallax, a pan may be enough.",
+      "direction": "Slide right behind the books until the reader appears through the gap.",
+      "check": "Foreground crosses faster than the far wall and the endpoint is clear."
+    },
+    {
+      "id": "tracking-shot",
+      "name": "Tracking shot",
+      "aliases": [
+        "Follow shot",
+        "tracking"
+      ],
+      "meaning": "The camera keeps pace with a moving subject through space.",
+      "choose_when": "Journey, obstacle or changing environment matters to the beat.",
+      "switch_when": "When geography becomes confusing, pause for a wider orienting view.",
+      "direction": "Track beside the bicycle until it reaches the open gate and let it move ahead.",
+      "check": "Subject, travel direction and destination remain understandable."
+    },
+    {
+      "id": "orbit-shot",
+      "name": "Orbit shot",
+      "aliases": [
+        "Orbit",
+        "arc shot"
+      ],
+      "meaning": "The camera circles all or part of a stationary or moving subject.",
+      "choose_when": "Changing sides reveals a hidden surface or relationship.",
+      "switch_when": "With only one documented view, avoid inventing unseen geometry. Use a shorter arc or a cut.",
+      "direction": "Arc a quarter turn around the upright object until the side seam comes into view.",
+      "check": "Object identity and position survive the changing perspective."
+    },
+    {
+      "id": "crane-shot",
+      "name": "Crane shot",
+      "aliases": [
+        "Jib",
+        "crane",
+        "boom shot"
+      ],
+      "meaning": "The camera rises or descends through a spatial arc or lift.",
+      "choose_when": "A small detail should open into a wider human or geographic context.",
+      "switch_when": "If a simple tilt conveys the relationship, keep the setup simpler.",
+      "direction": "Lift from hand height until the row of worktables fills the room below.",
+      "check": "Viewpoint height changes, revealing surfaces previously occluded."
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "meaning": "A change in focal length alters framing from the same camera position.",
+      "choose_when": "Optical magnification or a mediated observational feel matters.",
+      "switch_when": "For spatial approach with parallax choose a dolly move.",
+      "direction": "Stay on the same mark and slowly tighten on the open window across the yard.",
+      "check": "Foreground-to-background perspective remains consistent at a fixed camera center."
+    },
+    {
+      "id": "dolly-zoom",
+      "name": "Dolly zoom",
+      "aliases": [
+        "Vertigo effect"
+      ],
+      "meaning": "A camera translation and opposing zoom keep subject size similar while background perspective shifts.",
+      "choose_when": "A rupture in a character's perceived space is the point.",
+      "switch_when": "For a straightforward emphasis, choose a plain push or a cut. Use two controls only if supported.",
+      "direction": "Move backward while tightening the view to hold the person's size as the corridor changes scale behind them.",
+      "check": "Subject size is approximately constant while background perspective visibly changes."
+    },
+    {
+      "id": "whip-pan",
+      "name": "Whip pan",
+      "meaning": "A rapid pan produces a directional smear and can hide a cut.",
+      "choose_when": "A fast handoff connects two compatible directions of movement.",
+      "switch_when": "If the landing must convey exact spatial continuity, plan both endpoints or use a direct cut.",
+      "direction": "Whip right from the released paper and land on the waiting hand in the next view.",
+      "check": "Smear direction and landing orientation match on both sides."
+    },
+    {
+      "id": "frozen-motion",
+      "name": "Frozen motion",
+      "aliases": [
+        "Fast shutter",
+        "short exposure"
+      ],
+      "meaning": "A short exposure keeps moving edges crisp within each frame.",
+      "choose_when": "An instant of contact or a spray pattern must be inspectable.",
+      "switch_when": "If harsh staccato undermines fluidity, allow modest blur.",
+      "direction": "Resolve separate droplets at the instant they leave the rim.",
+      "check": "Droplets and contact point are distinct at the chosen moment.",
+      "targets": [
+        "board",
+        "still",
+        "video",
+        "capture"
+      ],
+      "cues": {
+        "still": "The yellow bead hangs just clear of the fingertips. Its rim and the hole through it are crisp.",
+        "video": "Render the bead falling through successive crisp positions so its rim stays readable during motion."
+      },
+      "checks": {
+        "still": "The bead rim is crisp and its separation from the fingertips is visible."
+      }
+    },
+    {
+      "id": "motion-blur",
+      "name": "Motion blur",
+      "aliases": [
+        "Shutter drag",
+        "shutter blur"
+      ],
+      "meaning": "Movement during exposure smears moving features within a frame.",
+      "choose_when": "Speed, flow or physical displacement needs a visual trace.",
+      "switch_when": "If instructions require reading fingers or symbols, shorten the exposure effect.",
+      "direction": "Keep the table stable and allow a short trailing edge on the moving ribbon.",
+      "check": "Blur follows the actual direction and does not smear stationary elements.",
+      "targets": [
+        "board",
+        "still",
+        "video",
+        "capture"
+      ],
+      "cues": {
+        "still": "A narrow orange streak trails the falling leaf while the fixed window catch has a sharply defined edge.",
+        "video": "The leaf drops past the fixed catch, with a slight directional smear on its moving edge and a steady background."
+      },
+      "checks": {
+        "still": "Only the moving leaf shows the intended directional blur next to a sharp fixed reference."
+      }
+    },
+    {
+      "id": "panning-exposure",
+      "name": "Panning exposure",
+      "aliases": [
+        "Panning blur"
+      ],
+      "meaning": "The camera follows the moving subject during exposure, streaking the background relative to it.",
+      "choose_when": "A sense of lateral speed is needed with a recognizable subject.",
+      "switch_when": "For several subjects moving differently, shorter exposure or separate coverage may read better.",
+      "direction": "Keep the cyclist's torso clear as the fence streaks horizontally behind it.",
+      "check": "The sharp region tracks the chosen subject.",
+      "targets": [
+        "board",
+        "still",
+        "video",
+        "capture"
+      ],
+      "cues": {
+        "still": "The cyclist's face is readable as the fence behind stretches into horizontal streaks. A little arc remains in the spokes.",
+        "video": "Pan with the cyclist so the face holds position and the fence streaks past horizontally."
+      },
+      "checks": {
+        "still": "The face is comparatively sharp and the fence streaks along the pan direction."
+      }
+    },
+    {
+      "id": "long-exposure",
+      "name": "Long exposure",
+      "meaning": "An extended exposure integrates motion into trails or smooth flowing surfaces.",
+      "choose_when": "A still or designed temporal effect must compress motion into one image.",
+      "switch_when": "For a normal-speed action take, request the intended motion quality instead of copying a still-camera setting.",
+      "direction": "Let the streetlights remain sharp while the passing lights draw continuous trails.",
+      "check": "Trails follow plausible paths while fixed objects retain their edges.",
+      "targets": [
+        "board",
+        "still",
+        "video",
+        "capture"
+      ],
+      "cues": {
+        "still": "Continuous headlight trails bend around the corner. The painted lane arrows remain sharply registered.",
+        "video": "For a time-exposure sequence, let successive headlight trails trace the turning road while the lane arrows stay fixed."
+      },
+      "checks": {
+        "still": "The light trails follow plausible routes while the painted lane arrows remain fixed."
+      }
+    },
+    {
+      "id": "multiple-exposure",
+      "name": "Multiple exposure",
+      "meaning": "Several moments are combined within a single frame.",
+      "choose_when": "Repeated poses should map a path or passage of time.",
+      "switch_when": "If the image suggests unintentional duplicate people, use cuts or labeled stages.",
+      "direction": "Repeat the dancer at three distinct positions across one fixed rehearsal room.",
+      "check": "The poses progress in one direction and remain separately readable.",
+      "targets": [
+        "board",
+        "still",
+        "video",
+        "capture"
+      ],
+      "cues": {
+        "still": "Three distinct positions of the same descending hand overlap on one still background. The last hand touches the key.",
+        "video": "Build three successive translucent hand positions over the same background and resolve into the final contact."
+      },
+      "checks": {
+        "still": "Each intended position is distinct and shares the same registered background."
+      }
+    },
+    {
+      "id": "double-exposure",
+      "name": "Double exposure",
+      "meaning": "Two exposures or layers coexist in one composite image.",
+      "choose_when": "A subjective memory needs a deliberate visual association.",
+      "switch_when": "For literal spatial evidence keep the views separate.",
+      "direction": "Let the faint shoreline occupy the dark region inside the still portrait.",
+      "check": "Both layers remain intelligible and their relationship is intentional.",
+      "targets": [
+        "board",
+        "still",
+        "video",
+        "capture"
+      ],
+      "cues": {
+        "still": "A side profile holds a clean outer boundary. Fine branches register inside the lit part of the face.",
+        "video": "Keep the profile identifiable while branches sway inside its tonal shape without becoming a second opaque face."
+      },
+      "checks": {
+        "still": "The profile stays identifiable and the branches interact with the intended tonal area."
+      }
+    },
+    {
+      "id": "natural-motion-cadence",
+      "name": "Natural motion cadence",
+      "aliases": [
+        "180-degree shutter look",
+        "shutter angle"
+      ],
+      "meaning": "Exposure over a fraction of each frame interval gives familiar moderate movement blur.",
+      "choose_when": "A generated insert should match ordinary live-action motion.",
+      "switch_when": "Match the actual source first. High-speed capture, flicker or legibility may call for a different exposure.",
+      "direction": "Give the walking hand a trace of blur between positions while the resting face stays clear.",
+      "check": "The insert's movement cadence cuts comfortably with the reference."
+    }
+  ]
+}

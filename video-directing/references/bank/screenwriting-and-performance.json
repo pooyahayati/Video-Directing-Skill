@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "group": "narrative",
+  "title": "Scene construction, performance and evidence",
+  "levels": [
+    "sequence",
+    "scene"
+  ],
+  "targets": [
+    "script",
+    "board"
+  ],
+  "guide": "Begin with an event a camera or microphone could register. A beat is a change in intention, knowledge or practical state. A format like tutorial or genre like drama does not substitute for writing the action. Select the smallest device that makes the change perceptible.",
+  "cards": [
+    {
+      "id": "logline",
+      "name": "Logline",
+      "meaning": "A compact premise identifies the central subject, pursuit, obstacle and stakes as relevant.",
+      "choose_when": "The project needs a shared test for whether a proposed scene belongs.",
+      "switch_when": "For a nonnarrative work describe its formal rule and intended experience instead of inventing a protagonist.",
+      "direction": "Describe a returning librarian who must find who left the drawings before the display is removed.",
+      "check": "A new reader can name the engine of the film after one sentence.",
+      "cues": {
+        "script": "A city librarian must identify the child who hid a farewell drawing in a returned book before the library doors close for good.",
+        "board": "Build three panels around the returned book, the closing-time notice and the encounter that resolves the search."
+      }
+    },
+    {
+      "id": "inciting-incident",
+      "name": "Inciting incident",
+      "meaning": "An event disturbs the starting conditions and gives a character or audience a question.",
+      "choose_when": "The opening establishes a world but offers no reason for action.",
+      "switch_when": "For a process film, use the actual initiating task rather than artificial drama.",
+      "direction": "Break the routine when a page printed yesterday appears with a new handwritten line.",
+      "check": "The character's next action follows from a specific new condition.",
+      "cues": {
+        "script": "The last parcel on the cart has no address. The driver stops the van and turns the parcel over.",
+        "board": "Panel the instant the blank label comes into view and the parcel interrupts the routine."
+      }
+    },
+    {
+      "id": "scene-objective",
+      "name": "Scene objective",
+      "meaning": "A playable, immediate want gives a character a reason to do something now.",
+      "choose_when": "A scene feels like people posing or exchanging background facts.",
+      "switch_when": "If the purpose is observation, replace a fictional want with a factual question the shot can answer.",
+      "direction": "Let the visitor try to return the envelope before the clerk locks the drawer.",
+      "check": "The scene shows an attempt whose success or failure can be seen.",
+      "cues": {
+        "script": "Mara wants the clerk to unlock the cabinet before the waiting crowd sees what is missing.",
+        "board": "Place the locked cabinet where both characters can see it and include the crowd nearing the counter."
+      }
+    },
+    {
+      "id": "obstacle-and-stakes",
+      "name": "Obstacle and stakes",
+      "meaning": "Resistance makes the outcome uncertain and gives the result weight.",
+      "choose_when": "A proposed sequence lacks a decision or consequence.",
+      "switch_when": "For a calm observational piece avoid artificial jeopardy. Use a genuine process dependency.",
+      "direction": "The visitor can keep the last seat or offer it to the person arriving late. Show what either choice costs.",
+      "check": "The obstacle affects behavior instead of existing only in narration.",
+      "cues": {
+        "script": "The new latch sticks. Beyond the door, the last person's footsteps begin to fade.",
+        "board": "Place the stuck latch in the foreground and make the emptying hallway readable beyond it."
+      }
+    },
+    {
+      "id": "beat-and-reversal",
+      "name": "Beat and reversal",
+      "aliases": [
+        "Dramatic beat",
+        "turning point"
+      ],
+      "meaning": "New information or an action changes the direction of a scene.",
+      "choose_when": "Two adjacent moments need a causal pivot.",
+      "switch_when": "If the supposed turn only changes camera angle, revise the event or remove the extra beat.",
+      "direction": "The maker starts to discard the flawed print, sees the child's signature and pulls it back.",
+      "check": "A visible event separates the before and after intentions.",
+      "cues": {
+        "script": "The maker pulls the thread tight. Instead of holding, the knot slips into her open palm.",
+        "board": "Board the taut thread and the freed knot as distinct states, keeping the same hand and spool."
+      }
+    },
+    {
+      "id": "setup-and-payoff",
+      "name": "Setup and payoff",
+      "meaning": "An early planted fact gains importance in a later moment.",
+      "choose_when": "A final action needs to feel earned without excessive explanation.",
+      "switch_when": "If the clue is too prominent or unrelated, adjust its timing or remove it.",
+      "direction": "Quietly establish the pencil caught in the door. Later let it keep the door from closing.",
+      "check": "The audience can recognize the earlier detail when its consequence arrives.",
+      "cues": {
+        "script": "On entry she wedges the door with a folded receipt. On leaving with full hands, it opens at her touch.",
+        "board": "Use the same door-edge landmark in the setup and return view so the receipt's function reads."
+      }
+    },
+    {
+      "id": "subtext",
+      "name": "Subtext",
+      "meaning": "A character's behavior conveys a meaning different from the literal words.",
+      "choose_when": "A relationship would feel flatter if spoken directly.",
+      "switch_when": "When factual instructions must be explicit, state them plainly and reserve subtext for performance.",
+      "direction": "She says there is no hurry while sliding the clock into the visitor's line of sight.",
+      "check": "A viewer can infer the unspoken intention from an observable clue.",
+      "cues": {
+        "script": "“Take your time,” he says, turning the station clock toward the visitor.",
+        "board": "Keep his courteous face and the deliberate turn of the clock together, or give the clock a motivated insert."
+      }
+    },
+    {
+      "id": "playable-action",
+      "name": "Playable action",
+      "meaning": "An actor is given a physical or interpersonal task instead of an abstract emotional demand.",
+      "choose_when": "Prompted characters look posed or generic.",
+      "switch_when": "If action distracts from listening, choose a tiny response or meaningful stillness.",
+      "direction": "Ask the actor to keep the guest from seeing the torn corner by shifting the envelope under the cup.",
+      "check": "The action has an objective, an object or recipient and a visible result.",
+      "cues": {
+        "script": "She smooths the torn invitation against the table and slides the intact corner toward her guest.",
+        "board": "Frame the hands and both corners at the instant she chooses which side to present."
+      }
+    },
+    {
+      "id": "reaction-beat",
+      "name": "Reaction beat",
+      "meaning": "Time is reserved for perceiving and responding to a stimulus.",
+      "choose_when": "The cut jumps from revelation to consequence too quickly.",
+      "switch_when": "If reaction is obvious in a two-shot, stay there rather than adding repetitive coverage.",
+      "direction": "Hold as the visitor recognizes the handwriting before the hand withdraws.",
+      "check": "Response follows the triggering event and informs the next choice.",
+      "cues": {
+        "script": "She recognizes her own handwriting. Her fingers stop above the signature before she turns the page back.",
+        "board": "Give the pause its own readable panel with the gaze directed toward the signature."
+      }
+    },
+    {
+      "id": "ellipsis",
+      "name": "Ellipsis",
+      "meaning": "An interval is omitted, with enough evidence to infer what changed.",
+      "choose_when": "Repetition or elapsed time matters more than every intermediate step.",
+      "switch_when": "If the omitted action is necessary to learn the procedure, show at least one complete example.",
+      "direction": "Cut from the first wet print on the rack to the last dry print being lifted.",
+      "check": "Viewers infer the passage of time without losing a necessary causal step.",
+      "cues": {
+        "script": "The brush touches a blank sign. Next morning, customers gather under its finished lettering.",
+        "board": "Link the two times with the same sign shape and a visible change of light or use."
+      }
+    },
+    {
+      "id": "dramatic-irony",
+      "name": "Dramatic irony",
+      "meaning": "The viewer knows a consequential fact a character does not.",
+      "choose_when": "Anticipation should come from waiting for recognition.",
+      "switch_when": "If the character reasonably should know the fact already, rework access to information.",
+      "direction": "Show us the empty display hook before the returning curator steps through the door.",
+      "check": "The knowledge gap is grounded in viewpoint and closes at a specific beat.",
+      "cues": {
+        "script": "The reader misses the envelope under the chair. We see its corner lift in the draft as he leaves.",
+        "board": "Place the envelope where the audience can see it but the departing reader plausibly cannot."
+      }
+    },
+    {
+      "id": "visual-motif",
+      "name": "Visual motif",
+      "meaning": "A repeated visible feature changes meaning across the work.",
+      "choose_when": "Several sequences need a coherent emotional or thematic link.",
+      "switch_when": "If repetition only decorates, tie it to a new decision or leave it out.",
+      "direction": "Return to the red thread first loose on the bench, then taut against the sky.",
+      "check": "Each recurrence has a new relationship to the story state.",
+      "cues": {
+        "script": "A clipped red thread marks the first repair. At the end, a matching thread ties the returned parcel.",
+        "board": "Identify the red thread in both panels, changing its function while preserving the recognizable feature."
+      }
+    },
+    {
+      "id": "cold-open",
+      "name": "Cold open",
+      "aliases": [
+        "Opening hook"
+      ],
+      "meaning": "An event or question immediately engages the intended viewer.",
+      "choose_when": "A short piece needs an intelligible promise from its first moments.",
+      "switch_when": "If the opening makes a claim the film cannot pay off, use a smaller honest question.",
+      "direction": "Open with the sheet stuck to the block and the maker's hand stopping mid-peel.",
+      "check": "The later sequence answers the question raised by this exact first event.",
+      "cues": {
+        "script": "The bell is already ringing when the baker pulls one empty tray from the oven. Only then do we see the queue.",
+        "board": "Open on the empty tray and listening hand before widening to establish the waiting customers."
+      }
+    },
+    {
+      "id": "climax-and-resolution",
+      "name": "Climax and resolution",
+      "meaning": "A decisive act changes the central situation, followed by enough evidence of its consequence.",
+      "choose_when": "A draft ends on activity without delivering the promised outcome.",
+      "switch_when": "For intentionally open endings, resolve the central choice while leaving its future consequences open.",
+      "direction": "Let the character return the borrowed key, then hold on the next person safely entering.",
+      "check": "The viewer can say what decision was made and what immediately changed.",
+      "cues": {
+        "script": "She hands back the unaltered drawing, choosing the child's version. The child signs it and hangs it at eye level.",
+        "board": "Give the handover and the newly signed drawing separate readable moments so choice and consequence both land."
+      }
+    },
+    {
+      "id": "demonstration-with-evidence",
+      "name": "Demonstration with evidence",
+      "aliases": [
+        "Proof shot"
+      ],
+      "meaning": "An observable test links a claim to a specific result under stated conditions.",
+      "choose_when": "A teaching, brand or documentary sequence needs proof rather than a slogan.",
+      "switch_when": "If the result is unknown, design a test or present the plan as proposed.",
+      "direction": "Keep both corner guides visible as the second color lands on the same aligned marks.",
+      "check": "The evidence in the frame actually addresses the precise claim.",
+      "cues": {
+        "script": "Set the blue ring on the peg, repeat the same pull used in the failed test, and show that the ring stays seated.",
+        "board": "Keep the load and camera position comparable across the two tests. Isolate the contact edge in a final panel."
+      }
+    },
+    {
+      "id": "offscreen-action",
+      "name": "Offscreen action",
+      "meaning": "Sound, changing light, gaze or a response indicates an event outside the frame.",
+      "choose_when": "An event is stronger, cheaper or more honest to suggest than to visualize.",
+      "switch_when": "If the viewer must inspect the event itself, obtain direct coverage or state the evidentiary limit.",
+      "direction": "Hear the corridor bell, let both faces turn toward the same door and hold before the visitor appears.",
+      "check": "The implied event is spatially credible and distinct from an observed fact.",
+      "cues": {
+        "script": "A single metal click comes from the hallway. The two workers at the table look toward the closed door.",
+        "board": "Show the workers' shared gaze and the door. Mark the unseen click as a sound cue beside the panel."
+      }
+    }
+  ]
+}

@@ -1,0 +1,995 @@
+{
+  "schema_version": 1,
+  "group": "look",
+  "title": "Lighting instruments, modifiers and measurement",
+  "levels": [
+    "scene",
+    "shot"
+  ],
+  "targets": [
+    "capture",
+    "review",
+    "board",
+    "still",
+    "video"
+  ],
+  "guide": "For physical work these are setup or monitoring choices. For simulated imagery translate equipment into the shape, spill, color or shadow it creates. Keep equipment out of frame unless it belongs in the pictured set. Numeric readings require actual measurement. Distinguish camera monitoring from what the audience should see.",
+  "cards": [
+    {
+      "id": "cob-led",
+      "name": "COB LED",
+      "aliases": [
+        "LED COB",
+        "chip-on-board LED"
+      ],
+      "meaning": "A concentrated LED emitter can feed reflectors and modifiers.",
+      "choose_when": "One adaptable head must become either a directed or a soft key.",
+      "switch_when": "A bare emitter can be harsh. Add diffusion when broad facial wrap is required.",
+      "direction": "Fit the compact head to a large diffusion surface and shape its spill off the backdrop.",
+      "check": "The desired source size and coverage are visible in the shadow, independent of fixture branding.",
+      "cues": {
+        "still": "Broad light wraps around the cheek but falls off before the dark backdrop, leaving a soft shadow edge.",
+        "video": "As the actor leans toward the broad bright area, the cheek opens gently while the backdrop stays dark."
+      },
+      "checks": {
+        "still": "Confirm the broad shadow edge on the face and the limited spill behind it."
+      }
+    },
+    {
+      "id": "led-panel",
+      "name": "LED panel",
+      "meaning": "A planar LED fixture supplies a broader source than a bare point emitter at similar distance.",
+      "choose_when": "A compact interview space needs broad adjustable fill.",
+      "switch_when": "If individual diodes reflect in glass, use diffusion or a larger reflected surface.",
+      "direction": "Place the panel just off axis and soften its rectangular reflection in the glasses.",
+      "check": "Glasses and polished surfaces do not show unwanted diode patterns.",
+      "cues": {
+        "still": "A broad rectangular reflection appears across the glazed tile with a soft edge below it.",
+        "video": "The tile tilts in the hand. The rectangular reflection moves smoothly across the glaze."
+      },
+      "checks": {
+        "still": "Look for a wide rectangular reflection and the corresponding soft shadow edge."
+      }
+    },
+    {
+      "id": "led-tube",
+      "name": "LED tube",
+      "aliases": [
+        "Tube LED"
+      ],
+      "meaning": "A linear emitter creates a narrow reflection or visible practical line.",
+      "choose_when": "A long rim or bright fixture in a set needs precise placement.",
+      "switch_when": "When the source distracts from a face, hide the tube and retain its edge light.",
+      "direction": "Run a slim tube reflection down the bottle's side away from the label.",
+      "check": "The narrow highlight tracks the material and does not cross the label.",
+      "cues": {
+        "still": "A slender vertical reflection draws a line down the bottle's side without crossing its label.",
+        "video": "The bottle turns slowly. The narrow stripe follows the glass curvature and clears the center of the label."
+      },
+      "checks": {
+        "still": "The vertical reflection tracks the bottle contour and leaves the label clear."
+      }
+    },
+    {
+      "id": "tungsten-lamp",
+      "name": "Tungsten lamp",
+      "aliases": [
+        "Tungsten"
+      ],
+      "meaning": "A heated-filament source produces a warm continuous spectrum and changes color as it dims.",
+      "choose_when": "A warm interior practical needs a matching key.",
+      "switch_when": "If dimming makes mixed-source skin too orange, adjust intensity by other means or rebalance.",
+      "direction": "Match the warm table practical with a soft key from the same side.",
+      "check": "The face and the visible practical appear to belong to the same pool.",
+      "cues": {
+        "still": "A continuous warm pool illuminates the bench. Cooler daylight remains visible at its far edge.",
+        "video": "As the actor steps from the window toward the bench, the skin takes on the warmer light near the lamp."
+      },
+      "checks": {
+        "still": "The bench-side pool looks warm in relation to the established daylight."
+      }
+    },
+    {
+      "id": "hmi-lamp",
+      "name": "HMI lamp",
+      "aliases": [
+        "HMI"
+      ],
+      "meaning": "A daylight-balanced arc source commonly supplies a strong daylight key.",
+      "choose_when": "A large window cue must reach across a set.",
+      "switch_when": "For a close, low-output practical look choose a smaller controllable source and test motion capture for flicker.",
+      "direction": "Motivate a strong daylight beam outside the window and soften its edge before it reaches the face.",
+      "check": "Light level, color and flicker are checked on the actual recording.",
+      "cues": {
+        "still": "A strong daylight-colored shaft reaches deep through the warehouse windows and leaves a distinct frame shadow.",
+        "video": "The actor crosses the daylight shaft. The window-frame shadow stays anchored to the floor."
+      },
+      "checks": {
+        "still": "The window pattern and directional daylight read from the same opening."
+      }
+    },
+    {
+      "id": "fluorescent-lighting",
+      "name": "Fluorescent lighting",
+      "aliases": [
+        "Fluorescent"
+      ],
+      "meaning": "Discharge tubes often act as linear practicals with distinctive spectral and flicker behavior.",
+      "choose_when": "An office or corridor should look lit by its own fixtures.",
+      "switch_when": "If skin picks up an unwanted cast or bands, adjust source or camera after a test.",
+      "direction": "Keep the long ceiling fixtures reflected on the floor and check the face under one unit.",
+      "check": "The recorded take has the intended tint and no unintended traveling bands.",
+      "cues": {
+        "still": "Long overhead reflections repeat along the corridor. Model the skin in the chosen neutral or tinted fluorescent look.",
+        "video": "The walker passes beneath successive ceiling strips. Highlights follow those positions along the coat."
+      },
+      "checks": {
+        "still": "The long reflections and face lighting agree with the overhead strips."
+      }
+    },
+    {
+      "id": "balloon-light",
+      "name": "Balloon light",
+      "meaning": "A large diffused balloon creates broad overhead ambience on location.",
+      "choose_when": "A wide night exterior needs soft general level across a playing area.",
+      "switch_when": "If the entire night looks evenly bright, subtract fill at the subject or introduce motivated pools.",
+      "direction": "Establish a soft overhead base and let individual shop windows shape the faces.",
+      "check": "The scene has usable exposure while retaining darkness between pools.",
+      "cues": {
+        "still": "A large soft overhead glow wraps several people in the courtyard while the far buildings remain darker.",
+        "video": "Let the group move under the broad overhead glow with a gradual falloff at its edge."
+      },
+      "checks": {
+        "still": "Several figures fall inside the broad overhead pool with a gentle transition to the dark perimeter."
+      }
+    },
+    {
+      "id": "stage-and-set-fixtures",
+      "name": "Stage and set fixtures",
+      "aliases": [
+        "Stage lights",
+        "set lighting"
+      ],
+      "meaning": "In-world stage or built-in scenic fixtures can motivate performance lighting.",
+      "choose_when": "A lighting cue is part of the performance or set design.",
+      "switch_when": "If a fixture effect contradicts the story space, give it a visible source or omit the cue.",
+      "direction": "Bring the rear stage strip up when the performer steps onto the mark.",
+      "check": "Lighting change and performance timing coincide.",
+      "cues": {
+        "still": "A row of warm visible stage lamps outlines the platform behind the performer.",
+        "video": "Bring the rear stage lamps up in a planned sequence as the performer steps onto the mark."
+      },
+      "checks": {
+        "still": "The visible practical lamps belong to the stage and separate the intended performance plane."
+      }
+    },
+    {
+      "id": "fresnel-lens",
+      "name": "Fresnel lens",
+      "aliases": [
+        "Fresnel"
+      ],
+      "meaning": "A stepped lens on a fixture concentrates a controllable spot-to-flood beam.",
+      "choose_when": "A shaped directional pool must reach a work area.",
+      "switch_when": "A broad soft shadow needs a larger apparent source or diffusion.",
+      "direction": "Flood the fixture just enough to cover the workbench, then trim the door side.",
+      "check": "The pool reaches the work area without washing the neighboring wall.",
+      "cues": {
+        "still": "A controlled pool on the wall has a shaped edge and enough center intensity to isolate the chair.",
+        "video": "The actor steps from the dim edge into the focused pool at the chair. The wall light stays fixed."
+      },
+      "checks": {
+        "still": "The pool isolates the chair and has a deliberately controlled edge."
+      }
+    },
+    {
+      "id": "projection-attachment",
+      "name": "Projection attachment",
+      "aliases": [
+        "Optical projector",
+        "optical snoot"
+      ],
+      "meaning": "An optical attachment images a sharply focused pattern or aperture.",
+      "choose_when": "A window shape must read clearly on a distant wall.",
+      "switch_when": "For soft organic breakup, use a physical cutter closer to the light instead.",
+      "direction": "Project a narrow window shape on the far wall and focus its frame lines.",
+      "check": "Pattern edges and scale suit the apparent window distance.",
+      "cues": {
+        "still": "A crisp projected window-grid pattern falls on the stage wall, with the sill line in focus.",
+        "video": "The actor crosses the fixed projection, interrupting its grid with a moving silhouette."
+      },
+      "checks": {
+        "still": "The projected grid has the intended shape and focal sharpness on the wall."
+      }
+    },
+    {
+      "id": "snoot",
+      "name": "Snoot",
+      "meaning": "A tapered tube narrows the beam footprint.",
+      "choose_when": "One small prop needs a localized accent.",
+      "switch_when": "If the spot is too abrupt or uneven, enlarge it or use a flagged source.",
+      "direction": "Confine a small pool to the key on the desk.",
+      "check": "The pool stays off the hand until it enters the marked area.",
+      "cues": {
+        "still": "A tight circular pool isolates the watch face. The surrounding desktop stays dark.",
+        "video": "Let the hand set the watch inside the fixed pool and withdraw into shadow."
+      },
+      "checks": {
+        "still": "The small pool isolates the watch face without lighting the entire table."
+      }
+    },
+    {
+      "id": "barn-doors",
+      "name": "Barn doors",
+      "aliases": [
+        "Barndoors"
+      ],
+      "meaning": "Hinged leaves on a lamp trim spill at its edges.",
+      "choose_when": "A lit face must separate from a dim wall nearby.",
+      "switch_when": "For a very sharp cut from a large source, bring a separate flag closer to the target.",
+      "direction": "Trim the wall side of the beam and leave the reader's chair lit.",
+      "check": "The unwanted wall brightening decreases without clipping the performer.",
+      "cues": {
+        "still": "A clean vertical cutoff keeps the bright table light off the backdrop just beyond it.",
+        "video": "As the worker moves a card across the cutoff, its far side drops into shade while the table remains lit."
+      },
+      "checks": {
+        "still": "A clear cutoff keeps light off the area intended to stay dark."
+      }
+    },
+    {
+      "id": "eggcrate-grid",
+      "name": "Eggcrate grid",
+      "aliases": [
+        "Grid",
+        "honeycomb grid"
+      ],
+      "meaning": "A grid limits off-axis spill while leaving the source face in place.",
+      "choose_when": "A softbox needs direction without lighting the entire set.",
+      "switch_when": "For a hard projected shape use optics or a cutter instead.",
+      "direction": "Keep a broad cheek reflection but restrict the light reaching the distant curtain.",
+      "check": "The subject stays soft and the curtain loses spill.",
+      "cues": {
+        "still": "Broad soft light models the face, but the adjacent wall receives little spill.",
+        "video": "The actor tips their chin within the soft beam. Preserve the dark wall beside them."
+      },
+      "checks": {
+        "still": "The face has a broad soft key while the adjacent wall stays comparatively dark."
+      }
+    },
+    {
+      "id": "softbox",
+      "name": "Softbox",
+      "meaning": "A diffusing box increases apparent source area and controls its shape.",
+      "choose_when": "A broad controllable key or rectangular reflection is wanted.",
+      "switch_when": "For hard shadow geometry choose a smaller apparent source.",
+      "direction": "Give the near cheek a wide soft highlight with a rectangular catchlight.",
+      "check": "Shadow transitions and reflection shape correspond to the box.",
+      "cues": {
+        "still": "A broad rectangular catchlight and gradual cheek shadow place the portrait beside a large soft source.",
+        "video": "As the actor turns, the broad catchlight and gentle shadow travel consistently across the face."
+      },
+      "checks": {
+        "still": "The eye reflection is broad and rectangular and the cheek shadow has a graduated edge."
+      }
+    },
+    {
+      "id": "octabox",
+      "name": "Octabox",
+      "meaning": "An eight-sided soft modifier produces a rounded reflection.",
+      "choose_when": "Beauty or portrait coverage needs a broad near-round catchlight.",
+      "switch_when": "For a linear reflection along a tall object use a stripbox.",
+      "direction": "Place a rounded soft highlight high in each eye and let the far jaw turn darker.",
+      "check": "The roundish reflection does not erase facial modeling.",
+      "cues": {
+        "still": "A nearly round many-sided catchlight sits high in each eye. The cheek transitions smoothly into shade.",
+        "video": "The portrait subject gives a slight nod. The compact near-round reflections remain consistent with one broad source."
+      },
+      "checks": {
+        "still": "The near-round reflection and gradual falloff agree on a single broad source position."
+      }
+    },
+    {
+      "id": "stripbox",
+      "name": "Stripbox",
+      "aliases": [
+        "Strip softbox"
+      ],
+      "meaning": "A long narrow softbox produces elongated reflections with limited spread.",
+      "choose_when": "A tall shiny edge or standing figure needs a controlled rim.",
+      "switch_when": "For overall wrap across a wide group use a larger broad source.",
+      "direction": "Shape a clean vertical ribbon along the ceramic vase.",
+      "check": "The ribbon stays continuous across curves and clear of the inscription.",
+      "cues": {
+        "still": "A long slender reflection outlines the curved metal bottle beside its darker central face.",
+        "video": "During a small product turn, the elongated reflection moves along the edge without swallowing the engraved mark."
+      },
+      "checks": {
+        "still": "The narrow elongated highlight describes the curve and avoids the inscription."
+      }
+    },
+    {
+      "id": "diffusion",
+      "name": "Diffusion",
+      "meaning": "Translucent material scatters light and can enlarge its apparent emitting area.",
+      "choose_when": "A source's hard edge or multiple LED shadows need softening.",
+      "switch_when": "An unfilled tiny diffuser changes little. Increase lit area or bring it closer.",
+      "direction": "Spread the lamp across a broad diffuser until the hand shadow has a gentle penumbra.",
+      "check": "The shadow softens and the diffuser is evenly lit.",
+      "cues": {
+        "still": "The hand shadow falls across the paper with a soft feathered edge while its contact shadow remains defined.",
+        "video": "As the hand rises from the paper, its shadow grows softer and lighter in a gradual transition."
+      },
+      "checks": {
+        "still": "The lifted hand shadow feathers naturally while its contact areas remain defined."
+      }
+    },
+    {
+      "id": "diffusion-frame",
+      "name": "Diffusion frame",
+      "meaning": "A separate frame supports a large sheet of diffusion between lamp and subject.",
+      "choose_when": "A whole work area needs a consistent broad source.",
+      "switch_when": "If the frame causes a distracting reflection, change its angle or mask the edges.",
+      "direction": "Make the lit frame appear as a large soft window across the set.",
+      "check": "Coverage and softness persist as the subject crosses the marked area.",
+      "cues": {
+        "still": "A broad sheet of soft daylight reaches the two actors. Highlights retain a shared direction.",
+        "video": "The pair swap positions within the soft patch and stay evenly modeled across the width of the scene."
+      },
+      "checks": {
+        "still": "Both performers share broad directional light across the planned area of action."
+      }
+    },
+    {
+      "id": "umbrella",
+      "name": "Umbrella",
+      "meaning": "A reflective or shoot-through umbrella creates a portable broad source with generous spill.",
+      "choose_when": "A quick portrait needs soft coverage in an open space.",
+      "switch_when": "If reflected spill lifts every shadow in a small room, use a gridded softbox.",
+      "direction": "Wrap the face with a broad umbrella and keep the subject away from the rear wall.",
+      "check": "Subject and background maintain the intended contrast.",
+      "cues": {
+        "still": "A wide soft pool covers the seated family, with gentle reflections and a little light on the wall behind.",
+        "video": "As two people lean together, both faces remain inside the broad pool and the wall retains modest spill."
+      },
+      "checks": {
+        "still": "Both faces read inside one generous pool with the expected modest background spill."
+      }
+    },
+    {
+      "id": "lantern-modifier",
+      "name": "Lantern modifier",
+      "aliases": [
+        "Lantern",
+        "china ball"
+      ],
+      "meaning": "A rounded diffusor scatters light widely around a set.",
+      "choose_when": "A moving group needs soft near-omnidirectional interior ambience.",
+      "switch_when": "For shadowy walls skirt or flag the lantern, or choose a more directional source.",
+      "direction": "Give the table a pool of soft overhead light and skirt the far side toward the wall.",
+      "check": "People can lean in without leaving the pool and the wall stays subdued.",
+      "cues": {
+        "still": "Soft rounded overhead light reaches all sides of the dinner table with a gentle shadow beneath each chin.",
+        "video": "Keep the shared pool steady as diners lean in from opposite sides."
+      },
+      "checks": {
+        "still": "Several sides of the table receive the broad central light and chins carry gentle shadows."
+      }
+    },
+    {
+      "id": "white-reflector",
+      "name": "White reflector",
+      "aliases": [
+        "White bounce"
+      ],
+      "meaning": "A white surface returns broad, relatively gentle fill.",
+      "choose_when": "Shadow detail should open without a strong new specular highlight.",
+      "switch_when": "For greater return at distance use silver or reposition the white surface.",
+      "direction": "Bounce a little of the window back into the shadow cheek.",
+      "check": "The far cheek opens without acquiring a new hard shadow.",
+      "cues": {
+        "still": "A soft neutral lift reveals detail in the window-opposite cheek while the original modeling remains.",
+        "video": "The subject turns toward the open book. A gentle neutral fill keeps the far eye legible."
+      },
+      "checks": {
+        "still": "The far eye has gained neutral detail and the key-side cheek remains brighter."
+      }
+    },
+    {
+      "id": "silver-reflector",
+      "name": "Silver reflector",
+      "meaning": "A metallic reflector returns a stronger, more directional bounce.",
+      "choose_when": "A small reflector must throw an accent into a shaded subject.",
+      "switch_when": "For a gentle face fill or a conspicuous hotspot, switch to matte white.",
+      "direction": "Turn the silver return until a small soft-edged highlight reaches the eyes.",
+      "check": "The return stays below a distracting specular level.",
+      "cues": {
+        "still": "A brighter crisp reflected patch picks out the far cheek without becoming the main light.",
+        "video": "The actor enters the reflected patch and a clear glint reaches the cheek before falling away."
+      },
+      "checks": {
+        "still": "A distinct reflected glint is visible at the intended cheek without dominating the key."
+      }
+    },
+    {
+      "id": "white-foam-board",
+      "name": "White foam board",
+      "aliases": [
+        "Foamcore",
+        "foam board"
+      ],
+      "meaning": "A rigid matte white card provides localized bounce near the subject.",
+      "choose_when": "Small tabletop or portrait setups need repeatable fill.",
+      "switch_when": "If its bright outline reflects in glass, reposition, feather or cut its shape.",
+      "direction": "Place white card just outside frame to open the dark side of the folded paper.",
+      "check": "The paper crease stays visible and the card does not appear in shot.",
+      "cues": {
+        "still": "Soft neutral bounce opens the lower side of the spool near the tabletop. Its contact shadow remains.",
+        "video": "The spool rises away from the table. Let the lower fill weaken with distance."
+      },
+      "checks": {
+        "still": "The lower surface picks up neutral bounce while the spool keeps a contact shadow."
+      }
+    },
+    {
+      "id": "wall-bounce",
+      "name": "Wall bounce",
+      "meaning": "A wall becomes a broad secondary source when light reflects from it.",
+      "choose_when": "A natural lateral wrap suits an interior.",
+      "switch_when": "A colored wall may contaminate skin. Use a neutral card when color is critical.",
+      "direction": "Return the key off the pale wall at camera right to soften the near side.",
+      "check": "The fill color and direction reflect the chosen surface.",
+      "cues": {
+        "still": "Broad reflected light from the cream wall gently warms the face on that side.",
+        "video": "The subject approaches the cream wall and the reflected side grows warmer and brighter."
+      },
+      "checks": {
+        "still": "The surface facing the cream wall carries its weak warm cast."
+      }
+    },
+    {
+      "id": "ceiling-bounce",
+      "name": "Ceiling bounce",
+      "meaning": "The ceiling spreads reflected light from overhead.",
+      "choose_when": "A group needs broad level while moving around a room.",
+      "switch_when": "Deep eye sockets or a colored ceiling call for eye-level fill or another bounce.",
+      "direction": "Lift the room through the white ceiling and add only enough eye fill to read expressions.",
+      "check": "Faces stay readable throughout expected positions.",
+      "cues": {
+        "still": "Wide soft illumination from the pale ceiling opens the room while leaving mild shadows under the brows.",
+        "video": "As the group crosses the room, retain a continuous broad overhead base instead of independent pools."
+      },
+      "checks": {
+        "still": "The room has a broad overhead base and mild shadows beneath the brows."
+      }
+    },
+    {
+      "id": "bounce-fabric",
+      "name": "Bounce fabric",
+      "aliases": [
+        "Reflective fabric",
+        "muslin bounce"
+      ],
+      "meaning": "A large cloth makes a broad reflected source with a chosen color.",
+      "choose_when": "A wide area needs soft return with controlled warmth.",
+      "switch_when": "If the cloth tint changes important colors, use neutral fabric or correct locally.",
+      "direction": "Let the muslin return a gentle warmth onto the seated group.",
+      "check": "Clothing and skin keep their required color relationships.",
+      "cues": {
+        "still": "A soft unbroken highlight catches both actors from the same side, with a gentle tonal falloff.",
+        "video": "The actors exchange places in the broad reflected light and keep a consistent side to their highlights."
+      },
+      "checks": {
+        "still": "Both actors show a consistent broad reflected direction over the required width."
+      }
+    },
+    {
+      "id": "book-light",
+      "name": "Book light",
+      "meaning": "Light first bounces and then passes through diffusion to form a very broad soft source.",
+      "choose_when": "A close scene needs especially gradual wrap and smooth highlights.",
+      "switch_when": "When space or output is limited, use direct diffusion closer to the subject.",
+      "direction": "Build one large soft reflection in the cheek with a broad bounced-and-diffused source.",
+      "check": "The shadow transition is gradual without flattening the far side.",
+      "cues": {
+        "still": "A large soft reflection spans the glossy cover, tapering gently into its dark edge.",
+        "video": "As the book tilts, a broad feathered highlight rolls across the cover while its embossed letters stay legible."
+      },
+      "checks": {
+        "still": "The smooth broad reflection reveals the cover's shape while its embossing stays readable."
+      }
+    },
+    {
+      "id": "flag",
+      "name": "Flag",
+      "aliases": [
+        "Cutter flag"
+      ],
+      "meaning": "An opaque panel blocks selected paths of light.",
+      "choose_when": "Spill or lens flare reaches an unintended part of set.",
+      "switch_when": "For a gentle reduction rather than a full cut, use a net or feather the flag.",
+      "direction": "Flag the lens side of the key so the backlit rim remains and the image clears.",
+      "check": "Flare falls while the useful edge light survives.",
+      "cues": {
+        "still": "The rim stays bright along the coat while the dark front of the frame remains clear of veiling glare.",
+        "video": "As the actor turns through the fixed backlight, retain the bright edge and a clear dark background."
+      },
+      "checks": {
+        "still": "The coat keeps its useful rim while the lens-facing dark area stays free of flare."
+      }
+    },
+    {
+      "id": "solid",
+      "name": "Solid",
+      "aliases": [
+        "Black solid"
+      ],
+      "meaning": "An opaque sheet or frame blocks a broad light path completely.",
+      "choose_when": "A large patch of sunlight must be removed from a set.",
+      "switch_when": "Where some level is required, use a net or replace the blocked light.",
+      "direction": "Black out the sun patch on the background wall while the performer stays in open shade.",
+      "check": "The targeted patch disappears without an unexplained moving shadow.",
+      "cues": {
+        "still": "One area of the bench remains in clean shade beside the lit work surface, with a definite boundary.",
+        "video": "The hand passes from the lit bench into its protected shadow without the background changing."
+      },
+      "checks": {
+        "still": "The lit and protected areas of the bench meet at the intended boundary."
+      }
+    },
+    {
+      "id": "black-duvetyne",
+      "name": "Black duvetyne",
+      "aliases": [
+        "Duvetyne",
+        "black cloth"
+      ],
+      "meaning": "Light-absorbing black cloth controls reflections and unwanted return.",
+      "choose_when": "A white room fills the shadow side of a glossy or dark subject.",
+      "switch_when": "If its black shape becomes a conspicuous reflection, move or reshape it.",
+      "direction": "Hang black fabric outside the dark side of the bowl to define its contour.",
+      "check": "A clean dark edge appears without a visible fabric shape in frame.",
+      "cues": {
+        "still": "The shiny vessel has a deep clean dark band on one side beside a slim bright edge.",
+        "video": "As the vessel turns, the dark reflection follows the curvature and continues to separate its edge."
+      },
+      "checks": {
+        "still": "The dark band and adjoining bright edge give the shiny vessel a readable contour."
+      }
+    },
+    {
+      "id": "lighting-net",
+      "name": "Lighting net",
+      "aliases": [
+        "Net",
+        "single net",
+        "double net"
+      ],
+      "meaning": "Mesh reduces light on part of a beam without fully blocking it.",
+      "choose_when": "One side of a group needs less exposure.",
+      "switch_when": "If mesh texture is visible at the subject, change distance or flag another way.",
+      "direction": "Soften the brightness difference on the nearer chair using a net in the beam.",
+      "check": "One chair dims while the light direction and shadow character persist.",
+      "cues": {
+        "still": "A selected patch of the wall is dimmer than the adjacent area while its color and texture remain similar.",
+        "video": "Keep the wall patch subdued as the subject crosses the foreground. Its brightness stays localized."
+      },
+      "checks": {
+        "still": "The selected patch is dimmer but still has compatible color and shadow character."
+      }
+    },
+    {
+      "id": "wire-scrim",
+      "name": "Wire scrim",
+      "aliases": [
+        "Metal scrim",
+        "wire scrim"
+      ],
+      "meaning": "Heat-resistant wire mesh reduces output at a suitable fixture.",
+      "choose_when": "Source intensity should drop without changing beam aim or dimmer color.",
+      "switch_when": "For a cut over only one background object, use a separate net or flag.",
+      "direction": "Reduce the lamp output at the head while preserving its beam shape on the set.",
+      "check": "Brightness falls without a new patterned shadow or color shift.",
+      "cues": {
+        "still": "The bright side of the face is controlled without changing the existing direction or outline of its shadow.",
+        "video": "Keep the directional modeling intact as the subject nods. The lit skin retains highlight detail."
+      },
+      "checks": {
+        "still": "The bright skin retains detail and its shadow still has the original outline and direction."
+      }
+    },
+    {
+      "id": "gobo",
+      "name": "Gobo",
+      "meaning": "A patterned mask intercepts or projects a light shape.",
+      "choose_when": "A clear architectural or decorative motif belongs in the scene.",
+      "switch_when": "When the pattern has no plausible source, simplify to a broad pool.",
+      "direction": "Project a narrow mullion pattern beside the chair from the window direction.",
+      "check": "The pattern has a credible source, scale and orientation.",
+      "cues": {
+        "still": "A recognizable angular light pattern falls across the plain wall behind the subject.",
+        "video": "Keep the projected pattern rooted to the wall. Let the subject briefly mask one shape when crossing it."
+      },
+      "checks": {
+        "still": "The projected shape is recognizable where the audience needs to read it."
+      }
+    },
+    {
+      "id": "cucoloris",
+      "name": "Cucoloris",
+      "aliases": [
+        "Cookie",
+        "breakup board"
+      ],
+      "meaning": "An irregular cutout breaks a beam into patches.",
+      "choose_when": "A wall or ground needs organic dapple.",
+      "switch_when": "For crisp repeated geometry use a gobo or a real blind.",
+      "direction": "Break the hard beam into irregular leaf-sized patches on the wall.",
+      "check": "The breakup avoids obvious tiling and leaves essential detail readable.",
+      "cues": {
+        "still": "Irregular broken patches of light interrupt the blank wall without forming a perfect grid.",
+        "video": "The actor passes through alternating patches of light and shade from the same fixed breakup."
+      },
+      "checks": {
+        "still": "The broken shapes feel irregular and remain tied to the chosen light direction."
+      }
+    },
+    {
+      "id": "venetian-blind-breakup",
+      "name": "Venetian blind breakup",
+      "aliases": [
+        "Blind shadows"
+      ],
+      "meaning": "Slats cast a repeating directional pattern.",
+      "choose_when": "A window location or a reveal through shadow bands is important.",
+      "switch_when": "If bands cover eyes throughout dialogue, adjust angle or keep them on the background.",
+      "direction": "Let blind shadows slide across the wall as the slats tilt.",
+      "check": "Stripe spacing and direction respond to the slat orientation.",
+      "cues": {
+        "still": "Parallel bars of light cross the wall and the near shoulder at a consistent angle.",
+        "video": "The actor turns under fixed blind shadows. The bands bend around the shoulder rather than sliding with the camera."
+      },
+      "checks": {
+        "still": "Parallel bands retain their spacing on the wall and wrap plausibly across the sleeve."
+      }
+    },
+    {
+      "id": "branch-or-scenic-breakup",
+      "name": "Branch or scenic breakup",
+      "aliases": [
+        "Branch shadows",
+        "scenic blocker"
+      ],
+      "meaning": "Actual branches or set pieces interrupt the beam with recognizable shapes.",
+      "choose_when": "The exterior environment should register on an interior surface.",
+      "switch_when": "When branches appear to move without cause, hold them still or establish wind.",
+      "direction": "Let two branch shadows drift across the curtain in the breeze.",
+      "check": "Shadow movement belongs to the branch and wind direction.",
+      "cues": {
+        "still": "An uneven leafy pattern breaks the light on the pavement, with soft edges near the wall.",
+        "video": "A light breeze shifts only the leafy shadow pattern as the seated person holds still."
+      },
+      "checks": {
+        "still": "The patterned shade reads as an interruption between source and pavement."
+      }
+    },
+    {
+      "id": "color-gel",
+      "name": "Color gel",
+      "aliases": [
+        "Colour gel"
+      ],
+      "meaning": "A filter changes the color of light for a selective effect.",
+      "choose_when": "A colored edge or background wash needs separation from neutral skin.",
+      "switch_when": "For neutral color matching choose a correction gel or neutral source.",
+      "direction": "Wash the rear curtain blue while keeping the hands in neutral light.",
+      "check": "The intended surface receives the color without uncontrolled spill.",
+      "cues": {
+        "still": "An amber patch behind the coat is distinct from the neutral, readable light on the face.",
+        "video": "The subject moves in front of the amber background pool while skin color remains consistent in its neutral key."
+      },
+      "checks": {
+        "still": "The tinted patch is localized and the face keeps its intended color."
+      }
+    },
+    {
+      "id": "cto-gel",
+      "name": "CTO gel",
+      "aliases": [
+        "Color temperature orange",
+        "CTO"
+      ],
+      "meaning": "An amber correction gel shifts a source toward warmer, lower correlated color temperature.",
+      "choose_when": "A daylight source must better match a warm interior or motivate a warmer area.",
+      "switch_when": "If the cast is green, use tint correction instead of adding more orange.",
+      "direction": "Warm the auxiliary source to match the desk lamp on the near hand.",
+      "check": "Matched surfaces no longer jump between orange and cool across the beam boundary.",
+      "cues": {
+        "still": "The window-side beam is warmed to match the desk lamp on the paper. Both lit areas feel related.",
+        "video": "The paper slides from the corrected window beam into the lamp pool without an abrupt cool-to-orange step."
+      },
+      "checks": {
+        "still": "The corrected window patch and the warm desk pool are close enough for the intended match."
+      }
+    },
+    {
+      "id": "ctb-gel",
+      "name": "CTB gel",
+      "aliases": [
+        "Color temperature blue",
+        "CTB"
+      ],
+      "meaning": "A blue correction gel shifts a warm source toward cooler, higher correlated color temperature.",
+      "choose_when": "A warm lamp should read nearer daylight or motivate a cool background.",
+      "switch_when": "For an intentional warm practical keep the separation and set a white reference.",
+      "direction": "Cool the supplemental lamp until the daylight side of the table looks consistent.",
+      "check": "Neutral material matches the intended daylight reference.",
+      "cues": {
+        "still": "A cool side light echoes the daylight outside while an uncorrected warm lamp stays visible in the rear.",
+        "video": "A hand crosses into the cool side light. Maintain the warm background contrast."
+      },
+      "checks": {
+        "still": "The corrected side light reads cooler than the uncorrected background practical."
+      }
+    },
+    {
+      "id": "nd-lighting-gel",
+      "name": "ND lighting gel",
+      "aliases": [
+        "Neutral density gel",
+        "ND gel"
+      ],
+      "meaning": "A neutral-density filter reduces intensity from a bright area or source.",
+      "choose_when": "A window should retain detail without changing its intended color.",
+      "switch_when": "When only the camera exposure must change, choose an appropriate camera control instead.",
+      "direction": "Reduce the bright window level while keeping its daylight hue.",
+      "check": "The window holds detail and the interior key stays unchanged.",
+      "cues": {
+        "still": "Daylight on the curtain is restrained enough to keep its weave visible beside the indoor face.",
+        "video": "As the actor moves toward the window, hold visible curtain detail and its established color."
+      },
+      "checks": {
+        "still": "The curtain weave and indoor facial detail are both visible without an unintended color shift."
+      }
+    },
+    {
+      "id": "dimmer",
+      "name": "Dimmer",
+      "meaning": "A control changes intensity and can also alter tint or flicker behavior depending on source.",
+      "choose_when": "A practical changes brightness during performance.",
+      "switch_when": "If dimming causes bands or shifts color unintentionally, test another intensity method.",
+      "direction": "Fade the desk practical down as the room settles into window light.",
+      "check": "Fade is smooth at the actual shutter and frame rate.",
+      "cues": {
+        "still": "The work lamp is at a low setting. The page below remains readable and the room beyond stays dim.",
+        "video": "Let the lamp rise smoothly from dim to reading level as the person turns the control."
+      },
+      "checks": {
+        "still": "The picture shows one credible light level and a readable page under the lamp.",
+        "video": "The brightness changes smoothly at the control gesture and the clip retains detail at both endpoints."
+      }
+    },
+    {
+      "id": "dmx-lighting-control",
+      "name": "DMX lighting control",
+      "aliases": [
+        "DMX"
+      ],
+      "meaning": "A control protocol coordinates timed changes across compatible fixtures.",
+      "choose_when": "A performance cue must repeat consistently over multiple takes.",
+      "switch_when": "For a single static source set the level directly.",
+      "direction": "Cue the rear wash first, then bring the front pool up as the performer reaches the mark.",
+      "check": "The order and timing of the change match across coverage.",
+      "targets": [
+        "capture",
+        "review"
+      ]
+    },
+    {
+      "id": "color-temperature",
+      "name": "Color temperature",
+      "aliases": [
+        "CCT",
+        "Kelvin",
+        "correlated color temperature"
+      ],
+      "meaning": "A warm-to-cool descriptor for near-white sources, expressed in kelvin.",
+      "choose_when": "A mixed-source scene needs an explicit daylight or tungsten reference.",
+      "switch_when": "Saturated colors and green-magenta bias need separate treatment. Describe hue or tint directly.",
+      "direction": "Let the daylight window stay cool relative to the warmer table lamp.",
+      "check": "Relative warmth is stable across shots even if exact fixture values differ.",
+      "cues": {
+        "still": "The desk lamp reads warm against the cooler daylight occupying the doorway.",
+        "video": "The hand moves from the warm desk pool into the cool doorway. Preserve the relative colors of the sources."
+      },
+      "checks": {
+        "still": "The warm-to-cool source relationship can be identified on comparable surfaces."
+      }
+    },
+    {
+      "id": "white-balance",
+      "name": "White balance",
+      "aliases": [
+        "WB"
+      ],
+      "meaning": "Camera interpretation of a neutral surface sets how source colors render.",
+      "choose_when": "One reference white should stay consistent across coverage.",
+      "switch_when": "If a warm practical is intentional, avoid neutralizing each pool independently.",
+      "direction": "Balance on the window-lit neutral card and let the lamp-lit paper stay warm.",
+      "check": "The same neutral reference does not drift between cuts.",
+      "cues": {
+        "still": "The white instruction card reads neutral in the main window light while the rear practical looks warm.",
+        "video": "Keep the chosen white reference stable as the actor passes the warm practical and returns to the window."
+      },
+      "checks": {
+        "still": "The chosen reference object appears neutral under the intended main source."
+      }
+    },
+    {
+      "id": "green-magenta-tint",
+      "name": "Green–magenta tint",
+      "aliases": [
+        "Green-magenta tint",
+        "tint correction"
+      ],
+      "meaning": "A separate chromatic axis corrects bias not described by color temperature.",
+      "choose_when": "Two nominally white sources match warmth but one makes skin green.",
+      "switch_when": "If the mismatch is primarily blue-orange, revisit color temperature first.",
+      "direction": "Neutralize the green cast on the white card while retaining the warm lamp-cool window split.",
+      "check": "Neutral and skin samples improve without flipping the other axis.",
+      "cues": {
+        "still": "The gray apron is neutral in the key light, with only a subtle green cast from the corridor beyond.",
+        "video": "Preserve neutral skin in the work area as the subject leans briefly into the slightly green corridor spill."
+      },
+      "checks": {
+        "still": "The key-lit gray apron looks neutral while any corridor tint remains localized."
+      }
+    },
+    {
+      "id": "exposure-stop",
+      "name": "Exposure stop",
+      "aliases": [
+        "Stops",
+        "lighting ratio by stops"
+      ],
+      "meaning": "One stop represents a doubling or halving of exposure or measured light level.",
+      "choose_when": "Comparing separately measured sources or planning a repeatable contrast change.",
+      "switch_when": "A combined lit-side-to-shadow reading differs from isolated key-to-fill readings. Name the measurement before reporting a ratio.",
+      "direction": "Record the fill alone, then the key alone at the subject. Keep their difference with the setup notes.",
+      "check": "A one-stop difference between separate readings corresponds to twice the measured level.",
+      "targets": [
+        "capture",
+        "review"
+      ]
+    },
+    {
+      "id": "light-meter",
+      "name": "Light meter",
+      "aliases": [
+        "Incident meter"
+      ],
+      "meaning": "A meter measures incident or reflected light under defined conditions.",
+      "choose_when": "Physical setups need repeatable exposure or source ratios.",
+      "switch_when": "For an already encoded image inspect waveform or reference levels instead of inventing a meter reading.",
+      "direction": "Meter each side at the performer mark and keep the orientation consistent.",
+      "check": "The notes state what was measured and where.",
+      "targets": [
+        "capture",
+        "review"
+      ]
+    },
+    {
+      "id": "waveform-monitor",
+      "name": "Waveform monitor",
+      "aliases": [
+        "Waveform"
+      ],
+      "meaning": "A display plots signal level against horizontal image position.",
+      "choose_when": "A bright window or skin patch needs an exposure check on recorded footage.",
+      "switch_when": "If the curve or signal interpretation is unknown, identify it before assigning targets.",
+      "direction": "Check the window trace for clipped detail and compare the face against the approved take.",
+      "check": "The trace and viewed image support the same exposure decision.",
+      "targets": [
+        "capture",
+        "review"
+      ]
+    },
+    {
+      "id": "false-color",
+      "name": "False color",
+      "aliases": [
+        "False colour"
+      ],
+      "meaning": "A monitoring overlay maps exposure bands to colors according to a specific legend.",
+      "choose_when": "A person needs to locate over- or underexposed areas quickly.",
+      "switch_when": "The palette is monitor-specific. Read its legend before interpreting skin or clipping.",
+      "direction": "Check the face and white costume using the monitoring preset appropriate to the signal.",
+      "check": "The operator can identify the mapped regions and confirm the clean image separately.",
+      "targets": [
+        "capture",
+        "review"
+      ]
+    },
+    {
+      "id": "zebra-patterns",
+      "name": "Zebra patterns",
+      "aliases": [
+        "Zebra"
+      ],
+      "meaning": "Threshold stripes warn about selected signal ranges.",
+      "choose_when": "A bright costume or window may cross a chosen level during movement.",
+      "switch_when": "When broad tonal distribution matters, inspect a waveform too.",
+      "direction": "Watch the set threshold as the face turns toward the lamp and lower exposure only if the protected area crosses it.",
+      "check": "The threshold and the area being protected are known.",
+      "targets": [
+        "capture",
+        "review"
+      ]
+    },
+    {
+      "id": "cri",
+      "name": "CRI",
+      "aliases": [
+        "Color rendering index"
+      ],
+      "meaning": "A sample-based measure of how a light renders test colors against a reference for human vision.",
+      "choose_when": "Choosing physical sources where color fidelity matters.",
+      "switch_when": "A single average score cannot predict every camera or saturated material. Test the actual subject.",
+      "direction": "Compare the sources on the same fabric and neutral chart at matched exposure.",
+      "check": "The recorded colors of relevant samples support the choice.",
+      "targets": [
+        "capture",
+        "review"
+      ]
+    },
+    {
+      "id": "tlci",
+      "name": "TLCI",
+      "aliases": [
+        "Television Lighting Consistency Index"
+      ],
+      "meaning": "An index estimates color rendition through a modeled television camera pipeline.",
+      "choose_when": "Screening fixtures for camera-oriented color performance.",
+      "switch_when": "A different camera or material can respond differently. Verify with a test shot.",
+      "direction": "Record a face and the key costume under the candidates using the production camera.",
+      "check": "The chosen lamp yields acceptable recorded colors on the actual setup.",
+      "targets": [
+        "capture",
+        "review"
+      ]
+    },
+    {
+      "id": "ssi",
+      "name": "SSI",
+      "aliases": [
+        "Spectral Similarity Index"
+      ],
+      "meaning": "An index compares the spectral distribution of a source with a specified reference.",
+      "choose_when": "Different fixtures should match a chosen reference source.",
+      "switch_when": "A number without its reference is ambiguous. Retain the reference and test important pigments.",
+      "direction": "Compare each fixture against the same nominated daylight reference before matching coverage.",
+      "check": "All reported values identify the reference and a real image confirms the match.",
+      "targets": [
+        "capture",
+        "review"
+      ]
+    },
+    {
+      "id": "flicker-and-banding",
+      "name": "Flicker and banding",
+      "aliases": [
+        "Flicker",
+        "banding"
+      ],
+      "meaning": "Time-varying light can produce pulsing or spatial bands during capture.",
+      "choose_when": "LEDs, screens, dimmers or high-speed shots are involved.",
+      "switch_when": "If an actual test shows bands, change timing, level or source and repeat the same move.",
+      "direction": "Record the intended move at the final frame rate, shutter and dimmer level. Inspect playback and individual frames.",
+      "check": "No unintended bands or pulses appear through the usable interval.",
+      "targets": [
+        "capture",
+        "review"
+      ]
+    }
+  ]
+}

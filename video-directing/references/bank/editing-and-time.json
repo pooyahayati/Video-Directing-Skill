@@ -1,0 +1,381 @@
+{
+  "schema_version": 1,
+  "group": "editing",
+  "title": "Editing structure, transitions, time and layout",
+  "levels": [
+    "sequence",
+    "shot",
+    "join"
+  ],
+  "targets": [
+    "board",
+    "edit"
+  ],
+  "guide": "Design joins from two named shot states. Put split audio, transitions and playback-speed changes on an edit timeline unless the specific generation mode documents that control. Keep source time, generated duration and screen time distinct. Measure picture overlaps once.",
+  "cards": [
+    {
+      "id": "continuity-editing",
+      "name": "Continuity editing",
+      "meaning": "Cuts preserve spatial orientation, causal order and the phase of action.",
+      "choose_when": "The audience should follow a practical task or an interaction without noticing the joins.",
+      "switch_when": "For a subjective rupture, signal one deliberate continuity break and reorient afterward.",
+      "direction": "Cut from the reaching hand in the wide view to the same phase of the reach in close view.",
+      "check": "A viewer can track hand, object and location across the cut.",
+      "cues": {
+        "board": "Match hand, direction of travel and position of the tool across both panels.",
+        "edit": "Join the wide and close views on compatible action phases and confirm the tool stays on the same side of the hands."
+      }
+    },
+    {
+      "id": "discontinuity-editing",
+      "name": "Discontinuity editing",
+      "aliases": [
+        "Discontinuous editing"
+      ],
+      "meaning": "Time, space or graphic continuity is intentionally disrupted.",
+      "choose_when": "A character's instability, memory gap or comic ellipsis is the point.",
+      "switch_when": "If the discontinuity reads as a production error, add a repeated cue or restore continuity.",
+      "direction": "Repeat the chair in three incompatible positions on three abrupt cuts as the room empties.",
+      "check": "The deliberate pattern communicates the intended dislocation."
+    },
+    {
+      "id": "montage",
+      "name": "Montage",
+      "meaning": "Selected fragments compress time, compare ideas or build a cumulative change.",
+      "choose_when": "Repetitive work would be dull in full duration.",
+      "switch_when": "If a learner needs to reproduce every intermediate action, retain those steps before compressing repetition.",
+      "direction": "Move from bare block to first impression to a rack filling with dry prints.",
+      "check": "The fragments add up to a change rather than a list of unrelated attractive images."
+    },
+    {
+      "id": "cross-cutting",
+      "name": "Cross-cutting",
+      "aliases": [
+        "Parallel editing",
+        "intercutting"
+      ],
+      "meaning": "The edit alternates related strands, often implying simultaneity.",
+      "choose_when": "A deadline, contrast or convergence gains meaning from two lines of action.",
+      "switch_when": "If the two strands are at different times, provide a temporal cue to avoid false simultaneity.",
+      "direction": "Alternate the waiting audience with the final page traveling through the press.",
+      "check": "Each return advances its strand and the temporal relationship is intelligible.",
+      "cues": {
+        "board": "Alternate the worker at the closed gate and the approaching vehicle, returning to a changed action in each place.",
+        "edit": "Interleave the two processes by escalating events. Keep their relative timing legible and avoid implying real simultaneity without support."
+      }
+    },
+    {
+      "id": "associative-editing",
+      "name": "Associative editing",
+      "meaning": "Juxtaposition connects images through a thematic, emotional or graphic association.",
+      "choose_when": "Two spaces or periods should resonate without asserting literal continuity.",
+      "switch_when": "For evidentiary material, avoid a juxtaposition that implies unsupported causation.",
+      "direction": "Follow the empty birdcage with the open station gate and hold briefly on each shape.",
+      "check": "The association is readable without confusing two locations into one."
+    },
+    {
+      "id": "cut-to-the-beat",
+      "name": "Cut to the beat",
+      "aliases": [
+        "Beat cutting"
+      ],
+      "meaning": "Picture changes align with selected musical accents or subdivisions.",
+      "choose_when": "Music determines the momentum of a sequence.",
+      "switch_when": "If cutting on every beat crowds the action, hold through a bar or cut against an accent.",
+      "direction": "Land the shift to the wide field on the first strong downbeat after the pickup.",
+      "check": "Cuts align with actual measured accents and the action remains understandable."
+    },
+    {
+      "id": "fast-paced-editing",
+      "name": "Fast-paced editing",
+      "aliases": [
+        "Fast cutting"
+      ],
+      "meaning": "Shorter usable views and decisive cut points compress attention and time.",
+      "choose_when": "A burst of preparation or rising urgency benefits from compression.",
+      "switch_when": "If viewers cannot read the critical step, reserve a longer hold for it.",
+      "direction": "Shorten the preparation details, then hold the instant the latch finally opens.",
+      "check": "Viewers can still name what changed at the fast section's end.",
+      "cues": {
+        "board": "Give each short panel one instantly readable change rather than several competing facts.",
+        "edit": "Shorten the intervals between decisions, preserving the frame that proves each action actually happened."
+      }
+    },
+    {
+      "id": "slow-paced-editing",
+      "name": "Slow-paced editing",
+      "aliases": [
+        "Slow cutting"
+      ],
+      "meaning": "Longer observation and fewer cuts let detail or performance accumulate.",
+      "choose_when": "A hesitant decision or quiet ritual needs time to register.",
+      "switch_when": "If nothing develops within the hold, enter later or cut earlier.",
+      "direction": "Stay on the listener through the full silent breath before the reply.",
+      "check": "Something perceptible changes within the duration.",
+      "cues": {
+        "board": "Hold one panel on the waiting hand and mark the subtle change the viewer should discover before cutting.",
+        "edit": "Leave time before and after the glance so the viewer can find the empty seat and register its consequence."
+      }
+    },
+    {
+      "id": "hard-cut",
+      "name": "Hard cut",
+      "aliases": [
+        "Straight cut",
+        "direct cut"
+      ],
+      "meaning": "One picture replaces the next on a single edit point.",
+      "choose_when": "Clarity, contrast or a direct continuation is enough.",
+      "switch_when": "If an unexplained time jump confuses the viewer, establish it with content or a transition.",
+      "direction": "Cut directly from the closed fist to the empty palm on the table.",
+      "check": "The viewer immediately understands the relationship of the two images."
+    },
+    {
+      "id": "jump-cut",
+      "name": "Jump cut",
+      "meaning": "Similar framings of one subject skip forward in action or time.",
+      "choose_when": "Compression, unease or a deliberate break in routine is wanted.",
+      "switch_when": "For seamless demonstration, match the movement or use a cutaway.",
+      "direction": "Stay on the same chair while successive cuts advance the stack of finished pages.",
+      "check": "The skipped time is intentional and the subject remains identifiable."
+    },
+    {
+      "id": "match-cut",
+      "name": "Match cut",
+      "aliases": [
+        "Graphic match"
+      ],
+      "meaning": "Related shape, action or composition links separate shots.",
+      "choose_when": "A visual idea should bridge place, time or scale.",
+      "switch_when": "If the shapes do not actually align, choose a thematic hard cut or adjust the matched positions.",
+      "direction": "Align the round spool in the first shot with the rising moon in the next.",
+      "check": "The chosen forms coincide at the actual cut point.",
+      "cues": {
+        "board": "End the outgoing panel with the circular spool at a defined size and position. Start the new panel with a matching wheel at that position.",
+        "edit": "Place the wheel over the outgoing spool's screen position at the cut, then let the new movement reveal the new space."
+      }
+    },
+    {
+      "id": "cut-on-action",
+      "name": "Cut on action",
+      "aliases": [
+        "Match on action"
+      ],
+      "meaning": "A continuous action changes angle mid-movement.",
+      "choose_when": "Motion can direct attention through an otherwise noticeable cut.",
+      "switch_when": "If direction or hand position differs, move the cut to a shared phase or use another take.",
+      "direction": "Leave the wide view as the lid starts to lift and enter the close view on the same upward movement.",
+      "check": "There is neither a repeated lift nor a missing phase.",
+      "cues": {
+        "board": "Match the ring, the same hand and the halfway-down position in the outgoing wide view and the incoming close view.",
+        "edit": "Cut on the downward push at compatible phases in both takes. Remove duplicated or missing motion around the join."
+      }
+    },
+    {
+      "id": "j-cut",
+      "name": "J-cut",
+      "aliases": [
+        "J cut",
+        "audio lead"
+      ],
+      "targets": [
+        "board",
+        "audio",
+        "edit"
+      ],
+      "meaning": "Sound belonging to the next shot begins before its picture.",
+      "choose_when": "Anticipation or a spatial transition should begin in sound.",
+      "switch_when": "If that sound gives away a reveal too early, bring it in with the new picture.",
+      "direction": "Start the courtyard wind under the last moment of the indoor spool shot.",
+      "check": "The incoming source is identifiable and the picture cut still has a purpose.",
+      "cues": {
+        "board": "Panel A still shows the waiting worker. Mark the new speaker's first sound underneath that picture. Panel B reveals the speaker.",
+        "edit": "Start the next speaker's actual reply before the picture changes. Keep the current reaction on screen, then cut to the incoming speaker with their words in sync."
+      }
+    },
+    {
+      "id": "l-cut",
+      "name": "L-cut",
+      "aliases": [
+        "L cut",
+        "audio tail"
+      ],
+      "targets": [
+        "board",
+        "audio",
+        "edit"
+      ],
+      "meaning": "Sound from the outgoing shot continues over the incoming picture.",
+      "choose_when": "A reaction or memory should retain the previous speaker's presence.",
+      "switch_when": "If the old line obscures a new essential line, shorten or mix its tail.",
+      "direction": "Carry the final sentence over the listener's first silent reaction.",
+      "check": "The tail is intelligible and the new shot gains meaning from it.",
+      "cues": {
+        "board": "Draw the incoming reaction panel and mark the previous speaker's remaining words underneath it.",
+        "edit": "Cut the picture to the listener before the speaker finishes. Continue the existing voice until the phrase resolves."
+      }
+    },
+    {
+      "id": "fade",
+      "name": "Fade",
+      "meaning": "A picture gradually appears from or disappears to a uniform level, often black.",
+      "choose_when": "A chapter boundary, ending or awakening needs a perceptible pause.",
+      "switch_when": "To keep an action continuous use a direct cut or dissolve instead.",
+      "direction": "Let the final view dim to black only after the hand has left frame.",
+      "check": "The key action is visible before the image falls away."
+    },
+    {
+      "id": "dissolve",
+      "name": "Dissolve",
+      "aliases": [
+        "Cross dissolve"
+      ],
+      "meaning": "Outgoing and incoming pictures overlap while their relative opacities change.",
+      "choose_when": "Elapsed time, memory or related textures can coexist briefly.",
+      "switch_when": "If overlapping faces or text become unreadable, shorten the overlap or cut cleanly.",
+      "direction": "Let the empty morning room give way to the same room full at dusk.",
+      "check": "Mid-overlap reads deliberately and the total duration accounts for the shared frames."
+    },
+    {
+      "id": "wipe",
+      "name": "Wipe",
+      "meaning": "A moving boundary replaces one shot with another.",
+      "choose_when": "A graphic format or motivated edge suits a chapter change.",
+      "switch_when": "For an unobtrusive realistic transition, use a cut or a naturally occluding object.",
+      "direction": "Let a vertical divider travel with the sliding door and expose the next location.",
+      "check": "The moving boundary has a readable direction and finishes cleanly."
+    },
+    {
+      "id": "hidden-cut",
+      "name": "Hidden cut",
+      "aliases": [
+        "Invisible cut"
+      ],
+      "meaning": "A cut is masked by matching darkness, texture, movement or occlusion.",
+      "choose_when": "Two takes must appear to form one continuous move.",
+      "switch_when": "If speed or texture mismatch exposes the join, use a deliberate visible cut.",
+      "direction": "Pass close behind the dark coat in both takes and cut while it fills the frame.",
+      "check": "Frame stepping and normal playback show compatible motion at the join."
+    },
+    {
+      "id": "long-take",
+      "name": "Long take",
+      "meaning": "An uninterrupted shot lasts long enough for action or attention to develop within it.",
+      "choose_when": "Blocking can reveal several beats without cutting.",
+      "switch_when": "If essential detail remains unseen, move the actor or camera, or add coverage.",
+      "direction": "Stay with the reader from hesitant touch through opening and the pause afterward.",
+      "check": "The frame supplies new information through the hold."
+    },
+    {
+      "id": "one-take",
+      "name": "One-take",
+      "aliases": [
+        "One take",
+        "oner",
+        "single take"
+      ],
+      "meaning": "An entire scene or work plays as one continuous recorded or designed take.",
+      "choose_when": "Continuous geography and real-time performance are central.",
+      "switch_when": "For complex generated sequences unsupported by the model, design linked takes and describe them accurately.",
+      "direction": "Plan a connected route from the door to the desk to the reaction, with a landing mark at each beat.",
+      "check": "The complete event has continuous time and space, or any concealed joins are documented."
+    },
+    {
+      "id": "slow-motion",
+      "name": "Slow motion",
+      "aliases": [
+        "Overcranking"
+      ],
+      "meaning": "Captured or synthesized motion plays over a longer screen interval.",
+      "choose_when": "A brief event needs observation or emotional emphasis.",
+      "switch_when": "If audio sync or true elapsed time matters, return to normal speed or cut to a detail.",
+      "direction": "Stretch the instant the paper edge separates and hold the reveal at normal speed.",
+      "check": "Movement remains smooth and the lengthened interval fits the edit."
+    },
+    {
+      "id": "time-lapse",
+      "name": "Time-lapse",
+      "aliases": [
+        "Timelapse"
+      ],
+      "meaning": "Sparse samples of a slow-changing scene compress a long interval.",
+      "choose_when": "Growth, daylight or accumulation is otherwise too slow to perceive.",
+      "switch_when": "For an essential continuous hand action, show normal time or shorter ellipses.",
+      "direction": "Lock the drying rack view while the light crawls across the filling shelves.",
+      "check": "Stable landmarks show change over time instead of camera drift."
+    },
+    {
+      "id": "hyperlapse",
+      "name": "Hyperlapse",
+      "meaning": "Time compression is combined with substantial camera movement through space.",
+      "choose_when": "A journey needs spatial progression and condensed duration.",
+      "switch_when": "If the destination or anchor jitters away, stabilize to a fixed point or use a static time-lapse.",
+      "direction": "Advance down the walkway over many intervals with the arch centered as the anchor.",
+      "check": "The destination stays trackable while surroundings advance rapidly."
+    },
+    {
+      "id": "speed-ramp",
+      "name": "Speed ramp",
+      "meaning": "Playback changes rate within a shot.",
+      "choose_when": "A transition between travel and a crucial contact needs a timed emphasis.",
+      "switch_when": "When abrupt interpolation damages motion or sync, cut between separate speeds.",
+      "direction": "Move rapidly through the approach, ease toward real time just before the hands meet.",
+      "check": "The speed change lands before the action that must be read."
+    },
+    {
+      "id": "freeze-frame",
+      "name": "Freeze frame",
+      "meaning": "One frame is held while screen time continues.",
+      "choose_when": "An annotation, memory or final gesture needs a readable hold.",
+      "switch_when": "If subtle facial change carries the beat, keep the shot running.",
+      "direction": "Hold the frame where both registration marks align and place the approved annotation in the margin.",
+      "check": "The chosen frame is sharp and lasts long enough to understand."
+    },
+    {
+      "id": "reverse-motion",
+      "name": "Reverse motion",
+      "aliases": [
+        "Reverse playback"
+      ],
+      "meaning": "Frames play in reverse order within a shot.",
+      "choose_when": "Unmaking or return can express a designed concept.",
+      "switch_when": "For a physical demonstration, reversing can teach a false action. Use chronological footage.",
+      "direction": "Play the fallen paper shapes backward into one intact sheet as an explicitly imaginary transition.",
+      "check": "Reversed motion is intelligible as a creative device."
+    },
+    {
+      "id": "seamless-loop",
+      "name": "Seamless loop",
+      "aliases": [
+        "Loop"
+      ],
+      "meaning": "The ending state connects to the beginning for repeated playback.",
+      "choose_when": "An ambient display or looping short should sustain attention across repeats.",
+      "switch_when": "If a character undergoes irreversible change, create a narrative return or use a clear ending.",
+      "direction": "Start and end on the same empty swing position with matching direction and speed.",
+      "check": "Repeated playback has no visible jump or unexpected audio click."
+    },
+    {
+      "id": "split-screen",
+      "name": "Split screen",
+      "meaning": "Multiple simultaneous panels share the screen.",
+      "choose_when": "Matched views or parallel actions must be compared at once.",
+      "switch_when": "On a small display, if panels become illegible, alternate full-screen cuts.",
+      "direction": "Place the two print attempts side by side at equal scale and reveal the edges together.",
+      "check": "Both panels remain readable and comparison conditions align."
+    },
+    {
+      "id": "picture-in-picture",
+      "name": "Picture-in-picture",
+      "aliases": [
+        "PiP",
+        "picture in picture"
+      ],
+      "meaning": "A smaller inset overlays a primary view.",
+      "choose_when": "A speaker, alternate view or sign-language window complements the main action.",
+      "switch_when": "If the inset covers controls or essential gestures, reserve space or cut to separate shots.",
+      "direction": "Keep the demonstration full size and place the speaker inset over the clear upper corner.",
+      "check": "Neither the primary action nor the inset's expression is obscured."
+    }
+  ]
+}

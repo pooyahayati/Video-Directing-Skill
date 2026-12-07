@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "group": "look",
+  "title": "Complete lighting setups and common corrections",
+  "levels": [
+    "scene",
+    "shot"
+  ],
+  "targets": [
+    "board",
+    "still",
+    "video",
+    "capture",
+    "review"
+  ],
+  "guide": "Identify the detail that needs protection, such as readable eyes, a logo, the edge of glass or a figure crossing two pools of light. Design the smallest setup that retains it. Equipment suggestions guide real capture. In generation prompts describe the photographed evidence of the setup. Shoot or review a short test through the full action when light changes.",
+  "cards": [
+    {
+      "id": "three-point-lighting",
+      "name": "Three-point lighting",
+      "meaning": "A key shapes the subject, fill controls shadow detail and a backlight separates it from the background.",
+      "choose_when": "An interview or presentation needs a repeatable, readable starting setup.",
+      "switch_when": "If the location already provides one role, use it. If the rim looks artificial, remove it.",
+      "direction": "Shape the face from the window side, open the far cheek a little and leave a restrained edge on the dark coat.",
+      "check": "All three functions can be identified without three equally bright highlights.",
+      "cues": {
+        "still": "A shaped key models the cheek, mild fill preserves the far eye and a restrained edge separates the dark coat.",
+        "video": "The subject turns toward the window. Keep the key dominant and allow the narrow coat edge to track the turn."
+      },
+      "checks": {
+        "still": "Identify the dominant face light, a gentler shaded side and a separate edge on the dark coat."
+      }
+    },
+    {
+      "id": "bounce-lighting",
+      "name": "Bounce lighting",
+      "aliases": [
+        "Bounce",
+        "bounced light"
+      ],
+      "meaning": "A source is redirected from a surface that becomes the apparent illuminator.",
+      "choose_when": "Direct light is too hard or the motivated direction should come from a larger area.",
+      "switch_when": "A dark or strongly colored surface may absorb or tint the light. Choose neutral material or embrace the motivated cast.",
+      "direction": "Light the pale wall beside the table so the returned light wraps softly around the hands.",
+      "check": "The lit side faces the reflecting surface and the change is visible in the shadow edges.",
+      "cues": {
+        "still": "Soft diffuse light appears to return from the pale wall, lifting the side of the face nearest it.",
+        "video": "The hand moves closer to the pale wall and its underside gradually catches the reflected light."
+      },
+      "checks": {
+        "still": "The face nearest the pale wall has diffuse fill consistent with that wall."
+      }
+    },
+    {
+      "id": "broad-daylight-exterior",
+      "name": "Broad daylight exterior",
+      "aliases": [
+        "Hard midday sun"
+      ],
+      "meaning": "High direct sun creates short, well-defined shadows and high contrast against open shade.",
+      "choose_when": "An exposed exterior needs an unmistakable midday cue.",
+      "switch_when": "If dark eye sockets hide the required expression, orient the face toward open sky or use bounce.",
+      "direction": "Give the pavement short crisp shadows and keep the shaded face legible through reflected light.",
+      "check": "Sun direction remains consistent and face detail survives the bright surroundings.",
+      "cues": {
+        "still": "The distant street is bright while the face remains readable in the shade of a pale storefront.",
+        "video": "As the person approaches the doorway, let the daylight and storefront bounce change according to their position."
+      },
+      "checks": {
+        "still": "The face and street retain enough detail to read the relationship of shaded foreground and brighter exterior."
+      }
+    },
+    {
+      "id": "soft-top-lit-tabletop",
+      "name": "Soft top-lit tabletop",
+      "meaning": "A broad elevated source creates clean working coverage with soft contact shadows.",
+      "choose_when": "Hands, tools and their contact must read together across a tabletop.",
+      "switch_when": "For shallow embossing that disappears under soft overhead light, add a restrained low sidelight.",
+      "direction": "Keep the paper broadly lit and a narrow shadow directly under the lifted edge to show clearance.",
+      "check": "Both hands remain usable through the action and contact shadows ground each object.",
+      "cues": {
+        "still": "A broad reflection defines the top of the bowl. The brush and bowl cast soft contact shadows on the bench.",
+        "video": "Keep the broad overhead character as the brush slides beside the bowl. Shadows stay attached to their contact points."
+      },
+      "checks": {
+        "still": "The bowl's upper surface reads and its contact with the bench is visible beneath it."
+      }
+    },
+    {
+      "id": "bright-field-glass",
+      "name": "Bright-field glass",
+      "meaning": "Glass reads mainly through darker edges against a broad bright background.",
+      "choose_when": "A clear glass outline needs definition on a pale field.",
+      "switch_when": "If the edge disappears into the source, place dark side cards or switch to dark-field lighting.",
+      "direction": "Carry a bright field through the clear vessel and darken only its outer edges with off-frame cards.",
+      "check": "Left and right edges remain continuous and the center still transmits the background.",
+      "cues": {
+        "still": "On a light background, dark slim borders define the sides of the clear glass while its center stays bright.",
+        "video": "During a small turn, maintain the dark contours and the transparent bright center of the glass."
+      },
+      "checks": {
+        "still": "Dark contours define the glass against the bright field without filling its transparent center."
+      }
+    },
+    {
+      "id": "dark-field-glass",
+      "name": "Dark-field glass",
+      "meaning": "Bright side or rear strips outline clear glass against a dark background.",
+      "choose_when": "The edge or profile of a transparent object is the key shape.",
+      "switch_when": "If the contents need color shown by transmission, introduce a controlled light through the liquid.",
+      "direction": "Leave the background dark and let two narrow bright strips trace the glass rim and sides.",
+      "check": "The outline reads without a distracting reflection across the central label.",
+      "cues": {
+        "still": "On a dark background, two slender luminous contours trace the outer form of the glass.",
+        "video": "The glass turns slightly. The bright edges travel around the curve without filling the dark center."
+      },
+      "checks": {
+        "still": "Bright contours show the glass shape against the dark field while the center stays clear."
+      }
+    },
+    {
+      "id": "mixed-source-balance",
+      "name": "Mixed-source balance",
+      "aliases": [
+        "Mixed lighting"
+      ],
+      "meaning": "Daylight, practicals or other sources intentionally retain a relationship of brightness and hue.",
+      "choose_when": "A room containing a window and lamp must feel like one real environment.",
+      "switch_when": "When cutting causes the face to change hue unintentionally, set a reference, adjust source balance and retest.",
+      "direction": "Let the window side stay cooler while the practical warms the desk and keep the face consistent across both angles.",
+      "check": "The color split has a physical motivation and protected neutrals remain consistent.",
+      "cues": {
+        "still": "Skin looks natural by the window while the interior lamp makes a modest, intentional warm accent.",
+        "video": "As the face passes between window and lamp, let the warmth build locally without a sudden whole-frame color shift."
+      },
+      "checks": {
+        "still": "The face has its chosen neutral while the lamp remains recognizably warmer."
+      }
+    },
+    {
+      "id": "haze",
+      "name": "Haze",
+      "meaning": "Suspended atmospheric material scatters light, reveals beams and reduces distant contrast.",
+      "choose_when": "A compatible source and atmosphere should register depth in a designed image.",
+      "switch_when": "If haze obscures the clue, contaminates matched footage or is unsuitable for the location, use surface lighting or a composite.",
+      "direction": "Keep the near face clear and allow only the distant beam across the doorway to catch thin haze.",
+      "check": "Depth separation improves while the required face or lettering remains readable.",
+      "cues": {
+        "still": "A thin veil reveals the side shaft. The near face and dark foreground retain separation.",
+        "video": "A person crosses the shaft and briefly interrupts it. Haze remains distributed through the room without following them."
+      },
+      "checks": {
+        "still": "The beam is visible and the near subject still separates from the far wall."
+      }
+    },
+    {
+      "id": "rgb-led-color-mixing",
+      "name": "RGB LED color mixing",
+      "aliases": [
+        "RGB LED"
+      ],
+      "meaning": "Independently mixed colored emitters can create local hues or timed shifts.",
+      "choose_when": "A stage or practical needs a controlled accent or color cue.",
+      "switch_when": "If saturated light damages a protected costume color or skin tone, restrict the wash to the set or use a neutral key.",
+      "direction": "Wash the rear wall blue while the performer's face stays under a neutral key. Change the background only at the music cue.",
+      "check": "Saturated regions keep the intended detail and the change follows the cue.",
+      "cues": {
+        "still": "A violet rim lights the black coat while a neutral key keeps the skin credible.",
+        "video": "The background changes from blue to violet during the turn. Keep the skin under the independent neutral key."
+      },
+      "checks": {
+        "still": "The intended color stays at the edge and skin remains readable under the main light."
+      }
+    },
+    {
+      "id": "exposure-monitoring",
+      "name": "Exposure monitoring",
+      "targets": [
+        "capture",
+        "review"
+      ],
+      "meaning": "Reference surfaces, meters and image scopes help judge highlight, midtone and shadow placement.",
+      "choose_when": "A lighting or finishing decision requires evidence from a physical or encoded image.",
+      "switch_when": "For a generated concept with no measured input, state the intended tonal effect and inspect the actual output later.",
+      "direction": "Compare the white paper and dark fabric on the monitor, then verify both on the appropriate scope.",
+      "check": "The recorded picture preserves the chosen detail and monitoring settings are known."
+    },
+    {
+      "id": "light-continuity",
+      "name": "Light continuity",
+      "meaning": "World-space source direction, intensity relationships and time cues remain consistent through cuts.",
+      "choose_when": "Several generated or captured shots occupy one continuous space and time.",
+      "switch_when": "A motivated time change may legitimately alter the light. Show its cause or reset the scene reference.",
+      "direction": "Keep the window on the actor's left in the world even when reverse coverage puts the bright cheek on the other side of the screen.",
+      "check": "The key direction can be reconstructed from landmarks across the edit.",
+      "cues": {
+        "still": "Window-side light comes from the workbench end of the room and casts the handle shadow toward the books.",
+        "video": "Across successive positions in the scene, preserve the window's set location. Adjust how it appears as the viewpoint changes."
+      },
+      "checks": {
+        "still": "Use the bench, window and books to identify the light's position relative to the set.",
+        "video": "Compare the indicated landmarks across the cut. The apparent frame side can change with the camera while the actual window position persists."
+      }
+    }
+  ]
+}

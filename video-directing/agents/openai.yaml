@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Directing"
+  short_description: "Direct AI video from the first idea to a usable shot"
+  default_prompt: "Use $video-directing to help me make a video from my idea and the materials I already have."

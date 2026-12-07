@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "group": "production",
+  "title": "Capture, sourced footage, compositing and generation modes",
+  "levels": [
+    "sequence",
+    "shot"
+  ],
+  "targets": [
+    "board",
+    "capture",
+    "video",
+    "edit"
+  ],
+  "guide": "Select the cheapest method that preserves the required evidence, action and identity. Inspect actual files and tool capability before calling a shot ready. Camera references are creative instructions for generated imagery and do not establish that a scene was recorded with real equipment.",
+  "cards": [
+    {
+      "id": "live-action",
+      "name": "Live action",
+      "meaning": "Real performers, objects or environments are recorded by a camera.",
+      "choose_when": "An actual event, exact physical interaction or observed testimony matters.",
+      "switch_when": "If access is missing, request a specific pickup or mark a representation as a reconstruction.",
+      "direction": "Capture the hand actually lifting the spool in one clean pass with both contact points visible.",
+      "check": "The asset exists and shows the claimed action in usable focus."
+    },
+    {
+      "id": "studio-shoot",
+      "name": "Studio shoot",
+      "meaning": "A controlled indoor setup provides repeatable light, background and blocking.",
+      "choose_when": "Multiple matched angles or accurate object appearance are necessary.",
+      "switch_when": "For a specific genuine location, use location footage or a documented reconstruction.",
+      "direction": "Mark the table, camera side and key direction before collecting the master and insert.",
+      "check": "Direction, object position and exposure match across setups."
+    },
+    {
+      "id": "location-shoot",
+      "name": "Location shoot",
+      "meaning": "A real place supplies architecture, conditions and ambient sound.",
+      "choose_when": "Place affects the story or supplies factual evidence.",
+      "switch_when": "If access or sound is unavailable, adjust the coverage or propose a clearly designed alternative.",
+      "direction": "Establish the doorway, record the actual room tone and cover the action from the same world direction.",
+      "check": "The location's visual and acoustic identity survives the edits."
+    },
+    {
+      "id": "mobile-filmmaking",
+      "name": "Mobile filmmaking",
+      "aliases": [
+        "Phone filming"
+      ],
+      "meaning": "A mobile device records actual footage under practical limitations.",
+      "choose_when": "The user can obtain a small, specific pickup with equipment already available.",
+      "switch_when": "If low light or distance makes the action unreadable, improve the light or move to a feasible angle.",
+      "direction": "Rest the phone on a stable support, fill the frame with both hands and record a little before and after the action.",
+      "check": "The actual clip has usable framing, exposure, sound where needed and cut handles."
+    },
+    {
+      "id": "single-camera-production",
+      "name": "Single-camera production",
+      "aliases": [
+        "Single-camera"
+      ],
+      "meaning": "One camera captures coverage across repeated actions or selected live moments.",
+      "choose_when": "Controlled performance and repeatable action permit multiple viewpoints.",
+      "switch_when": "For an unrepeatable event prioritize the continuous essential view or add another camera.",
+      "direction": "Record the full action from one side, reset the exact prop state and repeat for the insert.",
+      "check": "The reset and action phase match across takes."
+    },
+    {
+      "id": "multi-camera-production",
+      "name": "Multi-camera production",
+      "aliases": [
+        "Multi-camera"
+      ],
+      "meaning": "Multiple cameras record the same interval from different viewpoints.",
+      "choose_when": "An unrepeated performance or conversation needs synchronous coverage.",
+      "switch_when": "If angles cross the axis or do not match time, orient them and sync before cutting.",
+      "direction": "Hold one master and two distinct faces while recording a common synchronization cue.",
+      "check": "All camera views correspond to the same event time and screen geography."
+    },
+    {
+      "id": "aerial-filming",
+      "name": "Aerial filming",
+      "aliases": [
+        "Aerial / drone",
+        "drone footage"
+      ],
+      "meaning": "An elevated moving or static viewpoint reveals a wider spatial layout.",
+      "choose_when": "Terrain, route or changing scale is important.",
+      "switch_when": "If a genuine aerial asset or permitted shoot is unavailable, use a map or grounded establishing view.",
+      "direction": "Follow the actual river bend from above and hold the bridge that fixes the destination.",
+      "check": "The shot clarifies geography and source status is known."
+    },
+    {
+      "id": "archival-footage",
+      "name": "Archival footage",
+      "meaning": "Existing recorded material from a particular earlier time supplies historical evidence.",
+      "choose_when": "Actual period events or people must be shown.",
+      "switch_when": "Verify date, location and rights before attributing an archive image. Otherwise use it only with an accurate qualification.",
+      "direction": "Introduce the dated station footage, then cut to a matched present-day viewpoint.",
+      "check": "Provenance and changes of time are clear.",
+      "targets": [
+        "board",
+        "edit",
+        "review"
+      ]
+    },
+    {
+      "id": "stock-footage",
+      "name": "Stock footage",
+      "meaning": "Pre-existing licensed footage supplies a contextual or illustrative view.",
+      "choose_when": "A generic setting is sufficient and exact identity is not claimed.",
+      "switch_when": "For a specific person, process or site use source-specific footage instead.",
+      "direction": "Use a licensed wide street atmosphere that matches the actual season and time of day.",
+      "check": "The shot does not imply an unsupported location or event.",
+      "targets": [
+        "board",
+        "edit",
+        "review"
+      ]
+    },
+    {
+      "id": "found-footage",
+      "name": "Found footage",
+      "aliases": [
+        "Found material",
+        "reused footage"
+      ],
+      "meaning": "Discovered or repurposed recorded material gains a new editorial context.",
+      "choose_when": "Its origin and original context can be assessed.",
+      "switch_when": "If authenticity or permission is uncertain, request clarification or choose independently made imagery.",
+      "direction": "Identify where the old reel comes from and let its actual content shape the sequence.",
+      "check": "The new edit does not misattribute the original images.",
+      "targets": [
+        "board",
+        "edit",
+        "review"
+      ]
+    },
+    {
+      "id": "slideshow",
+      "name": "Slideshow",
+      "meaning": "A sequence of stills communicates through order, hold time and transitions.",
+      "choose_when": "Photographs are the primary verified assets.",
+      "switch_when": "If the promised event depends on continuous movement, request motion footage or clearly present a still-based account.",
+      "direction": "Hold each relevant photograph long enough to inspect the changing arrangement of the room.",
+      "check": "Viewers can distinguish observed stills from inferred action.",
+      "targets": [
+        "board",
+        "edit"
+      ]
+    },
+    {
+      "id": "ken-burns-effect",
+      "name": "Ken Burns effect",
+      "aliases": [
+        "Pan and scan on stills"
+      ],
+      "meaning": "A crop or scale move guides attention across a still image.",
+      "choose_when": "One high-enough-resolution photograph contains a meaningful detail.",
+      "switch_when": "A crop cannot reveal new geometry. For a side view or physical action, obtain other material.",
+      "direction": "Move slowly from the whole workbench into the existing initials on its surface.",
+      "check": "The detail already exists in the source and remains sharp at the final crop.",
+      "targets": [
+        "board",
+        "edit"
+      ]
+    },
+    {
+      "id": "screen-recording",
+      "name": "Screen recording",
+      "meaning": "Frames are captured directly from a real digital interface.",
+      "choose_when": "An exact UI, command result or interaction needs evidence.",
+      "switch_when": "If no actual version is available, draw a labeled concept or describe the action conditionally.",
+      "direction": "Record the real setting being changed and preserve the before and after states on screen.",
+      "check": "The visible controls, text and resulting state match the cited version."
+    },
+    {
+      "id": "live-action-plus-animation",
+      "name": "Live action plus animation",
+      "aliases": [
+        "Live action + animation"
+      ],
+      "meaning": "Drawn or generated elements interact with photographed footage.",
+      "choose_when": "An annotation or imagined element must coexist with a real environment.",
+      "switch_when": "When the real action is already sufficient, avoid an overlay that obstructs evidence.",
+      "direction": "Anchor the drawn route to the actual tabletop edges as the camera moves.",
+      "check": "The overlay tracks, occludes and scales consistently with the plate."
+    },
+    {
+      "id": "compositing",
+      "name": "Compositing",
+      "meaning": "Separate images or layers are combined into one finished frame.",
+      "choose_when": "One shot needs controlled elements, labels or reliable identity preservation.",
+      "switch_when": "If perspective, lighting or occlusion cannot be reconciled, change source or redesign the shot.",
+      "direction": "Match plate perspective and shadow direction before placing the separate foreground element.",
+      "check": "Edges, color, contact and grain hold up at playback size."
+    },
+    {
+      "id": "green-screen",
+      "name": "Green screen",
+      "aliases": [
+        "Chroma key"
+      ],
+      "meaning": "A separable background color permits a subject to be extracted from a plate.",
+      "choose_when": "Exact performance must be combined with a different environment.",
+      "switch_when": "Green spill, transparent materials or similarly colored clothes may require a different screen or masking.",
+      "direction": "Record a clean plate and match the subject's key direction to the replacement environment.",
+      "check": "Hair, transparent edges and contact areas composite without a distracting fringe."
+    },
+    {
+      "id": "practical-effects",
+      "name": "Practical effects",
+      "meaning": "A physical on-set effect is photographed as part of the actual action.",
+      "choose_when": "Material contact or synchronized reactions are more credible when performed physically.",
+      "switch_when": "If the requested effect cannot be staged appropriately, represent it with framing, sound or a composite.",
+      "direction": "Let a real paper curtain lift in a controlled breeze while the observer reacts in the same take.",
+      "check": "Movement, shadow and reaction line up in the recorded source."
+    },
+    {
+      "id": "miniatures",
+      "name": "Miniatures",
+      "aliases": [
+        "Physical miniatures",
+        "scale model"
+      ],
+      "meaning": "A scaled physical set or object is photographed to represent a larger scene.",
+      "choose_when": "A tangible environment can be built and controlled at smaller scale.",
+      "switch_when": "If surface detail, depth cues or motion reveal unintended scale, adjust staging or present it explicitly as a model.",
+      "direction": "Use an appropriate camera height relative to the model's doors and add consistent surface detail.",
+      "check": "Texture scale, camera height and movement support the chosen illusion."
+    },
+    {
+      "id": "virtual-production",
+      "name": "Virtual production",
+      "aliases": [
+        "LED volume",
+        "virtual backdrop"
+      ],
+      "meaning": "A digitally rendered environment is integrated during capture, potentially tracked to the camera.",
+      "choose_when": "Live performers need interactive light or a matched environment on set.",
+      "switch_when": "With a simple static screen, restrict camera travel or composite later if perspective would break.",
+      "direction": "Align the background horizon with the camera and test parallax during the planned move.",
+      "check": "Foreground perspective, backdrop motion and interactive light agree."
+    },
+    {
+      "id": "text-to-image",
+      "name": "Text-to-image",
+      "aliases": [
+        "T2I"
+      ],
+      "meaning": "A still is generated from written visual direction.",
+      "choose_when": "A new concept frame or key pose is needed without a mandatory source likeness.",
+      "switch_when": "For an exact object or person, supply suitable reference images or use the real photograph.",
+      "direction": "Show the hand poised beside the spool on the left-lit table with both objects readable in one instant.",
+      "check": "The still satisfies composition, identity constraints and story function.",
+      "targets": [
+        "board",
+        "still",
+        "review"
+      ],
+      "cues": {
+        "still": "A folded red kite lies to the left of the wooden spool on the workbench, both joined by a loose thread. Frame the whole arrangement from above."
+      },
+      "checks": {
+        "still": "The overhead view contains the folded kite, adjacent spool and visibly connecting loose thread in one legible frame."
+      }
+    },
+    {
+      "id": "reference-image-edit",
+      "name": "Reference image edit",
+      "aliases": [
+        "Image-to-image",
+        "image editing"
+      ],
+      "meaning": "A supplied image guides or is edited into a new still.",
+      "choose_when": "The subject or structure must remain recognizable while a specified property changes.",
+      "switch_when": "If the missing angle cannot be inferred reliably, obtain another reference instead of inventing it.",
+      "direction": "Use the supplied still for identity. Change only the wall behind the subject to the approved neutral tone.",
+      "check": "Protected features and untouched areas remain consistent with the source.",
+      "targets": [
+        "board",
+        "still",
+        "review"
+      ],
+      "cues": {
+        "still": "Using the supplied tabletop photograph, replace only the surrounding blue cloth with unbleached linen. Preserve the kite folds, spool, connecting thread and existing window shadows."
+      },
+      "checks": {
+        "still": "Compare the accepted original and result. The cloth has changed while kite, spool, thread and light remain recognizable."
+      }
+    },
+    {
+      "id": "text-to-video",
+      "name": "Text-to-video",
+      "aliases": [
+        "T2V"
+      ],
+      "meaning": "A written prompt establishes both scene appearance and change over time.",
+      "choose_when": "No exact start image is required and the action can be described clearly.",
+      "switch_when": "For strict identity or geometry, use an approved start frame or actual footage.",
+      "direction": "In a quiet room with light from the left window, a hand enters frame and lifts one blank sheet. Hold on the uncovered table.",
+      "check": "The start state is legible, the action completes and the end state can cut to the next view."
+    },
+    {
+      "id": "image-to-video",
+      "name": "Image-to-video",
+      "aliases": [
+        "I2V"
+      ],
+      "meaning": "A source frame establishes appearance and composition while a motion cue drives change.",
+      "choose_when": "The starting composition, subject or product identity is important.",
+      "switch_when": "When the action would expose unseen critical geometry, restrict the move or supply an additional reference using a supported mode.",
+      "direction": "From this frame, the right hand lifts the spool once. Keep the table fixed and end on the taut thread.",
+      "check": "Opening state matches the source and identity survives the movement."
+    },
+    {
+      "id": "video-to-video",
+      "name": "Video-to-video",
+      "aliases": [
+        "V2V"
+      ],
+      "meaning": "A source clip governs motion or structure while appearance is transformed.",
+      "choose_when": "Existing timing or performance should be preserved with a new treatment.",
+      "switch_when": "If faithful geometry is essential and the transformation drifts, use a controlled grade or composite.",
+      "direction": "Preserve the performer's path and timing from the clip while simplifying the background into flat color fields.",
+      "check": "Silhouette, contacts and important timing still align with the original."
+    },
+    {
+      "id": "first-and-last-frames",
+      "name": "First and last frames",
+      "aliases": [
+        "Start/end frames",
+        "frame interpolation between references"
+      ],
+      "meaning": "Two specified images constrain endpoints of a generated transition or take when supported.",
+      "choose_when": "Exact entry and exit compositions matter and a plausible action connects them.",
+      "switch_when": "Incompatible viewpoints or identities tend to morph. Split the shot or use a cut.",
+      "direction": "Start with the closed book and end with the supplied open-page frame. Move the cover around its hinge once.",
+      "check": "Both endpoint states are recognizable and the intervening action is physically plausible."
+    },
+    {
+      "id": "multi-reference-generation",
+      "name": "Multi-reference generation",
+      "aliases": [
+        "Multiple image references"
+      ],
+      "meaning": "Several inputs guide distinct aspects such as subject identity, location or appearance.",
+      "choose_when": "One image cannot convey all required constraints.",
+      "switch_when": "When references disagree, assign ownership by feature or request the user's priority before generating.",
+      "direction": "Use image A for the person's face, image B for the coat and image C only for the doorway layout.",
+      "check": "Each reference influences its assigned feature without importing unrelated details."
+    },
+    {
+      "id": "ai-avatar",
+      "name": "AI avatar",
+      "aliases": [
+        "Talking avatar",
+        "virtual presenter"
+      ],
+      "meaning": "An authorized or fictional digital presenter performs supplied speech or gestures.",
+      "choose_when": "A repeatable presenter format suits the audience and source permissions.",
+      "switch_when": "For real testimony or a likeness without a suitable basis, use the actual speaker or an original design.",
+      "direction": "Keep the selected presenter in a stable medium close-up and pause after the approved first sentence.",
+      "check": "Presenter identity, wording, gesture and source status are clear."
+    },
+    {
+      "id": "lip-sync",
+      "name": "Lip sync",
+      "aliases": [
+        "Lip synchronization"
+      ],
+      "meaning": "Mouth movement is timed to the phonetic and rhythmic structure of an actual speech track.",
+      "choose_when": "A visible speaker must deliver a fixed line.",
+      "switch_when": "If the wording or recording is provisional, keep the shot flexible or use a cutaway until audio is fixed.",
+      "direction": "Anchor the mouth shapes to the approved recording and preserve the closed-mouth pause before the last phrase.",
+      "check": "Check visible closures and phrase timing against the exact track.",
+      "targets": [
+        "board",
+        "video",
+        "audio",
+        "edit",
+        "review"
+      ]
+    },
+    {
+      "id": "generated-and-live-intercut",
+      "name": "Generated and live intercut",
+      "aliases": [
+        "Hybrid generated and real footage"
+      ],
+      "meaning": "Generated shots are edited alongside filmed source material.",
+      "choose_when": "A missing insert can be added while preserving real evidence in neighboring footage.",
+      "switch_when": "If the synthetic insert would misrepresent a real event, label the reconstruction or use truthful coverage.",
+      "direction": "Match the actual clip's travel direction, light side, object scale and cadence in the generated insert.",
+      "check": "The cut preserves visual continuity and the provenance of each shot is recorded."
+    }
+  ]
+}

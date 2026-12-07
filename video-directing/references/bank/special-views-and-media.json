@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "group": "camera",
+  "title": "Special viewpoints and optical choices",
+  "levels": [
+    "shot"
+  ],
+  "targets": [
+    "board",
+    "still",
+    "video",
+    "capture"
+  ],
+  "guide": "Use the relationship between the camera, subject, lens and mirror or background to explain the image. Select the focal length for the actual format and distance on set. For generated imagery describe the framing, perspective and intended plane of focus.",
+  "cards": [
+    {
+      "id": "selfie-viewpoint",
+      "name": "Selfie viewpoint",
+      "aliases": [
+        "Selfie"
+      ],
+      "meaning": "The recording device is held at or near the subject's own arm's length.",
+      "choose_when": "A participant's immediate address or personal perspective is the point.",
+      "switch_when": "For a stable demonstration using both hands, set the camera down or use a second operator.",
+      "direction": "Keep the face within arm's reach and allow the small framing correction as the speaker looks at the viewer.",
+      "check": "Arm position, gaze and field of view agree with someone recording themself.",
+      "cues": {
+        "still": "An arm's-length front view places the speaker close, with the workbench visible over one shoulder.",
+        "video": "The speaker turns their wrist slightly to include the workbench, then restores the face to its original position."
+      },
+      "checks": {
+        "still": "The arm, gaze and field of view agree with someone holding the camera at arm's length."
+      }
+    },
+    {
+      "id": "mirror-selfie",
+      "name": "Mirror selfie",
+      "meaning": "A visible reflection includes the subject and usually the recording device.",
+      "choose_when": "The act of self-documentation, outfit or room reflection is meaningful.",
+      "switch_when": "If mirror geometry or reversed text is crucial, use an actual reference or choose a direct portrait.",
+      "direction": "Frame the phone in the reflected hand and retain the same reflected room edges throughout the movement.",
+      "check": "The phone, hands and reflected features form one consistent mirror arrangement.",
+      "cues": {
+        "still": "The phone, hand and reflected figure line up in a single mirror plane. The real mirror edge is visible.",
+        "video": "Keep the mirror fixed as the reflected hand lowers the phone naturally and its reflection follows."
+      },
+      "checks": {
+        "still": "The real mirror edge, reflected hand and phone agree on one reflection plane."
+      }
+    },
+    {
+      "id": "ultra-wide-rectilinear-lens",
+      "name": "Ultra-wide rectilinear lens",
+      "aliases": [
+        "Ultra-wide",
+        "14mm ultra-wide"
+      ],
+      "meaning": "A very broad rectilinear field emphasizes near-far scale and stretches shapes near the edges.",
+      "choose_when": "A close foreground landmark and its surrounding room must coexist.",
+      "switch_when": "For accurate facial shape move the person away from the edge and avoid excessively close placement.",
+      "direction": "Keep the door frame straight, include the nearby handle and the whole run of benches beyond.",
+      "check": "Architecture stays plausibly straight and edge stretch does not corrupt the protected subject.",
+      "cues": {
+        "still": "A close foreground door edge looms beside the distant bench. Straight architectural lines remain straight.",
+        "video": "Glide near the doorframe to reveal the bench. Preserve straight structural lines through the move."
+      },
+      "checks": {
+        "still": "The foreground-to-background scale is pronounced and the doorframe stays straight."
+      }
+    },
+    {
+      "id": "environmental-portrait-lens-choice",
+      "name": "Environmental portrait lens choice",
+      "aliases": [
+        "35mm documentary view"
+      ],
+      "meaning": "A moderately broad field at an appropriate distance includes a person and contextual details.",
+      "choose_when": "Their occupation or place is part of the portrait.",
+      "switch_when": "If the background competes, shift position or separate the subject tonally before adding blur.",
+      "direction": "Give the maker room to work and include the actual press behind their shoulder.",
+      "check": "The place adds information while the face remains identifiable.",
+      "cues": {
+        "still": "The maker's face and the printing press behind the near shoulder share enough of the frame to identify the trade.",
+        "video": "Stay close enough for the maker's expression while giving their reach room to lead the eye back to the press."
+      },
+      "checks": {
+        "still": "The maker's face and the press can both be identified from this frame."
+      }
+    },
+    {
+      "id": "short-telephoto-portrait",
+      "name": "Short telephoto portrait",
+      "aliases": [
+        "85mm portrait"
+      ],
+      "meaning": "A narrow portrait field from a comfortable distance provides close framing with controlled background.",
+      "choose_when": "A face needs stable proportions and less distracting background.",
+      "switch_when": "If both the person and nearby workspace matter, widen the field or add an establishing view.",
+      "direction": "Back away to a comfortable portrait distance and frame the near eye, cheek and a quiet patch of wall.",
+      "check": "The likeness and the apparent background scale match the chosen subject distance.",
+      "cues": {
+        "still": "From a comfortable distance the near eye, cheek and nose have natural proportions against a soft distant wall.",
+        "video": "Hold the expression from conversational distance. Let a small turn reveal the far eye without distorting the face."
+      },
+      "checks": {
+        "still": "Facial proportions stay natural and the intended near eye is clearly sharp."
+      }
+    },
+    {
+      "id": "tilt-shift-optics",
+      "name": "Tilt-shift optics",
+      "aliases": [
+        "Tilt-shift lens"
+      ],
+      "meaning": "Tilt changes orientation of the focus plane. Shift offsets the view for composition or perspective control.",
+      "choose_when": "An angled plane needs deliberate focus placement or tall architecture needs controlled framing.",
+      "switch_when": "For a miniature impression describe the desired selective focus. A tilted horizon is a separate roll decision.",
+      "direction": "Keep the camera level and shift the view upward to include the building top with upright verticals.",
+      "check": "The selected optical control solves the stated focus or composition problem.",
+      "cues": {
+        "still": "Vertical building edges stay parallel while the upper windows fit above the seated figure.",
+        "video": "For an architectural move retain corrected verticals as the subject crosses the building base. Keep the chosen focus plane stable."
+      },
+      "checks": {
+        "still": "The relevant architectural verticals remain parallel and the selected planes are readable."
+      }
+    },
+    {
+      "id": "aperture-control",
+      "name": "Aperture control",
+      "aliases": [
+        "F-stop",
+        "lens aperture"
+      ],
+      "meaning": "Aperture changes exposure and, with the other optical variables held, the depth rendered acceptably sharp.",
+      "choose_when": "A real shot must balance required focus depth with available light.",
+      "switch_when": "A written f-number alone cannot guarantee a synthetic look. Specify exactly which planes must be readable.",
+      "direction": "Choose an aperture that keeps the nearest knot and the rear fingers sharp at the planned distance. Compensate exposure separately.",
+      "check": "Actual footage shows the required focus band through the movement.",
+      "cues": {
+        "still": "The knot and fingertips share a band of sharp detail while the far shelves are gently soft.",
+        "video": "Maintain enough depth for the two hands to meet on the knot without losing contact detail."
+      },
+      "checks": {
+        "still": "Both fingertips and the knot lie within the chosen sharp band."
+      }
+    }
+  ]
+}

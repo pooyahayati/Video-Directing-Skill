@@ -1,0 +1,500 @@
+{
+  "schema_version": 1,
+  "group": "camera",
+  "title": "Shot size, angle, viewpoint and coverage",
+  "levels": [
+    "shot"
+  ],
+  "targets": [
+    "board",
+    "still",
+    "video"
+  ],
+  "guide": "Name the story detail that must survive the final crop. Shot size describes subject scale, angle describes camera placement, and coverage describes editorial purpose. A two-shot can be wide or close. For a character's gaze, establish the look and the object before reversing it.",
+  "cards": [
+    {
+      "id": "extreme-wide-shot",
+      "name": "Extreme wide shot",
+      "aliases": [
+        "Extreme long shot",
+        "EWS",
+        "ELS"
+      ],
+      "meaning": "The environment dominates and people occupy a small part of the frame.",
+      "choose_when": "Distance, isolation or geography is the story.",
+      "switch_when": "To read a facial choice, cut closer after establishing scale.",
+      "direction": "Hold the tiny red coat on the far edge of the snow field beneath the ridge.",
+      "check": "The subject is locatable and the environment's scale is unmistakable.",
+      "cues": {
+        "still": "A tiny red coat is just visible beneath the long snow ridge. Most of the picture belongs to the field.",
+        "video": "Hold the full snow field as the small red figure advances a little against its scale."
+      },
+      "checks": {
+        "still": "The figure can be located quickly, but the environment dominates its apparent size."
+      }
+    },
+    {
+      "id": "wide-shot",
+      "name": "Wide shot",
+      "aliases": [
+        "Wide",
+        "long shot",
+        "WS"
+      ],
+      "meaning": "The whole subject and useful surroundings fit in the frame.",
+      "choose_when": "A viewer needs to understand movement in space.",
+      "switch_when": "For tiny handwork, add a closer insert rather than cropping away geography without context.",
+      "direction": "Frame the whole runner plus the gate she needs to reach.",
+      "check": "The audience can see the path, obstacle and destination.",
+      "cues": {
+        "still": "The whole workbench, maker and open door share the frame, with a clear path between them.",
+        "video": "Keep the maker and door in view throughout the walk so the distance traveled is apparent."
+      },
+      "checks": {
+        "still": "The bench, door, maker and full route across the room are legible together."
+      }
+    },
+    {
+      "id": "full-shot",
+      "name": "Full shot",
+      "aliases": [
+        "Full body",
+        "full-length shot",
+        "FS"
+      ],
+      "meaning": "The entire body fills much of the frame from head to feet.",
+      "choose_when": "Footwork, costume silhouette or body posture matters.",
+      "switch_when": "If a location relationship matters more, widen. If a minute gesture matters, move closer.",
+      "direction": "Hold head and shoes in frame as the dancer transfers weight.",
+      "check": "Feet remain visible throughout the step and headroom stays usable.",
+      "cues": {
+        "still": "The actor is visible from head to shoes with a little room beneath the feet.",
+        "video": "Keep the full body inside the frame through the misstep and recovery, especially the feet."
+      },
+      "checks": {
+        "still": "Both head and feet fit with room for the action at the floor."
+      }
+    },
+    {
+      "id": "medium-wide-shot",
+      "name": "Medium wide shot",
+      "aliases": [
+        "Medium long shot",
+        "cowboy shot",
+        "MLS"
+      ],
+      "meaning": "Framing roughly from knees or thighs upward balances hands, torso and surroundings.",
+      "choose_when": "A standing exchange includes handling an object near the hip.",
+      "switch_when": "For delicate finger movement, use a separate insert.",
+      "direction": "Frame from mid-thigh up so the hand receiving the envelope stays visible.",
+      "check": "The object transfer and both body orientations remain legible.",
+      "cues": {
+        "still": "Frame from roughly the knees up, retaining both hands and the neighbor's outstretched tool.",
+        "video": "Maintain enough room for both hands and the step forward as the tool changes owners."
+      },
+      "checks": {
+        "still": "The hands and tool have space for a handoff without losing lower-body context."
+      }
+    },
+    {
+      "id": "medium-shot",
+      "name": "Medium shot",
+      "aliases": [
+        "MS"
+      ],
+      "meaning": "Framing around waist to head balances gesture and expression.",
+      "choose_when": "A person demonstrates an action or converses with gestures.",
+      "switch_when": "If either the tool or facial response falls outside the frame, split coverage.",
+      "direction": "Keep the hands at the counter and the speaker's eyes in one waist-up frame.",
+      "check": "The key gesture stays in view while the expression remains readable.",
+      "cues": {
+        "still": "Frame the seated speaker from around the waist up with the folded note visible at chest level.",
+        "video": "Hold the waist-up composition as the speaker unfolds the note and raises their gaze."
+      },
+      "checks": {
+        "still": "The face, torso and letter all read while incidental surroundings stay secondary."
+      }
+    },
+    {
+      "id": "medium-close-up",
+      "name": "Medium close-up",
+      "aliases": [
+        "MCU",
+        "medium close up"
+      ],
+      "meaning": "Upper chest or shoulders and face fill the frame.",
+      "choose_when": "A conversational beat needs eyes, mouth and a little posture.",
+      "switch_when": "For a whole-body reaction, widen enough to include the movement.",
+      "direction": "Frame the listener from the upper chest and hold through the delayed reply.",
+      "check": "Eyes and breathing are legible with room for the turn.",
+      "cues": {
+        "still": "The face, shoulders and top of the raised letter fit together without losing the eyes.",
+        "video": "Hold both eyes and the letter edge as the reader moves from reading to looking at their friend."
+      },
+      "checks": {
+        "still": "The face remains primary and the letter edge can still motivate its gaze."
+      }
+    },
+    {
+      "id": "close-up",
+      "name": "Close-up",
+      "aliases": [
+        "CU",
+        "close up"
+      ],
+      "meaning": "A face, hand or object occupies most of the picture.",
+      "choose_when": "The audience must register a detail or decision immediately.",
+      "switch_when": "When the detail's location is unclear, precede it with a wider context shot.",
+      "direction": "Fill the frame with the hand opening the folded note.",
+      "check": "The defining detail survives the intended display size.",
+      "cues": {
+        "still": "The reader's face fills the frame. A faint ink mark on the cheek and the direction of gaze are clear.",
+        "video": "Stay close while the gaze travels from the hidden page to the friend. Allow the reaction time to settle."
+      },
+      "checks": {
+        "still": "The face carries the intended emotion and the direction of gaze is clear."
+      }
+    },
+    {
+      "id": "extreme-close-up",
+      "name": "Extreme close-up",
+      "aliases": [
+        "ECU",
+        "extreme close up"
+      ],
+      "meaning": "One small feature dominates the image.",
+      "choose_when": "A minute change is a story event, such as a stitch slipping.",
+      "switch_when": "If geography is lost, establish the object in a wider frame first.",
+      "direction": "Isolate the loose thread at the crossing where it slides free.",
+      "check": "The viewer can identify both the detail and its change.",
+      "cues": {
+        "still": "The torn fibers at the thread end fill the frame, with just enough surrounding weave for scale.",
+        "video": "Hold the torn fibers in view as a fingertip nudges the loose end once."
+      },
+      "checks": {
+        "still": "The torn fibers and a scale cue are visible within the narrow detail view."
+      }
+    },
+    {
+      "id": "eye-level-angle",
+      "name": "Eye-level angle",
+      "aliases": [
+        "Eye-level"
+      ],
+      "meaning": "Camera height roughly matches the subject's eye line.",
+      "choose_when": "An encounter should feel direct and on equal terms.",
+      "switch_when": "If the hands or spatial pattern matter more than the face, choose a task-revealing angle.",
+      "direction": "Meet the seated reader at eye height as she looks toward the visitor.",
+      "check": "The horizon and gaze relationship feel level for the seated position.",
+      "cues": {
+        "still": "The camera meets the seated subject at eye height. The doorway's verticals stay upright.",
+        "video": "Stay at the seated person's eye height throughout the reply so the relationship remains conversational."
+      },
+      "checks": {
+        "still": "The camera height matches the seated eyes and the relationship feels level."
+      }
+    },
+    {
+      "id": "high-angle",
+      "name": "High angle",
+      "aliases": [
+        "High-angle shot"
+      ],
+      "meaning": "The camera looks downward from above but remains oblique.",
+      "choose_when": "Show floor layout, vulnerability or a crowded spatial relationship.",
+      "switch_when": "If height or dignity is central, a lower or level view may serve better.",
+      "direction": "Look down past the railing onto the lone figure and the empty floor around him.",
+      "check": "The downward view clarifies the intended relationship.",
+      "cues": {
+        "still": "Look down obliquely on the work surface so both tray compartments remain visible.",
+        "video": "From above and slightly to one side, hold both compartments as the maker moves the ring between them."
+      },
+      "checks": {
+        "still": "The contents of both compartments can be seen from above at the intended oblique angle."
+      }
+    },
+    {
+      "id": "low-angle",
+      "name": "Low angle",
+      "aliases": [
+        "Low-angle shot"
+      ],
+      "meaning": "The camera looks upward from below the subject.",
+      "choose_when": "Scale or a character's reaction to height matters.",
+      "switch_when": "If low placement distorts a required likeness, step back or use eye height.",
+      "direction": "Look up from the base of the stairs as the climber reaches the bright landing.",
+      "check": "Vertical relationship stays clear without accidental cropping.",
+      "cues": {
+        "still": "Look up past the small foreground crate toward the adult in the doorway.",
+        "video": "Keep the low viewpoint as the adult crouches until the height difference closes."
+      },
+      "checks": {
+        "still": "The near crate and the adult's height are clear from the upward viewpoint."
+      }
+    },
+    {
+      "id": "overhead-shot",
+      "name": "Overhead shot",
+      "aliases": [
+        "Top-down",
+        "bird's-eye view",
+        "top shot"
+      ],
+      "meaning": "The lens faces straight down onto a plane.",
+      "choose_when": "A layout or relationship between hands and tools must remain legible.",
+      "switch_when": "Where physical height matters, move to an oblique or side view.",
+      "direction": "Look straight down at the table with the spool to the right of the folded paper.",
+      "check": "The expected surface is planar and object positions do not drift between panels.",
+      "cues": {
+        "still": "Look straight down at the two crossing threads on a flat table. Their overlap is unambiguous.",
+        "video": "Hold directly overhead as the right hand pulls the upper thread through the loop."
+      },
+      "checks": {
+        "still": "The threads cross in a readable order without a perspective obstruction."
+      }
+    },
+    {
+      "id": "dutch-angle",
+      "name": "Dutch angle",
+      "aliases": [
+        "Dutch tilt",
+        "canted angle"
+      ],
+      "meaning": "Camera roll makes the horizon diagonal.",
+      "choose_when": "A subjective disruption or instability marks a specific beat.",
+      "switch_when": "For instructional alignment, keep a level horizon or provide a stable reference.",
+      "direction": "Roll the frame slightly only as the familiar room begins to feel wrong.",
+      "check": "The tilt is legible as a deliberate change rather than a crooked set.",
+      "cues": {
+        "still": "The familiar doorframe tilts visibly relative to the frame edge while the actor stands upright in the room.",
+        "video": "Roll the framing slightly at the moment of disorientation and hold the final tilted view long enough to register."
+      },
+      "checks": {
+        "still": "A known vertical gives the intentional frame tilt an unmistakable reference."
+      }
+    },
+    {
+      "id": "over-the-shoulder-shot",
+      "name": "Over-the-shoulder shot",
+      "aliases": [
+        "OTS",
+        "over the shoulder"
+      ],
+      "meaning": "A near shoulder locates a viewer relative to another subject.",
+      "choose_when": "An exchange needs a clear relationship or a shared object.",
+      "switch_when": "When the shoulder hides the evidence, use a clean single or insert.",
+      "direction": "See the map past the reader's left shoulder while the guide points to the river.",
+      "check": "The foreground shoulder and opposing eyeline preserve the established axis.",
+      "cues": {
+        "still": "One shoulder forms a soft near border. The listener's face is clear beyond it with a consistent eyeline.",
+        "video": "Keep the near shoulder as a stable reference as the listener reacts and shifts their gaze toward the speaker."
+      },
+      "checks": {
+        "still": "One shoulder anchors the near plane and the other face owns the shot."
+      }
+    },
+    {
+      "id": "point-of-view-shot",
+      "name": "Point-of-view shot",
+      "aliases": [
+        "POV",
+        "point of view"
+      ],
+      "meaning": "The camera shows what a particular character could see from their position.",
+      "choose_when": "A discovery should arrive with the character's look.",
+      "switch_when": "If the view precedes any cue about whose eyes these are, add a look or orienting shot.",
+      "direction": "Cut from the child looking up to the kite framed between the same two branches.",
+      "check": "Height, direction and obstruction match the character's position.",
+      "cues": {
+        "still": "From the seated reader's eye position, the envelope sits at arm's reach beyond the table edge.",
+        "video": "The view follows the reader's glance down to the envelope. The near hand enters from a plausible position."
+      },
+      "checks": {
+        "still": "Eye height, hand position and view of the table are plausible for the stated character."
+      }
+    },
+    {
+      "id": "worm-s-eye-view",
+      "name": "Worm's-eye view",
+      "aliases": [
+        "Ground-level upward view"
+      ],
+      "meaning": "A very low upward view exaggerates height and close foreground.",
+      "choose_when": "A small character or low object must perceive a towering environment.",
+      "switch_when": "For neutral face proportions move up and back.",
+      "direction": "Look up between the tall shelves from the height of the rolling marble.",
+      "check": "Foreground scale supports the implied viewing height.",
+      "cues": {
+        "still": "From almost floor level, the underside of the table rises over the figure and the room beyond.",
+        "video": "Travel beside the rolling spool at floor level until the person's shoe enters its path."
+      },
+      "checks": {
+        "still": "The floor-level position reveals an underside that an eye-height view would hide."
+      }
+    },
+    {
+      "id": "establishing-shot",
+      "name": "Establishing shot",
+      "meaning": "A shot identifies the location or spatial relationship before closer coverage.",
+      "choose_when": "The viewer needs to know where a meeting or movement occurs.",
+      "switch_when": "If the location is already obvious and urgency matters, enter closer.",
+      "direction": "Show the bridge, the shelter at one end and the person waiting between them.",
+      "check": "Later close views can be placed within the geography.",
+      "cues": {
+        "still": "The doorway, bench and chair form a readable triangle, with the maker standing at the bench.",
+        "video": "Hold the room long enough to place the maker and door before the maker crosses between them."
+      },
+      "checks": {
+        "still": "A viewer can locate the maker, bench and exit before seeing closer views."
+      }
+    },
+    {
+      "id": "master-shot",
+      "name": "Master shot",
+      "aliases": [
+        "Master"
+      ],
+      "meaning": "One continuous coverage angle contains the principal action of a scene.",
+      "choose_when": "Performance timing or group geography needs an editorial backbone.",
+      "switch_when": "If an essential detail is too small, keep the master and add an insert.",
+      "direction": "Cover the whole exchange from the arrival at the table to the envelope changing hands.",
+      "check": "The full action can be followed in one version of the scene.",
+      "cues": {
+        "still": "Both speakers, the table and the exchanged envelope are visible in one coherent view.",
+        "video": "Cover the entire exchange without losing either speaker, the envelope handoff or the final reaction."
+      },
+      "checks": {
+        "still": "Both performers and the handoff position sit within a readable spatial arrangement."
+      }
+    },
+    {
+      "id": "two-shot",
+      "name": "Two-shot",
+      "aliases": [
+        "Two shot"
+      ],
+      "meaning": "Two subjects share a frame that expresses their relationship.",
+      "choose_when": "Distance, connection or reactions to each other matter.",
+      "switch_when": "If one expression must remain unknown, favor a single or hold one person out of view.",
+      "direction": "Keep both sisters in frame as one slides the empty chair toward the other.",
+      "check": "Both actions read and their relative positions carry meaning.",
+      "cues": {
+        "still": "Both faces share the frame across the table and their gaze lines connect.",
+        "video": "Keep both people visible while one reacts and the other waits for the response."
+      },
+      "checks": {
+        "still": "Both faces are legible and their eyelines connect across the shared frame."
+      }
+    },
+    {
+      "id": "reaction-shot",
+      "name": "Reaction shot",
+      "meaning": "Coverage gives the response to an event or line.",
+      "choose_when": "The response changes how the preceding action is interpreted.",
+      "switch_when": "If it repeats a reaction already clear in the master, hold on the cause instead.",
+      "direction": "After the letter is read, wait on the listener's eyes before the answer.",
+      "check": "Reaction timing relates to a specific stimulus.",
+      "cues": {
+        "still": "The child's eyes are on the unseen kite, the raised hand paused halfway to a wave.",
+        "video": "Hold on the child after the offscreen event, allowing recognition to register before the wave begins."
+      },
+      "checks": {
+        "still": "The expression and stopped gesture suggest that the offscreen event has just registered."
+      }
+    },
+    {
+      "id": "insert-shot",
+      "name": "Insert shot",
+      "aliases": [
+        "Insert",
+        "detail insert"
+      ],
+      "meaning": "A closer view isolates a story-relevant detail inside the ongoing action.",
+      "choose_when": "The audience must read an object, operation or clue.",
+      "switch_when": "If the insert hides a needed continuous action, preserve matching entry and exit positions.",
+      "direction": "Cut in on the lamp switch as the thumb presses it.",
+      "check": "Prop state and hand position agree with adjacent shots.",
+      "cues": {
+        "still": "The notch on the blue ring and the matching mark on the base occupy the frame together.",
+        "video": "Hold close as the notch aligns with the base mark. Finish on the seated edge."
+      },
+      "checks": {
+        "still": "Both the notch and its matching mark are clear enough to compare."
+      }
+    },
+    {
+      "id": "cutaway",
+      "name": "Cutaway",
+      "meaning": "The edit leaves the main action for a related detail or outside event.",
+      "choose_when": "Another view adds information, marks time or bridges coverage.",
+      "switch_when": "If it only hides a continuity error and confuses time, cut on the action instead.",
+      "direction": "Leave the waiting room briefly for the lift indicator reaching their floor.",
+      "check": "The insert has a clear temporal or thematic connection to the return.",
+      "cues": {
+        "still": "The wall clock reads the appointed hour. Its casing matches the previously established room.",
+        "video": "Cut away to the same clock as its minute hand reaches the mark, then return to the waiting character."
+      },
+      "checks": {
+        "still": "The detail can be identified and linked to the scene by an established feature."
+      }
+    },
+    {
+      "id": "b-roll",
+      "name": "B-roll",
+      "aliases": [
+        "B roll",
+        "supplementary footage"
+      ],
+      "meaning": "Supplementary views supply context, evidence or visual rhythm over the primary material.",
+      "choose_when": "Interview speech names an object or process the viewer can see.",
+      "switch_when": "Generic filler or staged footage that misrepresents evidence should be replaced with a specific verified view.",
+      "direction": "Under the maker's account, show the worn guide marks on her own workbench.",
+      "check": "Each piece corresponds to the statement it accompanies.",
+      "cues": {
+        "still": "A flour-dusted hand rests on the worn oven latch, tying the detail to this particular bakery.",
+        "video": "Follow a single bun from rack to counter as observational cover for the baker's account."
+      },
+      "checks": {
+        "still": "The detail gives specific evidence of this location or activity."
+      }
+    },
+    {
+      "id": "profile-view",
+      "name": "Profile view",
+      "aliases": [
+        "Side profile"
+      ],
+      "meaning": "The camera sees the subject largely from one side.",
+      "choose_when": "An outline, eyeline or direction of travel defines the moment.",
+      "switch_when": "If a second eye or frontal emotion is essential, use a three-quarter view.",
+      "direction": "Hold the facing profile against the light doorway as the listener turns toward the sound.",
+      "check": "Nose, chin and gaze direction stay distinct.",
+      "cues": {
+        "still": "The forehead, nose, lips and chin form a clean side outline against the doorway.",
+        "video": "Keep the side outline legible during the spoken line. Leave room ahead of the face."
+      },
+      "checks": {
+        "still": "The face reads in side outline against the chosen background."
+      }
+    },
+    {
+      "id": "three-quarter-view",
+      "name": "Three-quarter view",
+      "aliases": [
+        "Three-quarter portrait"
+      ],
+      "meaning": "An oblique viewpoint shows front and side planes.",
+      "choose_when": "A face or object needs visible depth without losing recognition.",
+      "switch_when": "For a dimensional or documentary side record, use a true side view instead.",
+      "direction": "Turn the subject enough to reveal one side plane while keeping both eyes visible.",
+      "check": "The angle reveals volume and preserves identity.",
+      "cues": {
+        "still": "Both eyes remain visible while the far cheek narrows and the near cheek shows its contour.",
+        "video": "Begin at a three-quarter view and hold on the near eye as the actor makes a small turn toward the speaker."
+      },
+      "checks": {
+        "still": "Both eyes remain visible with a distinctly narrower far cheek."
+      }
+    }
+  ]
+}

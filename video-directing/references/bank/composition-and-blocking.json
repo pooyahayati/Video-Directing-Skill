@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "group": "camera",
+  "title": "Composition, performance staging and spatial continuity",
+  "levels": [
+    "scene",
+    "shot",
+    "join"
+  ],
+  "targets": [
+    "script",
+    "board",
+    "still",
+    "video",
+    "edit"
+  ],
+  "guide": "Diagram the room by placing the subject, obstacle, camera, entrance and exit in relation to the goal. Give the performer an action with an object or another person. Estimate where that action ends before choosing the frame. Protect screen direction and leave room for the next move or a planned caption.",
+  "cards": [
+    {
+      "id": "symmetrical-framing",
+      "name": "Symmetrical framing",
+      "aliases": [
+        "Centered symmetry",
+        "symmetry"
+      ],
+      "meaning": "Elements balance around a central axis.",
+      "choose_when": "Order, ritual or a deliberate break in pattern matters.",
+      "switch_when": "A centered subject moving sideways may have no lead room. Offset the subject for the move.",
+      "direction": "Balance the two empty chairs around the door until a third chair enters from the side.",
+      "check": "The symmetry and its disruption are both legible.",
+      "cues": {
+        "still": "Two empty chairs balance around a central doorway. Their spacing matches on either side.",
+        "video": "Hold the symmetrical arrangement until a third chair enters from the side and visibly breaks it."
+      },
+      "checks": {
+        "still": "The chairs balance around the door in this chosen starting frame.",
+        "video": "First establish the symmetry, then check when the third chair breaks it."
+      }
+    },
+    {
+      "id": "rule-of-thirds",
+      "name": "Rule of thirds",
+      "meaning": "Main features sit near thirds of the frame to balance subject and context.",
+      "choose_when": "A face, horizon or object benefits from room for its surroundings.",
+      "switch_when": "For frontal ritual or an intentional confrontation, centered framing can be stronger.",
+      "direction": "Place the listener on the left third and leave the right side for the arriving figure.",
+      "check": "Empty space has a role and the subject remains immediately identifiable.",
+      "cues": {
+        "still": "The speaker's eyes sit near the upper third, with spare space toward the person they address.",
+        "video": "Hold the speaker along the left third while the other person's hand reaches into the open space."
+      },
+      "checks": {
+        "still": "The speaker's eyes and available looking space support the chosen off-center framing."
+      }
+    },
+    {
+      "id": "leading-lines",
+      "name": "Leading lines",
+      "meaning": "Visible lines converge toward a meaningful subject or destination.",
+      "choose_when": "A path, shelf or edge can guide attention through depth.",
+      "switch_when": "If lines lead away from the important detail, move the camera or simplify the background.",
+      "direction": "Let both rows of benches guide the eye toward the single open window.",
+      "check": "The most salient lines terminate near the intended point.",
+      "cues": {
+        "still": "The parallel edges of the bench lead from the near corner directly toward the marked latch.",
+        "video": "Let the hand follow the bench edge toward the latch so motion and converging lines point to the same clue."
+      },
+      "checks": {
+        "still": "Following the bench edges with the eye leads to the marked latch."
+      }
+    },
+    {
+      "id": "negative-space",
+      "name": "Negative space",
+      "meaning": "An uncluttered region gives visual weight or room around the subject.",
+      "choose_when": "Absence, anticipation or a future entrance matters.",
+      "switch_when": "When emptiness only reduces legibility, move closer or place a secondary action there.",
+      "direction": "Leave the empty half of the doorway in frame as the listener waits.",
+      "check": "The space communicates a specific expectation.",
+      "cues": {
+        "still": "The waiting figure occupies the left side. The empty doorway and clear wall on the right have room for an arrival.",
+        "video": "Keep the right side empty for a beat, then let the visitor enter that space without reframing."
+      },
+      "checks": {
+        "still": "The open doorway space is immediately distinguishable from the occupied side."
+      }
+    },
+    {
+      "id": "frame-within-a-frame",
+      "name": "Frame within a frame",
+      "aliases": [
+        "Interior framing"
+      ],
+      "meaning": "A doorway, window or object surrounds a subject inside the shot.",
+      "choose_when": "Separation, observation or confinement is thematically useful.",
+      "switch_when": "If the inner frame cuts off the gesture, widen the opening or change position.",
+      "direction": "Watch the maker through the open workshop door with the hands fully inside its outline.",
+      "check": "The nested frame points attention without obscuring evidence.",
+      "cues": {
+        "still": "The dark workshop doorway surrounds the brighter scene inside without cutting through the subject's face.",
+        "video": "Hold the doorway as an internal frame while the worker steps into its central opening."
+      },
+      "checks": {
+        "still": "The inner doorway encloses the action without cutting through its important detail."
+      }
+    },
+    {
+      "id": "diagonal-composition",
+      "name": "Diagonal composition",
+      "aliases": [
+        "Diagonal"
+      ],
+      "meaning": "Strong oblique lines introduce directional tension or movement.",
+      "choose_when": "A pull, slope or imbalance is part of the action.",
+      "switch_when": "For level-reference instruction keep a true horizontal anchor.",
+      "direction": "Carry the taut thread diagonally from the near spool toward the high right corner.",
+      "check": "The diagonal follows the physical force rather than a random camera tilt.",
+      "cues": {
+        "still": "The loose thread crosses the tabletop diagonally from the near spool to the far kite.",
+        "video": "Track the tightening thread along its diagonal until the far kite shifts."
+      },
+      "checks": {
+        "still": "The diagonal can be followed from the spool to the kite without losing the knot."
+      }
+    },
+    {
+      "id": "text-safe-composition",
+      "name": "Text-safe composition",
+      "aliases": [
+        "Space for text",
+        "title-safe composition"
+      ],
+      "targets": [
+        "board",
+        "still",
+        "video",
+        "edit"
+      ],
+      "meaning": "A quiet area is reserved for an approved title, caption or interface overlay.",
+      "choose_when": "Exact words must be added legibly in post.",
+      "switch_when": "For a no-text brief return that area to story action or breathing room.",
+      "direction": "Leave a quiet strip below the hands for the step label and keep the knot above it.",
+      "check": "Text remains clear in the final crop and never covers the action.",
+      "cues": {
+        "still": "The hands and tool occupy the lower left. A quiet area of wall remains clear for the planned title.",
+        "video": "Keep the title area clear through the full lift. The hand stays away from the editor's reserved region."
+      },
+      "checks": {
+        "still": "The intended text area is clear at the actual crop and the hands fit their working area."
+      }
+    },
+    {
+      "id": "knolling",
+      "name": "Knolling",
+      "aliases": [
+        "Organized flat lay"
+      ],
+      "meaning": "Related tools are arranged on a plane in a readable grid or ordered layout.",
+      "choose_when": "An inventory or preparation beat needs instant comprehension.",
+      "switch_when": "For a lived-in scene that should feel interrupted, preserve motivated irregular placement.",
+      "direction": "Lay the three tools in parallel beside the sheet in their order of use.",
+      "check": "The viewer can identify each item and its sequence.",
+      "cues": {
+        "still": "Three different tools lie parallel beside the sheet in their order of use, all separated.",
+        "video": "From overhead, remove the tools in sequence without disturbing the alignment of the remaining pieces."
+      },
+      "checks": {
+        "still": "Each tool is separately identifiable and the order of use is legible."
+      }
+    },
+    {
+      "id": "foreground-layering",
+      "name": "Foreground layering",
+      "aliases": [
+        "Layered depth"
+      ],
+      "meaning": "Foreground, middle ground and background carry distinct visual information.",
+      "choose_when": "Distance or discovery through occlusion matters.",
+      "switch_when": "If a foreground object blocks the critical gesture, reposition it or delay the reveal.",
+      "direction": "Let the soft curtain edge frame the near plane, the visitor stand mid-room and the open lift remain visible beyond.",
+      "check": "Each depth plane contributes without hiding the intended beat.",
+      "cues": {
+        "still": "A soft near doorjamb, a clear hand in the middle plane and a legible rear window establish depth.",
+        "video": "Move sideways a little so the near jamb slides past faster than the hand and rear window."
+      },
+      "checks": {
+        "still": "The near, middle and far planes are distinguishable without losing the hand."
+      }
+    },
+    {
+      "id": "look-room",
+      "name": "Look room",
+      "aliases": [
+        "Nose room",
+        "lead room"
+      ],
+      "meaning": "Space is left where a subject looks or moves.",
+      "choose_when": "An unseen arrival or travel direction should be anticipated.",
+      "switch_when": "Compressing that space can express confinement, but check that it reads as intentional.",
+      "direction": "Hold open frame space to the right of the runner's gaze.",
+      "check": "The gaze or motion leads into useful space.",
+      "cues": {
+        "still": "The reader looks toward the right with clear breathing space between the nose and the frame edge.",
+        "video": "Preserve room ahead of the gaze until the offscreen speaker steps into that space."
+      },
+      "checks": {
+        "still": "Space lies ahead of the nose in the established direction of gaze."
+      }
+    },
+    {
+      "id": "blocking",
+      "name": "Blocking",
+      "meaning": "The positions and paths of performers and objects embody the scene's changing relationships.",
+      "choose_when": "A scene feels like unrelated talking heads or a sequence of posed stills.",
+      "switch_when": "When staging is crowded, simplify to one decisive move and keep the reaction visible.",
+      "direction": "Start with the stool between them. The visitor moves it aside before offering the letter.",
+      "check": "The physical arrangement is different because someone made a choice.",
+      "cues": {
+        "still": "The helper stands by the exit while the maker's body blocks the cabinet. Each position has a clear purpose.",
+        "video": "The maker steps aside, revealing the cabinet and clearing a direct path for the helper."
+      },
+      "checks": {
+        "still": "The helper, maker, cabinet and exit have clearly distinguishable positions."
+      }
+    },
+    {
+      "id": "screen-direction",
+      "name": "Screen direction",
+      "aliases": [
+        "Travel direction",
+        "180-degree rule",
+        "axis of action"
+      ],
+      "meaning": "A consistent camera side preserves left-right movement and eyelines through cuts.",
+      "choose_when": "Several views cover one interaction or journey.",
+      "switch_when": "If crossing the axis is intentional, reorient with a visible crossing, neutral angle or wide shot.",
+      "direction": "Keep the courier traveling left to right until the wide shot shows the turn back.",
+      "check": "A viewer can track the route and opposing eyelines without mental reversal.",
+      "cues": {
+        "still": "The cyclist points right, with spare space ahead of the front wheel and the same roadside landmark behind.",
+        "video": "Keep the cyclist traveling left to right across adjoining views or show the change of direction within a shot."
+      },
+      "checks": {
+        "still": "The cyclist points right relative to the established landmark and has room ahead."
+      }
+    },
+    {
+      "id": "eyeline-match",
+      "name": "Eyeline match",
+      "meaning": "A look in one shot motivates a corresponding location and angle in the next.",
+      "choose_when": "A character sees an offscreen object or person.",
+      "switch_when": "If height or side changes, re-establish the relationship before a close cut.",
+      "direction": "Cut from the upward rightward glance to the object above that side of the door.",
+      "check": "Gaze height and direction point to the object shown.",
+      "cues": {
+        "still": "The seated child looks slightly up and to frame right toward the established adult position.",
+        "video": "Hold the child's glance up-right. In the reverse angle place the adult looking down-left at a compatible height."
+      },
+      "checks": {
+        "still": "The child's gaze would reach the established position and height of the offscreen adult."
+      }
+    },
+    {
+      "id": "action-continuity",
+      "name": "Action continuity",
+      "aliases": [
+        "Match hand and prop state"
+      ],
+      "meaning": "Adjacent shots preserve a physical action's phase, hand, direction and object condition.",
+      "choose_when": "A movement bridges a cut or several generated clips.",
+      "switch_when": "If exact match fails, cut before contact, after completion or to motivated coverage.",
+      "direction": "Leave the wide view as the right hand reaches the fold and enter the insert on the same reach.",
+      "check": "There is no duplicated contact, reversed hand or magically reset object.",
+      "cues": {
+        "still": "The blue ring is halfway over the marked peg, held between the same thumb and forefinger as the neighboring view.",
+        "video": "Record the same hand, ring orientation and phase of the slide on both sides of the planned cut."
+      },
+      "checks": {
+        "still": "Compare the ring, gripping fingers and marked peg with the matching action phase in the other panel."
+      }
+    },
+    {
+      "id": "reveal-by-occlusion",
+      "name": "Reveal by occlusion",
+      "aliases": [
+        "Occlusion reveal"
+      ],
+      "meaning": "An object or moving performer hides then exposes another element.",
+      "choose_when": "A discovery needs to happen within a continuous action.",
+      "switch_when": "When the source has no evidence of the hidden area, limit the reveal or obtain a reference.",
+      "direction": "Let the departing guest uncover the empty hook behind their coat.",
+      "check": "The reveal has a physical cause and the newly visible detail is credible.",
+      "cues": {
+        "still": "The cabinet is partly hidden by the subject's shoulder. Only the tip of its brass handle is visible.",
+        "video": "The subject shifts one step and the shoulder clears the cabinet, revealing the hidden handle."
+      },
+      "checks": {
+        "still": "Only the specified part of the handle is visible behind the foreground shoulder.",
+        "video": "The handle becomes readable because the shoulder clears it at the planned moment."
+      }
+    }
+  ]
+}

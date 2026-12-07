@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "group": "narrative",
+  "title": "Documentary, interview, educational and analytical forms",
+  "levels": [
+    "project",
+    "sequence"
+  ],
+  "targets": [
+    "brief",
+    "script"
+  ],
+  "guide": "Separate sourced observation, participant recollection, interpretation and proposed reconstruction. Preserve the source of a quote. In instructional work identify what a beginner can do after viewing and which step they must actually see. Do not invent testimony, documentary evidence or measured results.",
+  "cards": [
+    {
+      "id": "documentary",
+      "name": "Documentary",
+      "aliases": [
+        "documentary film"
+      ],
+      "meaning": "Factual material is shaped into a story about real people, events or questions.",
+      "choose_when": "Available evidence or access can support an honest point of view.",
+      "switch_when": "If the key event was not recorded, use testimony, clearly marked reconstruction or a bounded claim.",
+      "direction": "Open on a specific observed action, then bring in the participant's account of why it matters.",
+      "check": "Every factual assertion can be traced to observed material or a named source."
+    },
+    {
+      "id": "docuseries",
+      "name": "Docuseries",
+      "meaning": "A documentary investigation or portrait develops over multiple factual installments.",
+      "choose_when": "There are distinct questions and enough verifiable material for each episode.",
+      "switch_when": "If one body of evidence answers the question, make a single piece.",
+      "direction": "Give each episode an evidenced finding that changes the question for the next.",
+      "check": "Episode boundaries reflect real developments rather than arbitrary cliffhangers."
+    },
+    {
+      "id": "documentary-portrait",
+      "name": "Documentary portrait",
+      "meaning": "One person's habits, work and choices illuminate a life.",
+      "choose_when": "Behavior, voice and access can reveal character beyond biography.",
+      "switch_when": "If access is limited to stills, build an explicitly archival or interview-led portrait.",
+      "direction": "Return to the same repeated gesture at the workbench before and after the speaker recalls its origin.",
+      "check": "The portrait shows a specific person through attributable details."
+    },
+    {
+      "id": "investigative-documentary",
+      "name": "Investigative documentary",
+      "meaning": "An evidence trail tests a factual question or contested account.",
+      "choose_when": "Records, testimony and corroboration can be gathered and distinguished.",
+      "switch_when": "When a claim remains unverified, show its status or leave it out.",
+      "direction": "Contrast the dated record with the interview account and identify exactly where they differ.",
+      "check": "The edit separates evidence, allegation and inference."
+    },
+    {
+      "id": "field-report",
+      "name": "Field report",
+      "meaning": "A reporter situates a current observation at a particular place and time.",
+      "choose_when": "Location presence and immediate context matter.",
+      "switch_when": "If only background files exist, label the report's source and recording date accurately.",
+      "direction": "Establish where the reporter stands and show the observable condition they describe.",
+      "check": "The audience can distinguish firsthand observation from later commentary."
+    },
+    {
+      "id": "nature-documentary",
+      "name": "Nature documentary",
+      "aliases": [
+        "Wildlife documentary",
+        "nature / wildlife documentary"
+      ],
+      "meaning": "Real natural behavior or environments are observed in context.",
+      "choose_when": "The material can support the behavior being described.",
+      "switch_when": "Do not infer intention from unrelated clips. State what is actually visible.",
+      "direction": "Stay with the bird through its approach, pause and departure without assigning a motive.",
+      "check": "Species, location or behavior claims have an appropriate evidentiary basis."
+    },
+    {
+      "id": "travel-documentary",
+      "name": "Travel documentary",
+      "meaning": "A journey explores place through specific encounters, landscape and lived detail.",
+      "choose_when": "Route and local voices add understanding beyond scenery.",
+      "switch_when": "A generic scenic montage needs a question or local perspective.",
+      "direction": "Follow one route from the ferry stop to the market through a resident's morning task.",
+      "check": "A viewer learns something specific about this place and its people."
+    },
+    {
+      "id": "sports-documentary",
+      "name": "Sports documentary",
+      "meaning": "Real preparation, competition and aftermath reveal people or a sporting context.",
+      "choose_when": "Evidence exists beyond isolated highlights.",
+      "switch_when": "If footage combines different matches, identify the material and avoid false chronology.",
+      "direction": "Connect the runner's pre-race ritual with the actual start and post-race account.",
+      "check": "The result and the events depicted refer to the correct contest."
+    },
+    {
+      "id": "explainer",
+      "name": "Explainer",
+      "meaning": "A compact sequence makes one idea intelligible through examples or demonstrations.",
+      "choose_when": "The viewer needs a conceptual model or answer.",
+      "switch_when": "For a task they must perform, add a reproducible procedure or choose a tutorial.",
+      "direction": "Introduce the registration problem, show a guide solving it and return to the aligned impression.",
+      "check": "The learner can explain why the result changed."
+    },
+    {
+      "id": "tutorial",
+      "name": "Tutorial",
+      "aliases": [
+        "How-to",
+        "step-by-step lesson"
+      ],
+      "meaning": "A procedure is shown in reproducible order with visible intermediate states.",
+      "choose_when": "A beginner must perform the task after viewing.",
+      "switch_when": "If a step is skipped because it looks repetitive, retain at least one complete example.",
+      "direction": "Show each input, the action applied and the result to compare before proceeding.",
+      "check": "The learner can identify what to do next and how to recognize a correct intermediate state."
+    },
+    {
+      "id": "microlearning",
+      "name": "Microlearning",
+      "meaning": "One small, testable learning outcome is delivered in a short segment.",
+      "choose_when": "A learner needs one skill or distinction in a constrained context.",
+      "switch_when": "For several prerequisite concepts split the lesson or offer a longer route.",
+      "direction": "Teach how to recognize the two registration corners using one correct and one shifted example.",
+      "check": "The viewer can complete the single practice decision at the end."
+    },
+    {
+      "id": "screencast",
+      "name": "Screencast",
+      "meaning": "Recorded screen activity plus guidance demonstrates digital work.",
+      "choose_when": "Exact controls and the resulting screen state matter.",
+      "switch_when": "When an interface cannot be verified, give a generic plan and request a recording instead of inventing controls.",
+      "direction": "Pause on the actual setting, change it once and show the result in the preview.",
+      "check": "Recording version, pointer action and final state agree."
+    },
+    {
+      "id": "whiteboard-video",
+      "name": "Whiteboard video",
+      "meaning": "Marks and diagrams build visibly as the explanation develops.",
+      "choose_when": "The order of relationships matters more than photographic detail.",
+      "switch_when": "For dense exact type, composite editable text at legible scale.",
+      "direction": "Draw the first arrow only after naming its source and target.",
+      "check": "Diagram geometry persists and every new mark advances understanding."
+    },
+    {
+      "id": "recorded-lesson",
+      "name": "Recorded lesson",
+      "meaning": "A self-paced lesson combines structured explanation with examples or practice.",
+      "choose_when": "Viewers need a coherent unit they can revisit.",
+      "switch_when": "If the material is just a long talk, divide at learning decisions and add evidence.",
+      "direction": "Demonstrate the first case, pause for a prediction and reveal the second case.",
+      "check": "Learners can locate the concept, example and practice point."
+    },
+    {
+      "id": "webinar",
+      "name": "Webinar",
+      "meaning": "A presentation for a scheduled or recorded online audience includes segments and potential interaction.",
+      "choose_when": "Live questions or a guided demonstration are part of the value.",
+      "switch_when": "For an on-demand cut, remove unexplained waiting and references to unavailable chat.",
+      "direction": "Reserve a pause after the demo for a specific audience question, then recap the answer.",
+      "check": "The live or edited version makes sense in its actual viewing mode."
+    },
+    {
+      "id": "training-video",
+      "name": "Training video",
+      "meaning": "A role-specific procedure or decision is taught under the workplace's real constraints.",
+      "choose_when": "An observable action or judgment needs standardization.",
+      "switch_when": "When local policy is unknown, obtain the approved procedure before scripting claims.",
+      "direction": "Show the approved handoff, the visible completion signal and a common correctable error.",
+      "check": "The procedure and acceptance signal agree with the supplied authoritative material."
+    },
+    {
+      "id": "training-simulation",
+      "name": "Training simulation",
+      "meaning": "A staged or interactive scenario asks a learner to choose and observe consequences.",
+      "choose_when": "Practice and feedback matter more than passive recall.",
+      "switch_when": "For an unverified procedure, keep the simulation fictional or get the correct rules first.",
+      "direction": "Present two next actions after the status changes, then show the consequence of each.",
+      "check": "The learner's choice leads to meaningful, explained feedback."
+    },
+    {
+      "id": "talking-head",
+      "name": "Talking head",
+      "meaning": "One on-camera speaker delivers the core message directly or to an interviewer.",
+      "choose_when": "Voice, presence or trust matters.",
+      "switch_when": "If a claim needs visible proof, introduce specific cutaways or demonstration.",
+      "direction": "Hold an eye-level medium close-up and cut to the actual tool when the speaker names it.",
+      "check": "The speaker is intelligible and the cutaways support actual statements."
+    },
+    {
+      "id": "single-subject-interview",
+      "name": "Single-subject interview",
+      "aliases": [
+        "One-on-one interview",
+        "single interview"
+      ],
+      "meaning": "One interviewee's answers form a sourced account guided by questions.",
+      "choose_when": "A personal perspective or firsthand explanation is central.",
+      "switch_when": "If the story requires opposing or corroborating evidence, supplement the account.",
+      "direction": "Ask for one concrete moment, then hold after the answer for the unhurried reaction.",
+      "check": "Quoted meaning and the context of each answer are preserved."
+    },
+    {
+      "id": "q-and-a-format",
+      "name": "Q&A format",
+      "aliases": [
+        "Question and answer interview",
+        "Q&A"
+      ],
+      "meaning": "Distinct questions and replies organize an interview or knowledge piece.",
+      "choose_when": "The audience has discrete concerns that deserve direct answers.",
+      "switch_when": "If a continuous story loses its flow, group answers under one narrative question.",
+      "direction": "Present the viewer's question in plain language and follow with the shortest complete answer plus evidence.",
+      "check": "Each answer can be mapped to its displayed or spoken question."
+    },
+    {
+      "id": "panel-discussion",
+      "name": "Panel discussion",
+      "meaning": "Multiple participants compare expertise or perspectives on a shared question.",
+      "choose_when": "Contrasting views matter more than a single definitive explanation.",
+      "switch_when": "When voices and positions become confusing, use identifiers and clean reaction coverage.",
+      "direction": "Establish all seats, then cut to each speaker at the turn they take the argument forward.",
+      "check": "Speaker identity, response order and disagreements remain clear."
+    },
+    {
+      "id": "video-podcast",
+      "name": "Video podcast",
+      "meaning": "A sustained recorded conversation is designed for both listening and viewing.",
+      "choose_when": "The spoken exchange can carry meaning without the picture.",
+      "switch_when": "When an important reference is purely visual, identify it in speech or caption it.",
+      "direction": "Keep a stable conversational master and use closer views at changes of thought.",
+      "check": "Audio-only listeners can follow and picture cuts respect complete ideas."
+    },
+    {
+      "id": "vox-pop",
+      "name": "Vox pop",
+      "aliases": [
+        "Street interview"
+      ],
+      "meaning": "Several brief public responses sample a range of individual opinions.",
+      "choose_when": "A piece needs atmosphere or a spectrum of personal reactions.",
+      "switch_when": "Do not treat a convenience sample as representative survey evidence.",
+      "direction": "Ask the same concise question and preserve each person's complete position.",
+      "check": "The edit identifies responses as individual views."
+    },
+    {
+      "id": "expert-interview",
+      "name": "Expert interview",
+      "meaning": "A qualified speaker interprets evidence in a defined field.",
+      "choose_when": "The topic requires informed explanation or a bounded judgment.",
+      "switch_when": "Where evidence is uncertain, keep qualifications and avoid generalizing beyond expertise.",
+      "direction": "Ask for a specific example and show the relevant diagram while the expert distinguishes fact from interpretation.",
+      "check": "Credentials, quotation and scope of the answer are accurate."
+    },
+    {
+      "id": "video-essay",
+      "name": "Video essay",
+      "meaning": "A sustained audiovisual argument connects a claim with analyzed examples.",
+      "choose_when": "Images and sound can do argumentative work alongside narration.",
+      "switch_when": "If examples merely decorate assertions, show the exact moment that supports the analysis.",
+      "direction": "State the question, isolate the shot transition and replay it to support the interpretation.",
+      "check": "Each example advances, complicates or tests the argument."
+    },
+    {
+      "id": "mini-documentary",
+      "name": "Mini-documentary",
+      "aliases": [
+        "mini-doc",
+        "short documentary"
+      ],
+      "meaning": "A short nonfiction film follows a sharply bounded question, person or event to an evidenced endpoint.",
+      "choose_when": "A small set of real moments can answer one question within a short running time.",
+      "switch_when": "Use a longer documentary or a series when the answer depends on several independent sources, places or historical turns.",
+      "direction": "Start on the bookbinder testing the torn hinge, ask what can be saved, then follow that one copy through the repair and the owner opening it.",
+      "check": "The final moment answers the opening question and each assertion can be traced to observed material or an attributed source."
+    }
+  ]
+}

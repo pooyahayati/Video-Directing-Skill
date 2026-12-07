@@ -1,0 +1,557 @@
+{
+  "schema_version": 1,
+  "group": "look",
+  "title": "Palette, surface detail and recording texture",
+  "levels": [
+    "sequence",
+    "shot"
+  ],
+  "targets": [
+    "board",
+    "still",
+    "video",
+    "edit"
+  ],
+  "guide": "Identify a color or material anchor that the generation must inherit from the source. Palette describes relationships in the whole frame. Light color changes how materials appear. State which hue or mark is factual. For texture specify where, at what scale and how it responds to light or handling.",
+  "cards": [
+    {
+      "id": "black-and-white",
+      "name": "Black and white",
+      "aliases": [
+        "Black & white",
+        "black-and-white",
+        "B&W"
+      ],
+      "meaning": "Color is removed and luminance differences carry the image.",
+      "choose_when": "Shape, shadow or graphic composition should dominate.",
+      "switch_when": "If an instruction depends on distinguishing colors of similar brightness, add tonal separation or keep color.",
+      "direction": "Separate the pale thread from the dark cloth through luminance contrast.",
+      "check": "Critical objects remain distinct in grayscale.",
+      "cues": {
+        "still": "The pale thread separates from the dark cloth by brightness alone, and skin retains midtone detail.",
+        "video": "Keep that light-dark separation as the thread crosses the cloth. The tonal contrast leads the eye."
+      },
+      "checks": {
+        "still": "Thread and cloth remain distinct by luminance when viewed without color."
+      }
+    },
+    {
+      "id": "monochrome-palette",
+      "name": "Monochrome palette",
+      "aliases": [
+        "Monochrome"
+      ],
+      "meaning": "Variations in value or saturation revolve around a single hue, which may be chromatic.",
+      "choose_when": "A unified emotional field needs strong value structure.",
+      "switch_when": "For two categories distinguished by hue, use additional pattern or a broader palette.",
+      "direction": "Render the room in layered blues from pale paper to near-black navy.",
+      "check": "The subject separates by value rather than hidden hue differences.",
+      "cues": {
+        "still": "The room is built from distinct values of one blue hue, with the latch lighter than the painted wall.",
+        "video": "As the actor reaches for the latch keep the value distinction clear within the same blue family."
+      },
+      "checks": {
+        "still": "The latch and wall are readable through value within the same hue family."
+      }
+    },
+    {
+      "id": "sepia",
+      "name": "Sepia",
+      "meaning": "Warm brown toning creates a historical or memory association.",
+      "choose_when": "A photograph or subjective passage is intentionally toned.",
+      "switch_when": "For authentic archives preserve the original or disclose treatment instead of suggesting false provenance.",
+      "direction": "Give the imagined memory print a restrained warm brown tone and distinct paper border.",
+      "check": "The viewer can distinguish the treated memory from contemporary footage.",
+      "cues": {
+        "still": "Warm brown tonal gradation distinguishes the old letter's ink from its pale paper.",
+        "video": "Keep the sepia treatment stable as the folded letter opens. Preserve legibility as light catches the paper."
+      },
+      "checks": {
+        "still": "Ink and paper remain separable inside the warm tonal range."
+      }
+    },
+    {
+      "id": "pastel-palette",
+      "name": "Pastel palette",
+      "aliases": [
+        "Pastel"
+      ],
+      "meaning": "Light values and restrained chroma create gentle color separation.",
+      "choose_when": "A soft or airy setting benefits from subtle hue differences.",
+      "switch_when": "When small details merge, strengthen value contrast around the focal point.",
+      "direction": "Hold the room in pale sage and rose while the dark thread remains clear.",
+      "check": "Important edges and text remain legible on a small display.",
+      "cues": {
+        "still": "Pale mint and peach surfaces sit behind the darker graphite mark. The mark is easy to find.",
+        "video": "The dark mark travels across soft pastel sheets without blending into a background edge."
+      },
+      "checks": {
+        "still": "The dark graphite mark is easy to find among the pale surfaces."
+      }
+    },
+    {
+      "id": "desaturated-palette",
+      "name": "Desaturated palette",
+      "aliases": [
+        "Desaturated",
+        "muted"
+      ],
+      "meaning": "Lower overall chroma emphasizes tonal structure and restrained mood.",
+      "choose_when": "A quiet, weathered setting should draw attention to gesture.",
+      "switch_when": "If a true warning or identity color must remain vivid, protect it selectively.",
+      "direction": "Mute the room's colors while preserving the reference red of the thread.",
+      "check": "The anchor hue survives and skin does not turn lifeless unintentionally.",
+      "cues": {
+        "still": "Low-intensity blues and grays unify the workshop. The skin and wood keep subtle differences.",
+        "video": "Keep the restrained colors stable as the subject moves from the wall to the wooden bench."
+      },
+      "checks": {
+        "still": "Reduced intensity preserves the difference between skin, wall and wood."
+      }
+    },
+    {
+      "id": "saturated-palette",
+      "name": "Saturated palette",
+      "aliases": [
+        "Saturated",
+        "vivid"
+      ],
+      "meaning": "High chroma gives selected colors strong visual weight.",
+      "choose_when": "Celebration, graphic clarity or a bright environment motivates color energy.",
+      "switch_when": "If colors compete or clip, limit the number of saturated elements.",
+      "direction": "Let the kite carry the strongest red and keep the remaining colors quieter.",
+      "check": "The intended focal object wins without losing detail in its color channel.",
+      "cues": {
+        "still": "The rich red spool and bright blue fabric remain clearly separated with detail in both colors.",
+        "video": "Let the saturated spool roll across the blue cloth while the red weave retains texture."
+      },
+      "checks": {
+        "still": "The spool and fabric keep material detail in the strongest colors."
+      }
+    },
+    {
+      "id": "neon-palette",
+      "name": "Neon palette",
+      "aliases": [
+        "Neon"
+      ],
+      "meaning": "Emissive-looking high-chroma accents contrast with darker or neutral areas.",
+      "choose_when": "Signage or a designed stage provides colored light sources.",
+      "switch_when": "For a daylight documentary, keep a plausible source or remove the effect.",
+      "direction": "Give the alley one cyan sign and a warm reflection at the stall rather than tinting every surface equally.",
+      "check": "Emissive elements, spill and reflections agree on direction and hue.",
+      "cues": {
+        "still": "Neon pink and cyan reflections occupy different sides of the wet pavement. The near face still reads.",
+        "video": "A passerby crosses the colored reflections, first catching the cyan edge and then the pink."
+      },
+      "checks": {
+        "still": "Pink and cyan belong to distinct patches and the important face still reads."
+      }
+    },
+    {
+      "id": "earth-tones",
+      "name": "Earth tones",
+      "aliases": [
+        "Earthy palette"
+      ],
+      "meaning": "Clay, muted greens, browns and mineral hues form a material-led palette.",
+      "choose_when": "Landscape, workshop or natural materials anchor the scene.",
+      "switch_when": "When all values merge, create a lighter plane or isolated contrast.",
+      "direction": "Set warm terracotta beside muted olive with pale uncoated paper as the lightest plane.",
+      "check": "Individual surfaces separate while belonging to one environment.",
+      "cues": {
+        "still": "Clay, ochre, olive and natural linen separate the hands from the earthenware bowl.",
+        "video": "Hold the earthy color relationships as the wet clay changes from a dull surface to a darker sheen."
+      },
+      "checks": {
+        "still": "The hand separates from the bowl and linen through hue or value."
+      }
+    },
+    {
+      "id": "warm-palette",
+      "name": "Warm palette",
+      "meaning": "Ambers, warm neutrals or related hues dominate the image.",
+      "choose_when": "Intimacy or late light is supported by the location.",
+      "switch_when": "If warm grading alters essential colors or skin, confine warmth to sources or surroundings.",
+      "direction": "Keep the lamp pool amber and the neutral paper gently warm, with the coat still recognizable.",
+      "check": "Warmth varies with the source and key reference colors remain identifiable.",
+      "cues": {
+        "still": "Amber wood, copper and muted apricot share the frame while pale paper stays distinct.",
+        "video": "Carry the warm family across the handoff so the paper remains the lightest point of interest."
+      },
+      "checks": {
+        "still": "The paper remains distinct within the amber, copper and apricot surroundings."
+      }
+    },
+    {
+      "id": "cool-palette",
+      "name": "Cool palette",
+      "meaning": "Blue, cyan or cool neutrals dominate color relationships.",
+      "choose_when": "Distance, early light or a cool interior serves the scene.",
+      "switch_when": "For a welcoming focal gesture, a neutral or warmer local accent may help.",
+      "direction": "Hold the corridor in pale blue-gray and allow a small neutral skin highlight at the door.",
+      "check": "The cool surroundings do not eliminate skin or surface separation.",
+      "cues": {
+        "still": "Slate blue walls and cool gray cloth surround the lighter neutral face.",
+        "video": "Maintain the cool room colors as the subject steps toward the doorway. Keep skin color plausible for the sources."
+      },
+      "checks": {
+        "still": "The neutral face can be separated clearly from the cool wall and cloth."
+      }
+    },
+    {
+      "id": "complementary-palette",
+      "name": "Complementary palette",
+      "aliases": [
+        "Teal and orange"
+      ],
+      "meaning": "Two contrasting hue families separate subject and environment.",
+      "choose_when": "A strong figure-ground relationship supports the story.",
+      "switch_when": "Avoid shifting every skin tone or factual object color to fit the grade. Use limited accents.",
+      "direction": "Let the warm hand stand against the cooler blue-green wall while paper remains nearly neutral.",
+      "check": "The separation reads without destroying natural color anchors.",
+      "cues": {
+        "still": "A restrained warm orange kite stands apart from the cool blue wall.",
+        "video": "As the kite rises, keep the warm shape readable against the cooler wall and sky."
+      },
+      "checks": {
+        "still": "The warm kite holds attention against its cooler surroundings."
+      }
+    },
+    {
+      "id": "clean-neutral-palette",
+      "name": "Clean neutral palette",
+      "aliases": [
+        "Neutral palette"
+      ],
+      "meaning": "Whites, grays and low-chroma materials provide an unobtrusive color field.",
+      "choose_when": "Accurate comparison or a single color accent matters.",
+      "switch_when": "If pale objects disappear, use value or edge light for separation.",
+      "direction": "Keep the bench and wall neutral so the thread is the lone strong color.",
+      "check": "Neutral surfaces stay neutral and white-on-white boundaries remain visible.",
+      "cues": {
+        "still": "White, gray and soft natural skin values separate on the work surface. Blue marks the single instruction point.",
+        "video": "Keep neutral surroundings stable as the blue marker moves between positions."
+      },
+      "checks": {
+        "still": "The blue instructional mark stands out against the neutral objects."
+      }
+    },
+    {
+      "id": "high-contrast",
+      "name": "High contrast",
+      "meaning": "Large tonal or color differences create a bold hierarchy.",
+      "choose_when": "A silhouette, graphic shape or rapid recognition is needed.",
+      "switch_when": "If highlights clip or shadows hide a teaching detail, reduce the contrast locally.",
+      "direction": "Separate the pale paper from the dark bench while keeping detail in the fingers.",
+      "check": "Both protected shadows and highlights retain necessary information.",
+      "cues": {
+        "still": "A narrow bright doorway cuts through the dark hall, preserving useful detail in the face near its edge.",
+        "video": "The subject moves from shadow toward the bright doorway. Keep the change legible at the threshold."
+      },
+      "checks": {
+        "still": "The face retains the needed detail alongside the bright doorway and dark hall."
+      }
+    },
+    {
+      "id": "film-grain",
+      "name": "Film grain",
+      "meaning": "Fine or coarse stochastic texture evokes a film-like image surface.",
+      "choose_when": "Generated inserts must match the measured texture of an existing grade.",
+      "switch_when": "If grain obscures fine drawing or fluctuates unnaturally, reduce it or add a coherent finishing layer.",
+      "direction": "Carry a fine unobtrusive grain through the shaded wall and keep lettering sharp.",
+      "check": "Grain scale is consistent across the edited sequence.",
+      "cues": {
+        "still": "Fine irregular grain is visible in the softly lit mids while ink and eyes remain readable.",
+        "video": "Use consistent fine film-like grain through the shot, without grain sticking to the moving person's skin."
+      },
+      "checks": {
+        "still": "At viewing size the grain is visible in the mids and preserves eyes and lettering."
+      }
+    },
+    {
+      "id": "super-8-look",
+      "name": "Super 8 look",
+      "aliases": [
+        "Super 8",
+        "Super 8mm look"
+      ],
+      "meaning": "An emulation of a small-gauge film image may show pronounced grain, soft detail and gate movement.",
+      "choose_when": "A home-movie association is narratively motivated.",
+      "switch_when": "For an archival claim use the actual medium or identify the emulation.",
+      "direction": "Give the family memory a gently unsteady frame and noticeable grain while preserving the child's silhouette.",
+      "check": "The characteristics stay consistent and the memory is identifiable as a treatment.",
+      "cues": {
+        "still": "The small-gauge home-movie frame has noticeable grain, gentle softness and an identifiable kite silhouette.",
+        "video": "Carry coarse small-gauge grain and mild gate weave through the short memory while the kite stays identifiable."
+      },
+      "checks": {
+        "still": "The grain and softness suggest the intended format while the silhouette remains readable."
+      }
+    },
+    {
+      "id": "16mm-look",
+      "name": "16mm look",
+      "aliases": [
+        "16mm",
+        "16 mm film look"
+      ],
+      "meaning": "A chosen 16 mm film reference guides grain, color and capture character.",
+      "choose_when": "A sequence must match a particular documentary or filmed reference.",
+      "switch_when": "Stocks and scans differ. Choose visible properties rather than assuming one universal look.",
+      "direction": "Match the reference's fine moving grain and soft highlight shoulder across the workshop shots.",
+      "check": "The inserted shot sits beside the reference without a texture jump.",
+      "cues": {
+        "still": "A textured documentary frame retains fabric detail under moderate grain and gentle highlight rolloff.",
+        "video": "Keep the film texture stable as the worker walks into the brighter yard, preserving detail in the face."
+      },
+      "checks": {
+        "still": "Compare grain scale with the fine fabric and check that both remain distinguishable."
+      }
+    },
+    {
+      "id": "vhs-look",
+      "name": "VHS look",
+      "aliases": [
+        "VHS",
+        "analog tape look"
+      ],
+      "meaning": "Analog video characteristics may include chroma bleed, limited detail or tracking disturbance.",
+      "choose_when": "An in-world playback or recent-memory device is relevant.",
+      "switch_when": "For small on-screen instructions keep a clean readable layer or choose another medium.",
+      "direction": "Let the old monitor image bleed slightly at saturated edges while the room outside it stays clean.",
+      "check": "The tape treatment belongs only to the intended source.",
+      "cues": {
+        "still": "The home-video frame has modest horizontal color bleed, softer edges and a recognizable doorway.",
+        "video": "Maintain a consistent tape-era treatment. Use a brief tracking disturbance away from the decisive gesture."
+      },
+      "checks": {
+        "still": "The tape characteristics remain subordinate to recognition of the doorway."
+      }
+    },
+    {
+      "id": "retro-look",
+      "name": "Retro look",
+      "aliases": [
+        "Retro"
+      ],
+      "meaning": "A coherent set of period-specific design and medium cues evokes an earlier time.",
+      "choose_when": "The viewer should recognize a time or remembered design language.",
+      "switch_when": "A generic aging overlay can contradict period details. Choose a specific era and reference.",
+      "direction": "Match the period signage, fabric patterns and print colors before adding any soft image texture.",
+      "check": "No conspicuous prop or treatment contradicts the selected period.",
+      "cues": {
+        "still": "Period-appropriate faded package colors and softened edges establish the depicted era.",
+        "video": "Repeat the chosen era's color treatment as the package turns. Protect the lettering needed for the story."
+      },
+      "checks": {
+        "still": "Package colors and treatment are compatible with the particular period in the brief."
+      }
+    },
+    {
+      "id": "skin-texture",
+      "name": "Skin texture",
+      "aliases": [
+        "Visible pores"
+      ],
+      "meaning": "Local skin detail includes pores, fine lines and changing highlights.",
+      "choose_when": "Close portrait realism and likeness need a credible surface.",
+      "switch_when": "For wide shots or graphic illustration, excessive pore detail becomes noise.",
+      "direction": "Keep fine pores on the lit cheek and allow softer detail into the shadow.",
+      "check": "Texture follows the face through movement and does not harden into a repeated pattern.",
+      "cues": {
+        "still": "Pores and fine creases are visible along the window-lit cheek while the surface stays naturally varied.",
+        "video": "Keep pores and creases attached to the face through the smile, especially around the eyes."
+      },
+      "checks": {
+        "still": "Pores and creases follow actual facial planes with natural variation."
+      }
+    },
+    {
+      "id": "natural-imperfections",
+      "name": "Natural imperfections",
+      "aliases": [
+        "Freckles",
+        "flyaway hair"
+      ],
+      "meaning": "Specific existing marks or irregularities distinguish a subject from an idealized render.",
+      "choose_when": "A reference identity or everyday appearance should remain recognizable.",
+      "switch_when": "Do not invent identifying marks or remove meaningful ones on a real subject. Match the reference.",
+      "direction": "Keep the small confirmed freckles in position and the loose strand near the temple.",
+      "check": "Distinctive marks stay attached on the same side in neighboring shots.",
+      "cues": {
+        "still": "A single uneven stitch and two worn corners distinguish this handmade bag.",
+        "video": "The bag turns. The same uneven stitch and worn corners stay attached to their real positions."
+      },
+      "checks": {
+        "still": "The same two worn corners and uneven stitch identify the referenced bag."
+      }
+    },
+    {
+      "id": "fabric-texture",
+      "name": "Fabric texture",
+      "aliases": [
+        "Weave"
+      ],
+      "meaning": "Fiber structure, folds and sheen communicate material and tension.",
+      "choose_when": "A garment or cloth changes shape as it is handled.",
+      "switch_when": "If fine repeating weave produces shimmer or moiré, simplify the visible weave or adjust framing.",
+      "direction": "Let the coarse weave gather into soft folds where the hand lifts the sleeve.",
+      "check": "Texture moves with the cloth and its scale remains stable.",
+      "cues": {
+        "still": "The coarse diagonal weave of the apron is legible where side light grazes its fold.",
+        "video": "As the cloth bends, the weave follows the fold continuously without crawling across it."
+      },
+      "checks": {
+        "still": "The weave wraps around the fold and preserves its scale."
+      }
+    },
+    {
+      "id": "dust-in-light",
+      "name": "Dust in light",
+      "meaning": "Suspended particles become visible where a directed beam catches them.",
+      "choose_when": "A rarely opened room or interruption of air should register physically.",
+      "switch_when": "For a clean product setup or an unmotivated sparkle, remove the dust.",
+      "direction": "Disturb a few dust motes only where the box lid interrupts the window shaft.",
+      "check": "Particles appear in the lit volume and respond plausibly to disturbance.",
+      "cues": {
+        "still": "Sparse bright dust specks are visible only within the narrow window shaft.",
+        "video": "Dust drifts through the fixed side shaft and disappears into the darker air beyond it."
+      },
+      "checks": {
+        "still": "The specks cluster in the illuminated shaft and do not fill all dark areas."
+      }
+    },
+    {
+      "id": "water-droplets",
+      "name": "Water droplets",
+      "aliases": [
+        "Droplets"
+      ],
+      "meaning": "Discrete beads on a surface change highlight and refraction.",
+      "choose_when": "Cold, wetness or recent contact is story evidence.",
+      "switch_when": "If the surface is dry in adjacent shots, introduce the wetting event or remove the beads.",
+      "direction": "Place small beads on the chilled glass and let one merge and descend.",
+      "check": "Drops cling to the surface and follow plausible gravity and continuity.",
+      "cues": {
+        "still": "Separate beads rest on the glass rim with small highlights facing the same window.",
+        "video": "One droplet merges with its neighbor and runs downward. Other beads keep their positions."
+      },
+      "checks": {
+        "still": "Beads touch plausible surfaces and reflect the same light source."
+      }
+    },
+    {
+      "id": "wear-and-patina",
+      "name": "Wear and patina",
+      "aliases": [
+        "Patina",
+        "scuffs"
+      ],
+      "meaning": "Repeated use or aging leaves localized changes in material.",
+      "choose_when": "An object's history is important to recognition or story.",
+      "switch_when": "Avoid uniform random scratches or changing evidence on a hero object. Bind permanent marks to the reference.",
+      "direction": "Keep the worn patch where the hand always meets the handle and the rest comparatively intact.",
+      "check": "Wear occurs at credible contact points and persists between views.",
+      "cues": {
+        "still": "The brass handle is polished at the thumb position and darker in its protected recesses.",
+        "video": "As the handle turns, worn patches rotate with it and catch light according to their real orientation."
+      },
+      "checks": {
+        "still": "The worn thumb area and protected recesses match the way the handle is used."
+      }
+    },
+    {
+      "id": "tack-sharp-detail",
+      "name": "Tack-sharp detail",
+      "aliases": [
+        "Fine detail"
+      ],
+      "meaning": "Selected in-focus microstructure is distinctly resolved.",
+      "choose_when": "An inscription, seam or precise construction is the reveal.",
+      "switch_when": "Sharpening the whole image can make noise and skin harsh. Prioritize a specific plane.",
+      "direction": "Resolve the engraved line on the clasp while the far edge falls gently away.",
+      "check": "The critical mark remains clear at delivery scale without bright edge halos.",
+      "cues": {
+        "still": "The seam at the ring's edge and the alignment notch are distinctly resolved at the chosen focus plane.",
+        "video": "Keep the notch clear during the last small turn without sharpening soft skin or the background."
+      },
+      "checks": {
+        "still": "The alignment notch and seam resolve without a distracting sharpened halo."
+      }
+    },
+    {
+      "id": "steam-and-smoke",
+      "name": "Steam and smoke",
+      "aliases": [
+        "Steam",
+        "smoke wisps"
+      ],
+      "meaning": "Translucent moving structures respond to airflow, temperature and backlight.",
+      "choose_when": "Heat, flow or atmosphere needs a visible cue.",
+      "switch_when": "If a food surface or action becomes concealed, restrict the amount and stage the airflow.",
+      "direction": "Let a thin wisp rise from the cup, bend toward the open window and dissipate.",
+      "check": "The wisp originates at the source and evolves rather than looping as a fixed pattern.",
+      "cues": {
+        "still": "A thin translucent curl rises visibly against the dark wall above the warm cup.",
+        "video": "Steam rises from the cup, bends slightly into the draft and gradually disperses."
+      },
+      "checks": {
+        "still": "The plume begins at the cup and separates against the dark wall."
+      }
+    },
+    {
+      "id": "daylight-color-negative-look",
+      "name": "Daylight color negative look",
+      "aliases": [
+        "Portra 400 reference"
+      ],
+      "targets": [
+        "board",
+        "still",
+        "video",
+        "capture",
+        "review"
+      ],
+      "meaning": "A chosen daylight color-negative reference can guide skin, highlight transitions, color and grain.",
+      "choose_when": "A photographed reference establishes a particular print or scan character to match.",
+      "switch_when": "When a stock name is the only evidence, ask which quality is desired or describe an original treatment.",
+      "direction": "Match the supplied scan's quiet contrast, fine grain and gentle highlight transition across the cheek.",
+      "check": "The comparison matches visible reference properties without asserting actual stock provenance.",
+      "cues": {
+        "still": "Daylight on skin and paper has gentle color separation, warm mids and textured highlights.",
+        "video": "Maintain the same daylight-negative treatment from shadow to brighter sky. Keep skin and paper distinguishable."
+      },
+      "checks": {
+        "still": "Skin, pale paper and bright highlights retain distinct tones in the chosen treatment."
+      }
+    },
+    {
+      "id": "tungsten-night-film-look",
+      "name": "Tungsten night film look",
+      "aliases": [
+        "CineStill 800T reference",
+        "tungsten-balanced night look"
+      ],
+      "targets": [
+        "board",
+        "still",
+        "video",
+        "capture",
+        "review"
+      ],
+      "meaning": "A selected tungsten-balanced night-film reference can suggest practical-light colors and halation around bright sources.",
+      "choose_when": "Street practicals and their bright cores are part of the visual motif.",
+      "switch_when": "For precise signage or neutral night capture, limit bloom and protect readable edges.",
+      "direction": "Keep dark pavement separated in shadow and allow a restrained red halo only around the brightest practicals.",
+      "check": "The glow follows genuinely bright areas and does not erase story information.",
+      "cues": {
+        "still": "Night practicals produce warm highlights and a restrained red halo against cooler street shadows.",
+        "video": "As the headlight crosses, let its halo follow that bright source and keep the street shadows stable."
+      },
+      "checks": {
+        "still": "Bright practicals carry the restrained warm halo and shadow details stay distinct."
+      }
+    }
+  ]
+}

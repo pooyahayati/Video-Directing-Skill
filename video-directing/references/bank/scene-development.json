@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "group": "narrative",
+  "title": "Story structure, scene construction and screenplay form",
+  "levels": [
+    "project",
+    "sequence",
+    "scene"
+  ],
+  "targets": [
+    "brief",
+    "script",
+    "board"
+  ],
+  "guide": "Start at the scale of the problem. A scene needs a concrete change in behavior, evidence or knowledge. A whole-film structure arranges changes across sequences. Use a structure only when it serves the material, and preserve the audience's ability to trace a consequence back to its cause.",
+  "cards": [
+    {
+      "id": "beat-sheet",
+      "name": "Beat sheet",
+      "aliases": [
+        "Story beats"
+      ],
+      "meaning": "A short list of turns tracks what changes in story order before scenes are expanded.",
+      "choose_when": "A loose idea needs an economical shape or a short film has more events than its running time can carry.",
+      "switch_when": "If the script is already locked, map its existing turns and concentrate on coverage.",
+      "direction": "List the damaged map, the wrong turn, the corrected landmark and the arrival. Give each a visible action and time to register.",
+      "check": "Removing a listed beat changes the following event, the viewer's understanding or necessary time.",
+      "levels": [
+        "project",
+        "sequence"
+      ]
+    },
+    {
+      "id": "three-act-structure",
+      "name": "Three-act structure",
+      "aliases": [
+        "Three-act progression"
+      ],
+      "meaning": "A setup establishes a central pursuit, complications force adaptation, and a final choice or event resolves the pursuit.",
+      "choose_when": "The film has a sustained question that changes under pressure and earns an ending.",
+      "switch_when": "For a single observed gesture or an instructional step, use a short cause-and-effect chain.",
+      "direction": "Establish that the messenger must reach the ferry, let a closed bridge force a new route, then make the final crossing depend on the choice to share a ride.",
+      "check": "The complication alters the pursuit and the ending answers its original question.",
+      "levels": [
+        "project",
+        "sequence"
+      ]
+    },
+    {
+      "id": "in-medias-res",
+      "name": "In medias res",
+      "aliases": [
+        "Start in the middle"
+      ],
+      "meaning": "The film opens during a consequential event and supplies just enough context afterward to orient the audience.",
+      "choose_when": "Entering on a hand already in motion creates a useful unanswered question.",
+      "switch_when": "When the viewer must first identify parts for safe comprehension, establish the context before the action.",
+      "direction": "Open on a nearly empty bucket sliding down a rope. As it reaches the floor, reveal the person below waiting for the missing key.",
+      "check": "The first action is understandable as an event and the withheld context arrives before confusion overtakes interest."
+    },
+    {
+      "id": "flashback",
+      "name": "Flashback",
+      "meaning": "A passage moves to an earlier story time from an established present viewpoint.",
+      "choose_when": "An earlier action gives a present reaction a new meaning.",
+      "switch_when": "If a prop or a line can establish the fact more clearly in a very short film, keep the present action flowing.",
+      "direction": "The librarian sees a blue thumbprint. Return briefly to the child pressing wet ink onto the page, then come back to the same thumbprint in the librarian's hand.",
+      "check": "The viewer can identify the entry into the past and the point of return."
+    },
+    {
+      "id": "flash-forward",
+      "name": "Flash-forward",
+      "meaning": "A glimpse of a later event changes how the audience reads the present action.",
+      "choose_when": "Foreknowledge invites a question about how the characters will arrive at the visible consequence.",
+      "switch_when": "For a mystery that depends on the viewer discovering the outcome with the character, protect that reveal.",
+      "direction": "Show the empty lectern with a torn ribbon before cutting back to the intact ribbon being tied at dawn.",
+      "check": "The future glimpse has a recognizable cue and the subsequent present can be located in time."
+    },
+    {
+      "id": "midpoint-reversal",
+      "name": "Midpoint reversal",
+      "meaning": "A discovery or choice changes the meaning or strategy of an ongoing pursuit near its middle.",
+      "choose_when": "The action has become repetitive and new evidence can force a different plan.",
+      "switch_when": "For a single-beat spot, let one strong turn carry the piece instead of forcing a midpoint.",
+      "direction": "Halfway through searching for the lost drawing, the librarian recognizes her own old signature and begins searching for its recipient instead.",
+      "check": "The next action follows a different objective or method because of the discovery."
+    },
+    {
+      "id": "a-and-b-stories",
+      "name": "A and B stories",
+      "aliases": [
+        "A story and B story",
+        "parallel storylines"
+      ],
+      "meaning": "A principal line and a secondary line develop separately and influence the meaning or outcome of each other.",
+      "choose_when": "A relationship or secondary event can change what the main pursuit costs.",
+      "switch_when": "If neither line changes how the other lands, shorten to one line or give the second a genuine consequence.",
+      "direction": "Alternate the repair deadline with the apprentice's attempts to earn trust. At delivery, only their learned signal gets the fragile box safely through the crowd.",
+      "check": "Each return advances its own line and their meeting changes a consequential moment.",
+      "levels": [
+        "project",
+        "sequence"
+      ]
+    },
+    {
+      "id": "cause-and-effect-chain",
+      "name": "Cause-and-effect chain",
+      "aliases": [
+        "Causal progression"
+      ],
+      "meaning": "Each major event arises from an earlier choice, discovery or physical condition.",
+      "choose_when": "A scene list feels like unrelated attractive images and needs connective action.",
+      "switch_when": "For a lyrical association sequence, make the intended sensory or thematic relation explicit instead.",
+      "direction": "The wet receipt sticks to the ledger. Pulling it free reveals a second name. The clerk turns the sign back to open and calls that person.",
+      "check": "A viewer can explain why the next event happens using something the film showed or established."
+    },
+    {
+      "id": "time-pressure",
+      "name": "Time pressure",
+      "aliases": [
+        "Ticking clock"
+      ],
+      "meaning": "A legible deadline makes delay change the character's available choices.",
+      "choose_when": "The audience can perceive the deadline and relate it to an action they care about.",
+      "switch_when": "If no meaningful consequence follows a delay, use a different source of tension.",
+      "direction": "The last call sounds as the worker discovers a missing screw. Show the empty tray, then the worker deciding to borrow the screw from their own case.",
+      "check": "The viewer understands what expires, who cares and how it changes a choice."
+    },
+    {
+      "id": "plant-and-misdirection",
+      "name": "Plant and misdirection",
+      "aliases": [
+        "Red herring"
+      ],
+      "meaning": "A plausible clue encourages a temporary interpretation before stronger evidence changes it.",
+      "choose_when": "A mystery can justify both the first reading and the later re-evaluation.",
+      "switch_when": "If hiding a fact requires an implausible viewpoint or false documentary evidence, narrow the viewpoint or drop the misdirection.",
+      "direction": "Let the wet footprint lead to the locked back door. Later reveal the leaky shelf above the boots and the dry soles of the person under suspicion.",
+      "check": "On a second viewing the first inference is understandable and the later evidence remains compatible."
+    },
+    {
+      "id": "character-arc",
+      "name": "Character arc",
+      "meaning": "Repeated choices reveal a change in how a character acts under comparable pressure.",
+      "choose_when": "A longer film promises personal change rather than only the completion of a task.",
+      "switch_when": "For a short practical demonstration, keep attention on the learner's observable result.",
+      "direction": "Early on the maker takes the tool from an apprentice. At the final repair the maker steadies the workpiece and lets the apprentice complete it.",
+      "check": "The early and late actions are comparable and their difference is visible without explanatory dialogue.",
+      "levels": [
+        "project",
+        "sequence"
+      ]
+    },
+    {
+      "id": "character-introduction",
+      "name": "Character introduction",
+      "meaning": "A first action establishes a person's priorities or habits while placing them in the story world.",
+      "choose_when": "The audience needs to understand whose decisions to follow and why.",
+      "switch_when": "If the subject's identity is intentionally delayed, give the viewer a clear substitute anchor such as a recurring hand or voice.",
+      "direction": "Introduce the stage manager straightening a loose cable with one foot while quietly waving a nervous performer on with the other hand.",
+      "check": "The behavior reveals something specific about the person and advances the current situation."
+    },
+    {
+      "id": "scene-heading",
+      "name": "Scene heading",
+      "aliases": [
+        "Slugline",
+        "scene heading INT EXT"
+      ],
+      "meaning": "A screenplay header identifies the interior or exterior, location and time unit needed to stage the action.",
+      "choose_when": "A script changes place or time and production needs reliable scene boundaries.",
+      "switch_when": "For a single prompt or an informal one-shot explanation, a short location phrase may be sufficient.",
+      "direction": "Use “INT. STATION WORKROOM - DAWN” for the repair, then a new exterior heading when the story moves to the loading platform.",
+      "check": "A reader can schedule and locate each distinct place and time without guessing from dialogue.",
+      "levels": [
+        "scene",
+        "shot"
+      ]
+    },
+    {
+      "id": "action-line",
+      "name": "Action line",
+      "aliases": [
+        "Screen action"
+      ],
+      "meaning": "Concise present-tense prose describes what can be performed, seen or heard in the scene.",
+      "choose_when": "A script contains judgments about a character that an actor or image cannot directly present.",
+      "switch_when": "When information must remain internal, place a revealing action, a chosen narration line or an intentional ambiguity.",
+      "direction": "Write “She smooths the envelope twice and leaves the seal intact” to give the performer and camera an observable decision.",
+      "check": "An operator or actor can demonstrate the sentence without reading the character's thoughts.",
+      "levels": [
+        "scene",
+        "shot"
+      ]
+    },
+    {
+      "id": "audiovisual-script",
+      "name": "Audiovisual script",
+      "aliases": [
+        "Two-column script",
+        "AV script"
+      ],
+      "meaning": "Parallel picture and sound columns specify what the audience sees and hears at the same moment.",
+      "choose_when": "An instructional film, spot or voice-led piece needs precise alignment of evidence with words.",
+      "switch_when": "For a dialogue drama whose performance should read naturally on the page, use scene action and dialogue blocks.",
+      "direction": "During “flat side up,” show the flat and curved surfaces together. Move to the seating action only when the spoken instruction advances.",
+      "check": "Every required line has enough screen time and an image that supports its meaning."
+    },
+    {
+      "id": "dialogue-as-action",
+      "name": "Dialogue as action",
+      "aliases": [
+        "Dialogue tactics"
+      ],
+      "meaning": "A speaker pursues an aim through a request, deflection, challenge or concession that changes the other person's behavior.",
+      "choose_when": "A dialogue scene sounds informative but the exchange has no effect on the action.",
+      "switch_when": "If the listener already sees the answer, use a look or physical action to move the scene.",
+      "direction": "“Would you hold the box?” buys the clerk time. The visitor sets down the keys to take it, leaving the clerk a choice about those keys.",
+      "check": "A line has an identifiable intent and produces a playable response.",
+      "levels": [
+        "scene",
+        "shot"
+      ]
+    },
+    {
+      "id": "distinct-character-voice",
+      "name": "Distinct character voice",
+      "meaning": "Vocabulary, sentence rhythm and what a speaker avoids distinguish one voice from another.",
+      "choose_when": "More than one speaker serves the scene and their lines sound interchangeable.",
+      "switch_when": "For translated or dubbed real speech, preserve the original person's register and timing rather than adding invented quirks.",
+      "direction": "Let one sibling count remaining minutes in clipped phrases and the other recall landmarks in full sensory descriptions. Keep the same destination in both lines.",
+      "check": "Reading the lines without names suggests who is speaking through choices grounded in character."
+    },
+    {
+      "id": "exposition-through-behavior",
+      "name": "Exposition through behavior",
+      "aliases": [
+        "Dramatized exposition"
+      ],
+      "meaning": "Necessary background becomes legible through a present action and its consequences.",
+      "choose_when": "A fact about a world or relationship matters now and could otherwise require a speech.",
+      "switch_when": "For an exact procedural warning, a factual title or concise line may be clearer and more precise.",
+      "direction": "Establish the workshop's long closure by making the key stick, then showing stacked return slips slide under the opening door.",
+      "check": "The viewer can infer the required fact with reasonable confidence before needing it."
+    },
+    {
+      "id": "entering-late-and-leaving-early",
+      "name": "Entering late and leaving early",
+      "aliases": [
+        "Scene compression"
+      ],
+      "meaning": "A scene begins close to the consequential exchange and ends once its change has landed.",
+      "choose_when": "Routine travel, greetings or exits consume time without affecting the viewer's understanding.",
+      "switch_when": "Keep the approach or aftermath when anticipation or the reaction carries the point.",
+      "direction": "Start when the clerk sees the familiar signature. End when the stamp hovers and the clerk closes the ink pad.",
+      "check": "The compressed scene still preserves orientation, the turn and enough time to read its consequence."
+    },
+    {
+      "id": "geography-reveal",
+      "name": "Geography reveal",
+      "aliases": [
+        "Spatial reveal"
+      ],
+      "meaning": "A change in staging or perspective discloses a previously concealed relationship between places or people.",
+      "choose_when": "Knowing where someone stands changes the danger, joke, intimacy or explanation.",
+      "switch_when": "If the initial view makes the relationship impossible to reconstruct, add an orienting landmark or reveal sooner.",
+      "direction": "Frame the two callers as though they are far apart, then open the stairwell view to reveal them on adjoining landings around one wall.",
+      "check": "The revealed geography could have produced the earlier views and the audience can now map it."
+    },
+    {
+      "id": "prop-business",
+      "name": "Prop business",
+      "aliases": [
+        "Meaningful prop action"
+      ],
+      "meaning": "An actor's manipulation of an object expresses intention while changing or maintaining a visible state.",
+      "choose_when": "A scene needs grounded behavior during speech or a clue that can carry continuity.",
+      "switch_when": "If the prop distracts from a crucial line or introduces a false clue, simplify the business.",
+      "direction": "During the promise, the visitor keeps turning the ring. At the answer, they set it down with its blue mark facing the other person.",
+      "check": "The prop's changing state has a dramatic function and can be matched across camera coverage.",
+      "levels": [
+        "scene",
+        "shot"
+      ]
+    },
+    {
+      "id": "entrance-and-exit-blocking",
+      "name": "Entrance and exit blocking",
+      "aliases": [
+        "Actor entrances and exits"
+      ],
+      "meaning": "A character's path into or out of a scene directs attention and changes relationships in the space.",
+      "choose_when": "The arrival, absence or departure itself changes what another character can do.",
+      "switch_when": "If the entrance repeats information already established, open after the arrival or use a sound cue.",
+      "direction": "Bring the assistant through the rear doorway while the maker faces the bench. Let their shadow reach the tool before the maker turns.",
+      "check": "The route is physically credible and the audience can identify the moment the arrival alters the scene.",
+      "levels": [
+        "scene",
+        "shot"
+      ]
+    },
+    {
+      "id": "silent-visual-payoff",
+      "name": "Silent visual payoff",
+      "aliases": [
+        "Wordless payoff"
+      ],
+      "meaning": "A visible final action completes an earlier question without requiring a spoken explanation.",
+      "choose_when": "The film is watched muted, the user requests wordless storytelling, or a gesture is more specific than a line.",
+      "switch_when": "If the outcome depends on a precise technical or legal distinction that the image cannot show, supply approved text or another means within the brief.",
+      "direction": "Early, the student cannot fit the ring. End with the same fingers lifting the assembled part while the ring stays in its groove.",
+      "check": "The outcome can be identified with speech and music muted, and it answers the earlier setup."
+    },
+    {
+      "id": "evidence-led-documentary-beat",
+      "name": "Evidence-led documentary beat",
+      "aliases": [
+        "Observation and attribution"
+      ],
+      "meaning": "An observed fact, a participant account and an inference are distinguished within the same nonfiction beat.",
+      "choose_when": "The film makes a factual claim whose evidence can be viewed or attributed.",
+      "switch_when": "If no source establishes the claim, attribute it as a participant's account, mark a reconstruction or narrow what the scene asserts.",
+      "direction": "Show the dated ledger entry. Then hear the keeper explain why the page matters in her own words. Identify a reconstructed memory if one is introduced.",
+      "check": "The viewer can tell what was recorded, who claims what, and where the film interprets it."
+    },
+    {
+      "id": "thematic-echo",
+      "name": "Thematic echo",
+      "aliases": [
+        "Bookend image"
+      ],
+      "meaning": "A related opening and closing image acquires a changed meaning because of what happened between them.",
+      "choose_when": "A short film benefits from a conclusive visual return or a longer film needs a resonant ending.",
+      "switch_when": "If the second image only repeats the first, change the relationship, the action or the audience's knowledge.",
+      "direction": "Begin on the empty chair beside the workbench. End on the same chair pulled close while two people work at the bench together.",
+      "check": "The recurring feature is recognizable and the difference carries an earned change in meaning."
+    },
+    {
+      "id": "story-treatment",
+      "name": "Story treatment",
+      "aliases": [
+        "Prose treatment"
+      ],
+      "meaning": "A compact present-tense account covers the story's progression and ending before full scene dialogue is written.",
+      "choose_when": "The idea is selected but the user needs to judge a whole story before committing to individual lines and shots.",
+      "switch_when": "For an approved script, use the existing scenes and proceed directly to coverage.",
+      "direction": "In three short paragraphs follow a returned object from discovery through the difficult choice of its keeper to the encounter where it changes hands.",
+      "check": "The treatment reveals the ending, the causal pivot and the material needed to make the central scenes.",
+      "levels": [
+        "project",
+        "sequence"
+      ]
+    }
+  ]
+}

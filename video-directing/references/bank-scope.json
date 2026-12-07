@@ -1,0 +1,1745 @@
+{
+  "schema_version": 1,
+  "sections": {
+    "Video format and purpose": {
+      "Feature Film": [
+        "feature-film"
+      ],
+      "Short Film": [
+        "short-film"
+      ],
+      "Micro Short": [
+        "micro-short"
+      ],
+      "Web Series": [
+        "web-series"
+      ],
+      "Vertical Microdrama": [
+        "vertical-microdrama"
+      ],
+      "Sketch": [
+        "sketch"
+      ],
+      "Drama": [
+        "drama"
+      ],
+      "Comedy": [
+        "comedy"
+      ],
+      "Romance": [
+        "romance"
+      ],
+      "Action": [
+        "action-genre"
+      ],
+      "Adventure": [
+        "adventure"
+      ],
+      "Mystery": [
+        "mystery"
+      ],
+      "Thriller": [
+        "thriller"
+      ],
+      "Crime": [
+        "crime-drama"
+      ],
+      "Horror": [
+        "horror"
+      ],
+      "Sci-Fi": [
+        "science-fiction"
+      ],
+      "Fantasy": [
+        "fantasy"
+      ],
+      "Historical": [
+        "historical-fiction"
+      ],
+      "Western": [
+        "western"
+      ],
+      "Musical": [
+        "musical"
+      ],
+      "Satire": [
+        "satire"
+      ],
+      "Documentary / Mini-Doc": [
+        "documentary",
+        "mini-documentary"
+      ],
+      "Docuseries": [
+        "docuseries"
+      ],
+      "Documentary Portrait": [
+        "documentary-portrait"
+      ],
+      "Investigative Documentary": [
+        "investigative-documentary"
+      ],
+      "Field Report": [
+        "field-report"
+      ],
+      "Nature / Wildlife Documentary": [
+        "nature-documentary"
+      ],
+      "Travel Documentary": [
+        "travel-documentary"
+      ],
+      "Sports Documentary": [
+        "sports-documentary"
+      ],
+      "Explainer": [
+        "explainer"
+      ],
+      "Tutorial / How-to": [
+        "tutorial"
+      ],
+      "Microlearning": [
+        "microlearning"
+      ],
+      "Screencast": [
+        "screencast"
+      ],
+      "Whiteboard Video": [
+        "whiteboard-video"
+      ],
+      "Recorded Lesson": [
+        "recorded-lesson"
+      ],
+      "Webinar": [
+        "webinar"
+      ],
+      "Training Video": [
+        "training-video"
+      ],
+      "Training Simulation": [
+        "training-simulation"
+      ],
+      "Commercial / Video Ad": [
+        "commercial"
+      ],
+      "Brand Film": [
+        "brand-film"
+      ],
+      "Teaser": [
+        "teaser"
+      ],
+      "Product Launch": [
+        "product-launch"
+      ],
+      "Product Showcase": [
+        "product-showcase"
+      ],
+      "Product Demo": [
+        "product-demo"
+      ],
+      "Unboxing": [
+        "unboxing"
+      ],
+      "Review": [
+        "review"
+      ],
+      "Comparison": [
+        "comparison"
+      ],
+      "Before & After": [
+        "before-and-after"
+      ],
+      "Testimonial": [
+        "testimonial"
+      ],
+      "Case Study": [
+        "case-study"
+      ],
+      "Direct-Response Ad": [
+        "direct-response-ad"
+      ],
+      "Corporate Profile": [
+        "corporate-profile"
+      ],
+      "Executive Message": [
+        "executive-message"
+      ],
+      "Recruitment Video": [
+        "recruitment-video"
+      ],
+      "Onboarding Video": [
+        "onboarding-video"
+      ],
+      "Impact Video": [
+        "impact-video"
+      ],
+      "Public Service Announcement / PSA": [
+        "public-service-announcement"
+      ],
+      "Talking Head": [
+        "talking-head"
+      ],
+      "Q&A": [
+        "q-and-a-format"
+      ],
+      "Panel Discussion": [
+        "panel-discussion"
+      ],
+      "Video Podcast": [
+        "video-podcast"
+      ],
+      "Vox Pop": [
+        "vox-pop"
+      ],
+      "Expert Interview": [
+        "expert-interview"
+      ],
+      "Vlog": [
+        "vlog"
+      ],
+      "Day in the Life": [
+        "day-in-the-life"
+      ],
+      "Behind the Scenes / BTS": [
+        "behind-the-scenes"
+      ],
+      "UGC": [
+        "user-generated-content"
+      ],
+      "Reaction": [
+        "reaction-video"
+      ],
+      "Challenge": [
+        "challenge-video"
+      ],
+      "Video Meme": [
+        "video-meme"
+      ],
+      "Storytime": [
+        "storytime"
+      ],
+      "Faceless Video": [
+        "faceless-video"
+      ],
+      "Gameplay": [
+        "gameplay-video"
+      ],
+      "Game Stream": [
+        "game-stream"
+      ],
+      "Event Coverage": [
+        "event-coverage"
+      ],
+      "Event Recap": [
+        "event-recap"
+      ],
+      "Highlight Reel": [
+        "highlight-reel"
+      ],
+      "Livestream": [
+        "livestream"
+      ],
+      "Live Performance": [
+        "live-performance"
+      ],
+      "Match Analysis": [
+        "match-analysis"
+      ],
+      "Replay": [
+        "replay"
+      ],
+      "Narrative Music Video": [
+        "narrative-music-video"
+      ],
+      "Performance Music Video": [
+        "performance-music-video"
+      ],
+      "Concept Music Video": [
+        "concept-music-video"
+      ],
+      "Lyric Video": [
+        "lyric-video"
+      ],
+      "Music Visualizer": [
+        "music-visualizer"
+      ],
+      "Studio Session": [
+        "studio-session"
+      ],
+      "Dance Film": [
+        "dance-film"
+      ],
+      "Video Essay": [
+        "video-essay"
+      ],
+      "Video Art": [
+        "video-art"
+      ],
+      "Experimental Film": [
+        "experimental-film"
+      ],
+      "Poetic Film": [
+        "poetic-film"
+      ],
+      "Abstract Film": [
+        "abstract-film"
+      ],
+      "Video Installation": [
+        "video-installation"
+      ],
+      "Ambient Video": [
+        "ambient-video"
+      ],
+      "Series": [
+        "series"
+      ],
+      "Single-subject interview": [
+        "single-subject-interview"
+      ]
+    },
+    "Image production method": {
+      "Live Action": [
+        "live-action"
+      ],
+      "Studio Shoot": [
+        "studio-shoot"
+      ],
+      "Location Shoot": [
+        "location-shoot"
+      ],
+      "Mobile Filmmaking": [
+        "mobile-filmmaking"
+      ],
+      "Single-Camera": [
+        "single-camera-production"
+      ],
+      "Multi-Camera": [
+        "multi-camera-production"
+      ],
+      "Aerial / Drone": [
+        "aerial-filming"
+      ],
+      "2D Animation": [
+        "2d-animation"
+      ],
+      "Hand-Drawn / Frame-by-Frame": [
+        "hand-drawn-animation"
+      ],
+      "Cel Animation": [
+        "cel-animation"
+      ],
+      "Vector Animation": [
+        "vector-animation"
+      ],
+      "Digital Cutout": [
+        "digital-cutout"
+      ],
+      "2D Rigged Animation": [
+        "2d-rigged-animation"
+      ],
+      "3D Animation / CGI": [
+        "3d-animation"
+      ],
+      "Keyframe Animation": [
+        "keyframe-animation"
+      ],
+      "Motion Capture": [
+        "motion-capture"
+      ],
+      "Performance Capture": [
+        "performance-capture"
+      ],
+      "Procedural Animation": [
+        "procedural-animation"
+      ],
+      "Simulation": [
+        "simulation"
+      ],
+      "Stop Motion": [
+        "stop-motion"
+      ],
+      "Clay Animation": [
+        "clay-animation"
+      ],
+      "Puppet Animation": [
+        "puppet-animation"
+      ],
+      "Object Animation": [
+        "object-animation"
+      ],
+      "Paper Cutout": [
+        "paper-cutout-animation"
+      ],
+      "Silhouette Animation": [
+        "silhouette-animation"
+      ],
+      "Pixilation": [
+        "pixilation"
+      ],
+      "Sand Animation": [
+        "sand-animation"
+      ],
+      "Paint-on-Glass": [
+        "paint-on-glass-animation"
+      ],
+      "Direct Animation": [
+        "direct-animation"
+      ],
+      "Animated Collage": [
+        "animated-collage"
+      ],
+      "Abstract Animation": [
+        "abstract-animation"
+      ],
+      "Rotoscoping": [
+        "rotoscoping"
+      ],
+      "2.5D Animation": [
+        "2-5d-animation"
+      ],
+      "Parallax": [
+        "parallax"
+      ],
+      "Motion Graphics": [
+        "motion-graphics"
+      ],
+      "Kinetic Typography": [
+        "kinetic-typography"
+      ],
+      "Logo Animation": [
+        "logo-animation"
+      ],
+      "Animated Infographic": [
+        "animated-infographic"
+      ],
+      "Data Visualization": [
+        "data-visualization"
+      ],
+      "Title Sequence": [
+        "title-sequence"
+      ],
+      "UI Motion": [
+        "ui-motion"
+      ],
+      "Archival Footage": [
+        "archival-footage"
+      ],
+      "Stock Footage": [
+        "stock-footage"
+      ],
+      "Found Footage": [
+        "found-footage"
+      ],
+      "Slideshow": [
+        "slideshow"
+      ],
+      "Ken Burns Effect": [
+        "ken-burns-effect"
+      ],
+      "Screen Recording": [
+        "screen-recording"
+      ],
+      "Live Action + Animation": [
+        "live-action-plus-animation"
+      ],
+      "Compositing": [
+        "compositing"
+      ],
+      "Green Screen / Chroma Key": [
+        "green-screen"
+      ],
+      "Practical Effects": [
+        "practical-effects"
+      ],
+      "Miniatures": [
+        "miniatures"
+      ],
+      "Virtual Production": [
+        "virtual-production"
+      ],
+      "Text-to-Video": [
+        "text-to-video"
+      ],
+      "Image-to-Video": [
+        "image-to-video"
+      ],
+      "Video-to-Video": [
+        "video-to-video"
+      ],
+      "AI Avatar": [
+        "ai-avatar"
+      ],
+      "Lip Sync": [
+        "lip-sync"
+      ],
+      "Fluid simulation": [
+        "fluid-simulation"
+      ],
+      "Cloth simulation": [
+        "cloth-simulation"
+      ],
+      "Particle simulation": [
+        "particle-simulation"
+      ],
+      "Between reference frames": [
+        "first-and-last-frames"
+      ],
+      "Generated shots intercut with real footage": [
+        "generated-and-live-intercut"
+      ],
+      "Text-to-image": [
+        "text-to-image"
+      ],
+      "Reference image edit": [
+        "reference-image-edit"
+      ],
+      "Multi-reference generation": [
+        "multi-reference-generation"
+      ]
+    },
+    "Visual style and mood": {
+      "Realistic": [
+        "realistic-style"
+      ],
+      "Photorealistic": [
+        "photorealistic-style"
+      ],
+      "Naturalistic": [
+        "naturalistic-style"
+      ],
+      "Documentary Look": [
+        "documentary-look"
+      ],
+      "Raw / Gritty": [
+        "gritty-raw-look"
+      ],
+      "UGC-Style": [
+        "ugc-style-image"
+      ],
+      "Cinematic": [
+        "cinematic-style"
+      ],
+      "Dramatic": [
+        "dramatic-style"
+      ],
+      "Epic": [
+        "epic-scale"
+      ],
+      "High-Key": [
+        "high-key-lighting"
+      ],
+      "Low-Key": [
+        "low-key-lighting"
+      ],
+      "Natural Light": [
+        "natural-light"
+      ],
+      "Soft Light": [
+        "soft-light"
+      ],
+      "Hard Light": [
+        "hard-light"
+      ],
+      "Backlit / Silhouette": [
+        "backlight",
+        "silhouette-lighting"
+      ],
+      "Polished Commercial": [
+        "polished-commercial-style"
+      ],
+      "Luxury": [
+        "luxury-look"
+      ],
+      "Lifestyle": [
+        "lifestyle-look"
+      ],
+      "Studio Commercial": [
+        "studio-commercial-look"
+      ],
+      "Fashion Editorial": [
+        "fashion-editorial"
+      ],
+      "Minimalist": [
+        "minimalist-style"
+      ],
+      "Maximalist": [
+        "maximalist-style"
+      ],
+      "Rustic": [
+        "rustic-look"
+      ],
+      "Handcrafted": [
+        "handcrafted-look"
+      ],
+      "Black & White": [
+        "black-and-white"
+      ],
+      "Monochrome": [
+        "monochrome-palette"
+      ],
+      "Sepia": [
+        "sepia"
+      ],
+      "Pastel": [
+        "pastel-palette"
+      ],
+      "Desaturated": [
+        "desaturated-palette"
+      ],
+      "Saturated": [
+        "saturated-palette"
+      ],
+      "Neon": [
+        "neon-palette"
+      ],
+      "Earth Tones": [
+        "earth-tones"
+      ],
+      "Film Grain": [
+        "film-grain"
+      ],
+      "Super 8 / 16mm Look": [
+        "super-8-look",
+        "16mm-look"
+      ],
+      "VHS Look": [
+        "vhs-look"
+      ],
+      "Retro": [
+        "retro-look"
+      ],
+      "Cartoon": [
+        "cartoon"
+      ],
+      "Anime": [
+        "anime"
+      ],
+      "Comic Book": [
+        "comic-book-look"
+      ],
+      "Flat Illustration": [
+        "flat-illustration"
+      ],
+      "Line Art": [
+        "line-art"
+      ],
+      "Watercolor": [
+        "watercolor"
+      ],
+      "Painterly": [
+        "painterly-look"
+      ],
+      "Paper Craft": [
+        "paper-craft-look"
+      ],
+      "Chalkboard": [
+        "chalkboard-look"
+      ],
+      "Pixel Art": [
+        "pixel-art"
+      ],
+      "Photoreal CGI": [
+        "photoreal-cgi"
+      ],
+      "Stylized 3D": [
+        "stylized-3d"
+      ],
+      "Low-Poly": [
+        "low-poly-look"
+      ],
+      "Isometric": [
+        "isometric-look"
+      ],
+      "Cel Shading": [
+        "cel-shading"
+      ],
+      "Clay Look": [
+        "clay-look"
+      ],
+      "Toy-Like / Miniature Look": [
+        "toy-like-miniature-look"
+      ],
+      "Wireframe": [
+        "wireframe-look"
+      ],
+      "Whimsical": [
+        "whimsical-look"
+      ],
+      "Dreamlike": [
+        "dreamlike-look"
+      ],
+      "Surreal": [
+        "surreal-look"
+      ],
+      "Abstract": [
+        "abstract-look"
+      ],
+      "Glitch Art": [
+        "glitch-art"
+      ],
+      "Cyberpunk": [
+        "cyberpunk"
+      ],
+      "Steampunk": [
+        "steampunk"
+      ],
+      "Retrofuturism": [
+        "retrofuturism"
+      ],
+      "Dark Fantasy": [
+        "dark-fantasy"
+      ],
+      "Post-Apocalyptic": [
+        "post-apocalyptic-look"
+      ]
+    },
+    "Narrative method": {
+      "Linear": [
+        "linear-narrative"
+      ],
+      "Nonlinear": [
+        "nonlinear-narrative"
+      ],
+      "Reverse Chronology": [
+        "reverse-chronology"
+      ],
+      "Circular Narrative": [
+        "circular-narrative"
+      ],
+      "Frame Narrative": [
+        "frame-narrative"
+      ],
+      "Episodic": [
+        "episodic-narrative"
+      ],
+      "First-Person": [
+        "first-person-narration"
+      ],
+      "Third-Person": [
+        "third-person-narration"
+      ],
+      "Multiple Perspectives": [
+        "multiple-perspectives"
+      ],
+      "Unreliable Narrator": [
+        "unreliable-narrator"
+      ],
+      "Direct Address": [
+        "direct-address"
+      ],
+      "Character-Driven": [
+        "character-driven-story"
+      ],
+      "Plot-Driven": [
+        "plot-driven-story"
+      ],
+      "Problem–Solution": [
+        "problem-solution"
+      ],
+      "Process-Driven": [
+        "process-driven-narrative"
+      ],
+      "Progressive Reveal": [
+        "progressive-reveal"
+      ],
+      "Comparative": [
+        "comparative-narrative"
+      ],
+      "Voice-Over": [
+        "voice-over"
+      ],
+      "Dialogue-Driven": [
+        "dialogue-driven-narrative"
+      ],
+      "Visual / Text-Led Narrative": [
+        "visual-led-narrative",
+        "text-led-narrative"
+      ],
+      "Screenlife": [
+        "screenlife"
+      ],
+      "Found-Footage Fiction": [
+        "found-footage-fiction"
+      ],
+      "Mockumentary": [
+        "mockumentary"
+      ],
+      "Docudrama": [
+        "docudrama"
+      ],
+      "Question-and-answer narrative": [
+        "question-and-answer"
+      ]
+    },
+    "Camera language and shot design": {
+      "Extreme Wide Shot": [
+        "extreme-wide-shot"
+      ],
+      "Wide Shot": [
+        "wide-shot"
+      ],
+      "Full Shot": [
+        "full-shot"
+      ],
+      "Medium Shot": [
+        "medium-shot"
+      ],
+      "Medium Close-Up": [
+        "medium-close-up"
+      ],
+      "Close-Up": [
+        "close-up"
+      ],
+      "Extreme Close-Up": [
+        "extreme-close-up"
+      ],
+      "Eye-Level": [
+        "eye-level-angle"
+      ],
+      "High Angle": [
+        "high-angle"
+      ],
+      "Low Angle": [
+        "low-angle"
+      ],
+      "Top-Down / Overhead": [
+        "overhead-shot"
+      ],
+      "Dutch Angle": [
+        "dutch-angle"
+      ],
+      "Over-the-Shoulder / OTS": [
+        "over-the-shoulder-shot"
+      ],
+      "Point of View / POV": [
+        "point-of-view-shot"
+      ],
+      "Establishing Shot": [
+        "establishing-shot"
+      ],
+      "Master Shot": [
+        "master-shot"
+      ],
+      "Two-Shot": [
+        "two-shot"
+      ],
+      "Reaction Shot": [
+        "reaction-shot"
+      ],
+      "Insert": [
+        "insert-shot"
+      ],
+      "Cutaway": [
+        "cutaway"
+      ],
+      "B-Roll": [
+        "b-roll"
+      ],
+      "Locked-Off": [
+        "locked-off-shot"
+      ],
+      "Handheld": [
+        "handheld-camera"
+      ],
+      "Pan": [
+        "pan"
+      ],
+      "Tilt": [
+        "tilt"
+      ],
+      "Dolly In / Out": [
+        "dolly-in",
+        "dolly-out"
+      ],
+      "Truck / Slide": [
+        "truck-or-slide"
+      ],
+      "Tracking": [
+        "tracking-shot"
+      ],
+      "Orbit": [
+        "orbit-shot"
+      ],
+      "Jib / Crane": [
+        "crane-shot"
+      ],
+      "Zoom": [
+        "zoom"
+      ],
+      "Dolly Zoom": [
+        "dolly-zoom"
+      ],
+      "Wide-Angle": [
+        "wide-angle-lens"
+      ],
+      "Telephoto": [
+        "telephoto-lens"
+      ],
+      "Macro": [
+        "macro-lens"
+      ],
+      "Fisheye": [
+        "fisheye-lens"
+      ],
+      "Anamorphic": [
+        "anamorphic-lens"
+      ],
+      "Shallow / Deep Focus": [
+        "shallow-depth-of-field",
+        "deep-focus"
+      ],
+      "Rack Focus": [
+        "rack-focus"
+      ],
+      "Symmetrical Framing": [
+        "symmetrical-framing"
+      ],
+      "Negative Space": [
+        "negative-space"
+      ],
+      "Gimbal tracking": [
+        "gimbal-tracking"
+      ],
+      "Steadicam tracking": [
+        "steadicam-tracking"
+      ]
+    },
+    "Editing, time and sound": {
+      "Continuity Editing": [
+        "continuity-editing"
+      ],
+      "Discontinuity Editing": [
+        "discontinuity-editing"
+      ],
+      "Montage": [
+        "montage"
+      ],
+      "Cross-Cutting": [
+        "cross-cutting"
+      ],
+      "Associative Editing": [
+        "associative-editing"
+      ],
+      "Cut to the Beat": [
+        "cut-to-the-beat"
+      ],
+      "Fast / Slow-Paced Editing": [
+        "fast-paced-editing",
+        "slow-paced-editing"
+      ],
+      "Hard Cut": [
+        "hard-cut"
+      ],
+      "Jump Cut": [
+        "jump-cut"
+      ],
+      "Match Cut": [
+        "match-cut"
+      ],
+      "Cut on Action": [
+        "cut-on-action"
+      ],
+      "J-Cut": [
+        "j-cut"
+      ],
+      "L-Cut": [
+        "l-cut"
+      ],
+      "Fade": [
+        "fade"
+      ],
+      "Dissolve": [
+        "dissolve"
+      ],
+      "Wipe": [
+        "wipe"
+      ],
+      "Hidden Cut": [
+        "hidden-cut"
+      ],
+      "Long Take": [
+        "long-take"
+      ],
+      "One-Take": [
+        "one-take"
+      ],
+      "Slow Motion": [
+        "slow-motion"
+      ],
+      "Time-Lapse": [
+        "time-lapse"
+      ],
+      "Hyperlapse": [
+        "hyperlapse"
+      ],
+      "Speed Ramp": [
+        "speed-ramp"
+      ],
+      "Freeze Frame": [
+        "freeze-frame"
+      ],
+      "Reverse Motion": [
+        "reverse-motion"
+      ],
+      "Loop": [
+        "seamless-loop"
+      ],
+      "Split Screen": [
+        "split-screen"
+      ],
+      "Picture-in-Picture": [
+        "picture-in-picture"
+      ],
+      "Production Sound": [
+        "production-sound"
+      ],
+      "Voice-Over": [
+        "voice-over"
+      ],
+      "Dubbing": [
+        "dubbing"
+      ],
+      "Foley": [
+        "foley"
+      ],
+      "Ambience": [
+        "ambience"
+      ],
+      "Sound Design": [
+        "sound-design"
+      ],
+      "Music-Led": [
+        "music-led-structure"
+      ],
+      "SFX-Led": [
+        "effects-led-structure"
+      ],
+      "ASMR": [
+        "asmr-close-sound"
+      ],
+      "Spatial Audio": [
+        "spatial-audio"
+      ],
+      "Nonverbal Storytelling": [
+        "nonverbal-storytelling"
+      ]
+    },
+    "Exhibition and viewer experience": {
+      "Short-Form": [
+        "short-form-release"
+      ],
+      "Long-Form": [
+        "long-form-release"
+      ],
+      "Cutdown": [
+        "cutdown"
+      ],
+      "Episodic Release": [
+        "episodic-release"
+      ],
+      "On-Demand": [
+        "on-demand-video"
+      ],
+      "Interactive Video": [
+        "interactive-video"
+      ],
+      "Branching Video": [
+        "branching-narrative"
+      ],
+      "Shoppable Video": [
+        "shoppable-video"
+      ],
+      "Virtual Tour": [
+        "virtual-tour"
+      ],
+      "Stereoscopic 3D": [
+        "stereoscopic-3d"
+      ],
+      "VR": [
+        "virtual-reality"
+      ],
+      "AR": [
+        "augmented-reality"
+      ],
+      "Volumetric Video": [
+        "volumetric-video"
+      ],
+      "16:9": [
+        "landscape-16-9"
+      ],
+      "9:16": [
+        "portrait-9-16"
+      ],
+      "1:1": [
+        "square-1-1"
+      ],
+      "4:5": [
+        "portrait-4-5"
+      ],
+      "4:3": [
+        "classic-4-3"
+      ],
+      "2.39:1": [
+        "scope-2-39-1"
+      ],
+      "3:2": [
+        "photo-3-2"
+      ],
+      "21:9": [
+        "ultrawide-21-9"
+      ],
+      "Social story": [
+        "story-post"
+      ],
+      "Reels": [
+        "reel"
+      ],
+      "YouTube Shorts": [
+        "shorts-release"
+      ],
+      "Live broadcast": [
+        "livestream"
+      ],
+      "180-degree video": [
+        "180-degree-video"
+      ],
+      "360-degree video": [
+        "360-degree-video"
+      ]
+    },
+    "Lighting roles": {
+      "Key Light": [
+        "key-light"
+      ],
+      "Fill Light": [
+        "fill-light"
+      ],
+      "Negative Fill": [
+        "negative-fill"
+      ],
+      "Backlight": [
+        "backlight"
+      ],
+      "Rim / Edge Light": [
+        "rim-light"
+      ],
+      "Kicker": [
+        "kicker"
+      ],
+      "Hair Light": [
+        "hair-light"
+      ],
+      "Background Light": [
+        "background-light"
+      ],
+      "Accent Light": [
+        "accent-light"
+      ],
+      "Eye Light": [
+        "eye-light"
+      ],
+      "Ambient Light": [
+        "ambient-light"
+      ],
+      "Practical Light": [
+        "practical-light"
+      ],
+      "Motivated Lighting": [
+        "motivated-lighting"
+      ],
+      "Catchlight": [
+        "catchlight"
+      ]
+    },
+    "Direction and shadow": {
+      "Front Light": [
+        "front-light"
+      ],
+      "Three-Quarter Light": [
+        "three-quarter-light"
+      ],
+      "Side Light": [
+        "side-light"
+      ],
+      "Grazing Light": [
+        "grazing-light"
+      ],
+      "Back Three-Quarter Light": [
+        "back-three-quarter-light"
+      ],
+      "Backlight": [
+        "backlight"
+      ],
+      "Top / Overhead Light": [
+        "top-light"
+      ],
+      "Underlighting": [
+        "underlighting"
+      ],
+      "Cross Lighting": [
+        "cross-lighting"
+      ]
+    },
+    "Facial lighting patterns": {
+      "Loop Lighting": [
+        "loop-lighting"
+      ],
+      "Rembrandt Lighting": [
+        "rembrandt-lighting"
+      ],
+      "Split Lighting": [
+        "split-lighting"
+      ],
+      "Butterfly / Paramount Lighting": [
+        "butterfly-lighting"
+      ],
+      "Clamshell Lighting": [
+        "clamshell-lighting"
+      ],
+      "Broad Lighting": [
+        "broad-lighting"
+      ],
+      "Short Lighting": [
+        "short-lighting"
+      ]
+    },
+    "Scene lighting styles and setups": {
+      "High-Key": [
+        "high-key-lighting"
+      ],
+      "Low-Key": [
+        "low-key-lighting"
+      ],
+      "Chiaroscuro": [
+        "chiaroscuro"
+      ],
+      "Flat Lighting": [
+        "flat-lighting"
+      ],
+      "Naturalistic Lighting": [
+        "naturalistic-lighting"
+      ],
+      "Stylized Lighting": [
+        "stylized-lighting"
+      ],
+      "Window Light": [
+        "window-light"
+      ],
+      "Silhouette Lighting": [
+        "silhouette-lighting"
+      ],
+      "Volumetric Lighting": [
+        "volumetric-lighting"
+      ],
+      "Haze": [
+        "haze"
+      ],
+      "Patterned Lighting": [
+        "patterned-lighting"
+      ],
+      "Two-Tone Lighting": [
+        "two-tone-lighting"
+      ],
+      "Dynamic / Effect Lighting": [
+        "dynamic-lighting"
+      ],
+      "Reflective Product Lighting": [
+        "reflective-product-lighting"
+      ],
+      "Transmitted Light": [
+        "transmitted-light"
+      ]
+    },
+    "Light sources and control": {
+      "Open Shade": [
+        "open-shade"
+      ],
+      "Golden Hour": [
+        "golden-hour"
+      ],
+      "Blue Hour": [
+        "blue-hour"
+      ],
+      "Tungsten": [
+        "tungsten-lamp"
+      ],
+      "Balloon Light": [
+        "balloon-light"
+      ],
+      "Fresnel": [
+        "fresnel-lens"
+      ],
+      "Projection Attachment": [
+        "projection-attachment"
+      ],
+      "Snoot": [
+        "snoot"
+      ],
+      "Barn Doors": [
+        "barn-doors"
+      ],
+      "Grid / Eggcrate": [
+        "eggcrate-grid"
+      ],
+      "Softbox": [
+        "softbox"
+      ],
+      "Octabox": [
+        "octabox"
+      ],
+      "Stripbox": [
+        "stripbox"
+      ],
+      "Diffusion": [
+        "diffusion"
+      ],
+      "Diffusion Frame": [
+        "diffusion-frame"
+      ],
+      "Umbrella": [
+        "umbrella"
+      ],
+      "Lantern": [
+        "lantern-modifier"
+      ],
+      "Bounce": [
+        "bounce-lighting"
+      ],
+      "Book Light": [
+        "book-light"
+      ],
+      "Flag": [
+        "flag"
+      ],
+      "Solid": [
+        "solid"
+      ],
+      "Black Duvetyne": [
+        "black-duvetyne"
+      ],
+      "Net": [
+        "lighting-net"
+      ],
+      "Wire Scrim": [
+        "wire-scrim"
+      ],
+      "Gobo": [
+        "gobo"
+      ],
+      "Cucoloris / Cookie": [
+        "cucoloris"
+      ],
+      "Color Gel": [
+        "color-gel"
+      ],
+      "Dimmer": [
+        "dimmer"
+      ],
+      "Direct sunlight": [
+        "direct-sunlight"
+      ],
+      "Skylight": [
+        "skylight"
+      ],
+      "Overcast daylight": [
+        "overcast-light"
+      ],
+      "Ground or building bounce": [
+        "ground-or-building-bounce"
+      ],
+      "LED COB": [
+        "cob-led"
+      ],
+      "LED panel": [
+        "led-panel"
+      ],
+      "LED tube": [
+        "led-tube"
+      ],
+      "HMI": [
+        "hmi-lamp"
+      ],
+      "Fluorescent source": [
+        "fluorescent-lighting"
+      ],
+      "Stage and set fixtures": [
+        "stage-and-set-fixtures"
+      ],
+      "White reflector": [
+        "white-reflector"
+      ],
+      "Silver reflector": [
+        "silver-reflector"
+      ],
+      "White foam board": [
+        "white-foam-board"
+      ],
+      "Wall bounce": [
+        "wall-bounce"
+      ],
+      "Ceiling bounce": [
+        "ceiling-bounce"
+      ],
+      "Bounce fabric": [
+        "bounce-fabric"
+      ],
+      "Venetian blind breakup": [
+        "venetian-blind-breakup"
+      ],
+      "Branch or scenic breakup": [
+        "branch-or-scenic-breakup"
+      ],
+      "Correction gels": [
+        "cto-gel",
+        "ctb-gel"
+      ],
+      "Neutral-density lighting gel": [
+        "nd-lighting-gel"
+      ],
+      "DMX": [
+        "dmx-lighting-control"
+      ]
+    },
+    "Color, contrast and measurement": {
+      "CCT / Kelvin": [
+        "color-temperature"
+      ],
+      "White Balance": [
+        "white-balance"
+      ],
+      "Green–Magenta Tint": [
+        "green-magenta-tint"
+      ],
+      "CTO / CTB": [
+        "cto-gel",
+        "ctb-gel"
+      ],
+      "Stops": [
+        "exposure-stop"
+      ],
+      "Exposure Monitoring": [
+        "exposure-monitoring"
+      ],
+      "Waveform": [
+        "waveform-monitor"
+      ],
+      "False Color": [
+        "false-color"
+      ],
+      "Zebra": [
+        "zebra-patterns"
+      ],
+      "CRI / TLCI / SSI": [
+        "cri",
+        "tlci",
+        "ssi"
+      ],
+      "Flicker / Banding": [
+        "flicker-and-banding"
+      ],
+      "Light meter": [
+        "light-meter"
+      ],
+      "Color rendering index": [
+        "cri"
+      ],
+      "Television Lighting Consistency Index": [
+        "tlci"
+      ],
+      "Spectral Similarity Index": [
+        "ssi"
+      ]
+    },
+    "Shot design axes": {
+      "Style": [
+        "realistic-style",
+        "photorealistic-style",
+        "naturalistic-style",
+        "documentary-look",
+        "gritty-raw-look",
+        "ugc-style-image",
+        "cinematic-style",
+        "dramatic-style",
+        "epic-scale",
+        "polished-commercial-style",
+        "luxury-look",
+        "lifestyle-look",
+        "studio-commercial-look",
+        "fashion-editorial",
+        "minimalist-style",
+        "maximalist-style",
+        "rustic-look",
+        "handcrafted-look",
+        "cartoon",
+        "anime",
+        "comic-book-look",
+        "flat-illustration",
+        "line-art",
+        "watercolor",
+        "painterly-look",
+        "paper-craft-look",
+        "chalkboard-look",
+        "pixel-art",
+        "photoreal-cgi",
+        "stylized-3d",
+        "low-poly-look",
+        "isometric-look",
+        "cel-shading",
+        "clay-look",
+        "toy-like-miniature-look",
+        "wireframe-look",
+        "whimsical-look",
+        "dreamlike-look",
+        "surreal-look",
+        "abstract-look",
+        "glitch-art",
+        "cyberpunk",
+        "steampunk",
+        "retrofuturism",
+        "dark-fantasy",
+        "post-apocalyptic-look",
+        "oil-painting-look",
+        "pencil-sketch-look"
+      ],
+      "Facial expression": [
+        "neutral-attentive-face",
+        "gentle-smile",
+        "laughter",
+        "confident-smirk",
+        "serious-concentration",
+        "thoughtful-expression",
+        "serene-expression",
+        "surprise",
+        "concern",
+        "melancholy",
+        "anger",
+        "playful-wink",
+        "mid-sentence-expression"
+      ],
+      "Camera body": [
+        "smartphone-camera",
+        "dslr-camera",
+        "full-frame-mirrorless-camera",
+        "medium-format-camera",
+        "rangefinder-camera",
+        "cinema-camera",
+        "disposable-camera",
+        "instant-film-camera"
+      ],
+      "Shot size": [
+        "extreme-wide-shot",
+        "wide-shot",
+        "full-shot",
+        "medium-wide-shot",
+        "medium-shot",
+        "medium-close-up",
+        "close-up",
+        "extreme-close-up"
+      ],
+      "Camera angle": [
+        "eye-level-angle",
+        "high-angle",
+        "low-angle",
+        "overhead-shot",
+        "dutch-angle",
+        "over-the-shoulder-shot",
+        "point-of-view-shot",
+        "worm-s-eye-view",
+        "profile-view",
+        "three-quarter-view",
+        "selfie-viewpoint",
+        "mirror-selfie"
+      ],
+      "Lens": [
+        "wide-angle-lens",
+        "normal-lens",
+        "telephoto-lens",
+        "macro-lens",
+        "fisheye-lens",
+        "anamorphic-lens",
+        "prime-lens",
+        "zoom-lens",
+        "ultra-wide-rectilinear-lens",
+        "environmental-portrait-lens-choice",
+        "short-telephoto-portrait",
+        "tilt-shift-optics"
+      ],
+      "Depth of field": [
+        "shallow-depth-of-field",
+        "deep-focus",
+        "rack-focus",
+        "moderate-depth-of-field",
+        "aperture-control"
+      ],
+      "Motion and shutter": [
+        "locked-off-shot",
+        "handheld-camera",
+        "gimbal-tracking",
+        "steadicam-tracking",
+        "pan",
+        "tilt",
+        "dolly-in",
+        "dolly-out",
+        "truck-or-slide",
+        "tracking-shot",
+        "orbit-shot",
+        "crane-shot",
+        "zoom",
+        "dolly-zoom",
+        "whip-pan",
+        "frozen-motion",
+        "motion-blur",
+        "panning-exposure",
+        "long-exposure",
+        "multiple-exposure",
+        "double-exposure",
+        "natural-motion-cadence"
+      ],
+      "Lighting": [
+        "key-light",
+        "side-light",
+        "rembrandt-lighting",
+        "window-light",
+        "softbox",
+        "exposure-monitoring"
+      ],
+      "Detail and texture": [
+        "film-grain",
+        "super-8-look",
+        "16mm-look",
+        "vhs-look",
+        "retro-look",
+        "skin-texture",
+        "natural-imperfections",
+        "fabric-texture",
+        "dust-in-light",
+        "water-droplets",
+        "wear-and-patina",
+        "tack-sharp-detail",
+        "steam-and-smoke",
+        "daylight-color-negative-look",
+        "tungsten-night-film-look"
+      ],
+      "Palette": [
+        "black-and-white",
+        "monochrome-palette",
+        "sepia",
+        "pastel-palette",
+        "desaturated-palette",
+        "saturated-palette",
+        "neon-palette",
+        "earth-tones",
+        "warm-palette",
+        "cool-palette",
+        "complementary-palette",
+        "clean-neutral-palette",
+        "high-contrast"
+      ],
+      "Composition": [
+        "symmetrical-framing",
+        "rule-of-thirds",
+        "leading-lines",
+        "negative-space",
+        "frame-within-a-frame",
+        "diagonal-composition",
+        "text-safe-composition",
+        "knolling",
+        "foreground-layering",
+        "look-room",
+        "blocking",
+        "screen-direction",
+        "eyeline-match",
+        "action-continuity",
+        "reveal-by-occlusion"
+      ],
+      "Aspect ratio": [
+        "landscape-16-9",
+        "portrait-9-16",
+        "square-1-1",
+        "portrait-4-5",
+        "classic-4-3",
+        "scope-2-39-1",
+        "photo-3-2",
+        "ultrawide-21-9"
+      ]
+    },
+    "Screenplay development": {
+      "Beat sheet": [
+        "beat-sheet"
+      ],
+      "Three-act structure": [
+        "three-act-structure"
+      ],
+      "In medias res": [
+        "in-medias-res"
+      ],
+      "Flashback": [
+        "flashback"
+      ],
+      "Flash-forward": [
+        "flash-forward"
+      ],
+      "Midpoint reversal": [
+        "midpoint-reversal"
+      ],
+      "A and B stories": [
+        "a-and-b-stories"
+      ],
+      "Cause-and-effect chain": [
+        "cause-and-effect-chain"
+      ],
+      "Time pressure": [
+        "time-pressure"
+      ],
+      "Plant and misdirection": [
+        "plant-and-misdirection"
+      ],
+      "Character arc": [
+        "character-arc"
+      ],
+      "Character introduction": [
+        "character-introduction"
+      ],
+      "Scene heading": [
+        "scene-heading"
+      ],
+      "Action line": [
+        "action-line"
+      ],
+      "Audiovisual script": [
+        "audiovisual-script"
+      ],
+      "Dialogue as action": [
+        "dialogue-as-action"
+      ],
+      "Distinct character voice": [
+        "distinct-character-voice"
+      ],
+      "Exposition through behavior": [
+        "exposition-through-behavior"
+      ],
+      "Entering late and leaving early": [
+        "entering-late-and-leaving-early"
+      ],
+      "Geography reveal": [
+        "geography-reveal"
+      ],
+      "Prop business": [
+        "prop-business"
+      ],
+      "Entrance and exit blocking": [
+        "entrance-and-exit-blocking"
+      ],
+      "Silent visual payoff": [
+        "silent-visual-payoff"
+      ],
+      "Evidence-led documentary beat": [
+        "evidence-led-documentary-beat"
+      ],
+      "Thematic echo": [
+        "thematic-echo"
+      ],
+      "Story treatment": [
+        "story-treatment"
+      ]
+    }
+  }
+}

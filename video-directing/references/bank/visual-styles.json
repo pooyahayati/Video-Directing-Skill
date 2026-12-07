@@ -1,0 +1,918 @@
+{
+  "schema_version": 1,
+  "group": "look",
+  "title": "Representation, art direction and visual mood",
+  "levels": [
+    "project",
+    "sequence",
+    "shot"
+  ],
+  "targets": [
+    "brief",
+    "board",
+    "still",
+    "video"
+  ],
+  "guide": "Anchor a style with two or three visible decisions about form, materials, light and scale. Separate an appearance from the production method that could create it. Repeat identity-defining traits across a sequence and let movement obey the materials. Use the user's approved reference to resolve adjectives that could mean several looks.",
+  "cards": [
+    {
+      "id": "realistic-style",
+      "name": "Realistic style",
+      "aliases": [
+        "Realistic",
+        "realism"
+      ],
+      "meaning": "Objects and behavior follow plausible scale, surfaces and physical relationships.",
+      "choose_when": "Credibility is more important than a stylized medium.",
+      "switch_when": "For a subjective memory with impossible events, specify which physical rules change.",
+      "direction": "Keep actual chair height, contact shadows and hand-to-object proportions believable.",
+      "check": "The subject could occupy the pictured space without obvious scale or contact errors.",
+      "cues": {
+        "still": "The hand fits the real handle, the chair height is plausible and both cast contact shadows on the floor.",
+        "video": "When the hand lifts the handle, maintain credible joint movement, weight and contact with the door."
+      },
+      "checks": {
+        "still": "Compare hand, handle, chair height and contact shadows against the same physical space."
+      }
+    },
+    {
+      "id": "photorealistic-style",
+      "name": "Photorealistic style",
+      "aliases": [
+        "Photorealistic",
+        "photorealism"
+      ],
+      "meaning": "The image emulates the optical and material cues of a photograph.",
+      "choose_when": "A generated frame must sit beside photographed references.",
+      "switch_when": "If viewers might mistake reconstruction for recorded evidence, label its origin and keep source distinctions.",
+      "direction": "Match the real desk's lens perspective, edge softness and irregular paper reflections.",
+      "check": "Material response and geometry match the supplied photographic reference.",
+      "cues": {
+        "still": "Fine paper fibers, skin pores and a physically coherent reflection make the close-up resemble a photographed tabletop.",
+        "video": "As the hand turns the paper, keep its grain attached to the sheet and move the window reflection according to the angle."
+      },
+      "checks": {
+        "still": "Check surface grain, reflections and contact points at the scale of the final image."
+      }
+    },
+    {
+      "id": "naturalistic-style",
+      "name": "Naturalistic style",
+      "aliases": [
+        "Naturalistic",
+        "everyday look"
+      ],
+      "meaning": "Performance, staging and surface treatment suggest ordinary observed life.",
+      "choose_when": "A small human gesture matters more than visible artifice.",
+      "switch_when": "For an instructional diagram, simplify distracting everyday detail.",
+      "direction": "Let the sleeves bunch at the wrists and the reader pause naturally before turning the page.",
+      "check": "Behavior and environment feel inhabited rather than arranged for display.",
+      "cues": {
+        "still": "The maker wears a creased apron in a working room lit mainly by its actual window.",
+        "video": "Let the maker find the tool with an ordinary unhurried gesture. Keep the surroundings plausibly lived in."
+      },
+      "checks": {
+        "still": "The apron, window and work setting are consistent with an ordinary working day."
+      }
+    },
+    {
+      "id": "documentary-look",
+      "name": "Documentary look",
+      "aliases": [
+        "Observational look"
+      ],
+      "meaning": "Available-looking light, responsive framing and specific location details suggest observation.",
+      "choose_when": "The camera should feel present at an unfolding event.",
+      "switch_when": "When an invented scene is presented in this look, distinguish its fictional or reconstructed status.",
+      "direction": "Hold from the workshop doorway and reframe only when the maker moves out of view.",
+      "check": "The point of observation and reason to reframe are credible.",
+      "cues": {
+        "still": "A mid-distance observer sees the maker reacting to real work, with useful surroundings left in frame.",
+        "video": "Stay with the uninterrupted action. Allow a small operator correction when the maker reaches unexpectedly."
+      },
+      "checks": {
+        "still": "The frame contains enough unforced environmental evidence to explain the observed work."
+      }
+    },
+    {
+      "id": "gritty-raw-look",
+      "name": "Gritty raw look",
+      "aliases": [
+        "Raw",
+        "gritty"
+      ],
+      "meaning": "Visible wear, selective grain and rougher tonal transitions give a lived-in appearance.",
+      "choose_when": "Evidence of physical effort or an unpolished location supports the story.",
+      "switch_when": "For exact surface inspection, remove overlays that obscure the actual marks.",
+      "direction": "Emphasize scuffed floorboards, frayed cuffs and uneven light near the service entrance.",
+      "check": "Texture belongs to specific surfaces and does not mask the important detail.",
+      "cues": {
+        "still": "Scuffed concrete, worn paint and uneven practical light retain the hand and key detail in the shadows.",
+        "video": "Follow the worker through uneven practical light while keeping the essential hand movement readable."
+      },
+      "checks": {
+        "still": "Wear and rough light establish the setting while the essential hand detail remains clear."
+      }
+    },
+    {
+      "id": "ugc-style-image",
+      "name": "UGC-style image",
+      "aliases": [
+        "UGC-style",
+        "phone-candid look"
+      ],
+      "meaning": "Candid framing and a personal recording perspective evoke a user's own clip.",
+      "choose_when": "The story is a firsthand observation or must match real phone footage.",
+      "switch_when": "For formal testimony retain provenance and do not fabricate an endorsement.",
+      "direction": "Frame from arm's reach and allow a small correction when the friend lifts the object.",
+      "check": "The viewpoint and reaction speed fit a plausible person holding the phone.",
+      "cues": {
+        "still": "The arm's-length framing is slightly informal. The item is visible beside the speaker in a recognizable home setting.",
+        "video": "The speaker raises the item into view and makes one small framing correction in a casual handheld shot."
+      },
+      "checks": {
+        "still": "The framing suggests a person filming themself and still includes the item they intend to show."
+      }
+    },
+    {
+      "id": "cinematic-style",
+      "name": "Cinematic style",
+      "aliases": [
+        "Cinematic look"
+      ],
+      "meaning": "A coordinated look built through staging, light, framing and motivated coverage.",
+      "choose_when": "A sequence needs deliberate visual hierarchy or a recurring image motif.",
+      "switch_when": "The word alone specifies little. Pick a visible framing choice and light relationship.",
+      "direction": "Hold the reader small beside the bright doorway, then cut close when the letter changes hands.",
+      "check": "Scale and light direct attention to the actual story turn.",
+      "cues": {
+        "still": "A narrow window models the reader against a layered dark doorway. The waiting hand occupies the clear foreground.",
+        "video": "Hold on the foreground hand until it opens, then let depth and the doorway guide our attention toward the reader."
+      },
+      "checks": {
+        "still": "The chosen light and depth direct attention from the hand to the reader."
+      }
+    },
+    {
+      "id": "dramatic-style",
+      "name": "Dramatic style",
+      "aliases": [
+        "Dramatic"
+      ],
+      "meaning": "Contrast, withheld information or selective emphasis gives one beat pronounced weight.",
+      "choose_when": "A choice or revelation should feel consequential.",
+      "switch_when": "If every beat is equally intense, reduce contrast around the setup.",
+      "direction": "Leave the face partly concealed until the character steps into the lamp pool to answer.",
+      "check": "A specific story change earns the visual emphasis.",
+      "cues": {
+        "still": "One face catches the stronger light across a wide empty gap to the other person.",
+        "video": "Maintain the empty gap until the first person crosses it in response to the news."
+      },
+      "checks": {
+        "still": "The bright face and empty intervening space make the relationship readable."
+      }
+    },
+    {
+      "id": "epic-scale",
+      "name": "Epic scale",
+      "aliases": [
+        "Epic"
+      ],
+      "meaning": "Large environment, layered depth and scale references enlarge perceived stakes.",
+      "choose_when": "A journey or gathering must feel larger than one person.",
+      "switch_when": "For an intimate private decision, begin or return to human-scale detail.",
+      "direction": "Place a single walker beneath the ridge line and reveal the distant procession beyond.",
+      "check": "Foreground reference and depth layers communicate scale.",
+      "cues": {
+        "still": "A line of travelers appears tiny beneath the enormous arched structure, with several depth layers for scale.",
+        "video": "Let the travelers cross slowly against the vast stable arch so their motion reveals the scale."
+      },
+      "checks": {
+        "still": "A person provides a recognizable scale reference against the much larger architecture."
+      }
+    },
+    {
+      "id": "polished-commercial-style",
+      "name": "Polished commercial style",
+      "aliases": [
+        "Polished commercial"
+      ],
+      "meaning": "Controlled reflections, clean edges and purposeful staging prioritize an object's read.",
+      "choose_when": "A distinctive feature must be seen clearly and attractively.",
+      "switch_when": "Where authenticity depends on wear or use, retain real marks and working hands.",
+      "direction": "Shape a clean edge reflection and let a real hand demonstrate the hinge once.",
+      "check": "The featured object remains accurate and the feature is unmistakable.",
+      "cues": {
+        "still": "The product edge, surface finish and real label are crisp against a controlled graduated background.",
+        "video": "Rotate the product through one clean reveal, keeping the label legible and reflections controlled."
+      },
+      "checks": {
+        "still": "The edge, surface finish and approved mark survive the polished lighting treatment."
+      }
+    },
+    {
+      "id": "luxury-look",
+      "name": "Luxury look",
+      "aliases": [
+        "Luxury"
+      ],
+      "meaning": "Restraint, controlled highlight rolloff and material contrast suggest craft and rarity.",
+      "choose_when": "A premium material or deliberate gesture needs patient observation.",
+      "switch_when": "For an everyday practical comparison, excess gloss can hide evidence. Use neutral light.",
+      "direction": "Hold on the seam where brushed metal meets matte wood and let one highlight describe it.",
+      "check": "Premium character comes from visible material and finish rather than extra decoration.",
+      "cues": {
+        "still": "Dark velvet separates the polished clasp from the restrained background. The metal edge carries one fine highlight.",
+        "video": "Let the clasp rotate slowly enough for one highlight to travel across the workmanship."
+      },
+      "checks": {
+        "still": "The fine highlight reveals the clasp workmanship and separates it from the dark fabric."
+      }
+    },
+    {
+      "id": "lifestyle-look",
+      "name": "Lifestyle look",
+      "aliases": [
+        "Lifestyle"
+      ],
+      "meaning": "A subject is shown in a credible daily activity and environment.",
+      "choose_when": "Use, scale or personal context matters.",
+      "switch_when": "If decor competes with the subject, reduce props and anchor one action.",
+      "direction": "Place the cup beside a working notebook as the reader moves it aside to write.",
+      "check": "The object is used naturally within the scene.",
+      "cues": {
+        "still": "A person uses the mug at a real breakfast table, with a folded newspaper and crumbs supporting the setting.",
+        "video": "The person sets the mug beside the newspaper and turns a page, keeping the familiar morning rhythm."
+      },
+      "checks": {
+        "still": "The ordinary action, props and room belong to the same usable situation."
+      }
+    },
+    {
+      "id": "studio-commercial-look",
+      "name": "Studio commercial look",
+      "aliases": [
+        "Studio commercial"
+      ],
+      "meaning": "A deliberately built, controlled set isolates a subject and key features.",
+      "choose_when": "Repeatable coverage or clean feature comparison matters.",
+      "switch_when": "A story about lived use may need a real environment or a contextual insert.",
+      "direction": "Keep the background sweep quiet and light the rotating silhouette consistently.",
+      "check": "Shape, markings and scale survive every angle.",
+      "cues": {
+        "still": "The bottle is centered on a seamless studio sweep with a clear outline, controlled shadow and readable label.",
+        "video": "Let the bottle make one small turn against the seamless background while its base and label remain stable."
+      },
+      "checks": {
+        "still": "The outline, ground shadow and label stay clear against the controlled sweep."
+      }
+    },
+    {
+      "id": "fashion-editorial",
+      "name": "Fashion editorial",
+      "meaning": "Stylized poses, silhouette and designed negative space express an editorial concept.",
+      "choose_when": "Wardrobe, movement or character attitude is the subject.",
+      "switch_when": "When a garment's actual construction is the evidence, add clear front and detail coverage.",
+      "direction": "Let the coat hem draw a clean diagonal as the model turns against the plain wall.",
+      "check": "The pose communicates the concept while the garment remains identifiable.",
+      "cues": {
+        "still": "A strong diagonal pose relates the cut of the garment to the staircase. The key seam remains visible.",
+        "video": "The model changes weight once so the garment's silhouette opens against the stairs."
+      },
+      "checks": {
+        "still": "The pose reveals the important seam and relates it to the stair geometry."
+      }
+    },
+    {
+      "id": "minimalist-style",
+      "name": "Minimalist style",
+      "aliases": [
+        "Minimalist",
+        "minimal"
+      ],
+      "meaning": "A small set of shapes, colors and props isolates the decisive action.",
+      "choose_when": "A simple form or single change should carry attention.",
+      "switch_when": "If removing context makes the action cryptic, restore one meaningful environmental anchor.",
+      "direction": "Keep one chair, one envelope and the doorway. Leave space between them for the entrance.",
+      "check": "Every remaining element supports the beat and the space is understandable.",
+      "cues": {
+        "still": "One spool, one thread and an uninterrupted pale surface direct attention to the knot.",
+        "video": "Hold the uncluttered frame while the thread gently tightens. The knot remains the only point of change."
+      },
+      "checks": {
+        "still": "The knot is easy to find and the empty surface reinforces that choice."
+      }
+    },
+    {
+      "id": "maximalist-style",
+      "name": "Maximalist style",
+      "aliases": [
+        "Maximalist"
+      ],
+      "meaning": "Dense patterns, colors and objects create a deliberately layered frame.",
+      "choose_when": "Abundance or a collecting personality matters.",
+      "switch_when": "If the essential clue disappears, create a local contrast or simplify its surrounding area.",
+      "direction": "Fill the shelves with mismatched objects but isolate the missing object's clean outline in dust.",
+      "check": "The eye can still locate the narrative priority.",
+      "cues": {
+        "still": "Dense patterned fabrics and objects fill the workshop, with a clear tonal opening around the actor's face.",
+        "video": "Let the actor move through the layered patterns while a clear patch of light keeps the face easy to follow."
+      },
+      "checks": {
+        "still": "The face remains identifiable among the competing patterns and objects."
+      }
+    },
+    {
+      "id": "rustic-look",
+      "name": "Rustic look",
+      "aliases": [
+        "Rustic"
+      ],
+      "meaning": "Unpolished materials, worn timber and practical objects suggest a particular working environment.",
+      "choose_when": "Material age and local making are part of the subject.",
+      "switch_when": "Avoid invented age or generic rural props when the real location differs. Use actual references.",
+      "direction": "Place the bowl on the rough plank bench with tool marks from the reference.",
+      "check": "Patina and props belong to the same setting and period.",
+      "cues": {
+        "still": "Unfinished wood, coarse linen and a chipped ceramic bowl show distinct handmade wear.",
+        "video": "The hand moves the bowl along the rough table. Maintain the material textures and grounded contact."
+      },
+      "checks": {
+        "still": "Wood, linen and ceramic retain distinct material and wear characteristics."
+      }
+    },
+    {
+      "id": "handcrafted-look",
+      "name": "Handcrafted look",
+      "aliases": [
+        "Handcrafted"
+      ],
+      "meaning": "Visible irregular edges, joints or marks reveal human making.",
+      "choose_when": "The process or maker's touch should be felt.",
+      "switch_when": "If precision is a required factual feature, keep geometry exact and place variation in surface finish.",
+      "direction": "Leave faint pencil marks at the fold and small differences between cut paper edges.",
+      "check": "Irregularities follow a credible making process and do not change identity.",
+      "cues": {
+        "still": "Uneven paper edges, visible stitches and a small tool mark distinguish the handmade object.",
+        "video": "As the object turns, the same irregular stitch and tool mark remain anchored to its surface."
+      },
+      "checks": {
+        "still": "The handmade object's identifying irregularities appear at the specified locations."
+      }
+    },
+    {
+      "id": "cartoon",
+      "name": "Cartoon",
+      "meaning": "Simplified shapes and expressive poses communicate quickly.",
+      "choose_when": "Gesture or a visual gag should read in silhouette.",
+      "switch_when": "When factual proportions matter, keep a reference drawing or choose a more literal rendering.",
+      "direction": "Give the figure a clear silhouette and hold the anticipation pose before the jump.",
+      "check": "The pose reads at thumbnail size and proportions stay consistent.",
+      "cues": {
+        "still": "A clear drawn silhouette and simple expressive hands make the character's hesitation readable.",
+        "video": "Anticipate the reach with a small backward lean, extend the arm and settle into a clean final pose."
+      },
+      "checks": {
+        "still": "The pose reads in silhouette and the hand outlines communicate the hesitation."
+      }
+    },
+    {
+      "id": "anime",
+      "name": "Anime",
+      "meaning": "A family of drawn animation looks using designed line, shape and timing conventions.",
+      "choose_when": "Stylized staging or expressive held poses fit the brief.",
+      "switch_when": "Specify line weight, shading and timing rather than assuming one universal anime look.",
+      "direction": "Use clean variable contours, flat shadow shapes and a held glance before the moving sleeve.",
+      "check": "Line quality, color blocks and character proportions match between shots.",
+      "cues": {
+        "still": "The character's focused eyes and distinctive silhouette read against a restrained painted background.",
+        "video": "Hold the gaze for a beat, then give the hand one clean decisive movement while preserving the drawn character design."
+      },
+      "checks": {
+        "still": "The eyes and character silhouette remain identifiable against the painted background."
+      }
+    },
+    {
+      "id": "comic-book-look",
+      "name": "Comic-book look",
+      "aliases": [
+        "Comic book"
+      ],
+      "meaning": "Inked contour, panel composition and graphic value shapes suggest printed comics.",
+      "choose_when": "A sequence benefits from decisive poses and graphic transitions.",
+      "switch_when": "If exact text is essential, add it as editable lettering rather than relying on generated glyphs.",
+      "direction": "Block the figure in bold black shapes and reserve a clean upper corner for the caption.",
+      "check": "Panel hierarchy remains clear and lettering has a readable place.",
+      "cues": {
+        "still": "Bold ink contours and a controlled halftone shadow define the subject inside a clear panel composition.",
+        "video": "Keep the ink line weight and halftone scale stable as the figure moves from one expressive pose to the next."
+      },
+      "checks": {
+        "still": "Contour weight and halftone preserve the focal feature at final display size."
+      }
+    },
+    {
+      "id": "flat-illustration",
+      "name": "Flat illustration",
+      "meaning": "Flat color fields and simplified shapes minimize modeled depth.",
+      "choose_when": "An explainer needs immediate visual hierarchy.",
+      "switch_when": "For a material demonstration add a detail view or use photographed evidence.",
+      "direction": "Separate the three process stages with distinct silhouettes and a restrained color set.",
+      "check": "The viewer can identify each stage without texture or shading.",
+      "cues": {
+        "still": "Three separated flat color shapes describe the hand, ring and base with a clear overlap order.",
+        "video": "Move the blue ring over the base using clean silhouette changes and stable flat colors."
+      },
+      "checks": {
+        "still": "The hand, ring and base remain distinct through overlap and color alone."
+      }
+    },
+    {
+      "id": "line-art",
+      "name": "Line art",
+      "meaning": "Contours and selected interior strokes describe form.",
+      "choose_when": "Construction, gesture or a diagram needs clean emphasis.",
+      "switch_when": "If overlapping shapes become ambiguous, vary line weight or introduce a selective fill.",
+      "direction": "Give the outer contour a heavier stroke and keep fine fold lines light.",
+      "check": "Important construction lines remain readable at output size.",
+      "cues": {
+        "still": "The broken thread, fingertips and spool are defined with economical continuous lines against a plain ground.",
+        "video": "Animate the pull with steady line weight and preserve the gap between the thread and fingers until contact."
+      },
+      "checks": {
+        "still": "The knot, fingertips and free thread can be followed through the linework."
+      }
+    },
+    {
+      "id": "watercolor",
+      "name": "Watercolor",
+      "meaning": "Translucent washes, paper texture and pigment edges define the appearance.",
+      "choose_when": "Memory, atmosphere or a gentle transition suits soft boundaries.",
+      "switch_when": "For exact object geometry, retain a precise contour or use a literal insert.",
+      "direction": "Let the sky wash bleed into the paper while the roofline stays defined.",
+      "check": "Pigment behavior and paper grain are consistent across the frame.",
+      "cues": {
+        "still": "Soft pigment blooms at the edges of the wash around a recognizable red kite on textured paper.",
+        "video": "Keep the paper fixed and let washes drift subtly within the kite's silhouette as it lifts."
+      },
+      "checks": {
+        "still": "Color blooms stay compatible with the visible paper and the kite remains recognizable."
+      }
+    },
+    {
+      "id": "painterly-look",
+      "name": "Painterly look",
+      "aliases": [
+        "Painterly"
+      ],
+      "meaning": "Visible brush decisions simplify light, edges and surface into masses.",
+      "choose_when": "The piece should invite interpretation rather than literal measurement.",
+      "switch_when": "When likeness or mechanism is critical, lock silhouette and landmarks before stylizing brushwork.",
+      "direction": "Build the coat from broad brush shapes and keep the hand-letter contact edge crisp.",
+      "check": "The important outline survives the chosen brush scale.",
+      "cues": {
+        "still": "Broad painted strokes form the coat while a smaller crisp edge identifies the hand on the letter.",
+        "video": "Maintain the direction and scale of the brushwork as the hand withdraws from the letter."
+      },
+      "checks": {
+        "still": "Brush scale varies enough for the letter-hand contact to remain clear."
+      }
+    },
+    {
+      "id": "paper-craft-look",
+      "name": "Paper craft look",
+      "aliases": [
+        "Paper craft"
+      ],
+      "meaning": "Layered cut surfaces, fibers and cast shadows suggest assembled paper.",
+      "choose_when": "An object or landscape should feel physically handmade.",
+      "switch_when": "If layers bend like rubber, specify hinges or stiff cut edges.",
+      "direction": "Build the little house from stacked card with a thin shadow under every raised layer.",
+      "check": "Edges, thickness and movement agree with paper construction.",
+      "cues": {
+        "still": "Layered paper pieces cast small real-looking shadows, and cut edges distinguish the separate parts.",
+        "video": "Move the paper arm at its hinge, keeping the layered order and the shadow attached to the cut edge."
+      },
+      "checks": {
+        "still": "Cut edges, layering and their small shadows agree on which piece sits above another."
+      }
+    },
+    {
+      "id": "chalkboard-look",
+      "name": "Chalkboard look",
+      "aliases": [
+        "Chalkboard"
+      ],
+      "meaning": "Chalk strokes, dust and erasure traces evoke a board drawing.",
+      "choose_when": "An explanatory idea is built one mark at a time.",
+      "switch_when": "For exact dense text, composite approved typography or diagrams in post.",
+      "direction": "Let one chalk line extend from the wheel to its label on a dark matte board.",
+      "check": "New strokes remain consistent and earlier diagram geometry stays fixed.",
+      "cues": {
+        "still": "White chalk lines on a dusty dark board show the two ring positions with a legible gap.",
+        "video": "Draw the route of the ring one stroke at a time. Let a faint trace remain when the first mark is erased."
+      },
+      "checks": {
+        "still": "Both positions of the ring and the instructional gap are legible against the dusty board."
+      }
+    },
+    {
+      "id": "pixel-art",
+      "name": "Pixel art",
+      "aliases": [
+        "Pixel-art"
+      ],
+      "meaning": "Shapes and motion are quantized to a deliberate pixel grid and palette.",
+      "choose_when": "A game-like or low-resolution graphic language fits the piece.",
+      "switch_when": "For smooth photographic hair or precise small lettering choose a different treatment.",
+      "direction": "Move the small figure in clean grid-aligned steps with a limited palette.",
+      "check": "Pixel scale stays stable and edges do not dissolve into inconsistent fine detail.",
+      "cues": {
+        "still": "A small consistent pixel grid defines the character, handle and distinct contact point.",
+        "video": "Move the character along the same pixel grid. Keep sprite proportions and palette stable between frames."
+      },
+      "checks": {
+        "still": "The character and handle align to the same grid and their contact point can be located."
+      }
+    },
+    {
+      "id": "photoreal-cgi",
+      "name": "Photoreal CGI",
+      "aliases": [
+        "Photorealistic CGI"
+      ],
+      "meaning": "Synthetic 3D surfaces, lighting and optics are designed to read as photographed.",
+      "choose_when": "A difficult view must match real-world geometry and material.",
+      "switch_when": "Without evidence for an unseen side, use a confirmed model or restrict the angle.",
+      "direction": "Match the verified shape and let the softbox reflection wrap naturally around the curved surface.",
+      "check": "Silhouette, contacts, reflection and scale agree across angles.",
+      "cues": {
+        "still": "A rendered glass edge has plausible thickness, reflection, refraction and contact on the table.",
+        "video": "As the camera moves around the glass, let reflections and refractions change with the view while thickness persists."
+      },
+      "checks": {
+        "still": "The glass thickness, refraction and contact are consistent with the placed object."
+      }
+    },
+    {
+      "id": "stylized-3d",
+      "name": "Stylized 3D",
+      "meaning": "Three-dimensional form is intentionally simplified in shape, surface or shading.",
+      "choose_when": "Readable motion and clear silhouettes matter more than literal detail.",
+      "switch_when": "If educational accuracy depends on a mechanism, preserve its working proportions.",
+      "direction": "Use rounded blocks and broad material zones, keeping the hinge position exact.",
+      "check": "Motion remains physically understandable despite shape simplification.",
+      "cues": {
+        "still": "Rounded forms, simplified materials and a readable silhouette give the character a consistent sculpted design.",
+        "video": "Preserve the solid character proportions as the hand makes a broad, legible gesture."
+      },
+      "checks": {
+        "still": "Simplified form and materials still describe a coherent solid character."
+      }
+    },
+    {
+      "id": "low-poly-look",
+      "name": "Low-poly look",
+      "aliases": [
+        "Low-poly"
+      ],
+      "meaning": "A visible faceted mesh reduces smooth surfaces to polygonal planes.",
+      "choose_when": "Graphic form, abstraction or economical geometry is the style.",
+      "switch_when": "For smooth reflective product surfaces use higher-fidelity geometry.",
+      "direction": "Let broad polygon facets catch different shades as the object turns.",
+      "check": "Facets remain attached to form without random tessellation changes.",
+      "cues": {
+        "still": "Large flat facets describe the object. A few planes are enough to identify the handle and its notch.",
+        "video": "As the object rotates, facet boundaries stay fixed on its surface and light shifts across their planes."
+      },
+      "checks": {
+        "still": "The important handle and notch remain readable within the faceted silhouette."
+      }
+    },
+    {
+      "id": "isometric-look",
+      "name": "Isometric look",
+      "aliases": [
+        "Isometric"
+      ],
+      "meaning": "Parallel axes and consistent scale suggest a diagrammatic three-quarter world.",
+      "choose_when": "Spatial relationships or systems need clear comparison.",
+      "switch_when": "For subjective depth and foreshortening choose normal perspective.",
+      "direction": "Show all workstations on aligned parallel axes from one elevated diagram view.",
+      "check": "Parallel edges stay parallel and scale is consistent across the layout.",
+      "cues": {
+        "still": "A small room is shown from a consistent elevated parallel view, with the workbench and door clearly placed.",
+        "video": "Keep the parallel projection fixed as the worker walks between the bench and door."
+      },
+      "checks": {
+        "still": "The room and objects share the same parallel projection and consistent scale."
+      }
+    },
+    {
+      "id": "cel-shading",
+      "name": "Cel shading",
+      "meaning": "Discrete shade bands emulate drawn shading on modeled forms.",
+      "choose_when": "A dimensional character must retain a graphic animated look.",
+      "switch_when": "For soft translucent skin use continuous shading instead.",
+      "direction": "Give the face a single clean shadow band that moves with the key as the head turns.",
+      "check": "Bands follow surface planes without flickering between frames.",
+      "cues": {
+        "still": "Two deliberate shadow bands and a crisp outline describe the sleeve under a side light.",
+        "video": "As the arm bends, the flat shadow boundary moves with the form while the line weight stays consistent."
+      },
+      "checks": {
+        "still": "Shadow bands fall on the intended planes and the outline preserves the sleeve shape."
+      }
+    },
+    {
+      "id": "clay-look",
+      "name": "Clay look",
+      "aliases": [
+        "Clay aesthetic"
+      ],
+      "meaning": "Soft sculpted forms, fingerprints and matte surfaces imply modeled clay.",
+      "choose_when": "A playful tactile world benefits from handmade variation.",
+      "switch_when": "For hard mechanical tolerances keep interfaces rigid or change material style.",
+      "direction": "Leave thumb impressions around the rounded figure and a slight compression where its foot lands.",
+      "check": "Surface marks stay attached as the form moves.",
+      "cues": {
+        "still": "The rounded figure retains small thumb impressions and a readable gap between its arms.",
+        "video": "Let the figure lift one arm with slight handmade variation. Fingerprints and clay volume stay coherent."
+      },
+      "checks": {
+        "still": "Finger impressions and rounded volume describe the same material across the figure."
+      }
+    },
+    {
+      "id": "toy-like-miniature-look",
+      "name": "Toy-like miniature look",
+      "aliases": [
+        "Toy-like",
+        "miniature look"
+      ],
+      "meaning": "Simplified construction, small-scale cues and designed finishes suggest a model world.",
+      "choose_when": "The story is viewed as a tabletop or child's imagined setting.",
+      "switch_when": "When viewers must believe full scale, avoid excessive depth blur and scale-breaking texture.",
+      "direction": "Show molded seams and a small painted door hinge on the model building.",
+      "check": "Material size, seams and depth cues support the intended scale.",
+      "cues": {
+        "still": "A small model room shows chunky hinges, simplified surfaces and scale-giving seams.",
+        "video": "Move the tiny hinged door through one believable arc and let the miniature room stay stable around it."
+      },
+      "checks": {
+        "still": "Hinges, seams and proportions provide a consistent scale cue."
+      }
+    },
+    {
+      "id": "wireframe-look",
+      "name": "Wireframe look",
+      "aliases": [
+        "Wireframe"
+      ],
+      "meaning": "Visible structural edges describe a mesh rather than its finished surface.",
+      "choose_when": "An explainer needs to expose construction, topology or transition to a rendered surface.",
+      "switch_when": "If hidden edges obscure the subject, reduce rear edges or return to a solid surface.",
+      "direction": "Reveal the outer mesh lines first, then shade the assembled volume on the final hold.",
+      "check": "Edge topology stays coherent as the object rotates.",
+      "cues": {
+        "still": "A legible mesh follows the curved shell, with enough separation to read the front surface.",
+        "video": "Rotate the shell so the mesh reveals curvature without slipping relative to the geometry."
+      },
+      "checks": {
+        "still": "The mesh follows the shell's curvature and the visible front surface reads clearly."
+      }
+    },
+    {
+      "id": "whimsical-look",
+      "name": "Whimsical look",
+      "aliases": [
+        "Whimsical"
+      ],
+      "meaning": "Playful proportions and small surprising details suggest lightness.",
+      "choose_when": "A curious or childlike discovery should feel inviting.",
+      "switch_when": "For a solemn account, keep the surprise in a restrained detail or remove it.",
+      "direction": "Let the crooked paper houses lean toward the passing kite as if watching it.",
+      "check": "The playful rule is consistent and the action remains readable.",
+      "cues": {
+        "still": "A tiny umbrella shelters one ordinary cup. The playful scale contrast is immediately readable.",
+        "video": "Let one drop slide off the tiny umbrella into the cup, keeping the playful rule consistent."
+      },
+      "checks": {
+        "still": "The disproportionate umbrella and ordinary cup form one understandable visual joke."
+      }
+    },
+    {
+      "id": "dreamlike-look",
+      "name": "Dreamlike look",
+      "aliases": [
+        "Dreamlike"
+      ],
+      "meaning": "Soft transitions or altered spatial and temporal logic evoke subjective experience.",
+      "choose_when": "A memory or uncertain perception is being entered.",
+      "switch_when": "For clear instructions preserve spatial continuity and mark the return to reality.",
+      "direction": "Let the hallway lengthen softly while the same door handle anchors the memory.",
+      "check": "Viewers recognize the shift in state and the recurring anchor.",
+      "cues": {
+        "still": "Two familiar rooms meet at a soft-lit doorway with an ambiguous horizon and one sharply recognizable chair.",
+        "video": "Move toward the doorway as the far room changes softly. Keep the chair as a stable orientation point."
+      },
+      "checks": {
+        "still": "The chair remains identifiable across the deliberately ambiguous spatial cues."
+      }
+    },
+    {
+      "id": "surreal-look",
+      "name": "Surreal look",
+      "aliases": [
+        "Surreal"
+      ],
+      "meaning": "Clear, often precise images combine things that cannot ordinarily coexist.",
+      "choose_when": "An impossible relationship expresses an idea or conflict.",
+      "switch_when": "If the audience needs literal evidence, mark the passage as imagined.",
+      "direction": "Open the small desk drawer onto a field of full-sized trees while the hand stays real.",
+      "check": "One legible impossibility organizes the image.",
+      "cues": {
+        "still": "A door stands upright across a smooth pond, with a clear reflection that makes the impossible placement legible.",
+        "video": "The figure opens the freestanding door on the water. Its reflection responds coherently to the impossible action."
+      },
+      "checks": {
+        "still": "The impossible object placement is easy to locate and the reflection tells the same story."
+      }
+    },
+    {
+      "id": "abstract-look",
+      "name": "Abstract look",
+      "aliases": [
+        "Abstract style"
+      ],
+      "meaning": "Color, rhythm, texture or shape replaces literal depiction.",
+      "choose_when": "An emotional or musical relationship is the subject.",
+      "switch_when": "When viewers must identify an exact object, provide a recognizable reference beat.",
+      "direction": "Let a red line tighten into a knot as the rhythm gathers, then open into a large shape.",
+      "check": "Changes in form or rhythm correspond to the intended beat.",
+      "cues": {
+        "still": "Three clean shapes establish weight and tension through unequal spacing on a dark field.",
+        "video": "Let the nearest two shapes compress their gap, meet once and change the balance of the composition."
+      },
+      "checks": {
+        "still": "The shapes and spacing are distinct enough to communicate the intended visual tension."
+      }
+    },
+    {
+      "id": "glitch-art",
+      "name": "Glitch art",
+      "aliases": [
+        "Glitch"
+      ],
+      "meaning": "Designed signal breaks disrupt color, alignment or temporal continuity.",
+      "choose_when": "A failing transmission or subjective digital disturbance motivates interference.",
+      "switch_when": "If text or identity must stay legible, confine glitches to brief, bounded moments.",
+      "direction": "Break the image into offset scan bands only as the call loses signal.",
+      "check": "The disruption has an onset and recovery and does not mask the essential line.",
+      "cues": {
+        "still": "A narrow displaced band crosses the background while the important hand and object remain intelligible.",
+        "video": "Introduce one brief localized displacement at the signal break, then restore the stable original geometry."
+      },
+      "checks": {
+        "still": "The localized displacement is visible while the hand and key detail can still be read."
+      }
+    },
+    {
+      "id": "cyberpunk",
+      "name": "Cyberpunk",
+      "meaning": "Dense technological infrastructure and social contrast shape light, setting and action.",
+      "choose_when": "A character's daily life is constrained by a saturated urban system.",
+      "switch_when": "Neon alone gives little world logic. Show how an object or service affects behavior.",
+      "direction": "Let leaking signage reflect on the repair stall as the worker resets a worn terminal.",
+      "check": "Technology, environment and character action belong to one social world.",
+      "cues": {
+        "still": "Dense urban infrastructure, a worn kiosk and a colored screen reflection place the figure in a high-tech street.",
+        "video": "The courier passes the kiosk. Its colored light moves across the coat according to the fixed screen position."
+      },
+      "checks": {
+        "still": "The worn kiosk, infrastructure and colored reflections describe a coherent street."
+      }
+    },
+    {
+      "id": "steampunk",
+      "name": "Steampunk",
+      "meaning": "Industrial-era materials and imagined mechanical technology share a world.",
+      "choose_when": "Visible mechanisms and craft motivate action.",
+      "switch_when": "Avoid decorative gears that could not operate the scene's mechanism. Trace one working linkage.",
+      "direction": "Show the brass linkage move from the handle to the opening shutter.",
+      "check": "Mechanism, costume and setting share a coherent design language.",
+      "cues": {
+        "still": "Brass linkages, worn leather and a readable mechanical joint establish the machine's design.",
+        "video": "Turning the handwheel advances the visible linkage once. Each joint responds in a plausible order."
+      },
+      "checks": {
+        "still": "The visible linkage has a plausible mechanical connection to the handwheel."
+      }
+    },
+    {
+      "id": "retrofuturism",
+      "name": "Retrofuturism",
+      "aliases": [
+        "Retro-futurism"
+      ],
+      "meaning": "An earlier period's imagined future informs shapes, materials and interfaces.",
+      "choose_when": "A future should reveal the hopes or blind spots of a past era.",
+      "switch_when": "Mixing eras without a rule confuses the look. Choose one design lineage.",
+      "direction": "Give the transit console rounded analog dials and a streamlined shell from the same imagined era.",
+      "check": "Interface, architecture and wardrobe follow compatible period cues.",
+      "cues": {
+        "still": "Rounded control panels, physical switches and period-colored plastics frame one imagined future device.",
+        "video": "The operator flips a real-looking switch and an analog display responds using the same design language."
+      },
+      "checks": {
+        "still": "Control surfaces and switches share the chosen period's design vocabulary."
+      }
+    },
+    {
+      "id": "dark-fantasy",
+      "name": "Dark fantasy",
+      "meaning": "Mythic or magical elements occupy a threatening, internally consistent world.",
+      "choose_when": "A ritual or unseen force shapes a character's choice.",
+      "switch_when": "If darkness hides an important symbol, isolate it with a motivated accent.",
+      "direction": "Let the pale mark on the old gate brighten only when the traveler withdraws a hand.",
+      "check": "The supernatural cue has a repeatable rule and readable consequence.",
+      "cues": {
+        "still": "A crooked stone arch and a small pale charm emerge from shadow, with the figure's silhouette readable.",
+        "video": "The figure approaches the pale charm. Dark branches remain anchored while the charm provides a visual guide."
+      },
+      "checks": {
+        "still": "The figure silhouette and pale charm stay readable in the dark arch."
+      }
+    },
+    {
+      "id": "post-apocalyptic-look",
+      "name": "Post-apocalyptic look",
+      "aliases": [
+        "Post-apocalyptic"
+      ],
+      "meaning": "Materials and environments show life reorganized after a major disruption.",
+      "choose_when": "Scarcity, adaptation and traces of earlier use matter.",
+      "switch_when": "Generic rubble hides specificity. Give the character one repurposed object with a function.",
+      "direction": "Turn the old ticket booth into a seed exchange and show the repaired latch in daily use.",
+      "check": "Damage, repair and behavior tell a consistent history.",
+      "cues": {
+        "still": "A repaired door and carefully rationed supplies show how the occupants live after disruption.",
+        "video": "The occupant checks the repaired latch and portions the remaining supplies, revealing the world's conditions through use."
+      },
+      "checks": {
+        "still": "Repairs and rationed objects show something specific about how the occupants live."
+      }
+    },
+    {
+      "id": "oil-painting-look",
+      "name": "Oil painting look",
+      "aliases": [
+        "Oil painting"
+      ],
+      "targets": [
+        "board",
+        "still",
+        "video",
+        "review"
+      ],
+      "meaning": "Layered opaque brushwork and modeled edges imply painted mass and surface.",
+      "choose_when": "A memory, portrait or tableau should read as a physical painting.",
+      "switch_when": "If factual text or mechanisms matter, reserve those outlines or use a clean insert.",
+      "direction": "Build the deep coat from broad opaque strokes, then sharpen only the fingertips at the letter.",
+      "check": "Stroke scale and edge hierarchy remain coherent between the face, clothing and room.",
+      "cues": {
+        "still": "A small panel uses thicker pale strokes on the knuckles and thin dark paint in the folds of the coat.",
+        "video": "Retain a consistent painted surface as the hand opens, with strokes following its new planes."
+      },
+      "checks": {
+        "still": "The painted impasto and thin folds distinguish the knuckles from the coat."
+      }
+    },
+    {
+      "id": "pencil-sketch-look",
+      "name": "Pencil sketch look",
+      "aliases": [
+        "Pencil sketch",
+        "graphite drawing"
+      ],
+      "targets": [
+        "board",
+        "still",
+        "video",
+        "review"
+      ],
+      "meaning": "Graphite contours, hatching and paper value build the image.",
+      "choose_when": "An idea is emerging as a drawing or an observation study.",
+      "switch_when": "For reliable color comparison, use a colored or photographic representation.",
+      "direction": "Keep light construction lines around the stool and deepen the crosshatching on its shadow side.",
+      "check": "Line density follows form and a consistent light direction.",
+      "cues": {
+        "still": "Graphite hatching wraps the bent finger. A few darker contours identify the knot on the paper ground.",
+        "video": "Keep the paper still as the pencil-drawn finger unfolds, preserving line hierarchy and hatch direction."
+      },
+      "checks": {
+        "still": "Hatching follows the finger's form and the knot has a legible contour."
+      }
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "schema_version": 1,
+  "group": "delivery",
+  "title": "Aspect ratio, release forms, interactive and immersive delivery",
+  "levels": [
+    "project",
+    "sequence"
+  ],
+  "targets": [
+    "brief",
+    "board",
+    "delivery"
+  ],
+  "guide": "Treat frame shape and presentation as constraints inherited from a delivery version. Ask about the actual viewing surface and where overlays will appear. Preserve a clean master or separately compose variants. A flat generated frame does not become an immersive, shoppable or branching deliverable merely because its prompt uses that word.",
+  "cards": [
+    {
+      "id": "landscape-16-9",
+      "name": "Landscape 16:9",
+      "aliases": [
+        "16:9",
+        "widescreen landscape"
+      ],
+      "meaning": "A horizontal frame with sixteen units of width to nine of height.",
+      "choose_when": "Side-by-side actions, conventional monitors or the specified horizontal destination need that shape.",
+      "switch_when": "If the only target is a portrait screen, recompose around its movement path.",
+      "direction": "Keep the two workstations on opposite sides with clear space for the handoff between them.",
+      "check": "The main action reads in the actual 16:9 frame.",
+      "cues": {
+        "still": "Compose a wide horizontal frame with the maker at one end of the bench and the helper at the other. Both hands fit at the handoff.",
+        "video": "In the wide frame let the tool travel across the space between both people without losing either hand."
+      },
+      "targets": [
+        "brief",
+        "board",
+        "still",
+        "video",
+        "delivery"
+      ],
+      "checks": {
+        "still": "Check both people and the handoff area inside the actual 16:9 crop."
+      }
+    },
+    {
+      "id": "portrait-9-16",
+      "name": "Portrait 9:16",
+      "aliases": [
+        "9:16",
+        "vertical portrait"
+      ],
+      "meaning": "A tall frame emphasizes vertical movement, foreground-to-background staging and close faces.",
+      "choose_when": "The chosen portrait delivery requires phone-sized readability.",
+      "switch_when": "If lateral motion leaves frame too quickly, reblock in depth, track it or choose different source coverage.",
+      "direction": "Give the rising kite headroom and keep the spool above the destination's bottom overlay area.",
+      "check": "On a phone-sized preview the subject stays visible throughout the climb.",
+      "cues": {
+        "still": "In a tall phone frame, stack the hands and spool in depth and leave room above for a lift.",
+        "video": "Keep the lift inside the tall frame from the low resting spool to the final raised hand."
+      },
+      "targets": [
+        "brief",
+        "board",
+        "still",
+        "video",
+        "delivery"
+      ],
+      "checks": {
+        "still": "Check the hands, spool and intended headroom inside the actual 9:16 crop."
+      }
+    },
+    {
+      "id": "square-1-1",
+      "name": "Square 1:1",
+      "aliases": [
+        "1:1",
+        "square"
+      ],
+      "meaning": "An equal-sided frame concentrates attention near a compact center.",
+      "choose_when": "A balanced layout or specified square delivery is needed.",
+      "switch_when": "A two-person exchange may need a new arrangement rather than cropping both faces.",
+      "direction": "Stage the transfer diagonally through the square with both hands clear of the edges.",
+      "check": "Neither essential hand nor face is cut by the square crop.",
+      "cues": {
+        "still": "In a square crop, place the bowl centrally and leave equal working room for the two hands.",
+        "video": "Keep both hands readable as they enter the square and meet at the central bowl."
+      },
+      "targets": [
+        "brief",
+        "board",
+        "still",
+        "video",
+        "delivery"
+      ],
+      "checks": {
+        "still": "The bowl and both working areas fit inside the square boundary."
+      }
+    },
+    {
+      "id": "portrait-4-5",
+      "name": "Portrait 4:5",
+      "aliases": [
+        "4:5",
+        "feed portrait"
+      ],
+      "meaning": "A moderate portrait frame allows more lateral room than a 9:16 version.",
+      "choose_when": "A portrait feed composition must balance subject and surrounding context.",
+      "switch_when": "A tall 9:16 title layout may lose top or bottom content. Recompose the type and hero action.",
+      "direction": "Keep the torso and tool within the middle band and preserve breathing room above the head.",
+      "check": "The approved 4:5 crop retains all story-critical features.",
+      "cues": {
+        "still": "In the four-by-five portrait frame, retain the face, chest and both hands while the letter rests at chest height.",
+        "video": "The letter rises from chest to chin. Preserve both the eyes and the paper inside the portrait crop throughout."
+      },
+      "targets": [
+        "brief",
+        "board",
+        "still",
+        "video",
+        "delivery"
+      ],
+      "checks": {
+        "still": "The intended 4:5 crop retains the eyes, chest and letter together."
+      }
+    },
+    {
+      "id": "classic-4-3",
+      "name": "Classic 4:3",
+      "aliases": [
+        "4:3",
+        "classic frame"
+      ],
+      "meaning": "A relatively narrow horizontal frame has more vertical emphasis than widescreen.",
+      "choose_when": "An archival source, classroom screen or deliberate classic framing sets this shape.",
+      "switch_when": "Avoid stretching archive footage to fill a different display. Pillarbox or recompose with agreement.",
+      "direction": "Hold the full original proportions and stage the listener close behind the foreground chair.",
+      "check": "Faces and circles retain correct proportions in the 4:3 image.",
+      "cues": {
+        "still": "The compact four-by-three view holds the doorway above the waiting child and enough floor to show their stance.",
+        "video": "In the four-by-three view follow the child's small upward glance without cropping the lintel that motivates it."
+      },
+      "targets": [
+        "brief",
+        "board",
+        "still",
+        "video",
+        "delivery"
+      ],
+      "checks": {
+        "still": "The lintel and the child's stance both remain legible in the 4:3 crop."
+      }
+    },
+    {
+      "id": "scope-2-39-1",
+      "name": "Scope 2.39:1",
+      "aliases": [
+        "2.39:1",
+        "cinematic wide",
+        "scope frame"
+      ],
+      "meaning": "A very wide horizontal frame emphasizes lateral relationships and negative space.",
+      "choose_when": "Landscape or a group arrangement needs breadth and the destination supports it.",
+      "switch_when": "On small portrait displays details can become tiny. Design a separate closer variant if needed.",
+      "direction": "Spread the waiting figures along the platform and leave a single visible gap for the arrival.",
+      "check": "The action reads at target display size and no accidental letterbox mismatch appears.",
+      "cues": {
+        "still": "Across the wide scope frame, put the two figures at opposite ends of the table with the unread letter between them.",
+        "video": "Keep the long horizontal composition as the letter slides from one person to the other."
+      },
+      "targets": [
+        "brief",
+        "board",
+        "still",
+        "video",
+        "delivery"
+      ],
+      "checks": {
+        "still": "Both people and the letter occupy the intended positions inside the scope master."
+      }
+    },
+    {
+      "id": "short-form-release",
+      "name": "Short-form release",
+      "aliases": [
+        "Short-form"
+      ],
+      "meaning": "A compact viewing unit reaches its question and payoff quickly relative to its destination.",
+      "choose_when": "One idea or action should work in a brief viewing session.",
+      "switch_when": "If the story needs context the short cannot supply, narrow the claim or identify a longer companion.",
+      "direction": "Open on the practical problem and reserve the last clear hold for its visible result.",
+      "check": "A viewer can understand the point within the agreed duration."
+    },
+    {
+      "id": "long-form-release",
+      "name": "Long-form release",
+      "aliases": [
+        "Long-form"
+      ],
+      "meaning": "Sustained viewing can support chapters, developed evidence and recurring motifs.",
+      "choose_when": "The outcome requires time for context or several related transformations.",
+      "switch_when": "If the middle repeats information, shorten or restructure rather than padding to a duration.",
+      "direction": "Use a recurring object to orient viewers at each major transition in the longer argument.",
+      "check": "Each section earns its time with a new development."
+    },
+    {
+      "id": "cutdown",
+      "name": "Cutdown",
+      "aliases": [
+        "Shortened version"
+      ],
+      "meaning": "A shorter edit preserves the core promise of a longer master.",
+      "choose_when": "A second destination or runtime is specified.",
+      "switch_when": "Removing the proof while keeping the claim weakens the message. Rebuild around one complete argument.",
+      "direction": "Keep the clearest setup, the actual demonstration and the agreed ending in the short version.",
+      "check": "The reduced version still makes sense independently."
+    },
+    {
+      "id": "episodic-release",
+      "name": "Episodic release",
+      "meaning": "A work is published in installments with a usable entry or return point.",
+      "choose_when": "A project benefits from recurring viewers and sustained development.",
+      "switch_when": "If a segment cannot stand without hidden context, add a short orienting beat or combine episodes.",
+      "direction": "Open the next release with the changed condition left by the preceding one.",
+      "check": "Each installment offers its own outcome and a clear relation to the series."
+    },
+    {
+      "id": "story-post",
+      "name": "Story post",
+      "aliases": [
+        "Social story",
+        "Stories"
+      ],
+      "meaning": "A story surface presents a short sequence in a platform-specific overlay environment.",
+      "choose_when": "A personal update or brief sequence suits the named channel.",
+      "switch_when": "Verify shape, duration and overlay behavior for that destination instead of assuming universal limits.",
+      "direction": "Keep the key action away from navigation overlays and let the first frame establish the situation.",
+      "check": "Preview on the actual intended surface confirms readability."
+    },
+    {
+      "id": "reel",
+      "name": "Reel",
+      "aliases": [
+        "Reels"
+      ],
+      "meaning": "A short video intended for a reel-style discovery or sharing surface.",
+      "choose_when": "An immediately legible event and clear finish fit the viewing context.",
+      "switch_when": "If a dense tutorial cannot be understood at phone size, split or reframe it.",
+      "direction": "Start with the hand already approaching the material and give the final result a clean hold.",
+      "check": "The viewer can understand the opening and payoff in the selected reel version."
+    },
+    {
+      "id": "shorts-release",
+      "name": "Shorts release",
+      "aliases": [
+        "Shorts",
+        "YouTube Shorts"
+      ],
+      "meaning": "A short video is composed for the specified Shorts destination.",
+      "choose_when": "A compact self-contained idea suits a mobile discovery context.",
+      "switch_when": "Check current destination rules and overlays before fixing technical settings.",
+      "direction": "Keep the demonstration central and move important text away from expected interface elements.",
+      "check": "The exported version passes the actual destination preview."
+    },
+    {
+      "id": "on-demand-video",
+      "name": "On-demand video",
+      "aliases": [
+        "On-demand",
+        "VOD"
+      ],
+      "meaning": "Viewers start, pause or revisit a recorded piece on their own schedule.",
+      "choose_when": "A lesson, film or replay needs independent navigation and context.",
+      "switch_when": "Remove live-only references or explain them in an archived version.",
+      "direction": "Open each chapter with enough context to resume after a pause.",
+      "check": "The work remains understandable when viewed later outside the live event."
+    },
+    {
+      "id": "interactive-video",
+      "name": "Interactive video",
+      "meaning": "Viewer input changes playback, information or path in a supporting player.",
+      "choose_when": "A choice or action materially improves the experience.",
+      "switch_when": "A plain video file cannot implement a decision tree. Provide a linear alternative if no runtime exists.",
+      "direction": "Hold at the choice point and specify the outgoing clip for each confirmed action.",
+      "check": "The actual player routes every available input to the expected state."
+    },
+    {
+      "id": "branching-narrative",
+      "name": "Branching narrative",
+      "aliases": [
+        "Branching video"
+      ],
+      "meaning": "Distinct paths and consequences follow viewer choices.",
+      "choose_when": "Consequences differ in ways worth producing and testing.",
+      "switch_when": "If both choices lead to identical content, combine paths or make the decision meaningful.",
+      "direction": "At the fork, let the learner inspect the guide or attempt the print. Show a different next state for each.",
+      "check": "All branches reach a defined end or rejoin with compatible state."
+    },
+    {
+      "id": "shoppable-video",
+      "name": "Shoppable video",
+      "meaning": "A supporting platform links visible items or moments to verified product destinations.",
+      "choose_when": "The user wants an actual purchase or information interaction.",
+      "switch_when": "Without the destination integration, deliver a labeled shot and overlay plan or a linear call to action.",
+      "direction": "Hold the real item clearly while the supported product marker is active.",
+      "check": "The marker opens the correct item and does not cover the demonstrated feature."
+    },
+    {
+      "id": "virtual-tour",
+      "name": "Virtual tour",
+      "meaning": "Connected views let viewers explore or understand a real or designed space.",
+      "choose_when": "Spatial orientation and route continuity are important.",
+      "switch_when": "Without connected or verified views, create a guided linear tour or request the missing room.",
+      "direction": "Use the doorway as a shared landmark when moving from the hall into the studio.",
+      "check": "The viewer can tell where they came from and what lies ahead."
+    },
+    {
+      "id": "180-degree-video",
+      "name": "180-degree video",
+      "aliases": [
+        "180 video",
+        "VR180"
+      ],
+      "meaning": "A wide hemispherical viewing field lets users look around the forward half-space.",
+      "choose_when": "The experience is designed for head movement within a front-facing field.",
+      "switch_when": "A single narrow camera view cannot establish peripheral geometry. Obtain compatible source material.",
+      "direction": "Place the main action near the comfortable forward zone and plan secondary activity within the known hemisphere.",
+      "check": "The actual playback mode preserves orientation and useful peripheral detail."
+    },
+    {
+      "id": "360-degree-video",
+      "name": "360-degree video",
+      "aliases": [
+        "360 video",
+        "spherical video"
+      ],
+      "meaning": "A spherical view supports looking around the viewer in every direction.",
+      "choose_when": "The environment itself is part of the content.",
+      "switch_when": "Without a stitched or rendered spherical source, use a flat guided view instead of promising full coverage.",
+      "direction": "Use a spatial cue to draw attention to the doorway before the visitor enters.",
+      "check": "Inspect seams, poles, horizon and the event from relevant viewing directions."
+    },
+    {
+      "id": "stereoscopic-3d",
+      "name": "Stereoscopic 3D",
+      "aliases": [
+        "Stereoscopic video",
+        "stereo 3D"
+      ],
+      "meaning": "Separate left- and right-eye views provide binocular depth.",
+      "choose_when": "The display and production route support a verified stereo pair.",
+      "switch_when": "A duplicated flat frame supplies no true stereo disparity. Use a monoscopic version when necessary.",
+      "direction": "Keep important subjects within a comfortable depth range and match exposure in both eyes.",
+      "check": "A stereo review confirms eye order, alignment and comfortable viewing."
+    },
+    {
+      "id": "virtual-reality",
+      "name": "Virtual reality",
+      "aliases": [
+        "VR"
+      ],
+      "meaning": "A supported immersive runtime presents viewpoint-dependent imagery and possibly interaction.",
+      "choose_when": "Head tracking or interaction is central to the experience.",
+      "switch_when": "For a fixed flat render, state the limited viewing mode and design a flat presentation.",
+      "direction": "Place key cues within a reachable viewing arc and define how the viewer returns to the starting orientation.",
+      "check": "The intended runtime supports the promised degrees of freedom and interactions."
+    },
+    {
+      "id": "augmented-reality",
+      "name": "Augmented reality",
+      "aliases": [
+        "AR"
+      ],
+      "meaning": "Digital elements are registered over the physical world in a supporting experience.",
+      "choose_when": "The user's environment or movement affects placement of the content.",
+      "switch_when": "If only a rendered preview exists, identify it as a preview and provide the intended tracking plan.",
+      "direction": "Anchor the label to the actual work surface and let it occlude correctly as the user moves around it.",
+      "check": "Registration and scale hold on the intended device in a representative setting."
+    },
+    {
+      "id": "volumetric-video",
+      "name": "Volumetric video",
+      "meaning": "Spatially captured or reconstructed subjects can be viewed from supported novel positions.",
+      "choose_when": "View-dependent playback or spatial walk-around is required.",
+      "switch_when": "A flat clip or a few unsupported views cannot prove full volumetric coverage.",
+      "direction": "Define the capture envelope and place the viewer only within the tested viewing volume.",
+      "check": "Representative viewpoints show coherent geometry, surface appearance and motion."
+    },
+    {
+      "id": "photo-3-2",
+      "name": "Photographic 3:2 frame",
+      "aliases": [
+        "3:2",
+        "3-by-2 still"
+      ],
+      "meaning": "A three-to-two frame is common in still photography and provides a particular horizontal canvas for a photographic insert.",
+      "choose_when": "The source still should retain both width and vertical detail, or the requested master uses this frame.",
+      "switch_when": "Use a protected reframe or fit the source within the delivery canvas when the final film is vertical and a direct crop would lose the subject.",
+      "direction": "In the photo master retain the building at left and the waiting figure at right. Draw the narrower delivery crop separately.",
+      "check": "Both the source composition and the chosen delivery treatment preserve the clue that links the figure to the building.",
+      "cues": {
+        "still": "In the three-by-two master photo keep the worker at left and the exit sign at right with a clear path between.",
+        "video": "Animate within the agreed crop only after protecting the worker and exit sign at both ends of the move."
+      },
+      "targets": [
+        "brief",
+        "board",
+        "still",
+        "video",
+        "delivery"
+      ],
+      "checks": {
+        "still": "The named subject and exit sign survive the agreed 3:2 master frame."
+      }
+    },
+    {
+      "id": "ultrawide-21-9",
+      "name": "Ultrawide 21:9 frame",
+      "aliases": [
+        "21:9",
+        "ultrawide display"
+      ],
+      "meaning": "A nominal twenty-one-to-nine display is a wide horizontal canvas. Actual raster dimensions can vary.",
+      "choose_when": "A specific display or installation is the destination and lateral spacing drives the action.",
+      "switch_when": "If the requested master is theatrical scope, confirm its specified raster or aspect ratio. A nominal display label does not determine the projection frame.",
+      "direction": "Keep the three workstations across the wide screen with each face clear. Check the edge stations against the actual delivery dimensions.",
+      "check": "The layout fits the agreed raster and both edge actions remain visible on the intended display.",
+      "cues": {
+        "still": "Use the designated wide display canvas to place three workstations side by side, with a clear silhouette at each outer edge.",
+        "video": "Let the action pass from the left workstation through center to the right while keeping all three stations inside the agreed display raster."
+      },
+      "targets": [
+        "brief",
+        "board",
+        "still",
+        "video",
+        "delivery"
+      ],
+      "checks": {
+        "still": "All outer workstation actions fit inside the actual display raster."
+      }
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "group": "narrative",
+  "title": "Fiction formats and genres",
+  "levels": [
+    "project",
+    "sequence"
+  ],
+  "targets": [
+    "brief",
+    "script"
+  ],
+  "guide": "Choose format by delivery and story size. Choose genre by the promise made to the audience. A vertical microdrama, for example, could be a mystery, but neither label specifies a shot or an ending. Outline the audience question and one change per sequence before writing coverage.",
+  "cards": [
+    {
+      "id": "feature-film",
+      "name": "Feature film",
+      "aliases": [
+        "Feature-length film"
+      ],
+      "meaning": "A sustained dramatic work can support several movements, relationships and reversals.",
+      "choose_when": "The premise grows through consequential choices over a long arc.",
+      "switch_when": "If the core change only needs one decisive encounter, develop a short instead.",
+      "direction": "Trace the protagonist's choice through an early cost, a changed relationship and a final consequence.",
+      "check": "Each major sequence changes the conditions of the next and earns its length."
+    },
+    {
+      "id": "short-film",
+      "name": "Short film",
+      "aliases": [
+        "Narrative short"
+      ],
+      "meaning": "A self-contained dramatic arc concentrates attention on a limited situation.",
+      "choose_when": "One central conflict or choice can resolve within the requested running time.",
+      "switch_when": "If the story needs extensive world-building, isolate one representative incident.",
+      "direction": "Open close to the encounter, stage the decisive choice and leave on its visible consequence.",
+      "check": "The ending pays off the question raised in the opening."
+    },
+    {
+      "id": "micro-short",
+      "name": "Micro short",
+      "aliases": [
+        "Micro short film"
+      ],
+      "meaning": "An extremely brief film works through a compressed setup and payoff.",
+      "choose_when": "A single image change, action or reversal tells a complete idea.",
+      "switch_when": "If explanation consumes the whole runtime, narrow the premise to one readable event.",
+      "direction": "Begin with an empty hook. A hand returns the missing key just before another reaches for it.",
+      "check": "A first-time viewer understands the turn within the available seconds."
+    },
+    {
+      "id": "series",
+      "name": "Series",
+      "meaning": "Multiple installments share a world, premise or sustained arc.",
+      "choose_when": "A recurring engine can produce distinct episode-level changes.",
+      "switch_when": "For one finite demonstration, make a standalone film or a chaptered lesson.",
+      "direction": "Give each episode a local question and leave one relationship changed for the next.",
+      "check": "An episode stands as a unit and the recurring premise still develops."
+    },
+    {
+      "id": "web-series",
+      "name": "Web series",
+      "meaning": "An episodic series is designed around the viewing and release conditions of an online destination.",
+      "choose_when": "Returning viewers can follow recurring characters or topics over several releases.",
+      "switch_when": "If playback context is unknown, avoid locking episode length or orientation prematurely.",
+      "direction": "Reintroduce the workshop through one recognizable action before starting each new problem.",
+      "check": "A returning viewer recognizes continuity and a new viewer can enter the episode."
+    },
+    {
+      "id": "vertical-microdrama",
+      "name": "Vertical microdrama",
+      "meaning": "Short portrait-oriented installments deliver immediate interpersonal turns.",
+      "choose_when": "Close reactions, readable blocking and a repeatable episodic hook fit the platform.",
+      "switch_when": "If broad lateral action is essential, reblock in depth or use a wider version.",
+      "direction": "Stage one face beyond the other in the doorway and let the revealed note trigger the episode ending.",
+      "check": "The turn is visible within the portrait frame at phone size."
+    },
+    {
+      "id": "sketch",
+      "name": "Sketch",
+      "meaning": "A short performance builds a comic or dramatic premise through escalating variations.",
+      "choose_when": "One rule or misunderstanding can sustain several beats.",
+      "switch_when": "If several unrelated jokes compete, keep the strongest premise and remove the rest.",
+      "direction": "Repeat the polite handoff with one increasingly awkward difference each time.",
+      "check": "The audience understands the pattern before the final twist."
+    },
+    {
+      "id": "drama",
+      "name": "Drama",
+      "meaning": "A character's need meets a meaningful obstacle and choice.",
+      "choose_when": "Consequences and felt change matter more than spectacle.",
+      "switch_when": "If emotion relies only on labels, put the conflict into observable behavior.",
+      "direction": "Have the guide choose between closing the gate on time and waiting for the last visitor.",
+      "check": "The decision costs something the viewer understands."
+    },
+    {
+      "id": "comedy",
+      "name": "Comedy",
+      "meaning": "Expectation, timing and reversal generate humor.",
+      "choose_when": "A setup creates a precise expectation that can be redirected.",
+      "switch_when": "An unexplained random event is rarely a payoff. Establish the rule or reaction.",
+      "direction": "Hold the solemn reveal a beat too long, then show that the enormous box contains a tiny pencil.",
+      "check": "The setup, reversal and reaction have room to land."
+    },
+    {
+      "id": "romance",
+      "name": "Romance",
+      "meaning": "A changing relationship is the dramatic engine.",
+      "choose_when": "Mutual attention, hesitation and choices create emotional stakes.",
+      "switch_when": "If one character exists only as a prize, give each a legible intention.",
+      "direction": "Across three meetings, let the distance between the two chairs change by a hand's breadth.",
+      "check": "Both characters actively affect the relationship."
+    },
+    {
+      "id": "action-genre",
+      "name": "Action genre",
+      "aliases": [
+        "Action"
+      ],
+      "meaning": "A physical objective and changing obstacles drive an immediately legible sequence.",
+      "choose_when": "Movement can externalize a decision or deadline.",
+      "switch_when": "When trajectories become unreadable, return to a geographic anchor.",
+      "direction": "Keep the courier's goal visible across the crowded station and show how the blocked lane changes the route.",
+      "check": "The viewer knows the goal, path and new obstacle at every cut."
+    },
+    {
+      "id": "adventure",
+      "name": "Adventure",
+      "meaning": "Exploration, discovery and escalating tests structure a journey.",
+      "choose_when": "New places change the character's choices.",
+      "switch_when": "If locations function only as backdrops, give each a discovery or consequence.",
+      "direction": "At the empty trail junction, let a found ribbon turn the journey toward the abandoned garden.",
+      "check": "Each destination contributes a new question, resource or cost."
+    },
+    {
+      "id": "mystery",
+      "name": "Mystery",
+      "meaning": "Evidence and inference gradually answer an initially concealed question.",
+      "choose_when": "The audience should be able to revise a plausible hypothesis.",
+      "switch_when": "Withholding a decisive fact unfairly can weaken the reveal. Plant visible clues.",
+      "direction": "Show the damp footprint before the room is declared unused. Return to its direction at the reveal.",
+      "check": "The answer reinterprets an earlier observable clue."
+    },
+    {
+      "id": "thriller",
+      "name": "Thriller",
+      "meaning": "Time pressure and unequal knowledge sustain anticipation of an outcome.",
+      "choose_when": "The audience understands what could be lost and what remains uncertain.",
+      "switch_when": "If all beats are loud shocks, build a quieter anticipation interval.",
+      "direction": "Let the closing platform clock share a frame with the unopened message.",
+      "check": "Tension has a specific source and changes as information arrives."
+    },
+    {
+      "id": "crime-drama",
+      "name": "Crime drama",
+      "aliases": [
+        "Crime"
+      ],
+      "meaning": "An offense and its consequences organize a story about people, evidence or institutions.",
+      "choose_when": "A character's interpretation of evidence or moral choice is central.",
+      "switch_when": "Avoid substituting procedural spectacle for character or unsupported factual claims. Follow consequences.",
+      "direction": "Show two witnesses recognizing different details in the same returned object.",
+      "check": "The story separates what was observed, inferred and eventually established."
+    },
+    {
+      "id": "horror",
+      "name": "Horror",
+      "meaning": "Dread grows from a threatened boundary, uncertain cause or altered familiar space.",
+      "choose_when": "What remains unseen can be as important as a visible reveal.",
+      "switch_when": "If an unexplained shock has no buildup or consequence, design a recurring sensory cue first.",
+      "direction": "Repeat the quiet sound from the empty room once closer after the door has been closed.",
+      "check": "The audience can locate the source of unease even before the explanation."
+    },
+    {
+      "id": "science-fiction",
+      "name": "Science fiction",
+      "aliases": [
+        "Sci-fi",
+        "SF"
+      ],
+      "meaning": "A speculative rule changes everyday life and creates dramatic consequences.",
+      "choose_when": "One imagined technology or condition can be demonstrated through use.",
+      "switch_when": "If exposition outruns evidence, show the rule working or failing in one concrete exchange.",
+      "direction": "Let the station remember yesterday's passenger and refuse today's otherwise identical ticket.",
+      "check": "The speculative rule can be inferred and remains consistent."
+    },
+    {
+      "id": "fantasy",
+      "name": "Fantasy",
+      "meaning": "A world with extraordinary rules shapes a character's choices.",
+      "choose_when": "A magical rule can have a visible condition or cost.",
+      "switch_when": "If a new power resolves the plot without setup, establish its limits earlier.",
+      "direction": "Make the paper lantern glow only while the bearer keeps a promise.",
+      "check": "Later uses respect the same condition and consequence."
+    },
+    {
+      "id": "historical-fiction",
+      "name": "Historical fiction",
+      "aliases": [
+        "Historical"
+      ],
+      "meaning": "A dramatic story is situated in a specific earlier period.",
+      "choose_when": "Period behavior, material culture or constraints affect the conflict.",
+      "switch_when": "If references are sparse, narrow the setting and flag uncertain reconstruction.",
+      "direction": "Build the scene around how a letter must physically travel before news can change the decision.",
+      "check": "Key props, clothing and social behavior share a documented period basis."
+    },
+    {
+      "id": "western",
+      "name": "Western",
+      "meaning": "Landscape, settlement and contested obligations shape the drama.",
+      "choose_when": "Distance and the tension between individual and community affect choices.",
+      "switch_when": "For an unrelated locale, develop its own history instead of adding generic frontier decoration.",
+      "direction": "Frame the isolated water stop between the open plain and the waiting settlement.",
+      "check": "Landscape materially changes what the character can do."
+    },
+    {
+      "id": "musical",
+      "name": "Musical",
+      "meaning": "Song or choreography advances story, character or conflict.",
+      "choose_when": "Speech alone cannot express the emotional or collective turn.",
+      "switch_when": "When the song repeats information without a changed state, give it a dramatic action or shorten it.",
+      "direction": "Begin with isolated voices at separate worktables and end with the group moving in common time.",
+      "check": "The relationship or decision is different after the number."
+    },
+    {
+      "id": "satire",
+      "name": "Satire",
+      "meaning": "Exaggeration or irony exposes a specific practice or contradiction.",
+      "choose_when": "A clear target and point of view can be dramatized.",
+      "switch_when": "If the audience cannot tell what is being criticized, sharpen the rule or its consequence.",
+      "direction": "Let each new sign demanding simplicity require another confusing sign.",
+      "check": "The exaggerated behavior reveals a recognizable underlying contradiction."
+    }
+  ]
+}

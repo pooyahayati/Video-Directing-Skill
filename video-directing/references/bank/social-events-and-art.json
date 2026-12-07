@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "group": "narrative",
+  "title": "Social, event, music and art formats",
+  "levels": [
+    "project",
+    "sequence"
+  ],
+  "targets": [
+    "brief",
+    "script"
+  ],
+  "guide": "Pick the viewing contract first. A live or documentary item needs truthful sourcing. A performed sketch can use invention. A music piece needs the actual track or provisional timing. Preserve a specified no-face, silent or no-text constraint across every proposed format.",
+  "cards": [
+    {
+      "id": "vlog",
+      "name": "Vlog",
+      "meaning": "A personal recorder's perspective carries a sequence of lived moments.",
+      "choose_when": "Personality and situated experience are the point.",
+      "switch_when": "If the person should remain offscreen, use voice, hands or a faceless route.",
+      "direction": "Start with the maker naming today's specific challenge and revisit that challenge after the attempt.",
+      "check": "The recorder's viewpoint and change over the day are clear."
+    },
+    {
+      "id": "day-in-the-life",
+      "name": "Day in the life",
+      "meaning": "A representative day is shaped around a person's routine and turning points.",
+      "choose_when": "The viewer wants to understand what a role or situation feels like.",
+      "switch_when": "If the day is atypical or reconstructed, say so and avoid false generalization.",
+      "direction": "Return to the same clock or task at distinct points in the working day.",
+      "check": "Temporal progression and the representative activities are understandable."
+    },
+    {
+      "id": "behind-the-scenes",
+      "name": "Behind the scenes",
+      "aliases": [
+        "BTS",
+        "behind-the-scenes"
+      ],
+      "meaning": "The process behind a performance, artifact or event becomes the subject.",
+      "choose_when": "Preparation, iteration or collaboration adds meaning to the finished result.",
+      "switch_when": "For confidential or unavailable steps, show permitted materials or describe the gap.",
+      "direction": "Follow one stage mark from rehearsal adjustment to its payoff in the actual performance.",
+      "check": "The backstage moment connects to a visible outcome."
+    },
+    {
+      "id": "user-generated-content",
+      "name": "User-generated content",
+      "aliases": [
+        "UGC"
+      ],
+      "meaning": "Material made or contributed by users represents their own viewpoint.",
+      "choose_when": "Actual user recordings add firsthand perspective.",
+      "switch_when": "Brand-produced material with a casual look is a UGC-style piece. Obtain authentic submissions for a factual user account.",
+      "direction": "Keep the contributor's viewpoint and identify what they personally tried.",
+      "check": "Origin and meaning of each contribution remain accurate."
+    },
+    {
+      "id": "reaction-video",
+      "name": "Reaction video",
+      "meaning": "A response to an identifiable stimulus anchors the piece.",
+      "choose_when": "The audience should see how perception or judgment changes.",
+      "switch_when": "If the stimulus cannot be shown or described, frame the reaction with adequate context.",
+      "direction": "Let the viewer hear the key cue, then stay on the listener's first genuine response.",
+      "check": "The audience knows what prompted the reaction.",
+      "aliases": [
+        "Reaction"
+      ]
+    },
+    {
+      "id": "challenge-video",
+      "name": "Challenge video",
+      "meaning": "A clear rule, attempt and outcome form a self-contained task.",
+      "choose_when": "A feasible challenge can be understood and verified visually.",
+      "switch_when": "If rules shift mid-attempt, restate the revision or choose a simpler task.",
+      "direction": "Set one paper-folding constraint, show a complete attempt and test the finished shape.",
+      "check": "The outcome can be judged against the rule established at the start.",
+      "aliases": [
+        "Challenge"
+      ]
+    },
+    {
+      "id": "video-meme",
+      "name": "Video meme",
+      "meaning": "A recognizable structure gains a new meaning through a specific variation.",
+      "choose_when": "The audience understands the convention and the variation serves the message.",
+      "switch_when": "If the format depends on unlicensed material or obscure context, create an original setup with the same readable rhythm.",
+      "direction": "Repeat a neutral preparation beat twice and break the expectation with the final reveal.",
+      "check": "The twist works for the intended audience without relying on fabricated context."
+    },
+    {
+      "id": "storytime",
+      "name": "Storytime",
+      "meaning": "A personal account builds toward an event and its consequence.",
+      "choose_when": "Voice and point of view are the appeal.",
+      "switch_when": "If key details are uncertain, mark them as recollection and avoid staging invention as proof.",
+      "direction": "Start at the moment the door would not open, then reveal why arriving early mattered.",
+      "check": "The audience can follow where the teller was and what changed."
+    },
+    {
+      "id": "faceless-video",
+      "name": "Faceless video",
+      "meaning": "A piece conveys action or explanation without showing an identifiable presenter face.",
+      "choose_when": "Privacy, style or production constraints favor hands, objects, screens or graphics.",
+      "switch_when": "If a concept relies on facial reaction, relocate the beat to posture, sound or a meaningful object.",
+      "direction": "Tell the discovery through the hand stopping over the letter and the empty chair beyond.",
+      "check": "Every story beat reads without an accidental face reveal."
+    },
+    {
+      "id": "gameplay-video",
+      "name": "Gameplay video",
+      "meaning": "Game interaction and on-screen outcomes form the footage.",
+      "choose_when": "The audience needs to see a player's decision or a game mechanic.",
+      "switch_when": "If exact UI or a real result is claimed, use captured gameplay rather than an invented screen.",
+      "direction": "Show the choice, keep its consequence on screen and then explain the alternative.",
+      "check": "The visible input or decision matches the actual game state.",
+      "aliases": [
+        "Gameplay"
+      ]
+    },
+    {
+      "id": "game-stream",
+      "name": "Game stream",
+      "meaning": "Live gameplay and commentary unfold without a fully predetermined sequence.",
+      "choose_when": "Audience interaction and live decisions are part of the experience.",
+      "switch_when": "For a concise lesson make a highlight or edited tutorial from verified capture.",
+      "direction": "Plan short verbal checkpoints after key decisions without covering the game's crucial interface.",
+      "check": "The broadcast layout and commentary preserve essential play information."
+    },
+    {
+      "id": "event-coverage",
+      "name": "Event coverage",
+      "meaning": "A full or representative record follows the actual program of an event.",
+      "choose_when": "Viewers need a reliable account of what occurred.",
+      "switch_when": "If key segments are missing, identify coverage gaps and offer a recap instead of calling it complete.",
+      "direction": "Use the program as a spine and log source time for each recorded segment.",
+      "check": "Coverage claims match the event material actually available."
+    },
+    {
+      "id": "event-recap",
+      "name": "Event recap",
+      "meaning": "Selected moments convey the arc and atmosphere of a past event.",
+      "choose_when": "A short summary is more valuable than a complete record.",
+      "switch_when": "If decisions or speeches require precision, retain enough context or link to full coverage.",
+      "direction": "Open on arrival, carry one through-line into the key moment and finish on a genuine closing image.",
+      "check": "The recap preserves order or clearly signals intentional rearrangement."
+    },
+    {
+      "id": "highlight-reel",
+      "name": "Highlight reel",
+      "meaning": "A curated set of standout moments demonstrates performance or achievement.",
+      "choose_when": "Several real moments support a clear selection criterion.",
+      "switch_when": "If highlights hide an essential outcome or imply false chronology, label them as selections.",
+      "direction": "Choose the cleanest complete moments and leave enough lead-in to understand each one.",
+      "check": "Every highlight's subject and payoff are apparent."
+    },
+    {
+      "id": "livestream",
+      "name": "Livestream",
+      "aliases": [
+        "Live stream",
+        "live broadcast"
+      ],
+      "meaning": "A program is delivered as it occurs with finite chances to correct mistakes.",
+      "choose_when": "Real-time presence or interaction is central.",
+      "switch_when": "For an edited replay, distinguish it from the live event and remove dead time when appropriate.",
+      "direction": "Prepare a run of show, a holding view and a clear return cue for the host.",
+      "check": "The live path, transitions and available fallback are rehearsed."
+    },
+    {
+      "id": "live-performance",
+      "name": "Live performance",
+      "meaning": "A continuous real-time performance is captured for viewers.",
+      "choose_when": "Gesture, timing and audience experience are evidence.",
+      "switch_when": "When combining takes, do not claim a continuous live rendition unless it really is one.",
+      "direction": "Hold a reliable master of the performance and take detail angles on musical phrase changes.",
+      "check": "Picture cuts preserve the actual performed timing."
+    },
+    {
+      "id": "match-analysis",
+      "name": "Match analysis",
+      "meaning": "Specific plays or sequences explain a sporting decision or outcome.",
+      "choose_when": "Verified footage can support a tactical or technical observation.",
+      "switch_when": "If a player's motive is unknown, describe positioning and consequences rather than attributing intent.",
+      "direction": "Pause before the movement, indicate the space and replay the action at normal speed.",
+      "check": "Analysis maps to the correct play and the actual sequence of events."
+    },
+    {
+      "id": "replay",
+      "name": "Replay",
+      "meaning": "An earlier action is shown again, often from another speed or angle.",
+      "choose_when": "A brief detail could not be understood on first viewing.",
+      "switch_when": "If the repeat might be mistaken for another occurrence, mark or motivate it clearly.",
+      "direction": "Return to the same contact from a second verified view, then rejoin the current action.",
+      "check": "The audience understands both the repeated instant and the return."
+    },
+    {
+      "id": "narrative-music-video",
+      "name": "Narrative music video",
+      "meaning": "A story advances alongside a piece of music.",
+      "choose_when": "Lyrics, mood or phrasing support a discernible character arc.",
+      "switch_when": "If literal illustration of every lyric becomes repetitive, choose a complementary story action.",
+      "direction": "Stage the choice during the verse and let its consequence arrive with the refrain.",
+      "check": "Narrative change and musical phrasing support one another."
+    },
+    {
+      "id": "performance-music-video",
+      "name": "Performance music video",
+      "meaning": "The artist's performance is central to the imagery.",
+      "choose_when": "A specific recording or performance must be represented believably.",
+      "switch_when": "If sync coverage is insufficient, use motivated non-vocal cutaways or obtain matching footage.",
+      "direction": "Return to a synchronized performance master at each chorus entrance.",
+      "check": "Mouth, instrument gestures and visible accents align with the chosen track."
+    },
+    {
+      "id": "concept-music-video",
+      "name": "Concept music video",
+      "meaning": "A visual premise, transformation or motif structures a track without requiring a plot.",
+      "choose_when": "Formal behavior can evolve across phrases.",
+      "switch_when": "When the motif merely repeats, change scale, material or relation at a meaningful musical turn.",
+      "direction": "Let one folded shape multiply on the verse and open into a single field at the refrain.",
+      "check": "The concept develops with the music and remains coherent."
+    },
+    {
+      "id": "lyric-video",
+      "name": "Lyric video",
+      "meaning": "Readable, time-aligned approved lyrics form a primary visual element.",
+      "choose_when": "The words and their timing are the viewing goal.",
+      "switch_when": "For a no-text brief choose a visualizer or performance approach.",
+      "direction": "Bring each approved phrase on slightly before its vocal entry and clear it at a readable boundary.",
+      "check": "Words, spelling, display time and vocal alignment are checked against the supplied lyrics."
+    },
+    {
+      "id": "music-visualizer",
+      "name": "Music visualizer",
+      "meaning": "Graphics or imagery respond to a track's energy, spectrum or phrasing.",
+      "choose_when": "The music needs a sustained visual accompaniment without a narrative.",
+      "switch_when": "If rapid response flickers or distracts, smooth it and distinguish larger phrase changes.",
+      "direction": "Let the line pulse on bass accents and broaden its pattern at the section change.",
+      "check": "A repeatable relation between musical cues and visible motion is apparent."
+    },
+    {
+      "id": "studio-session",
+      "name": "Studio session",
+      "meaning": "A recording or performance session is presented in its working environment.",
+      "choose_when": "The craft, chemistry or real rendition is the appeal.",
+      "switch_when": "If the sound is a different take, verify sync and label the presentation accurately.",
+      "direction": "Establish the room and return to performer interactions between the close instrument details.",
+      "check": "Visible performance and audio refer to the correct session or acknowledged playback."
+    },
+    {
+      "id": "dance-film",
+      "name": "Dance film",
+      "meaning": "Choreography, body, camera and edit create the work together.",
+      "choose_when": "Movement phrasing is the primary language.",
+      "switch_when": "If cutting conceals footwork or breaks a phrase, retain a wider continuous view.",
+      "direction": "Keep the full weight transfer visible and shift closer only when the gesture reaches the hands.",
+      "check": "The viewer can trace direction, effort and completion of the movement phrase."
+    },
+    {
+      "id": "video-art",
+      "name": "Video art",
+      "meaning": "Moving image, duration or display context functions as the artistic medium.",
+      "choose_when": "A formal question or perceptual experience drives the work.",
+      "switch_when": "If a conventional explanatory outcome is needed, add a clear interpretive structure.",
+      "direction": "Repeat the same doorway at a different exposure each time a visitor passes.",
+      "check": "The governing formal choice can be experienced over the piece's duration."
+    },
+    {
+      "id": "experimental-film",
+      "name": "Experimental film",
+      "meaning": "A film tests a deliberate rule of form, material or perception.",
+      "choose_when": "The experiment itself can generate meaningful differences.",
+      "switch_when": "Random variation becomes hard to evaluate. Retain one invariant and change one variable at a time.",
+      "direction": "Keep the viewpoint fixed while each return changes only the relation of sound to image.",
+      "check": "A viewer can perceive the consequences of the experiment's rule."
+    },
+    {
+      "id": "poetic-film",
+      "name": "Poetic film",
+      "meaning": "Rhythm, association and sensory motifs carry meaning.",
+      "choose_when": "A feeling or thought is better approached through images than explanation.",
+      "switch_when": "When the message must be unambiguous, provide a recurring concrete anchor.",
+      "direction": "Return from the rippling curtain to the untouched cup each time the distant train passes.",
+      "check": "Motifs accumulate meaning rather than remaining decorative."
+    },
+    {
+      "id": "abstract-film",
+      "name": "Abstract film",
+      "meaning": "Nonliteral changes of form, light, texture or sound organize screen time.",
+      "choose_when": "The viewer should experience pattern and transformation.",
+      "switch_when": "If a factual action must be taught, insert a representative segment or choose another form.",
+      "direction": "Move from a single slowly widening line to crossing fields of color, then release to stillness.",
+      "check": "The transformation has a perceptible beginning, development and resolution."
+    },
+    {
+      "id": "video-installation",
+      "name": "Video installation",
+      "meaning": "Moving images are designed for a physical arrangement of screens or projected surfaces.",
+      "choose_when": "Position, room and visitor movement affect interpretation.",
+      "switch_when": "If delivery is a single online frame, redesign the relationship between simultaneous surfaces.",
+      "direction": "Stage the action to pass from the left projection toward the screen beside the exit.",
+      "check": "The planned spatial relationship and playback synchronization suit the actual installation."
+    },
+    {
+      "id": "ambient-video",
+      "name": "Ambient video",
+      "meaning": "Sustained low-intensity imagery supports an atmosphere or background experience.",
+      "choose_when": "Subtle movement or environmental rhythm is the intended focus.",
+      "switch_when": "For a message requiring attention or action, introduce a stronger event or choose a shorter form.",
+      "direction": "Keep one stable courtyard view while light and leaves change gradually over the loop.",
+      "check": "Repeated viewing stays visually and sonically continuous without abrupt peaks."
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "schema_version": 1,
+  "group": "look",
+  "title": "Scene lighting, source quality and motivated changes",
+  "levels": [
+    "scene",
+    "shot"
+  ],
+  "targets": [
+    "board",
+    "still",
+    "video",
+    "capture"
+  ],
+  "guide": "Separate the direction of a source from its apparent size and the fraction of frame held in shadow. For a generated frame describe what is illuminated, where the shadow falls and which detail survives. For motion describe what changes and what stays anchored.",
+  "cards": [
+    {
+      "id": "high-key-lighting",
+      "name": "High-key lighting",
+      "aliases": [
+        "High key"
+      ],
+      "meaning": "Bright distribution with relatively open shadows and low key-to-fill contrast.",
+      "choose_when": "A demonstration needs an inviting, readable surface and face.",
+      "switch_when": "If the pale subject vanishes into the backdrop, introduce tonal separation or edge shape.",
+      "direction": "Open the tabletop shadows and keep a soft contour around the white bowl.",
+      "check": "Bright areas preserve surface detail and the subject still separates.",
+      "cues": {
+        "still": "A pale bowl rests on a bright table with soft shallow shadows and a fine edge separating their whites.",
+        "video": "The hand slides the pale bowl forward. Preserve its contour and the shallow contact shadow across the bright table."
+      },
+      "checks": {
+        "still": "The two whites stay distinct at the bowl edge and the contact shadow is light but visible."
+      }
+    },
+    {
+      "id": "low-key-lighting",
+      "name": "Low-key lighting",
+      "aliases": [
+        "Low key"
+      ],
+      "meaning": "Selective illumination leaves a large proportion of the frame in shadow.",
+      "choose_when": "A reveal depends on what the character cannot yet see.",
+      "switch_when": "When a crucial hand or expression is lost, give that plane a controlled light cue.",
+      "direction": "Keep the hallway dark except for the side of the hand approaching the door.",
+      "check": "The essential action remains readable at final viewing size.",
+      "cues": {
+        "still": "Only the opening between the drawer and desk catches light. The surrounding room falls to deep tones.",
+        "video": "The hand pulls the drawer into a narrow pool of light, revealing the handwriting while most of the room stays dark."
+      },
+      "checks": {
+        "still": "The latch or writing can still be found in the selected light amid the dark surroundings."
+      }
+    },
+    {
+      "id": "chiaroscuro",
+      "name": "Chiaroscuro",
+      "meaning": "Large shaped masses of light and dark model volume dramatically.",
+      "choose_when": "The story needs a graphic relationship between a face, a doorway and darkness.",
+      "switch_when": "For evenly legible instruction, choose broad fill instead.",
+      "direction": "Let the high window carve a diagonal of light across the reader and leave the rear of the room dark.",
+      "check": "The silhouettes and light masses guide the eye to the chosen plane.",
+      "cues": {
+        "still": "A hard area of light shapes one cheek against a broad dark wall. The far eye remains readable.",
+        "video": "As the figure crosses the threshold, the cheek enters a distinct patch of light before the other shoulder does."
+      },
+      "checks": {
+        "still": "The lit cheek separates from a deliberate dark mass and the intended facial evidence remains clear."
+      }
+    },
+    {
+      "id": "flat-lighting",
+      "name": "Flat lighting",
+      "meaning": "Relatively even light minimizes visible directional shadows.",
+      "choose_when": "Color matching or legibility of a flat document dominates.",
+      "switch_when": "For tactile depth, introduce a small side component.",
+      "direction": "Illuminate the map evenly from near camera so thin ink lines remain clear.",
+      "check": "No strong cast shadow covers the markings.",
+      "cues": {
+        "still": "The instruction card is evenly lit corner to corner. Folds barely cast a shadow.",
+        "video": "The demonstrator holds the card toward the lens and keeps small lettering evenly exposed through the slight tilt."
+      },
+      "checks": {
+        "still": "Lettering is equally readable at both edges and folds add little shadow."
+      }
+    },
+    {
+      "id": "naturalistic-lighting",
+      "name": "Naturalistic lighting",
+      "meaning": "Direction, softness and falloff follow believable sources in a location.",
+      "choose_when": "A scene should feel observed at a particular place and time.",
+      "switch_when": "If the real source cannot reveal the action, supplement from the same apparent direction.",
+      "direction": "Motivate the cool cheek from the window and the small warm patch from the desk lamp.",
+      "check": "The light pattern could plausibly continue beyond the frame.",
+      "cues": {
+        "still": "Cool window light touches the shoulder nearest the opening. A warmer practical is visible deeper in the room.",
+        "video": "Track the reader past the window so the cool patch passes over the coat while the wall lamp remains fixed."
+      },
+      "checks": {
+        "still": "The window and practical plausibly account for the direction and color of the visible light."
+      }
+    },
+    {
+      "id": "stylized-lighting",
+      "name": "Stylized lighting",
+      "meaning": "Deliberately designed color, direction or contrast expresses a dramatic rule.",
+      "choose_when": "A mood shift or imagined world needs a visible visual rule.",
+      "switch_when": "When exact product colors carry information, preserve them in a neutral insert.",
+      "direction": "As the stage door opens, give the rear wall a violet wash while the performer stays amber.",
+      "check": "The palette shift occurs at its dramatic cue and remains coherent.",
+      "cues": {
+        "still": "A violet edge separates the coat from a deep blue wall. A warm patch picks out only the hand.",
+        "video": "The performer steps into the warm patch as the violet rim continues along the shoulder."
+      },
+      "checks": {
+        "still": "The warm accent and colored rim occupy their chosen planes without obscuring the hand."
+      }
+    },
+    {
+      "id": "window-light",
+      "name": "Window light",
+      "meaning": "A window defines a source with size, direction and possible frame shadows.",
+      "choose_when": "A room needs a directional daylight anchor.",
+      "switch_when": "Direct sun differs from diffuse sky. Specify which when the shadow edge matters.",
+      "direction": "Use broad cloudy light from the left-hand window, fading across the room.",
+      "check": "Window position agrees with highlights and cast shadows in reverse coverage.",
+      "cues": {
+        "still": "A broad window on the left gives the cheek a soft edge and casts the chair shadow toward the far wall.",
+        "video": "Let the hand cross the table toward the same left window, growing brighter as the thread rises into the light."
+      },
+      "checks": {
+        "still": "The cast shadow falls away from the same window that lights the cheek."
+      }
+    },
+    {
+      "id": "silhouette-lighting",
+      "name": "Silhouette lighting",
+      "aliases": [
+        "Silhouette",
+        "backlit silhouette"
+      ],
+      "meaning": "A darker subject is outlined against a brighter field.",
+      "choose_when": "Identity can be communicated through outline, gesture or profile.",
+      "switch_when": "When facial expression or surface detail is decisive, lift the front or cut in.",
+      "direction": "Let the profile separate against the lit curtain with clear air around the raised hand.",
+      "check": "The gesture reads from its contour alone.",
+      "cues": {
+        "still": "A distinct dark side profile and the handle of a cup stand apart against the bright doorway.",
+        "video": "The figure lifts the cup. Preserve a slim gap between its outline and the face until contact."
+      },
+      "checks": {
+        "still": "The profile and object can be recognized by their outlines at the chosen overlap."
+      }
+    },
+    {
+      "id": "volumetric-lighting",
+      "name": "Volumetric lighting",
+      "aliases": [
+        "Light shafts",
+        "haze rays"
+      ],
+      "meaning": "Scattered light makes a beam visible in air.",
+      "choose_when": "Atmosphere or a changing path of light carries the beat.",
+      "switch_when": "When haze obscures a detail or lacks a believable source, describe light on surfaces instead.",
+      "direction": "Let the high window shaft become visible in thin dust as the door opens.",
+      "check": "The beam traces back to the source and does not flatten every plane.",
+      "cues": {
+        "still": "In thin haze, a shaft from the doorway crosses the room and breaks where it meets the chair.",
+        "video": "The walker passes through the visible shaft. The body interrupts it briefly before the beam reappears."
+      },
+      "checks": {
+        "still": "The visible shaft traces back to its opening and the chair interrupts it naturally."
+      }
+    },
+    {
+      "id": "patterned-lighting",
+      "name": "Patterned lighting",
+      "aliases": [
+        "Shadow pattern"
+      ],
+      "meaning": "An intervening shape projects an identifiable shadow pattern.",
+      "choose_when": "A blind, branch or moving screen can suggest the space beyond the frame.",
+      "switch_when": "When a pattern masks eyes or type, shift it onto the wall.",
+      "direction": "Cast narrow blind shadows across the rear wall while the face stays in a clear patch.",
+      "check": "Pattern orientation and motion follow the blocker and source.",
+      "cues": {
+        "still": "A blind casts alternating strips across the wall and sleeve. The sleeve bends the pattern along its folds.",
+        "video": "The subject moves through the fixed stripes. The pattern stays attached to the set light and shifts over the clothing."
+      },
+      "checks": {
+        "still": "The pattern sits plausibly across the wall and the changing plane of the sleeve."
+      }
+    },
+    {
+      "id": "two-tone-lighting",
+      "name": "Two-tone lighting",
+      "aliases": [
+        "Two-color light"
+      ],
+      "meaning": "Two distinguishable light colors separate surfaces or areas.",
+      "choose_when": "Different spaces, temperatures or allegiances meet in one shot.",
+      "switch_when": "If the subject's required color shifts unpredictably, restrict the second color to the background.",
+      "direction": "Let cool window light rim the coat and the warm desk lamp light the hands.",
+      "check": "The two hues have consistent origins and do not erase key colors.",
+      "cues": {
+        "still": "Cool light from the window models the near cheek, and a warm lamp separates the opposite shoulder.",
+        "video": "The performer turns from window to lamp. Each color grows or recedes according to the fixed position of its source."
+      },
+      "checks": {
+        "still": "The two colors remain separable and each belongs to its intended source direction."
+      }
+    },
+    {
+      "id": "dynamic-lighting",
+      "name": "Dynamic lighting",
+      "aliases": [
+        "Effect lighting"
+      ],
+      "meaning": "Illumination changes during a shot due to a visible or inferred event.",
+      "choose_when": "Passing traffic, a swinging door or a stage cue changes what is revealed.",
+      "switch_when": "If the unmotivated change reads as flicker, hold the key stable.",
+      "direction": "Sweep a brief headlight reflection across the wall, then return to the lamp-lit baseline.",
+      "check": "The change has a direction, a cause and a clear end state.",
+      "cues": {
+        "still": "A narrow band of passing headlight is caught midway across the kitchen wall. The rest of the room is dim.",
+        "video": "One headlight stripe enters low on the left wall, sweeps over the chair and exits right. The room settles back to its original level."
+      },
+      "checks": {
+        "still": "In this frozen instant the headlight band occupies one plausible position on the wall.",
+        "video": "Watch one sweep from entrance through exit, followed by a return to the original ambient level."
+      }
+    },
+    {
+      "id": "reflective-product-lighting",
+      "name": "Reflective product lighting",
+      "aliases": [
+        "Specular shaping"
+      ],
+      "meaning": "Large reflected shapes describe a glossy object's curvature.",
+      "choose_when": "Glass, polished ceramic or metal is defined by reflection.",
+      "switch_when": "A point hotspot can obscure markings. Use a larger reflected strip or flag its spill.",
+      "direction": "Make one long clean strip follow the curved steel edge while the lettering faces a quiet reflection.",
+      "check": "The highlight bends with the form and leaves the important marking visible.",
+      "cues": {
+        "still": "A continuous white strip follows the curved metal edge, with a dark gap separating it from the readable label.",
+        "video": "Rotate the bottle a small amount. Let the reflection travel along its curve while the central lettering stays clear."
+      },
+      "checks": {
+        "still": "The strip describes the object's curvature and the required label stays legible."
+      }
+    },
+    {
+      "id": "transmitted-light",
+      "name": "Transmitted light",
+      "aliases": [
+        "Transillumination"
+      ],
+      "meaning": "Light passing through translucent material reveals density and internal color.",
+      "choose_when": "Thin paper, fabric, liquid or fruit should glow from within.",
+      "switch_when": "With an opaque subject choose reflection or side light instead.",
+      "direction": "Backlight the thin slice so the center glows and the thicker rind stays dense.",
+      "check": "Brightness varies with thickness and the material keeps a defined edge.",
+      "cues": {
+        "still": "Light shines through the thin slice from behind, revealing pale veins and a darker rind.",
+        "video": "The slice tilts against the same backlight. The glow follows its thickness and the rim keeps its shape."
+      },
+      "checks": {
+        "still": "Interior veins are visible through the material and denser parts transmit less light."
+      }
+    },
+    {
+      "id": "natural-light",
+      "name": "Natural light",
+      "aliases": [
+        "Available daylight"
+      ],
+      "meaning": "Existing sun, sky and bounced daylight provide illumination.",
+      "choose_when": "Real surroundings or daylight continuity is central to the scene.",
+      "switch_when": "When daylight varies between setups, lock a reference and match or stylize the mismatch.",
+      "direction": "Keep the sky side of each face cool throughout the outdoor exchange.",
+      "check": "Across cuts the sun side and time cues remain consistent.",
+      "cues": {
+        "still": "The outdoor face has cool sky shadows and a warmer sun-facing edge grounded in the actual location.",
+        "video": "The walker leaves the awning for the sun. The face changes from broad sky fill to a directional lit cheek."
+      },
+      "checks": {
+        "still": "The face and environmental shadows agree about sun and sky conditions."
+      }
+    },
+    {
+      "id": "soft-light",
+      "name": "Soft light",
+      "meaning": "A source large relative to the subject produces gradual shadow transitions.",
+      "choose_when": "Faces or uneven surfaces need gentle modeling.",
+      "switch_when": "For pronounced relief or a sharp projected pattern, reduce apparent source size.",
+      "direction": "Wrap a broad source around the nearer cheek with a gradual transition into shadow.",
+      "check": "Shadow-edge width is consistent with the source size and distance.",
+      "cues": {
+        "still": "The nose and hand cast gently graduated shadows. Highlights on the skin spread across a broad area.",
+        "video": "A broad soft patch travels smoothly over the wrist as it turns. Shadows retain a gradual edge."
+      },
+      "checks": {
+        "still": "The shadow edge is gradual, with a tighter shadow at physical contact."
+      }
+    },
+    {
+      "id": "hard-light",
+      "name": "Hard light",
+      "meaning": "A small apparent source creates defined cast-shadow edges.",
+      "choose_when": "Shape, midday sun or a graphic pattern matters.",
+      "switch_when": "When hard shadows cross essential text or eyes, move the source or soften selectively.",
+      "direction": "Let a crisp narrow shadow from the pencil point across the paper.",
+      "check": "Edges have a clear direction and do not double without a second source.",
+      "cues": {
+        "still": "The latch casts a sharply drawn shadow across the flat door and its small scratches catch bright points.",
+        "video": "As the latch turns, its crisp shadow rotates on the door in step with the object."
+      },
+      "checks": {
+        "still": "The latch shadow has a crisp edge and a plausible direction from the named source."
+      }
+    },
+    {
+      "id": "direct-sunlight",
+      "name": "Direct sunlight",
+      "meaning": "A clear sun acts as a distant, angular source.",
+      "choose_when": "A sunlit exterior needs specific time or orientation.",
+      "switch_when": "If continuity spans changing conditions, seek open shade or match the sun side.",
+      "direction": "Put the afternoon sun behind the roof edge, drawing long shadows across the path.",
+      "check": "Cast shadows share one plausible orientation.",
+      "cues": {
+        "still": "A distinct down-right shadow from the fence crosses the sunlit path. Unshaded surfaces are bright.",
+        "video": "The cyclist crosses from a tree shadow into direct sun. The moving wheel throws a clean shadow on the path."
+      },
+      "checks": {
+        "still": "Separate sunlit and shaded areas clearly, with one consistent sun-shadow direction."
+      }
+    },
+    {
+      "id": "skylight",
+      "name": "Skylight",
+      "aliases": [
+        "Sky illumination"
+      ],
+      "meaning": "The sky dome supplies broad ambient daylight even outside direct sun.",
+      "choose_when": "Exterior shadows need believable cool detail.",
+      "switch_when": "Under a closed roof, motivate the sky contribution through an opening.",
+      "direction": "Keep the shaded side of the courtyard open to pale sky while the eaves darken the wall.",
+      "check": "Upward-facing planes receive a credible sky contribution.",
+      "cues": {
+        "still": "The face in shade receives a broad cool glow from above and the open side of the alley.",
+        "video": "The subject looks toward the opening and the eyes brighten under the broad sky."
+      },
+      "checks": {
+        "still": "The upper and open sides of the face receive the broadest cool illumination."
+      }
+    },
+    {
+      "id": "overcast-light",
+      "name": "Overcast light",
+      "aliases": [
+        "Cloudy sky"
+      ],
+      "meaning": "Cloud cover spreads illumination over a large part of the sky.",
+      "choose_when": "Continuity and soft outdoor faces matter.",
+      "switch_when": "If forms merge, add negative fill or select a darker background.",
+      "direction": "Let the cloudy sky soften face shadows while the sheltered doorway falls darker.",
+      "check": "There are soft contact shadows and no unexplained hard noon shadows.",
+      "cues": {
+        "still": "Under cloud cover the stone path is evenly lit and contact shadows collect directly beneath the shoes.",
+        "video": "The walker crosses the square under the same high cloud. Distant and nearby shadows keep soft edges."
+      },
+      "checks": {
+        "still": "The path is evenly lit and the darkest local areas are near contact."
+      }
+    },
+    {
+      "id": "open-shade",
+      "name": "Open shade",
+      "meaning": "The direct sun is blocked but open sky lights the subject.",
+      "choose_when": "Consistent daylight portraits are needed in strong sun.",
+      "switch_when": "Deep covered shade may deaden eyes. Move toward the open edge.",
+      "direction": "Place the subject just inside the building's shadow facing the open street.",
+      "check": "The face is out of direct sun yet receives a sky catchlight.",
+      "cues": {
+        "still": "A person stands beneath the arcade, facing the brighter open street, with soft modeling and no sun patches on the skin.",
+        "video": "The actor follows the shaded edge under the arcade. Preserve the open-street reflection in the eyes."
+      },
+      "checks": {
+        "still": "No direct sun patch crosses the shaded face and its eye reflection points toward the open street."
+      }
+    },
+    {
+      "id": "ground-or-building-bounce",
+      "name": "Ground or building bounce",
+      "aliases": [
+        "Ground bounce",
+        "building bounce"
+      ],
+      "meaning": "Light reflected off a nearby surface colors or fills the shadow side.",
+      "choose_when": "A sunlit wall can motivate warm fill on a shaded face.",
+      "switch_when": "For neutral color-critical work, avoid strong colored bounce or introduce a neutral surface.",
+      "direction": "Let the pale brick across the alley lift a little warmth into the far cheek.",
+      "check": "The fill comes from the reflecting side and matches its color.",
+      "cues": {
+        "still": "Warm reflected light from the brick wall colors the underside of the near sleeve.",
+        "video": "The figure steps away from the brick wall and the reflected warmth weakens on the sleeve."
+      },
+      "checks": {
+        "still": "The surface facing the brick or ground carries the corresponding local warmth."
+      }
+    },
+    {
+      "id": "golden-hour",
+      "name": "Golden hour",
+      "meaning": "Low warm sunlight gives long shadows and directional separation.",
+      "choose_when": "A transition or reunion benefits from low-sun warmth.",
+      "switch_when": "In a factual sequence at midday, maintain the established light or mark time passage.",
+      "direction": "Put a low warm rim on the moving hair and stretch the fence shadows over the path.",
+      "check": "Sun height and shadows agree across the sequence.",
+      "cues": {
+        "still": "Low warm sunlight grazes the side of the face and stretches the post's shadow across the path.",
+        "video": "The subject walks across the long post shadow. The low sun stays in its established direction."
+      },
+      "checks": {
+        "still": "Long shadows and warm low-angle highlights agree on the sun's position."
+      }
+    },
+    {
+      "id": "blue-hour",
+      "name": "Blue hour",
+      "meaning": "Twilight sky and practical lights coexist after sunset or before sunrise.",
+      "choose_when": "A scene sits between active day and lit night.",
+      "switch_when": "If the sun is visibly high, change the temporal cue or choose another look.",
+      "direction": "Hold the remaining blue sky behind the first warm shop windows.",
+      "check": "Sky and practical brightness can coexist without looking like noon.",
+      "cues": {
+        "still": "The sky is deep blue but still defines the roofline. One warm window remains distinct.",
+        "video": "As the person reaches the door, retain enough blue sky detail to read the roofline beside the warm window."
+      },
+      "checks": {
+        "still": "The sky still defines the roofline while the practical reads warm by comparison."
+      }
+    },
+    {
+      "id": "direct-flash",
+      "name": "Direct flash",
+      "aliases": [
+        "On-camera flash"
+      ],
+      "meaning": "A short near-axis flash gives a crisp subject and a cast shadow behind it.",
+      "choose_when": "A candid still or motivated camera flash marks a public event.",
+      "switch_when": "For a continuous soft-lit conversation, retain the established key instead.",
+      "direction": "Freeze the near face with a frontal flash and leave the far room dim.",
+      "check": "A distinct flash event or still-image convention justifies the hard shadow.",
+      "cues": {
+        "still": "A small intense highlight catches the forehead and a hard close shadow falls behind the head on the wall.",
+        "video": "For an intentional flash event, give the frame a brief frontal burst and let the room return to its existing ambient level."
+      },
+      "checks": {
+        "still": "The nearby face has a small frontal highlight and the wall shadow aligns with the short subject-to-wall gap."
+      }
+    },
+    {
+      "id": "ring-light",
+      "name": "Ring light",
+      "meaning": "An annular frontal source gives even facial fill and a ring-shaped catchlight.",
+      "choose_when": "A creator recording at a desk needs a recognizable setup.",
+      "switch_when": "If the scene relies on window realism or reflective eyewear, use a soft off-axis source.",
+      "direction": "Place a small circular reflection in the eyes with even light around the nose.",
+      "check": "The reflection follows the eye and the light remains near the lens.",
+      "cues": {
+        "still": "A circular reflection is visible in the near iris. Shadows on the face lie close to its contours.",
+        "video": "As the speaker leans toward the lens, keep the circular reflection coherent with the frontal source."
+      },
+      "checks": {
+        "still": "A round reflection sits in the eye and the shadow hugs the face."
+      }
+    },
+    {
+      "id": "spotlight",
+      "name": "Spotlight",
+      "meaning": "A concentrated beam isolates a patch of the scene.",
+      "choose_when": "A stage entrance or reveal needs one controllable pool.",
+      "switch_when": "When a moving performer exits the pool unintentionally, widen or follow it.",
+      "direction": "Hold the singer in one tight pool and let the empty stage fall dark around it.",
+      "check": "The illuminated footprint matches the subject's blocking.",
+      "cues": {
+        "still": "A bounded pool of light isolates the chair from the darker floor with a readable beam edge.",
+        "video": "Let the performer step out of the bounded pool and disappear gradually beyond its edge."
+      },
+      "checks": {
+        "still": "The chair and the boundary of its light pool both read against the darker floor."
+      }
+    },
+    {
+      "id": "candlelight",
+      "name": "Candlelight",
+      "meaning": "A small warm local source creates rapid falloff with subtle variation.",
+      "choose_when": "A close moment is motivated by flame proximity.",
+      "switch_when": "A single candle should not evenly light a large room. Use motivated fill locally.",
+      "direction": "Warm the fingertips nearest the flame and let the far shelf recede.",
+      "check": "Brightness falls away with distance and the flame variation stays gentle.",
+      "cues": {
+        "still": "A low warm glow picks out nearby fingertips. The far side of the room is substantially darker.",
+        "video": "As the flame flickers, let the warm highlights tremble gently on the nearby hand without flashing the whole room."
+      },
+      "checks": {
+        "still": "The warm pool reaches nearby fingers and falls off plausibly with distance."
+      }
+    }
+  ]
+}
