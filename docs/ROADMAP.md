@@ -1,0 +1,35 @@
+# Development roadmap
+
+[Version 0.1.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.1.0) ships the guided filmmaking workflow, technique bank and offline browser. The following work is proposed for subsequent development. Version 0.2.0 is a candidate milestone. The [project guide](PROJECT.md) describes the capabilities available today.
+
+## Pilot a film with a first-time filmmaker
+
+A useful pilot would be a 20-second film about making a linocut print. The reveal happens when the printmaker lifts the paper. Start with a first-time filmmaker, source material they can share and the intended viewer. Agree on the tool for any missing shot. Use the existing skill to plan and assemble the film and note the first instruction that leaves the filmmaker unsure what to send or do.
+
+A reviewable pilot includes the source inventory, chosen script, numbered storyboard, prompts actually used, selected takes and a playable cut. Watch the reveal at delivery size. Check the hand position, motif and light direction across adjoining shots, and compare the cut length with the brief. If a take needs a correction, keep its shot ID and record the one change that fixed it. The README cover illustrates the proposed subject. The pilot itself remains to be made.
+
+## Improvements to test
+
+| Priority | Proposed change | How to tell it helped |
+| --- | --- | --- |
+| 2 | Write more examples for high-use screenplay, storyboard and sound decisions. Start with a weak decision observed in the pilot. | For a progressive reveal, the screenplay identifies the action that exposes the print, the board shows exactly when its design becomes visible, and the sound note names an audible cue or intentional silence. Each instruction can be used in its own destination. |
+| 3 | Provide a reusable project record for approved assets, shot IDs, durations, takes and pending decisions. Add checks for missing references and inconsistent timing. | Resume in a fresh chat with “Change only shot three.” Its neighbors keep the correct handoff and any dependent timing or sound cue is updated. The unchanged shots remain traceable. |
+| 4 | Exercise one generator handoff with the filmmaker's chosen interface, then test a companion handoff when a reference view or production route is missing. | Another filmmaker can identify the exact input file, input slot, prompt, returned take and acceptance check. Record the model, interface and test date alongside the result. |
+| 5 | Make common directing scenarios repeatable and run the bank integrity check whenever the bank changes. | Recheck a bare idea, a locked script, private assets, a short source clip and a dubbing-only request. Confirm that each returns the requested deliverable, respects its limits and gives a usable next action. |
+
+For a first 0.2.0 review, bring the pilot, a project record that survives a change of chat, and the card revisions that address observed problems. The generator and companion trials can then target the remaining gaps in that film.
+
+## Which examples to improve first
+
+These figures describe the 0.1.0 bank. An **eligible card** lists the destination itself or inherits it from its book. A **dedicated example** is an explicit cue for that destination. Other eligible cards use their own general direction with the destination guidance. One card can serve several destinations.
+
+| Destination | Eligible cards | Cards with a dedicated example |
+| --- | ---: | ---: |
+| Screenplay | 246 | 16 |
+| Storyboard | 455 | 24 |
+| Still image | 306 | 306 |
+| Video | 358 | 304 |
+| Audio | 19 | 6 |
+| Edit | 152 | 14 |
+
+Choose additions where a different instruction changes what the filmmaker can write, draw, record or cut. Each still-image card already includes a check that can be judged from one frame. The [bank maintenance guide](../video-directing/references/bank-maintenance.md) explains how to add or refine a cue while preserving its existing ID.
