@@ -1,4 +1,4 @@
-![Six stages of AI filmmaking from the brief through the, script and storyboard, AI still, AI video, editing and sound, and final playback.](docs/assets/video-directing-cover.jpg)
+![Six stages of AI filmmaking follow a linocut print from brief to final film. The storyboard becomes a generated still, then a moving shot on an editing timeline with sound.](docs/assets/video-directing-cover.jpg)
 
 # Video Directing Skill
 
