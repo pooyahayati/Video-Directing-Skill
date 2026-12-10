@@ -1,0 +1,55 @@
+# Video Directing project guide
+
+Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. This guide describes the published [0.1.0 release](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.1.0). For installation and a first message, use the [quick start](../README.md#get-started).
+
+## What the filmmaker takes away
+
+| Starting material | What the director can deliver |
+| --- | --- |
+| An idea, a few assets or a description | An audience goal, a review of available material and feasible story ideas with distinct openings and payoffs. |
+| A selected idea or an approved script | Timed scenes and an ordered storyboard. Each shot has an ID, a purpose, a starting state and an end state. A board can be delivered as labeled text panels. |
+| A selected shot or reference image | A single-frame image prompt, motion instructions for a clip, or an edit direction for usable footage. Each comes with a detail to check. A structured shot plan is available in JSON. |
+| A voice track, music, or a rough cut | A cue sheet, narration or timed dubbing lines as needed, and an edit plan that distinguishes time in the source clip from time on the finished timeline. |
+
+The director works in the filmmaker's language. A user can request English prompts while keeping spoken dialogue in Persian. When a file is private or unavailable, the filmmaker can describe it. The director records which details come from that account. A generated take can be reviewed once the clip is available.
+
+## How a scene becomes a usable shot
+
+Suppose a potter pulls a thumb away from a newly shaped rim. If an existing clip shows that moment, the director can give an editor a cue to cut on the release. If a still photograph is the starting point, the image prompt describes the thumb touching the rim at one instant. The motion prompt describes the thumb lifting while the shape of the rim holds. The review question is whether the rim keeps its shape when contact ends.
+
+The same distinction applies to tool settings. The skill can deliver a model-independent plan. To submit a request to a named generator, the director checks which inputs and controls its selected interface accepts. The [shot guide](../video-directing/references/shot-packets.md) includes a planning JSON example, reference roles and take-review instructions.
+
+For work across chats, the current skill asks the director to keep the confirmed choices, asset and shot IDs, open question and next action together. A filmmaker can bring this summary back with the selected take. A reusable project file and an automated timeline check are proposed on the [roadmap](ROADMAP.md).
+
+## Where changes belong
+
+| Project material | Maintained location |
+| --- | --- |
+| Entry rules, stages and handoffs for the AI director | [Skill instructions](../video-directing/SKILL.md) |
+| What a beginner sends and receives at each stage | [Filmmaker walkthrough](../video-directing/references/first-video.md) and [instructions for the director](../video-directing/references/guided-workflow.md) |
+| Technique definitions, directing examples and acceptance checks | [Bank books](../video-directing/references/bank/) and [coverage index](../video-directing/references/bank-scope.json). Follow the [bank maintenance guide](../video-directing/references/bank-maintenance.md) when changing a card or alias. |
+| Offline lookup and validation | [Bank browser](../video-directing/scripts/bank.py) |
+| Public presentation and attribution | The English [repository README](../README.md) shows the stages of AI filmmaking in an illustrated cover above the title. Its final **Author and license** section credits Pooya Hayati, links to his website and names the [MIT license](../LICENSE). |
+
+The installable unit is the entire `video-directing/` folder. Keep references used by the agent inside it so links still resolve when that folder is copied into another project. Repository pages and the cover live outside the installable unit.
+
+## Working with companion skills
+
+| When another skill helps | What to hand off and what to bring back |
+| --- | --- |
+| A shot needs a missing angle or an identity reference | Give the [Character Sheet Skill](https://github.com/pooyahayati/Character-Sheet-Skill) the existing reference, required angle and features to preserve. Use the selected view as an input to the affected shot. |
+| A planned shot needs a practical production tool | Give the [Video Tools & Skills Library](https://github.com/pooyahayati/Video-Library-Skills) the source assets, intended action, constraints and acceptance check. Bring the recommended route, prerequisites and resulting take back to the shot plan as applicable. |
+
+Both companions are optional and distributed separately. An existing reference photo, a simpler camera angle or a manual filming instruction can also complete a handoff.
+
+## Check the bank locally
+
+Run these commands from the **repository root** with Python 3.10 or later. The browser uses the Python standard library. The Markdown and JSON guides can also be read directly.
+
+```sh
+python video-directing/scripts/bank.py check
+python video-directing/scripts/bank.py show butterfly-lighting --target still
+python video-directing/scripts/bank.py show butterfly-lighting --target video
+```
+
+The first command checks the books and their indexed terms. The two lookups illustrate why the output destination matters. The still asks for a short shadow centered under the nose. The video starts in that pose and describes how the shadow moves when the face turns. To assess the creative result, compare the actual image or clip with the check returned for its destination.
