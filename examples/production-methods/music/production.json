@@ -1,0 +1,228 @@
+{
+  "kind": "shot_handoff",
+  "version": 1,
+  "title": "آخرین ضرب",
+  "language": "fa",
+  "prompt_language": "en",
+  "delivery": {
+    "aspect_ratio": "16:9",
+    "size": "640 × 360",
+    "duration_s": 8
+  },
+  "brief": "قطعه‌ای هشت‌ثانیه‌ای برای آغاز برنامهٔ موسیقی مدرسه. نخست نبض در غبار دیده می‌شود، از ضرب قوی دوم به صفحهٔ گرد می‌رسیم و روی ضرب آخر، حرکت می‌ایستد. رنگ‌ها بنفش و مسی‌اند.",
+  "proof": "اول گردش عقربه در نمای دوم را با عکس موجود امتحان کن. دایره باید گرد بماند و عقربه حول همان پین بچرخد. قاب نمای سوم را بعد از دیدن برداشت انتخاب کن.",
+  "storyboard_file": "storyboard.html",
+  "assets": {
+    "score": {
+      "file": "inputs/pulse.wav",
+      "duration_s": 8
+    },
+    "dial": {
+      "file": "inputs/dial.png"
+    },
+    "freeze": {
+      "from_shot": "M02",
+      "request": "پس از انتخاب برداشت نمای دوم، آخرین فریمِ داخل برش را ذخیره کن. جهت عقربهٔ آن لحظه هنوز معلوم نیست."
+    }
+  },
+  "tools": {
+    "pikat": {
+      "label": "Pika 2.5 web · Text to Video",
+      "lengths_s": [
+        5
+      ],
+      "slots": {},
+      "settings": "افقی، ۷۲۰ سطر در ابزار. خروجی نهایی را در تدوین به ۶۴۰ در ۳۶۰ برسان. صدا از قطعهٔ داده‌شده است.",
+      "source": "https://pika.art/apps/pika-2-5"
+    },
+    "pikai": {
+      "label": "Pika 2.5 web · Image to Video",
+      "lengths_s": [
+        5,
+        10
+      ],
+      "slots": {
+        "first_frame": "Starting image"
+      },
+      "settings": "افقی، ۷۲۰ سطر در ابزار. فایل موسیقی را روی خط زمان تدوین قرار بده.",
+      "source": "https://pika.art/apps/pika-2-5"
+    }
+  },
+  "shots": [
+    {
+      "shot_id": "M01",
+      "sequence_id": "SQ1",
+      "sequence_title": "ضرب پیدا می‌شود",
+      "title": "لرزش ذره‌ها",
+      "method": "text-to-video",
+      "method_reason": "این نمای بافتی، مکان و سوژهٔ مشخصی از تصویر بعد را بازسازی نمی‌کند. زمان ضرب را از صدای واقعی در تدوین می‌گیریم؛ عکس اضافی لازم نیست.",
+      "edit_range_s": [
+        0,
+        2
+      ],
+      "generation_duration_s": 5,
+      "planned_source_range_s": [
+        1,
+        3
+      ],
+      "source_range_s": null,
+      "tool": "pikat",
+      "inputs": [
+        {
+          "asset": "score",
+          "role": "post",
+          "purpose": "مرجع زمانی ضرب اول و محل برش به صفحهٔ گرد."
+        }
+      ],
+      "direction": {
+        "camera": "Frame the copper dust on a plum drum skin from just above its raised rim. From the first pulse, slide gently to the right until the near rim clears the dust ring to the left, then let the camera settle.",
+        "light": "A narrow strip of light grazes from the left so lifted grains briefly separate from their shadows.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              1
+            ],
+            "action": "Begin just behind the near rim, with the loose grains resting in its shadow."
+          },
+          {
+            "raw_s": [
+              1,
+              3
+            ],
+            "action": "At about one second a pulse lifts the grains. As the rim slips aside, reveal the complete shallow ring and the small detached shadows under the grains."
+          },
+          {
+            "raw_s": [
+              3,
+              5
+            ],
+            "action": "With the camera settled, let the last grains return to the drum skin."
+          }
+        ]
+      },
+      "join": {
+        "kind": "independent",
+        "note": "تدوین را با نخستین جهش غبار روی ضرب صفر آغاز کن؛ برش بعدی روی ثانیهٔ دوم قطعه است."
+      },
+      "technique_ids": [
+        "truck-or-slide",
+        "cut-to-the-beat"
+      ],
+      "audio": "قطعه از ثانیهٔ صفر پخش شود. ضرب را در تدوین منطبق کن.",
+      "acceptance": "روی ضرب اول دانه‌ها از سایهٔ خود جدا شوند. لبهٔ نزدیک به چپ قاب برود و تمام حلقه پیش از برش به صفحهٔ عقربه‌دار دیده شود.",
+      "next": "حالت ساخت از متن را باز کن و پنج ثانیه بگیر. نخستین جهش را روی شروع قطعه بگذار؛ بررسی کن که در برش دوم، لبهٔ طبل دیگر روی حلقه نباشد.",
+      "technique_reason": "لغزش کوتاه دوربین حلقه را از پشت لبهٔ نزدیک طبل آشکار می‌کند. نور مایل فاصلهٔ دانه‌ها از سایه‌هایشان را نشان می‌دهد."
+    },
+    {
+      "shot_id": "M02",
+      "sequence_id": "SQ1",
+      "sequence_title": "ضرب پیدا می‌شود",
+      "title": "عقربه می‌چرخد",
+      "method": "image-to-video",
+      "method_reason": "طراح شکل و رنگ یک صفحهٔ گرد مشخص را داده است. عکس آغاز شکل آن را حفظ می‌کند و کارگردان زاویهٔ پایانی مشخصی برای عقربه نخواسته است.",
+      "edit_range_s": [
+        2,
+        6
+      ],
+      "generation_duration_s": 5,
+      "planned_source_range_s": [
+        0.5,
+        4.5
+      ],
+      "source_range_s": null,
+      "tool": "pikai",
+      "inputs": [
+        {
+          "asset": "dial",
+          "role": "first_frame",
+          "purpose": "حلقه‌های مسی، جای پین و زاویهٔ آغاز عقربه را تعیین می‌کند."
+        },
+        {
+          "asset": "score",
+          "role": "post",
+          "purpose": "ضرب‌های قوی در ثانیه‌های دو و ششِ تدوین؛ صدا وارد مولد نمی‌شود."
+        }
+      ],
+      "direction": {
+        "camera": "Hold the overhead camera square to the dial; keep the central pin fixed.",
+        "light": "Keep the matte copper and plum bands evenly lit. Let the moving pointer carry a fine soft shadow on the face.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              0.5
+            ],
+            "action": "Start with the exact dial and its pointer at rest."
+          },
+          {
+            "raw_s": [
+              0.5,
+              4.5
+            ],
+            "action": "The pointer turns smoothly clockwise about the pin. The concentric bands remain still; keep turning through the intended cut."
+          },
+          {
+            "raw_s": [
+              4.5,
+              5
+            ],
+            "action": "Continue in the same direction for the remaining handle."
+          }
+        ]
+      },
+      "join": {
+        "kind": "cut",
+        "from": "M01",
+        "note": "روی ضرب ثانیهٔ دو از دانه‌های آزاد به پین ثابت صفحه ببر. تداوم هندسی میان این دو قاب لازم نیست."
+      },
+      "technique_ids": [
+        "locked-off-shot",
+        "music-led-structure",
+        "generation-trim-handles"
+      ],
+      "audio": "اجرای قطعه از ثانیهٔ دو تا شش ادامه دارد؛ صدای مولد در میکس استفاده نمی‌شود.",
+      "acceptance": "در دو سوی ضرب میانی، پین ثابت و حلقه‌ها هم‌مرکز بمانند و فقط عقربه بچرخد.",
+      "next": "در حالت عکس به ویدیو فقط عکس صفحه را بده. پس از آزمایش، زمان دقیق آخرین فریم مطلوب را ثبت کن.",
+      "technique_reason": "دوربین ثابت و پین روشن مرکز چرخش را عیان می‌کنند. نیم‌ثانیه در هر سرِ برداشت برای برش روی موسیقی کنار گذاشته‌ایم."
+    },
+    {
+      "shot_id": "M03",
+      "sequence_id": "SQ2",
+      "sequence_title": "ضرب آخر",
+      "title": "مکث روی صفحه",
+      "method": "edit",
+      "method_reason": "روی ضرب ششم باید همان زاویهٔ واقعی عقربه منجمد شود. نگه‌داشتن فریم انتخابی در تدوین یک توقف دقیق با همان هندسه می‌دهد.",
+      "edit_range_s": [
+        6,
+        8
+      ],
+      "inputs": [
+        {
+          "asset": "freeze",
+          "role": "source",
+          "purpose": "جهت عقربه و جای پین را درست در محل برش حفظ می‌کند."
+        },
+        {
+          "asset": "score",
+          "role": "post",
+          "purpose": "زمان شروع توقف و پایان قطعه را تعیین می‌کند."
+        }
+      ],
+      "join": {
+        "kind": "same-view",
+        "from": "M02",
+        "note": "آخرین فریم داخل برشِ نمای دوم را در همان اندازه نگه دار؛ زاویهٔ عقربه نپرد."
+      },
+      "technique_ids": [
+        "freeze-frame",
+        "cut-to-the-beat"
+      ],
+      "audio": "قطعه در ثانیهٔ شش به ضرب قوی می‌رسد و تا پایان در ثانیهٔ هشت شنیده می‌شود.",
+      "instruction": "در ثانیهٔ ششِ خط زمان از آخرین فریم نمای دوم یک فریم ثابت بساز. آن را تا ثانیهٔ هشت نگه دار. برش را با ضرب قوی فایل صوتی هم‌زمان کن.",
+      "acceptance": "در لحظهٔ شروع توقف، پین و نوک عقربه حتی یک‌بار به عقب نپرند. پایان تصویر با انتهای قطعه یکی باشد.",
+      "next": "پس از دریافت برداشت دوم، فریم محل برش را ذخیره کن و در تدوین این دو ثانیه را با قطعه ببین.",
+      "technique_reason": "ثابت کردن همان تصویر روی ضرب آخر، توقف را دقیق و قابل‌شنیدن می‌کند."
+    }
+  ]
+}

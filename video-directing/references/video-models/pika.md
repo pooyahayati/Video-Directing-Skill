@@ -10,7 +10,7 @@ Use ordinary Pika image-to-video for a single opening photo. Choose Pikaframes w
 
 In Pika 2.5 attach one photo to the image route or supply text for a new composition. Pikaframes takes two to five ordered images; each consecutive pair becomes a transition. Keep a product identity reference in the review pile unless it is an actual point along that path.
 
-The documented Pika 2.5 photo route offers five or ten seconds, while its text route offers five. Pikaframes has per-transition lengths and an optional overall motion prompt; its image-count and resolution combinations differ. Give the user the length of the selected route.
+The documented Pika 2.5 photo route offers five or ten seconds and its text route offers five. In Pikaframes choose one to five seconds per transition. The ten-second transition option requires exactly two images. A five-image sequence renders at 720p. One optional motion prompt guides the transitions. The base generator returns silent video. Add the approved sound in the edit or a separate sound tool. [Pika 2.5 controls](https://pika.art/apps/pika-2-5) · [Pikaframes](https://pika.art/apps/pikaframes).
 
 ## Give the filmmaker these steps
 

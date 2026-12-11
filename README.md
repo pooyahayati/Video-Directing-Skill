@@ -16,7 +16,7 @@ With this message, expect the director to ask for the photo and clip, or for a s
 
 To try this checkout directly, open it in Codex and ask it to use `video-directing/SKILL.md` for your project.
 
-The [video model field guide](video-directing/references/video-models.md) is available in this checkout. To use it in another video project, copy the complete `video-directing/` folder from this checkout into that project's `.agents/skills/` directory. The published 0.2.0 archive predates the guide.
+This checkout includes the [video model field guide](video-directing/references/video-models.md) and [offline production handoff](video-directing/references/production-handoff.md). To use them in another video project, copy the complete `video-directing/` folder, including its `assets/` directory, into that project's `.agents/skills/` directory. The published 0.2.0 archive predates both features.
 
 ## Make your first video
 
@@ -28,13 +28,15 @@ Tell the director who will watch, what you want them to see or feel, and what yo
 
 ## Look up a technique
 
-Ask a practical question such as “How do I light clear glass against a dark background?” or “Give me a still prompt and a motion prompt for a face turning toward a window.” The bank contains 614 techniques in 25 collections across the filmmaking workflow. Of these, 363 include a shot-specific motion cue and a check for the resulting clip. Each card explains when to use its technique, when to switch and what to check in its intended output.
+Ask a practical question such as “How do I light clear glass against a dark background?” or “Give me a still prompt and a motion prompt for a face turning toward a window.” This checkout contains 615 techniques in 25 collections across the filmmaking workflow. Of these, 364 include a shot-specific motion cue and a check for the resulting clip. Each card explains when to use its technique, when to switch and what to check in its intended output.
 
 ## Documentation
 
 | What you want to do | Guide |
 | --- | --- |
+| Compare the method, required inputs and actual operator text in different kinds of films | [Four beginner projects](examples/production-methods/README.md) with picture boards, editable records and per-shot production pages. |
 | Know what to send and what happens next | [Your first video, step by step](video-directing/references/first-video.md) |
+| Go from approved pictures to the operator's next step | [Production handoff](video-directing/references/production-handoff.md) · [Editable record and offline page builder](video-directing/references/production-record.md). Each shot shows its method, necessary files, tool settings, editable timing, prompt or recording/edit instruction, and a visible check. |
 | Know where a reference goes and what to paste in a particular video tool | [Video model field guide](video-directing/references/video-models.md). For example, ask “I use HappyWan in Runway and have one product photo. How do I set up this shot?” |
 | Follow one film from three ideas to a visual board and prompts | [One Last Drop, a worked beginner project](examples/one-last-drop/README.md) · [Download the offline example](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.2.0/one-last-drop-0.2.0.zip) |
 | Write a scene and turn it into shots and prompts | [Story and staging](video-directing/references/story-and-staging.md) · [Storyboards and shot prompts](video-directing/references/shot-packets.md) |

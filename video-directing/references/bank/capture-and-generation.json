@@ -437,7 +437,7 @@
       "meaning": "Two specified images constrain endpoints of a generated transition or take when supported.",
       "choose_when": "Exact entry and exit compositions matter and a plausible action connects them.",
       "switch_when": "If only the opening and a mid-take action will be edited in, a start frame can be sufficient. For incompatible viewpoints or identities, split the shot or use a cut.",
-      "direction": "Start with the closed book and end with the supplied open-page frame. Move the cover around its hinge once.",
+      "direction": "For a transition into the fixed open-page layout, name the page corner that must match the next shot. Lift the cover around its hinge once and reach that layout inside the kept interval.",
       "check": "Both endpoint states are recognizable and the intervening action is physically plausible.",
       "checks": {
         "video": "Compare the selected take with both provided endpoints and scrub the interval for a plausible path, stable identity and contact.",
@@ -446,7 +446,7 @@
       "cues": {
         "video": "Join the supplied closed and half-open box views by rotating the lid about its rear hinge. Settle exactly at the pictured opening.",
         "board": "Show the two boundary pictures in order and mark the physical link that changes between them.",
-        "edit": "Compare the chosen take's actual last clean frame to the next entry before choosing the cut."
+        "edit": "Compare the last included frame before the edit out with the next entry. If the landing is at or beyond the cut, keep more of the take, move the action earlier, or use a start-only shot with a motivated cut."
       }
     },
     {
@@ -537,7 +537,7 @@
       "meaning": "Use the accepted exit of a generated take as an input or a matching reference for the next shot.",
       "choose_when": "An adjacent take must continue a gesture or land on a precise shared state.",
       "switch_when": "At a deliberate change of viewpoint, make a matching new composition from the approved original references and cut on the action.",
-      "direction": "Inspect the outgoing take for the last clean frame before the hand releases. Use that actual image for a continuous restart and keep the original prop reference to detect drift.",
+      "direction": "Record the selected take and its kept out-point. Extract the last included clean frame for a same-view restart. A planned landing stays a storyboard reference while that take is pending.",
       "check": "The join preserves contact, landmark, light side and travel direction when played across the cut.",
       "targets": [
         "board",
@@ -552,7 +552,7 @@
       },
       "checks": {
         "board": "Both boundary pictures show compatible grip and prop state.",
-        "video": "Compare the outgoing last clean frame and the first moving frames. The grip continues without a jump, repeated release or changed prop."
+        "video": "Compare the last included frame before the outgoing edit boundary with the incoming first moving frames. The grip continues without a jump, repeated release or changed prop."
       }
     }
   ]

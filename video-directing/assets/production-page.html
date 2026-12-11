@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="$language" dir="$direction">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ef;color:#202c2b;font:16px/1.65 system-ui,Tahoma,sans-serif}
+main{width:min(100%,79rem);margin:auto;padding:2rem clamp(1rem,4vw,3rem) 4rem}header{border-top:5px solid #296459;padding:1rem 0}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);margin:.35em 0;line-height:1.35}h2{font-size:1.45rem;margin:1.6rem 0 .65rem}
+p{margin:.5em 0}a{color:#165c55;text-underline-offset:.2em;overflow-wrap:anywhere}
+bdi,code{unicode-bidi:isolate}code{font: .9em/1.5 ui-monospace,Consolas,monospace}.info{padding:.75rem 1rem;background:#e6eeea;border-inline-start:4px solid #527b6f}
+.table-wrap{overflow:auto;max-width:100%}table{width:100%;border-collapse:collapse;font-size:.94rem}th,td{text-align:start;vertical-align:top;padding:.55rem;border-bottom:1px solid #cfdbd6}thead{background:#e2ebe6}
+.shot{border:1px solid #c9d2cd;background:#fffdf8;border-radius:.5rem;margin:.75rem 0;scroll-margin-top:.75rem}
+summary{cursor:pointer;padding:1em;font-weight:650}summary small{font-weight:400}.body{padding:0 1rem 1rem;min-width:0}
+.assets{padding-inline-start:1.3rem}.assets li{margin:.4rem 0}.pending{color:#804824}button{background:#245d53;color:#fff;border:0;border-radius:.3rem;padding:.3rem .8rem;font:inherit;cursor:pointer}
+pre{font: .9rem/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;text-align:start;padding:.8rem;background:#edf2ed;color:#172922;border-radius:.3rem;margin:.5rem 0 1rem}
+.json{max-height:23rem;overflow:auto}h3{margin:1rem 0 .35rem;font-size:1.1rem}a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #ac5a20}
+@media(max-width:700px){main{padding-top:.75rem}table{min-width:47rem}.body,summary{padding-inline:.75rem}}
+@media print{body{background:white}button{display:none}.table-wrap{overflow:visible}table{min-width:0;font-size:9pt}.json{max-height:none}details{break-inside:avoid}}
+</style></head>
+<body><main><header><h1>$title</h1><p>$format</p>$intro</header>
+<h2>$table_heading</h2><div class="table-wrap" tabindex="0"><table><thead><tr>$head</tr></thead><tbody>$rows</tbody></table></div>
+<h2>$cards_heading</h2>$cards</main>
+<script>
+function openHash(){const node=document.getElementById(location.hash.slice(1));if(node&&node.matches('details.shot'))node.open=true}
+addEventListener('hashchange',openHash);openHash();
+document.addEventListener('click',async event=>{
+  const button=event.target.closest('button[data-copy]');if(!button)return;
+  const block=document.getElementById(button.dataset.copy);
+  try{await navigator.clipboard.writeText(block.textContent);button.textContent=button.dataset.done}
+  catch{const range=document.createRange();range.selectNodeContents(block);const selection=getSelection();selection.removeAllRanges();selection.addRange(range);button.textContent=button.dataset.selected}
+});
+</script></body></html>

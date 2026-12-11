@@ -4,6 +4,8 @@ Version 0.2.0 adds separate concept and brief decisions, early tool and canvas c
 
 The [One Last Drop sample](../examples/one-last-drop/README.md) exercises the concept, brief, visual approvals and per-shot prompt handoff with a simulated novice. The next pilot can start from that handoff and review returned footage or involve a first-time filmmaker in the full production.
 
+The [four-project trial](../examples/production-methods/README.md) adds an eight-second tutorial with measured screen recordings and a playable cut, plus three simulated projects with generated takes still pending. A two-angle fiction revision tests a change of camera against a continuing hand action. A human pilot with actual model returns is still open.
+
 ## Pilot a film with a first-time filmmaker
 
 A useful pilot would be a 20-second film about making a linocut print. The reveal happens when the printmaker lifts the paper. Start with a first-time filmmaker, source material they can share and the intended viewer. Agree on the tool for any missing shot. Use the existing skill to plan and assemble the film and note the first instruction that leaves the filmmaker unsure what to send or do.

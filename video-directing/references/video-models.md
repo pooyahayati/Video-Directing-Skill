@@ -37,6 +37,8 @@ Use this directory when a filmmaker names a generator, needs help choosing one, 
 
 ## Deliver the shot in the form the tool accepts
 
+For a complete film, apply this profile to the [editable production record](production-record.md) and render the [offline handoff](production-handoff.md). Reuse its asset roles, timing and action beats when preparing the operator's prompt.
+
 For each generated shot, align the export with the [shot packet](shot-packets.md). Put the following in a table for a sequence or in a single card for a one-shot request.
 
 | Give the filmmaker | Contents |

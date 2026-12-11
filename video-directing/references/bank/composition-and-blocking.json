@@ -17,6 +17,27 @@
   "guide": "Diagram the room by placing the subject, obstacle, camera, entrance and exit in relation to the goal. Give the performer an action with an object or another person. Estimate where that action ends before choosing the frame. Protect screen direction and leave room for the next move or a planned caption.",
   "cards": [
     {
+      "id": "hand-object-contact",
+      "name": "Hand and object contact",
+      "aliases": ["Grip and release", "Contact continuity"],
+      "meaning": "Stage the approach, contact, transfer of weight and release so the viewer can follow who moves an object.",
+      "choose_when": "A demonstration depends on the exact grip, a character's hesitation carries the scene, or a weighted prop must move convincingly.",
+      "switch_when": "If the deciding surface is hidden or unknown, shoot a clearer angle, use real footage, or test one contact before preparing the rest of the sequence.",
+      "direction": "Frame the near hand and the mug handle. The thumb and first finger close before the mug moves; the base leaves the table last.",
+      "check": "At pickup, the grip stays on the same part and the object leaves its support only after contact. At release, the support takes the weight first.",
+      "cues": {
+        "still": "The thumb and forefinger touch opposite sides of the hooked handle while the mug base still meets its shadow on the table.",
+        "video": "Hold level with the tabletop. The fingers close, take the weight, then lift. A slit of window light appears beneath the base; keep the handle sharp as the wrist turns.",
+        "board": "Show the grip before lift and the first visible gap beneath the base. One starting picture may supply the generation input for both moments.",
+        "edit": "At a cut to the hand insert, match the grip and whether the base still bears weight."
+      },
+      "checks": {
+        "still": "The fingers touch identifiable sides of the handle and the base remains on the surface.",
+        "video": "Scrub the kept contact frame: the same fingers keep their grip and the contact shadow separates only after the load shifts.",
+        "board": "The panels distinguish touching the handle from carrying the mug."
+      }
+    },
+    {
       "id": "symmetrical-framing",
       "name": "Symmetrical framing",
       "aliases": [
@@ -285,7 +306,7 @@
       "check": "There is no duplicated contact, reversed hand or magically reset object.",
       "cues": {
         "still": "The blue ring is halfway over the marked peg, held between the same thumb and forefinger as the neighboring view.",
-        "video": "Record the same hand, ring orientation and phase of the slide on both sides of the planned cut."
+        "video": "In the wide view the right thumb pushes the ring down the peg. Enter the new close angle halfway down, with the thumb still pushing in the same screen direction. Finish the slide once."
       },
       "checks": {
         "still": "Compare the ring, gripping fingers and marked peg with the matching action phase in the other panel.",

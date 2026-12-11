@@ -8,6 +8,8 @@ Pick the proof shot first when identity, hand-object contact, a novel look or an
 
 ## Choose a method
 
+Use the [production handoff decisions](production-handoff.md) to record the reason, input inventory and cut dependency once. The [editable record](production-record.md) produces the full sequence table, timed JSON and copy-ready operator instructions after board approval.
+
 | Material and requirement | Use | Hand off |
 |---|---|---|
 | An existing take already shows the event | Real footage or trim | Source file, observed range, destination and cut check. Omit a generation prompt unless requested as an alternative. |

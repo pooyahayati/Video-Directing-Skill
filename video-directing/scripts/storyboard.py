@@ -105,7 +105,7 @@ def compose(plan_path):
                 raise ValueError(f"{shot_id}: expected a panel object")
             image = panel_art(plan_path.parent, panel.get("file"), cache)
             alt, label = wording(panel, "alt"), wording(panel, "label")
-            figures.append(f'<figure><img src="{image}" alt="{alt}"><figcaption>{label}</figcaption></figure>')
+            figures.append(f'<figure><button class="panel" type="button" aria-haspopup="dialog"><img src="{image}" alt="{alt}"></button><figcaption>{label}</figcaption></figure>')
         time = f"{start:g}–{end:g} s"
         if lang.lower().split("-")[0] == "fa":
             time = f"{start:g} تا {end:g} ثانیه".translate(str.maketrans("0123456789.", "۰۱۲۳۴۵۶۷۸۹٫"))
@@ -116,19 +116,45 @@ def compose(plan_path):
         sections.append(f'<section><h2><code dir="ltr">{shot_id}</code> · <bdi>{time}</bdi></h2>'
                         f'<div class="panels">{"".join(figures)}</div>{"".join(notes)}</section>')
     width, height = aspect.split(":")
+    persian = lang.lower().split("-")[0] == "fa"
+    close, size, viewer = ("بستن", "اندازهٔ اصلی / جا دادن در صفحه", "نمای بزرگ پنل") if persian else ("Close", "Actual size / fit", "Enlarged panel")
     style = """
 *{box-sizing:border-box}body{max-width:76rem;margin:auto;padding:1.5rem;color:#242321;background:#faf9f6;font:17px/1.65 system-ui,Tahoma,sans-serif}
 h1,h2{line-height:1.4}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1.2rem}
 section{min-width:0;background:white;border:1px solid #ccc;padding:1rem}h2{font-size:1.1rem;margin:0 0 .7rem}
 .panels{display:flex;flex-wrap:wrap;gap:.55rem}figure{flex:1 1 7rem;min-width:0;margin:0}
 img{display:block;width:100%;aspect-ratio:var(--frame);object-fit:contain;background:#ebe9e6}
+.panel{display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in}.panel:focus-visible,dialog button:focus-visible{outline:3px solid #ac5a20}
+dialog{max-width:96vw;max-height:94vh;box-sizing:border-box;padding:.6rem;border:1px solid #777;background:#fcfaf5;color:#242321}dialog::backdrop{background:#121c1be0}
+dialog header{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-bottom:.5rem}dialog button{font:inherit;cursor:pointer}
+.enlarged{max-width:90vw;max-height:78vh;overflow:auto}.enlarged img{width:auto;height:auto;max-width:90vw;max-height:76vh;aspect-ratio:auto}.enlarged.native img{max-width:none;max-height:none}
 figcaption{font-size:.92rem;margin:.25rem 0}p{margin:.45rem 0}code,bdi{unicode-bidi:isolate}
 @media print{body{padding:0;background:white}main{display:block}section{break-inside:avoid;margin-bottom:1rem}img{max-height:46vh}}
 """
     return (f'<!doctype html><html lang="{lang}" dir="{direction}"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width, initial-scale=1"><title>{title}</title>'
             f'<style>:root{{--frame:{width}/{height}}}{style}</style></head>'
-            f'<body><h1>{title}</h1><main>{"".join(sections)}</main></body></html>\n')
+            f'<body><h1>{title}</h1><main>{"".join(sections)}</main><dialog aria-label="{viewer}">'
+            f'<header><button id="close" type="button">{close}</button><button id="size" type="button">{size}</button><bdi id="caption"></bdi></header>'
+            '<div class="enlarged"></div></dialog><script>'
+            'const modal=document.querySelector("dialog"),frame=modal.querySelector(".enlarged");'
+            'document.addEventListener("click",event=>{const btn=event.target.closest(".panel");if(!btn)return;'
+            'frame.classList.remove("native");frame.replaceChildren(btn.querySelector("img").cloneNode(false));'
+            'document.getElementById("caption").textContent=btn.parentElement.querySelector("figcaption").textContent;modal.showModal()});'
+            'document.getElementById("close").onclick=()=>modal.close();document.getElementById("size").onclick=()=>frame.classList.toggle("native");'
+            'modal.addEventListener("close",()=>frame.replaceChildren());</script></body></html>\n')
+
+
+def write_html(output, document):
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=output.parent, delete=False) as handle:
+            temporary = Path(handle.name)
+            handle.write(document)
+        os.replace(temporary, output)
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
 
 
 def main():
@@ -139,16 +165,7 @@ def main():
     output = args.output.resolve()
     if output.suffix.lower() not in {".htm", ".html"} or output == args.plan.resolve():
         parser.error("choose a separate HTML output file")
-    document = compose(args.plan.resolve())
-    temporary = None
-    try:
-        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=output.parent, delete=False) as handle:
-            temporary = Path(handle.name)
-            handle.write(document)
-        os.replace(temporary, output)
-    finally:
-        if temporary is not None:
-            temporary.unlink(missing_ok=True)
+    write_html(output, compose(args.plan.resolve()))
     print(f"Storyboard ready: {output}")
 
 

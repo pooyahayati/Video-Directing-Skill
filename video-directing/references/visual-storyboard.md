@@ -10,6 +10,8 @@ For a full novice project, move from the approved script and output shape to a v
 
 ## Package existing panel art offline
 
+The standard first delivery is the picture board. Multiple panels can explain motion within a shot while one or zero images go into the generator. Produce a timed animatic only when the filmmaker asks for it. After approval, hand the selected images and shot IDs to the [production handoff](production-handoff.md).
+
 The standard-library [board assembler](../scripts/storyboard.py) embeds local PNG, JPEG or WebP panel images in one HTML file that can be opened offline or printed. Draw or generate the art first. Put selected copies beside the plan or in a subfolder. The assembler reads a group of shot packets and uses only the fields needed to show the board. Duration values are seconds on the edit timeline. Supply native panel captions and action notes in the filmmaker's language. ISO language and direction are optional.
 
 ```json

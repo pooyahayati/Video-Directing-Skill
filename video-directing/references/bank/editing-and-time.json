@@ -83,7 +83,13 @@
       "choose_when": "Music determines the momentum of a sequence.",
       "switch_when": "If cutting on every beat crowds the action, hold through a bar or cut against an accent.",
       "direction": "Land the shift to the wide field on the first strong downbeat after the pickup.",
-      "check": "Cuts align with actual measured accents and the action remains understandable."
+      "check": "Cuts align with actual measured accents and the action remains understandable.",
+      "cues": {
+        "edit": "Mark the first strong drum hit in the supplied track. Trim the dancer's source so her heel meets the floor on that timeline marker, then let the next two beats play in the same shot."
+      },
+      "checks": {
+        "edit": "At normal speed the visible heel contact and marked hit agree; the kept source still contains the preparation for the landing."
+      }
     },
     {
       "id": "fast-paced-editing",

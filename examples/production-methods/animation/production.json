@@ -1,0 +1,221 @@
+{
+  "kind": "shot_handoff",
+  "version": 1,
+  "title": "فانوس و موج | دفتر کار نمایشگاه",
+  "language": "fa",
+  "directionality": "rtl",
+  "prompt_language": "en",
+  "delivery": {
+    "aspect_ratio": "16:9",
+    "size": "۱۲۸۰ × ۷۲۰",
+    "duration_s": 7,
+    "fps": 24
+  },
+  "brief": "طرح تمرینی مورد تأیید فیلم‌ساز فرضی است. در قاب افقی و ثابت، فانوس روشن می‌شود. در ثانیهٔ سوم، تصویر مصوبِ روشن دو نما را به هم وصل می‌کند. سپس یکی از دو خط آب، پایینِ سمت راست قاب، زیر نور می‌لغزد. فیلم ۷ ثانیه است و در سکوت کامل پخش می‌شود.",
+  "proof": "فقط روشن شدن فانوس را ابتدا امتحان کن. برداشت کامل را با طرح روشن مقایسه کن. در خط تدوین ۲۴ قابی، شش قاب آخر نمای اول را با خود تصویر مصوب بساز. آخرین قاب نمایش‌داده‌شده را پس از بازبینی ذخیره کن. ساخت موج به همین فایل بستگی دارد.",
+  "storyboard_file": "board.html",
+  "assets": {
+    "dark": {
+      "file": "inputs/dark-beacon.png"
+    },
+    "lit": {
+      "file": "inputs/lit-beacon.png"
+    },
+    "reviewed-cut": {
+      "from_shot": "S01",
+      "request": "بعد از تأیید نمای اول و ثبت بازهٔ واقعی، آخرین قاب نمایش‌داده‌شده پیش از برش را از خط تدوین در اندازهٔ ۱۲۸۰ در ۷۲۰، با فرمت تصویرِ بدون افت، ذخیره کن. مسیر همان فایل واقعی را اینجا ثبت کن."
+    }
+  },
+  "tools": {
+    "pika-frames": {
+      "label": "Pika 2.5 web · Frames (Pikaframes)",
+      "lengths_s": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "slots": {
+        "first_frame": "تصویر اولِ ردیف قاب‌ها",
+        "last_frame": "تصویر دومِ ردیف قاب‌ها"
+      },
+      "settings": "دو تصویر به‌ترتیب، یک گذار ۳ ثانیه‌ای، وضوح ۷۲۰ و نسبت افقیِ تصاویر. قاب سومی اضافه نکن. برداشت بی‌صداست.",
+      "source": "https://pika.art/apps/pikaframes",
+      "source_checked_on": "2026-12-11"
+    },
+    "pika-omni-photo": {
+      "label": "Pika 2.5 web · Omni (image to video)",
+      "lengths_s": [
+        5,
+        10
+      ],
+      "slots": {
+        "first_frame": "تنها جای عکسِ آغاز در حالت تک‌تصویری"
+      },
+      "settings": "یک عکس، مدت خام ۵ ثانیه، وضوح ۷۲۰، قاب افقی و صدای خاموش. این حالت از عکس آغاز می‌شود. تصویر پایان و مرجع حرکتی برای این نما لازم نیست.",
+      "source": "https://pika.art/apps/pika-2-5",
+      "source_checked_on": "2026-12-11"
+    }
+  },
+  "shots": [
+    {
+      "shot_id": "S01",
+      "sequence_id": "SQ1",
+      "sequence_title": "ساحل در شب",
+      "title": "روشن شدن فانوس",
+      "method": "first-last",
+      "method_reason": "هندسهٔ قاب از قبل تعیین شده است. طراح دو حالتِ خاموش و روشن را داده و برش به شکل دقیق پنجره و مخروط نور وابسته است. با قراردادن هر دو تصویر در ردیف قاب‌ها می‌توان گذار بین همین دو حالت را هدایت کرد.",
+      "edit_range_s": [
+        0,
+        3
+      ],
+      "generation_duration_s": 3,
+      "planned_source_range_s": [
+        0,
+        3
+      ],
+      "source_range_s": null,
+      "tool": "pika-frames",
+      "inputs": [
+        {
+          "asset": "dark",
+          "role": "first_frame",
+          "purpose": "قاب آغاز مصوب با پنجرهٔ خاموش و آسمان تیره."
+        },
+        {
+          "asset": "lit",
+          "role": "last_frame",
+          "purpose": "قاب مقصد با پنجرهٔ زرد و پرتو رو به راست. ترتیب این دو تصویر جهت روشن شدن را تعیین می‌کند."
+        },
+        {
+          "asset": "lit",
+          "role": "post",
+          "purpose": "همین تصویر را در اندازه و رنگ ثابتِ پروژه روی ۶ قاب آخر بنشان تا خود طرح در برش دیده شود."
+        }
+      ],
+      "direction": {
+        "camera": "Lock the entire illustrated frame. Keep the roof tip, moon, mountain silhouettes and two water strokes in their exact positions.",
+        "light": "Change only the lantern window and the right-facing wedge of light. Keep the night sky and sea at their original exposure.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              0.5
+            ],
+            "action": "Begin with the window dark and the sea still."
+          },
+          {
+            "raw_s": [
+              0.5,
+              2.75
+            ],
+            "action": "The lantern warms once to yellow while the fixed wedge fades into view from its window, reaching the shape, colour and brightness of the second image by 2.75 seconds."
+          },
+          {
+            "raw_s": [
+              2.75,
+              3
+            ],
+            "action": "Hold that complete lit drawing steady through the end."
+          }
+        ]
+      },
+      "endpoint": {
+        "at_s": 2.75,
+        "reason": "از ثانیهٔ ۲٫۷۵ باید پنجره و هر دو لبهٔ پرتو مثل تصویر روشن دیده شوند. در ۶ قاب آخر، خود تصویر مصوب روی خط تدوین است. آخرین قاب همین مکث، آغاز نمای موج را تعیین می‌کند."
+      },
+      "join": {
+        "kind": "cut",
+        "note": "فیلم از قاب خاموش باز می‌شود. در ثانیهٔ سوم مستقیم به همان ترکیب روشن می‌رسیم."
+      },
+      "technique_ids": [
+        "locked-off-shot",
+        "practical-light"
+      ],
+      "audio": "سکوت کامل از ابتدا تا انتها. هنگام خروجی گرفتن ترک صوتی را غیرفعال کن.",
+      "acceptance": "از ثانیهٔ ۲٫۷۵ تا برش، شکل پنجره و دو لبهٔ پرتو با طرح روشن منطبق باشند. روی نوک برج و ماه تصویرها را رفت‌وبرگشت کن. قاب پیش از ورود طرح مصوب باید به نرمی به آن برسد. هر جهش را پیش از ساخت موج اصلاح کن.",
+      "next": "دو تصویر پرونده را به‌ترتیب خاموش، روشن بگذار. گذار سه‌ثانیه‌ای را بساز و کل برداشت را برای بازبینی بفرست.",
+      "technique_reason": "دوربین روی برج ثابت می‌ماند تا چشم بتواند باز شدن مخروط نور را با طرح مصوب بسنجد. روشنایی از خود پنجره آغاز می‌شود."
+    },
+    {
+      "shot_id": "S02",
+      "sequence_id": "SQ1",
+      "sequence_title": "ساحل در شب",
+      "title": "عبور موج از زیر نور",
+      "method": "image-to-video",
+      "method_reason": "حرکت موج به یک نقطهٔ پایانیِ مصوب وابسته نیست. دوربین در همان‌جا می‌ماند، پس یک قاب آغاز از انتهای تأییدشدهٔ نمای اول، موقعیت برج، ماه، پرتو و دو خط آب را به این نما می‌رساند.",
+      "edit_range_s": [
+        3,
+        7
+      ],
+      "generation_duration_s": 5,
+      "planned_source_range_s": [
+        0,
+        4
+      ],
+      "source_range_s": null,
+      "tool": "pika-omni-photo",
+      "inputs": [
+        {
+          "asset": "reviewed-cut",
+          "role": "first_frame",
+          "purpose": "تنها تصویر بارگذاری برای این نما. آخرین قابِ استفاده‌شده در تدوین نمای اول را بگذار تا آغاز موج با همان برش یکی باشد."
+        },
+        {
+          "asset": "lit",
+          "role": "check",
+          "purpose": "تصویر مصوب را کنار تدوین نگه دار و سقف، ماه، خط افق و مرزهای پرتو را با آن بسنج."
+        }
+      ],
+      "direction": {
+        "camera": "Hold the incoming illustration perfectly still from the same viewpoint. Pin the roof tip, moon and horizon to their starting positions.",
+        "light": "Keep the yellow lantern and its right-facing wedge steady in shape and brightness. Retain the flat colours of the original sea.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              0.25
+            ],
+            "action": "Open on the supplied frame with both thin water marks at rest."
+          },
+          {
+            "raw_s": [
+              0.25,
+              2
+            ],
+            "action": "Only the long lower-right water stroke beneath the beam starts gliding slowly to screen right and lifts very slightly at its centre. Keep the left stroke still."
+          },
+          {
+            "raw_s": [
+              2,
+              3.75
+            ],
+            "action": "Let the right stroke settle back to its original height by 3.75 seconds, roughly one tenth of its own length farther right, preserving its clean thin edge."
+          },
+          {
+            "raw_s": [
+              3.75,
+              5
+            ],
+            "action": "Hold the new water position and the unchanged beacon through the tail."
+          }
+        ]
+      },
+      "join": {
+        "kind": "same-view",
+        "from": "S01",
+        "note": "برش مستقیم در ثانیهٔ ۳. قاب آخر نمای اول و قاب اول نمای دوم باید یک تصویر باشند. پس از تأیید، فایل واقعیِ قاب آخر را به ورودی تک‌عکس بده و نخستین قاب برداشت دوم را دوباره با آن بسنج."
+      },
+      "technique_ids": [
+        "locked-off-shot",
+        "vector-animation"
+      ],
+      "audio": "سکوت کامل. در نسخهٔ نمایشگاهی ترک صوتی نساز.",
+      "acceptance": "در دو سوی ثانیهٔ ۳، نوک برج، ماه، خط راست آب و لبهٔ پرتو جابه‌جا نشوند. تا ثانیهٔ ۳٫۷۵ از برداشت دوم، فقط خط آبِ سمت راست حدود یک‌دهم طول خودش به راست رفته باشد. در ۴ ثانیهٔ نگه‌داشته‌شده، پرتو نچرخد و چشمک نزند.",
+      "next": "پس از دریافت قاب واقعی برش، آن را در جای تک‌عکس بگذار، ۵ ثانیه بگیر و ۴ ثانیهٔ اول را همراه با آخر نمای پیشین بررسی کن.",
+      "technique_reason": "قفل‌بودن قاب و ثابت‌ماندن پرتو، خط باریک موج را به تنها نشانهٔ حرکت تبدیل می‌کند."
+    }
+  ]
+}

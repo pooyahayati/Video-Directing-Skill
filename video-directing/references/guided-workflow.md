@@ -15,6 +15,8 @@ Use [the filmmaker's walkthrough](first-video.md) for a handout. In conversation
 
 ## Three beginner responses in practice
 
+At production handoff give the filmmaker the [offline shot table](production-handoff.md). For each row they can see why the method fits, which file goes into which slot, which field stays empty, what to paste or record, and the moment to check. Say which shot they can start now. If another needs the previous cut's actual frame, leave that input pending and direct the first trial. A still storyboard serves the approval step. Offer a timed animatic when the filmmaker asks to review rhythm in motion.
+
 **Open idea with one photo.** For a photo of a repaired bowl, propose a mystery about the seam, a demonstration of the repair, and a personal story about why the bowl was kept. Explain that the demonstration needs process evidence and the personal version needs the owner's account. Ask which story the filmmaker wants.
 
 **A cap in the tool.** “How long should the finished film run, and which clip lengths does your video screen offer?” A 12-second sequence might use 1, 4 and 7 seconds in the edit. If the chosen mode only makes 8-second takes, request 8 seconds for each generated take. Set source in/out after seeing where the useful action landed. If a necessary event cannot fit in one take, divide it at a motivated cut, use a supported continuation, or change coverage.

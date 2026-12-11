@@ -23,13 +23,15 @@ Suppose a potter pulls a thumb away from a newly shaped rim. If an existing clip
 
 The same distinction applies to tool settings. The skill can deliver a model-independent plan. To submit a request to a named generator, the director checks which inputs and controls its selected interface accepts. The [shot guide](../video-directing/references/shot-packets.md) includes a planning JSON example, reference roles and take-review instructions.
 
-For work across chats, the current skill asks the director to keep the confirmed choices, asset and shot IDs, open question and next action together. A filmmaker can bring this summary back with the selected take. Multi-shot plans can include board pictures, edit windows, input roles and per-shot motion prompts. The offline assembler checks panel files and interval order. Source-to-edit reconciliation against real takes remains on the [roadmap](ROADMAP.md).
+For work across chats, keep the confirmed choices, asset and shot IDs, open question and next action together. A filmmaker can bring this summary back with the selected take. The offline builders check panel files, asset roles and edit/source intervals. The screen tutorial carries measured recording trims into a finished cut. Reviewing returned generator footage with a first-time filmmaker remains on the [roadmap](ROADMAP.md).
 
 ## Where changes belong
 
 | Project material | Maintained location |
 | --- | --- |
+| Repeat the novice production trials | [Four project handoffs](../examples/production-methods/README.md) cover fiction, teaching a real interface, animation and a music-led edit. |
 | Entry rules, stages and handoffs for the AI director | [Skill instructions](../video-directing/SKILL.md) |
+| Methods, asset roles, continuity and operator handoff in this checkout | [Production decisions](../video-directing/references/production-handoff.md), [record format](../video-directing/references/production-record.md) and [offline HTML builder](../video-directing/scripts/production.py). Keep the skill's `assets/` directory when copying the checkout. |
 | Model-specific inputs, prompt examples, settings and retired routes | [Video model field guide](../video-directing/references/video-models.md) and its dated provider profiles. This checkout adds the guide after the 0.2.0 release. |
 | What a beginner sends and receives at each stage | [Filmmaker walkthrough](../video-directing/references/first-video.md) and [instructions for the director](../video-directing/references/guided-workflow.md) |
 | Technique definitions, directing examples and acceptance checks | [Bank books](../video-directing/references/bank/) and [coverage index](../video-directing/references/bank-scope.json). Follow the [bank maintenance guide](../video-directing/references/bank-maintenance.md) when changing a card or alias. |
