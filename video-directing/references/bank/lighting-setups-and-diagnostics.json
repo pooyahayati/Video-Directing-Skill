@@ -28,7 +28,8 @@
         "video": "The subject turns toward the window. Keep the key dominant and allow the narrow coat edge to track the turn."
       },
       "checks": {
-        "still": "Identify the dominant face light, a gentler shaded side and a separate edge on the dark coat."
+        "still": "Identify the dominant face light, a gentler shaded side and a separate edge on the dark coat.",
+        "video": "The subject stays modeled and separated during the turn, with the key, fill and rear accent retaining distinct jobs."
       }
     },
     {
@@ -48,7 +49,8 @@
         "video": "The hand moves closer to the pale wall and its underside gradually catches the reflected light."
       },
       "checks": {
-        "still": "The face nearest the pale wall has diffuse fill consistent with that wall."
+        "still": "The face nearest the pale wall has diffuse fill consistent with that wall.",
+        "video": "The returning fill grows or recedes with position while the lit subject stays linked to the same bounce direction."
       }
     },
     {
@@ -67,7 +69,8 @@
         "video": "As the person approaches the doorway, let the daylight and storefront bounce change according to their position."
       },
       "checks": {
-        "still": "The face and street retain enough detail to read the relationship of shaded foreground and brighter exterior."
+        "still": "The face and street retain enough detail to read the relationship of shaded foreground and brighter exterior.",
+        "video": "During the walk the broad daylight direction and shadow contrast hold across the intended coverage and cut."
       }
     },
     {
@@ -83,7 +86,8 @@
         "video": "Keep the broad overhead character as the brush slides beside the bowl. Shadows stay attached to their contact points."
       },
       "checks": {
-        "still": "The bowl's upper surface reads and its contact with the bench is visible beneath it."
+        "still": "The bowl's upper surface reads and its contact with the bench is visible beneath it.",
+        "video": "Hands can reach the hero object without fully obscuring it or casting a hard moving shadow over the decisive detail."
       }
     },
     {
@@ -99,7 +103,8 @@
         "video": "During a small turn, maintain the dark contours and the transparent bright center of the glass."
       },
       "checks": {
-        "still": "Dark contours define the glass against the bright field without filling its transparent center."
+        "still": "Dark contours define the glass against the bright field without filling its transparent center.",
+        "video": "The transparent body remains bright and its dark contours stay distinct through the turn and final set-down."
       }
     },
     {
@@ -115,7 +120,8 @@
         "video": "The glass turns slightly. The bright edges travel around the curve without filling the dark center."
       },
       "checks": {
-        "still": "Bright contours show the glass shape against the dark field while the center stays clear."
+        "still": "Bright contours show the glass shape against the dark field while the center stays clear.",
+        "video": "The bright edge traces the glass against the dark field during movement without swallowing the transparent center."
       }
     },
     {
@@ -134,7 +140,8 @@
         "video": "As the face passes between window and lamp, let the warmth build locally without a sudden whole-frame color shift."
       },
       "checks": {
-        "still": "The face has its chosen neutral while the lamp remains recognizably warmer."
+        "still": "The face has its chosen neutral while the lamp remains recognizably warmer.",
+        "video": "Watch the boundary where two sources meet. Skin or the product changes color in step with location, then matches the intended landing."
       }
     },
     {
@@ -150,7 +157,8 @@
         "video": "A person crosses the shaft and briefly interrupts it. Haze remains distributed through the room without following them."
       },
       "checks": {
-        "still": "The beam is visible and the near subject still separates from the far wall."
+        "still": "The beam is visible and the near subject still separates from the far wall.",
+        "video": "Beams remain anchored while the haze moves. Its density does not jump across the key action or adjoining shot."
       }
     },
     {
@@ -169,7 +177,8 @@
         "video": "The background changes from blue to violet during the turn. Keep the skin under the independent neutral key."
       },
       "checks": {
-        "still": "The intended color stays at the edge and skin remains readable under the main light."
+        "still": "The intended color stays at the edge and skin remains readable under the main light.",
+        "video": "The intended hue blend reaches its subject smoothly during a cue or subject crossing and preserves the required surface detail."
       }
     },
     {

@@ -169,6 +169,9 @@
       "cues": {
         "board": "Match the ring, the same hand and the halfway-down position in the outgoing wide view and the incoming close view.",
         "edit": "Cut on the downward push at compatible phases in both takes. Remove duplicated or missing motion around the join."
+      },
+      "checks": {
+        "board": "The outgoing and incoming pictures show the same hand, the same object state and compatible phases of the movement."
       }
     },
     {
@@ -376,6 +379,30 @@
       "switch_when": "If the inset covers controls or essential gestures, reserve space or cut to separate shots.",
       "direction": "Keep the demonstration full size and place the speaker inset over the clear upper corner.",
       "check": "Neither the primary action nor the inset's expression is obscured."
+    },
+    {
+      "id": "generation-trim-handles",
+      "name": "Generation duration and edit handles",
+      "meaning": "Reserve extra time around a usable beat within a supported generation length.",
+      "choose_when": "The event needs less edit time than the generator offers or the cut needs room on either side.",
+      "switch_when": "If a continuous event cannot fit a supported take, split on a motivated action or use a documented extension or real pickup.",
+      "direction": "For a one-second reaction in a fixed eight-second mode, request an eight-second take with a clean reaction and hold. Choose the actual one-second interval after viewing.",
+      "check": "Every generated take has a supported runtime and every chosen edit interval contains the required beat.",
+      "targets": [
+        "brief",
+        "board",
+        "edit",
+        "review"
+      ],
+      "cues": {
+        "brief": "Ask separately for finished film runtime and the exact durations available in the chosen tool and mode.",
+        "board": "Under each shot write its edit interval. In the production note record the supported take length separately.",
+        "edit": "Keep the useful lift, contact or reaction on the timeline and trim spare material at its observed boundaries."
+      },
+      "checks": {
+        "board": "A 12-second sequence can contain 1-, 4- and 7-second edit intervals under a fixed eight-second generation limit.",
+        "edit": "At the selected speed, enough real source time exists for each timeline placement."
+      }
     }
   ]
 }

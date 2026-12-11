@@ -1740,6 +1740,38 @@
       "Story treatment": [
         "story-treatment"
       ]
+    },
+    "Production design and visual development": {
+      "Location breakdown": [
+        "location-breakdown"
+      ],
+      "Location treatment": [
+        "location-treatment"
+      ],
+      "Style frame comparison": [
+        "style-frame-comparison"
+      ],
+      "Set floor plan": [
+        "set-floor-plan"
+      ],
+      "Set dressing for action": [
+        "action-led-set-dressing"
+      ],
+      "Environment plate": [
+        "environment-plate"
+      ],
+      "Prop continuity reference": [
+        "prop-continuity-reference"
+      ],
+      "Visual storyboard": [
+        "thumbnail-storyboard"
+      ],
+      "Generation duration and edit handles": [
+        "generation-trim-handles"
+      ],
+      "Matched-frame handoff": [
+        "matched-frame-handoff"
+      ]
     }
   }
 }

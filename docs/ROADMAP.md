@@ -1,6 +1,8 @@
 # Development roadmap
 
-[Version 0.1.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.1.0) ships the guided filmmaking workflow, technique bank and offline browser. The following work is proposed for subsequent development. Version 0.2.0 is a candidate milestone. The [project guide](PROJECT.md) describes the capabilities available today.
+Version 0.2.0 adds separate concept and brief decisions, early tool and canvas choices, production design, an illustrated storyboard and shot-specific motion checks. The next production test calls for real takes and a playable cut. [Release 0.2.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.2.0) · [Project guide](PROJECT.md)
+
+The [One Last Drop sample](../examples/one-last-drop/README.md) exercises the concept, brief, visual approvals and per-shot prompt handoff with a simulated novice. The next pilot can start from that handoff and review returned footage or involve a first-time filmmaker in the full production.
 
 ## Pilot a film with a first-time filmmaker
 
@@ -17,19 +19,19 @@ A reviewable pilot includes the source inventory, chosen script, numbered storyb
 | 4 | Exercise one generator handoff with the filmmaker's chosen interface, then test a companion handoff when a reference view or production route is missing. | Another filmmaker can identify the exact input file, input slot, prompt, returned take and acceptance check. Record the model, interface and test date alongside the result. |
 | 5 | Make common directing scenarios repeatable and run the bank integrity check whenever the bank changes. | Recheck a bare idea, a locked script, private assets, a short source clip and a dubbing-only request. Confirm that each returns the requested deliverable, respects its limits and gives a usable next action. |
 
-For a first 0.2.0 review, bring the pilot, a project record that survives a change of chat, and the card revisions that address observed problems. The generator and companion trials can then target the remaining gaps in that film.
+For the next review, bring actual selected takes, a project record that survives a change of chat, and any card revisions justified by the observed results. The generator and companion trials can then target the remaining gaps in that film.
 
 ## Which examples to improve first
 
-These figures describe the 0.1.0 bank. An **eligible card** lists the destination itself or inherits it from its book. A **dedicated example** is an explicit cue for that destination. Other eligible cards use their own general direction with the destination guidance. One card can serve several destinations.
+These figures describe the 0.2.0 bank. An **eligible card** lists the destination itself or inherits it from its book. A **dedicated example** is an explicit cue for that destination. Other eligible cards use their own general direction with the destination guidance. One card can serve several destinations.
 
 | Destination | Eligible cards | Cards with a dedicated example |
 | --- | ---: | ---: |
-| Screenplay | 246 | 16 |
-| Storyboard | 455 | 24 |
-| Still image | 306 | 306 |
-| Video | 358 | 304 |
-| Audio | 19 | 6 |
-| Edit | 152 | 14 |
+| Screenplay | 248 | 18 |
+| Storyboard | 465 | 37 |
+| Still image | 310 | 310 |
+| Video | 363 | 363 |
+| Audio | 19 | 8 |
+| Edit | 154 | 18 |
 
 Choose additions where a different instruction changes what the filmmaker can write, draw, record or cut. Each still-image card already includes a check that can be judged from one frame. The [bank maintenance guide](../video-directing/references/bank-maintenance.md) explains how to add or refine a cue while preserving its existing ID.

@@ -2,9 +2,11 @@
 
 ## Develop alternatives from evidence
 
-Write one sentence naming the audience, viewing situation and intended change. List the usable material and its strongest visible or audible property. Build genuinely different ideas around a question the available material can answer. A discovery delays evidence, a demonstration makes a claim testable, a character choice reveals a relationship. For each idea describe the first thing that happens, the event that changes our understanding, the ending, the source required and the hardest shot. Give a recommendation with its tradeoff. If the user already chose, develop that idea.
+Write one sentence naming the audience, viewing situation and intended change. List the usable material and its strongest visible or audible property. For an open concept, build at least three genuinely different stories around questions the available material can answer. A discovery delays evidence, a demonstration makes a claim testable, a character choice reveals a relationship. For each idea describe the first thing that happens, the event that changes our understanding, the ending, the source required and the hardest shot. Give a recommendation with its tradeoff. If the user already chose, develop that idea. Return its brief for approval, including treatment and setting choices, before drafting the script. Use [production design](production-design.md) to turn missing locations and props into usable references.
 
 For a new world, agree which visible features must stay consistent, including subject silhouette, distinguishing marks, location anchors, time of day, palette, key light direction, screen travel and sound rules. Give each visual reference authority over specific features. A style sample supplies mood while the real subject photo owns its shape. Record unknown backs, fastenings or rooms as unknown. Do not fill evidence gaps with assertions about real people or objects.
+
+Before assigning sequences or times, establish the final runtime and the actual generation mode and length options for any generated material. Ask about unknown limits. An untimed scene idea can continue while the tool is undecided. Size each shot for the event, then choose a supported take length with room to trim. A sequence can span multiple generations. Existing measured footage keeps its own source limits.
 
 ## Write in units the editor can see
 

@@ -29,12 +29,12 @@ A combined term can point to more than one choice. Read the listed IDs and selec
 
 ## The four directing decisions
 
-Each card has a working level, such as a sequence, scene, shot or join between shots. Every technique routed to a still includes a single-frame example. When the same technique also routes to video, it has a separate motion example. For a selected destination the browser returns its cue, adaptation guidance, reason to use it, reason to switch and check. Use the full card when you want to compare destinations side by side. Hardware, editorial or sound-only decisions may have no image destination.
+Each card has a working level, such as a sequence, scene, shot or join between shots. Every still destination has a single-frame cue and check. Every video destination has a motion cue and its own temporal check, including techniques that apply only to moving images. For a selected destination the browser returns its cue, adaptation guidance, reason to use it, reason to switch and check. Use the full card when you want to compare destinations side by side. Hardware, editorial or sound-only decisions may have no image destination.
 
 | Decision | Books to open | Question the choice must answer |
 |---|---|---|
 | Narrative method | [Narrative](bank/narrative.json), [story structure and scene construction](bank/scene-development.json), [screenwriting and performance](bank/screenwriting-and-performance.json) | Who carries the story? What do they want? What action changes what the viewer knows, expects or feels? |
-| Visual style and mood | [Visual styles](bank/visual-styles.json), [palette and texture](bank/palette-and-texture.json), [lighting design](bank/light-design.json) | What visible surfaces, color relationships and light make this world believable or expressive? Which features must survive the cut? |
+| Visual style, setting and mood | [Production design and visual development](bank/production-design.json), [visual styles](bank/visual-styles.json), [palette and texture](bank/palette-and-texture.json), [lighting design](bank/light-design.json) | Which place and treatment serve the action? What landmarks, materials and light must survive the cut? |
 | Camera language and shot design | [Framing](bank/framing.json), [movement and shutter](bank/movement-and-shutter.json), [optics and camera bodies](bank/optics-and-capture.json), [composition and blocking](bank/composition-and-blocking.json), [special viewpoints and optics](bank/special-views-and-media.json), [facial expression](bank/facial-expression.json) | Where is the viewer, what can they see, what moves, and where must their eye land by the last frame? |
 | Editing, time and sound | [Editing and time](bank/editing-and-time.json), [sound](bank/sound.json) | Which picture or sound leads the transition? How much screen time does comprehension or a reaction need? What carries across the join? |
 

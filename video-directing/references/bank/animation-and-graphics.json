@@ -37,7 +37,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The hand, handle and supporting foot read unambiguously in the held key pose."
+        "still": "The hand, handle and supporting foot read unambiguously in the held key pose.",
+        "video": "Check the silhouettes at anticipation, action and settle. Drawn shapes keep their intended volume between poses."
       }
     },
     {
@@ -64,7 +65,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The drawn shoulder and near hand are separated and the line style is consistent."
+        "still": "The drawn shoulder and near hand are separated and the line style is consistent.",
+        "video": "Line variation can breathe between drawings while identity and the path of the gesture stay intelligible."
       }
     },
     {
@@ -90,7 +92,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The foreground cel and painted setting have a coherent overlap and registration."
+        "still": "The foreground cel and painted setting have a coherent overlap and registration.",
+        "video": "Flat color regions and held backgrounds stay registered as the animated limb moves across them."
       }
     },
     {
@@ -113,7 +116,8 @@
         "edit"
       ],
       "checks": {
-        "still": "Vector edges and stacking show where arm, ring and peg meet."
+        "still": "Vector edges and stacking show where arm, ring and peg meet.",
+        "video": "At the fastest scale or rotation change, edges remain clean and connected shapes do not separate unexpectedly."
       }
     },
     {
@@ -136,7 +140,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The elbow pivot is plausible and the cutout layers overlap correctly."
+        "still": "The elbow pivot is plausible and the cutout layers overlap correctly.",
+        "video": "The layered pieces rotate from plausible attachment points without exposing a gap when they reverse."
       }
     },
     {
@@ -162,7 +167,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The posed elbow bends coherently and the hand can plausibly reach the handle."
+        "still": "The posed elbow bends coherently and the hand can plausibly reach the handle.",
+        "video": "Watch the joints through the full bend and return. The deformation remains attached to the same body part."
       }
     },
     {
@@ -189,7 +195,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The feet contact the ground and the gap between hand and latch remains visible."
+        "still": "The feet contact the ground and the gap between hand and latch remains visible.",
+        "video": "The object keeps its volume through rotation. Contact, shadows and the final settle agree with the ground plane."
       }
     },
     {
@@ -199,7 +206,13 @@
       "choose_when": "A motion needs precise timings, holds and easing.",
       "switch_when": "If interpolation produces floating contacts, add breakdown poses or constrain the contact point.",
       "direction": "Hold the hand on the handle before setting the next key at the top of the lift.",
-      "check": "Contact points stay put during holds and easing fits the intended weight."
+      "check": "Contact points stay put during holds and easing fits the intended weight.",
+      "checks": {
+        "video": "The in-between path preserves the intended arc and acceleration. The final pose arrives without overshooting its cue."
+      },
+      "cues": {
+        "video": "Bring the dial from rest to its marked stop with a quick middle sweep and a slow settle."
+      }
     },
     {
       "id": "motion-capture",
@@ -211,7 +224,13 @@
       "choose_when": "Physical timing or repeatable full-body performance matters.",
       "switch_when": "When skeleton proportions differ, retarget and fix feet or hand contacts before accepting.",
       "direction": "Retain the performer's weight transfer while pinning the animated foot during its planted interval.",
-      "check": "Retargeted feet and props do not slide."
+      "check": "Retargeted feet and props do not slide.",
+      "checks": {
+        "video": "Foot plants and object contacts remain attached to their marks after retargeting the recorded performance."
+      },
+      "cues": {
+        "video": "Transfer the performer's weight shift, planted step and turn to the character. Keep the planted heel on the marked tile."
+      }
     },
     {
       "id": "performance-capture",
@@ -220,7 +239,13 @@
       "choose_when": "An actor's timing and expression should survive translation to a model.",
       "switch_when": "If the character rig lacks the expression range, simplify or hand-adjust the critical beat.",
       "direction": "Carry the brow lift and delayed shoulder release from the same reference performance.",
-      "check": "Face, gaze and body cues occur together as in the intended performance."
+      "check": "Face, gaze and body cues occur together as in the intended performance.",
+      "checks": {
+        "video": "The change of expression and gaze reaches its peak at the performance beat and relaxes with the recorded performer."
+      },
+      "cues": {
+        "video": "Carry the performer's glance down, held breath and small smile into the character before the spoken reply."
+      }
     },
     {
       "id": "procedural-animation",
@@ -229,7 +254,13 @@
       "choose_when": "Many related elements move with a shared rule and individual variation.",
       "switch_when": "For an emotional acting beat, author the decisive poses and leave secondary motion procedural.",
       "direction": "Let the paper strips bend more near the gust source and settle at slightly different times.",
-      "check": "Variation follows a common cause without identical looping."
+      "check": "Variation follows a common cause without identical looping.",
+      "checks": {
+        "video": "Repeated elements follow the intended rule with coherent variation as the triggering event moves through them."
+      },
+      "cues": {
+        "video": "Let each row of paper tabs rise when the travelling ball reaches it, then return after it passes."
+      }
     },
     {
       "id": "simulation",
@@ -238,7 +269,13 @@
       "choose_when": "Fluid, cloth or particles must respond to geometry or motion.",
       "switch_when": "If an unconstrained sim obscures the story, guide the primary action and simulate only the secondary response.",
       "direction": "Pin the scarf at the collar and allow the loose end to respond after the turn.",
-      "check": "Material respects attachment and contact without visible penetration."
+      "check": "Material respects attachment and contact without visible penetration.",
+      "checks": {
+        "video": "The triggering contact precedes the response. The simulated material settles or continues according to the agreed forces."
+      },
+      "cues": {
+        "video": "Release the cloth from one corner. Let it catch on the chair back and settle under its own weight."
+      }
     },
     {
       "id": "stop-motion",
@@ -260,7 +297,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The miniature figure, cup and tabletop shadows occupy the same constructed space."
+        "still": "The miniature figure, cup and tabletop shadows occupy the same constructed space.",
+        "video": "Discrete pose changes describe a readable path and planted contact points stay fixed during holds."
       }
     },
     {
@@ -286,7 +324,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The cup shape and the figure's small impressions read consistently as clay."
+        "still": "The cup shape and the figure's small impressions read consistently as clay.",
+        "video": "Material compresses and releases around the contact while the figure's defining features survive the deformation."
       }
     },
     {
@@ -309,7 +348,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The support foot can bear the posed figure's weight and the elbow is readable."
+        "still": "The support foot can bear the posed figure's weight and the elbow is readable.",
+        "video": "Check joint arcs and points of support when the puppet changes direction or transfers weight."
       }
     },
     {
@@ -332,7 +372,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The two physical keys have recognizable silhouettes and grounded contact."
+        "still": "The two physical keys have recognizable silhouettes and grounded contact.",
+        "video": "Across the stepped movement the object retains its physical construction and comes to rest on a plausible surface."
       }
     },
     {
@@ -355,7 +396,8 @@
         "edit"
       ],
       "checks": {
-        "still": "Edges and shadows show which paper arm piece sits above the other."
+        "still": "Edges and shadows show which paper arm piece sits above the other.",
+        "video": "Edges and overlapping layers retain their paper geometry as one piece passes behind another."
       }
     },
     {
@@ -378,7 +420,8 @@
         "edit"
       ],
       "checks": {
-        "still": "Hand, handle and face are distinct without interior detail."
+        "still": "Hand, handle and face are distinct without interior detail.",
+        "video": "Check profile separation at the decisive gesture. The action remains understandable without internal features."
       }
     },
     {
@@ -401,7 +444,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The human pose is physically possible and the chair provides a reliable set reference."
+        "still": "The human pose is physically possible and the chair provides a reliable set reference.",
+        "video": "The live performer's stepped poses form a deliberate spatial progression and retain stable landmarks between exposures."
       }
     },
     {
@@ -411,7 +455,13 @@
       "choose_when": "A story is carried by transformation of the medium itself.",
       "switch_when": "If arbitrary effects compete, choose one material rule and a visible change.",
       "direction": "Make each new form grow only by erasing part of the last mark.",
-      "check": "The relation between successive frames is perceptible."
+      "check": "The relation between successive frames is perceptible.",
+      "checks": {
+        "video": "Identify the visual rule established at entry. Its disruption or return occurs at the intended beat."
+      },
+      "cues": {
+        "video": "Alternate a charcoal spiral with its rubbed-out trace, then let one clean circle persist at the music stop."
+      }
     },
     {
       "id": "sand-animation",
@@ -433,7 +483,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The face is recognizable in the sand and swept areas have a coherent edge."
+        "still": "The face is recognizable in the sand and swept areas have a coherent edge.",
+        "video": "As the drawing transforms, displaced grains account for the new silhouette and the important shape remains readable."
       }
     },
     {
@@ -459,7 +510,8 @@
         "edit"
       ],
       "checks": {
-        "still": "Translucent pigment and the wiped trace belong to a continuous glass surface."
+        "still": "Translucent pigment and the wiped trace belong to a continuous glass surface.",
+        "video": "Smears and redrawn edges develop from the preceding image and resolve into the intended next form."
       }
     },
     {
@@ -473,7 +525,13 @@
       "choose_when": "Frame material and rhythmic marks are the subject.",
       "switch_when": "For conventional perspective continuity choose photographed or drawn scenes instead.",
       "direction": "Repeat a scratched line across successive frames and widen it on the musical accent.",
-      "check": "The marks change rhythmically at frame scale."
+      "check": "The marks change rhythmically at frame scale.",
+      "checks": {
+        "video": "The marks advance along the planned rhythm and the switch in density or color lands at the intended instant."
+      },
+      "cues": {
+        "video": "Send a thin scratched line down the frame, widen it into a burst at the accent and leave one held mark."
+      }
     },
     {
       "id": "animated-collage",
@@ -495,7 +553,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The photographic hand and drawn envelope share a credible baseline and layer order."
+        "still": "The photographic hand and drawn envelope share a credible baseline and layer order.",
+        "video": "Check overlaps and edges at crossings. Distinct paper or photo layers keep their identity throughout the move."
       }
     },
     {
@@ -518,7 +577,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The size and gap of the two shapes communicate the intended starting tension."
+        "still": "The size and gap of the two shapes communicate the intended starting tension.",
+        "video": "The intended progression of shape, rhythm or scale can be followed from the opening configuration to the landing."
       }
     },
     {
@@ -528,7 +588,13 @@
       "choose_when": "Live performance timing must survive translation to a drawn treatment.",
       "switch_when": "Without a real moving reference, use keyframed or imagined animation and label the route correctly.",
       "direction": "Trace the actual shoulder and hand motion, keeping the line style constant as the paper rises.",
-      "check": "Edges follow the reference without unintended wobble or missed occlusion."
+      "check": "Edges follow the reference without unintended wobble or missed occlusion.",
+      "checks": {
+        "video": "The contour stays attached to the recorded gesture at fast changes, overlaps and the final hold."
+      },
+      "cues": {
+        "video": "Trace the actual dancer's wrist through its arc and preserve the hesitation before the hand opens."
+      }
     },
     {
       "id": "2-5d-animation",
@@ -554,7 +620,8 @@
         "edit"
       ],
       "checks": {
-        "still": "Overlaps establish near, middle and far layers without exposed unfinished edges."
+        "still": "Overlaps establish near, middle and far layers without exposed unfinished edges.",
+        "video": "Near and distant planes change their relative spacing without exposing torn edges or unsupported hidden surfaces."
       }
     },
     {
@@ -564,7 +631,13 @@
       "choose_when": "A restrained move should communicate depth in a layered or real scene.",
       "switch_when": "For a single flat reference without separated layers, use a crop or acquire depth information.",
       "direction": "Slide laterally so the close window frame passes faster than the hillside.",
-      "check": "Relative motion agrees with near-to-far order."
+      "check": "Relative motion agrees with near-to-far order.",
+      "checks": {
+        "video": "Near details cross distant ones at a consistent relative rate. The destination remains readable after the move."
+      },
+      "cues": {
+        "video": "Slide the view past the nearer gatepost until the distant lamp is uncovered, then hold."
+      }
     },
     {
       "id": "motion-graphics",
@@ -586,7 +659,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The entrance dot, path and label are individually legible in the chosen frame."
+        "still": "The entrance dot, path and label are individually legible in the chosen frame.",
+        "video": "The entrance, readable hold and exit support the intended hierarchy. A secondary element does not outrun the main idea."
       }
     },
     {
@@ -596,7 +670,13 @@
       "choose_when": "Exact words and rhythm are central and on-screen text is permitted.",
       "switch_when": "For a no-text or reading-constrained brief, convey rhythm through images or sound.",
       "direction": "Bring the approved phrase on in meaningful units, then hold the full line before clearing it.",
-      "check": "Spelling, reading direction and hold time are correct."
+      "check": "Spelling, reading direction and hold time are correct.",
+      "checks": {
+        "video": "The full intended word is legible on its beat and remains long enough to read before the next change."
+      },
+      "cues": {
+        "video": "Set the approved word in the editor. Expand its final syllable on the drum hit, then settle the whole word for reading."
+      }
     },
     {
       "id": "logo-animation",
@@ -605,7 +685,13 @@
       "choose_when": "An identity reveal or closing signature is requested.",
       "switch_when": "Avoid inventing logo geometry or changing letterforms. Use the approved vector or raster mark.",
       "direction": "Assemble the supplied components into the exact approved lockup and hold it steady.",
-      "check": "Final mark, proportions, clear space and colors match the master."
+      "check": "Final mark, proportions, clear space and colors match the master.",
+      "checks": {
+        "video": "At the landing the untouched approved mark is fully legible and has the correct contours and proportions."
+      },
+      "cues": {
+        "video": "Reveal the supplied mark from behind its own moving mask and hold the exact original for the final beat."
+      }
     },
     {
       "id": "animated-infographic",
@@ -627,7 +713,8 @@
         "edit"
       ],
       "checks": {
-        "still": "The highlighted bar and comparison label can be read at the same moment."
+        "still": "The highlighted bar and comparison label can be read at the same moment.",
+        "video": "The viewer can follow the changing value back to its label through the animation and read the final comparison."
       }
     },
     {
@@ -653,7 +740,8 @@
         "edit"
       ],
       "checks": {
-        "still": "Both values reference the same labeled scale and the unit is visible."
+        "still": "Both values reference the same labeled scale and the unit is visible.",
+        "video": "Verify the data and scale at entry and exit, and ensure the interpolation never reverses the intended relationship."
       }
     },
     {
@@ -663,7 +751,13 @@
       "choose_when": "An opening can establish a motif and give required credits legible space.",
       "switch_when": "For a very short direct piece, move a compact title to a quieter point if allowed.",
       "direction": "Introduce the folded-paper motif between approved credit lines and land on the opening scene.",
-      "check": "Names, order, contrast and time on screen are correct."
+      "check": "Names, order, contrast and time on screen are correct.",
+      "checks": {
+        "video": "Each approved title receives a readable interval and the last transition lands in the opening shot on time."
+      },
+      "cues": {
+        "video": "Use the approved typeset titles over the moving texture. Let the final credit clear as the actual door opens."
+      }
     },
     {
       "id": "ui-motion",
@@ -675,7 +769,13 @@
       "choose_when": "Showing a genuine product interaction or an explicitly proposed design.",
       "switch_when": "If the actual interface differs, capture the real build or label the sequence as a concept.",
       "direction": "Show the pressed control, its intermediate state and the resulting confirmation in sequence.",
-      "check": "The motion matches what the user can actually do or is clearly proposed."
+      "check": "The motion matches what the user can actually do or is clearly proposed.",
+      "checks": {
+        "video": "A state change follows the input and settles on the correct interactive state, with no phantom selection."
+      },
+      "cues": {
+        "video": "Animate the confirmed toggle from off to on after the click, then let the updated panel expand below it."
+      }
     },
     {
       "id": "fluid-simulation",
@@ -687,7 +787,13 @@
       "choose_when": "The way a pour, spill or wave travels around an object carries the beat.",
       "switch_when": "For a brief distant splash where real flow is unnecessary, a drawn effect or a practical plate may give tighter timing.",
       "direction": "Pour a narrow stream into a tilted clear cup. Let the pool rise against its lower rim before a small overflow.",
-      "check": "Liquid stays inside the cup until it reaches the rim. The overflow follows the tilt and continues across adjacent frames."
+      "check": "Liquid stays inside the cup until it reaches the rim. The overflow follows the tilt and continues across adjacent frames.",
+      "checks": {
+        "video": "Check the boundary at impact and the following flow. The liquid moves away from contact and respects the vessel."
+      },
+      "cues": {
+        "video": "Pour the stream against the inside wall of the cup, let the surface rise and settle after the pour stops."
+      }
     },
     {
       "id": "cloth-simulation",
@@ -699,7 +805,13 @@
       "choose_when": "A hem catching the wind or cloth revealing an object must move believably.",
       "switch_when": "For a rigid sign or a deliberately graphic cutout, keyframe the whole shape to preserve the intended silhouette.",
       "direction": "Pin the flag only at the two ties on its left edge. One gust lifts the free corner, sends a fold back along the fabric, then subsides.",
-      "check": "The tied points stay fixed, folds travel coherently and fabric does not pass through its support."
+      "check": "The tied points stay fixed, folds travel coherently and fabric does not pass through its support.",
+      "checks": {
+        "video": "The attachment points stay put while folds travel away from the impulse and lose energy."
+      },
+      "cues": {
+        "video": "Pull the near corner of the cloth once and let the folds pass across the table toward the free edge."
+      }
     },
     {
       "id": "particle-simulation",
@@ -711,7 +823,13 @@
       "choose_when": "The viewer must see dust, sparks or drifting seeds emerge from a definite source and disperse.",
       "switch_when": "For a few individually meaningful objects, animate their distinct paths so the audience can track each.",
       "direction": "When the drawer stops, release a short burst of dust at its rear edge. Particles slow and drift through the side light.",
-      "check": "Particles originate at the impact point, persist across frames for appropriate lifetimes, and settle or fade coherently."
+      "check": "Particles originate at the impact point, persist across frames for appropriate lifetimes, and settle or fade coherently.",
+      "checks": {
+        "video": "Particles originate at the intended source, respond consistently to force and leave or settle at credible rates."
+      },
+      "cues": {
+        "video": "Release a small puff of chalk at contact and let the grains drift down after the hand clears."
+      }
     }
   ]
 }

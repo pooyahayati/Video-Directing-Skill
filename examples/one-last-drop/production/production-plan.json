@@ -1,0 +1,203 @@
+{
+  "kind": "directing_plan",
+  "title": "یک چکه جا ماند",
+  "revision": 2,
+  "language": "fa",
+  "prompt_language": "en",
+  "board_approved_revision": 1,
+  "stage": "عکس‌های ورودی آماده‌اند. برداشت‌ها هنوز تولید نشده‌اند.",
+  "creative_brief": "فیلمی ۱۲ ثانیه‌ای برای خواهر کوچک فیلم‌ساز. قایق زرد پس از نخستین چکه زیر برگ باغچه پناه می‌برد و قطرهٔ دوم دوباره به همان نوک می‌رسد. سبک کاغذِ بریده.",
+  "delivery": {
+    "aspect_ratio": "9:16",
+    "width_px": 1080,
+    "height_px": 1920,
+    "duration_s": 12,
+    "screen": "گوشیِ عمودی"
+  },
+  "continuity": {
+    "boat": "بدنهٔ تاخوردهٔ زرد، مثلث وسط و نوک سمت راست. قایق از چپ به راست می‌رود و هرگز دور نمی‌زند.",
+    "location": "چاله‌آب آبی باغچه، کنارهٔ دور در بالا و برگ سبز پهن با لبهٔ پایین‌آویخته. دوربین در هر سه نما در همان سوی چاله است.",
+    "light": "نور پخش‌شده از بالای چپِ باغچه. سایه‌ها به سمت راست و پایین.",
+    "mix": "بستر آرام آب در سراسر فیلم و تنها دو برخورد. گفتار و موسیقی ندارد."
+  },
+  "manual_form": {
+    "product": "Google Cloud console",
+    "task": "Image-to-video",
+    "model": "Veo 3.1 Standard",
+    "model_id": "veo-3.1-generate-001",
+    "text_slot": "Prompt",
+    "generation_duration_s": 8,
+    "results_per_shot": 1,
+    "aspect_ratio": "9:16",
+    "desired_output_resolution": "1080p",
+    "resolution_note": "مدل این وضوح را پشتیبانی می‌کند. اگر کنترل وضوح در فرم دیده می‌شود، همین مقدار را انتخاب کن. اندازهٔ فایل خروجی را هنگام دریافت بررسی کن.",
+    "sound_handling": "در تدوین صدای احتمالیِ برداشت خام را خاموش کن و بستر و دو چِلپ را روی لایهٔ جدا بگذار.",
+    "verification": "فرم تصویر به ویدیوی گوگل کلاد، محل عکس آغاز و اختیاری بودن عکس پایان در راهنمای عمومیِ همان رابط بررسی شد. مدل استاندارد، ۸ ثانیه و قاب عمودی مطابق مستندات عمومی و توضیح فیلم‌ساز است.",
+    "sources": [
+      "https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-first-and-last-frames",
+      "https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate",
+      "https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-an-image"
+    ],
+    "available_image_slots": [
+      "Start",
+      "End"
+    ],
+    "image_slot_rule": "عکس‌های هر نما در فهرست ورودی‌های همان نما آمده‌اند. در نمای ۱ کادر آغاز را پر و کادر پایان را خالی بگذار. در نماهای ۲ و ۳ هر دو کادر آغاز و پایان را پر کن."
+  },
+  "shots": [
+    {
+      "shot_id": "S01",
+      "sequence_id": "SQ1",
+      "edit_range_s": [
+        0,
+        1
+      ],
+      "edit_duration_s": 1,
+      "generation_duration_s": 8,
+      "generated_take": null,
+      "source_range_s": null,
+      "source_range_note": "زمان مبدأ پس از دیدن فایل واقعی ثبت شود.",
+      "method": "start_frame_image_to_video",
+      "method_reason": "یک عکس آغاز، قایق و جای قطره را مشخص می‌کند. فیلم پیش از بازگشت قایق به حالت صاف برش می‌خورد، پس کادر پایان را خالی بگذار.",
+      "inputs": [
+        {
+          "slot": "Start",
+          "file": "images/S01-start.jpg",
+          "role": "قطره کمی بالای نوک راست قایق است. شکل قایق و جای برخورد را این قاب تعیین می‌کند.",
+          "board_basis": "S01-A"
+        }
+      ],
+      "still_prompt": null,
+      "still_prompt_note": "تنها ورودی لازم همین عکس آغاز است.",
+      "motion_prompt_en": "Hold the close camera still. Give the single pale drop a brief pause above the yellow boat. Then let it fall straight onto the very tip of the bow on the viewer's right. Keep the fall, contact and first downward tilt close enough to read in one second. The hull dips as one folded piece just after contact. Let it float naturally afterward. Keep the soft light on the upper-left folds.",
+      "prompt_file": "prompts/S01.txt",
+      "technique_ids": [
+        "close-up",
+        "locked-off-shot",
+        "soft-light"
+      ],
+      "technique_reason": "نمای نزدیک برای خواندن برخورد، قاب ثابت برای تشخیص چرخش و نور پخش از بالای چپ برای جدا ماندن دو سطح زرد.",
+      "acceptance": "لحظهٔ تماس روی لبهٔ راست است. تا پایان یک‌ثانیهٔ انتخابی نوک باید پایین برود و درز تای کاغذ باید پیوسته بماند.",
+      "continuity_handoff": "انتهای یک‌ثانیهٔ منتخب، نوک رو به پایین است. آغاز نمای باز بعدی همان وضعیت، مسیر راست و نور از بالای چپ را دارد. بلافاصله پس از پایین رفتن نوک برش بزن.",
+      "edit_instruction": "در سرعت عادی، با انتخاب یک ثانیه که به پایین‌رفتن نوک می‌رسد، هم نزدیک‌شدن قطره و هم تماس دیده شود.",
+      "empty_slots": [
+        "End"
+      ]
+    },
+    {
+      "shot_id": "S02",
+      "sequence_id": "SQ1",
+      "edit_range_s": [
+        1,
+        6
+      ],
+      "edit_duration_s": 5,
+      "generation_duration_s": 8,
+      "generated_take": null,
+      "source_range_s": null,
+      "source_range_note": "زمان مبدأ پس از دیدن فایل واقعی ثبت شود.",
+      "method": "first_and_last_frame_image_to_video",
+      "method_reason": "نمای باز جای قایق و برگ را در یک قاب ثابت نشان می‌دهد. دو عکس، فاصلهٔ لغزش و محل توقف را مشخص می‌کنند.",
+      "inputs": [
+        {
+          "slot": "Start",
+          "file": "images/S02-start.jpg",
+          "role": "همان شیرجهٔ نمای قبل، از نمای بازتر و همان سوی آب. قایق سمت چپ و زیر برگ هنوز خالی است.",
+          "board_basis": "S02-A"
+        },
+        {
+          "slot": "End",
+          "file": "images/S02-end.jpg",
+          "role": "قایق ثابت زیر برگ، با نوک راست دقیقاً پایین لبهٔ خمیده. این وضعیت به نمای بعد می‌رسد.",
+          "board_basis": "S02-B"
+        }
+      ],
+      "still_prompt": null,
+      "still_prompt_note": "هر دو ورودی این نما آماده‌اند.",
+      "motion_prompt_en": "Keep the wide camera still. Begin with the right bow already dipping. Let it rise, then let the whole yellow boat glide steadily to the right, from open water into the leaf's shadow. Bring it to rest with its right tip directly under the pointed end of the leaf within about five seconds. Hold that position. The leaf, the bank and the soft light from the upper left stay fixed. Preserve the boat's folded shape.",
+      "prompt_file": "prompts/S02.txt",
+      "technique_ids": [
+        "wide-shot",
+        "locked-off-shot",
+        "soft-light"
+      ],
+      "technique_reason": "نمای باز مسیر چپ‌به‌راست را آشکار می‌کند. دوربین ثابت و نور یکدستِ سمت چپ جای لبهٔ برگ و سایه را مرجع می‌کنند.",
+      "acceptance": "شروع، نوکِ پایین‌رفته با خروج نمای اول هم‌فاز است. بعد قایق به‌راستی حرکت می‌کند و پیش از برش، نوک راست آن در امتداد لبهٔ برگ می‌ایستد.",
+      "continuity_handoff": "از قاب ثابتِ باز به قاب ثابت و نزدیک برش بزن. قایق توقف کرده و لبهٔ برگ بالای نوک راست است. قاب جدید همان وضعیت را از همان سو بزرگ‌تر نشان می‌دهد.",
+      "edit_instruction": "پنج ثانیهٔ پیوسته شامل بالا آمدن نوک، حرکت به راست و رسیدن به توقف انتخاب شود."
+    },
+    {
+      "shot_id": "S03",
+      "sequence_id": "SQ1",
+      "edit_range_s": [
+        6,
+        12
+      ],
+      "edit_duration_s": 6,
+      "generation_duration_s": 8,
+      "generated_take": null,
+      "source_range_s": null,
+      "source_range_note": "زمان مبدأ پس از دیدن فایل واقعی ثبت شود.",
+      "method": "first_and_last_frame_image_to_video",
+      "method_reason": "دو عکس قاب نزدیک را ثابت نگه می‌دارند تا مسیر قطره و آرام گرفتن قایق خوانا باشد.",
+      "inputs": [
+        {
+          "slot": "Start",
+          "file": "images/S03-start.jpg",
+          "role": "قایق آرام، نوک زرد زیر لبهٔ برگ. دانهٔ کوچک آب هنوز روی سطح برگ است و در قاب نزدیک دیده می‌شود.",
+          "board_basis": "S03-A"
+        },
+        {
+          "slot": "End",
+          "file": "images/S03-end.jpg",
+          "role": "همان قاب، قایق صاف و قطره رفته است. موج کوچک باقی‌مانده پایان آرام را نشان می‌دهد.",
+          "board_basis": "S03-D"
+        }
+      ],
+      "still_prompt": null,
+      "still_prompt_note": "هر دو ورودی این نما آماده‌اند.",
+      "motion_prompt_en": "Hold the close camera still and keep the leaf tip and the boat's right tip sharp together. After a short pause, the small bead on the green leaf slides to its pointed end and hangs there. The single drop detaches, falls straight down through the clear gap and touches the very tip of the yellow bow. Only then does the intact boat dip once and rise level again. Let this action finish in about five seconds, then hold on the settled boat. Keep the soft upper-left light and an unobstructed view of the landing.",
+      "prompt_file": "prompts/S03.txt",
+      "technique_ids": [
+        "close-up",
+        "locked-off-shot",
+        "negative-space",
+        "deep-focus",
+        "soft-light"
+      ],
+      "technique_reason": "قاب نزدیک و ثابت، وضوحِ هم‌زمان دو نوک و فضای خالی میان آن‌ها مسیر قطره را قابل پیگیری می‌کنند. نور نرم بالای چپ تا پایان جای خود را حفظ می‌کند.",
+      "acceptance": "در رها شدن و تماس، قطره در یک خط با نوک راست است. قایق بعد از تماس یک بار شیرجه می‌زند و پیش از پایان برمی‌گردد و صاف می‌ماند.",
+      "continuity_handoff": "پایان روی قایق آرام می‌ماند. شیبِ برگ و جهتِ نوک و نور با نمای باز قبلی هم‌خوان باشند.",
+      "edit_instruction": "شش ثانیهٔ پیوسته شامل مکث، حرکت قطره، تماس، یک بار شیرجه و مکث کوتاه آخر انتخاب شود."
+    }
+  ],
+  "audio_cues": [
+    {
+      "id": "A01",
+      "layer": "بستر",
+      "edit_range_s": [
+        0,
+        12
+      ],
+      "placement": "صدای بسیار آرام آب بین تمام نماها پیوسته بماند.",
+      "source": null
+    },
+    {
+      "id": "A02",
+      "layer": "برخورد",
+      "shot_id": "S01",
+      "edit_point_s": null,
+      "placement": "«چِلپ» اول روی نخستین فریم تماس قطره و نوک قایق در تدوین.",
+      "source": null
+    },
+    {
+      "id": "A03",
+      "layer": "برخورد",
+      "shot_id": "S03",
+      "edit_point_s": null,
+      "placement": "«چِلپ» دوم روی نخستین فریم تماس دوم، پیش از پایین رفتن نوک قایق.",
+      "source": null
+    }
+  ],
+  "review": "ابتدا بی‌صدا روی گوشی ببین. دو برخورد باید بدون صدا هم خوانا باشند. زمان دقیق برش‌ها و صدا را با برداشت‌های واقعی تعیین کن."
+}

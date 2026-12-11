@@ -37,7 +37,8 @@
         "delivery"
       ],
       "checks": {
-        "still": "Check both people and the handoff area inside the actual 16:9 crop."
+        "still": "Check both people and the handoff area inside the actual 16:9 crop.",
+        "video": "Check both ends of lateral motion in the 16:9 delivery crop. The subject and destination remain readable."
       }
     },
     {
@@ -54,7 +55,9 @@
       "check": "On a phone-sized preview the subject stays visible throughout the climb.",
       "cues": {
         "still": "In a tall phone frame, stack the hands and spool in depth and leave room above for a lift.",
-        "video": "Keep the lift inside the tall frame from the low resting spool to the final raised hand."
+        "video": "Keep the lift inside the tall frame from the low resting spool to the final raised hand.",
+        "brief": "Confirm an upright target and delivery dimensions before designing location plates, board images or generation keyframes. Check whether a second crop is needed.",
+        "board": "Draw the full range of the lift in the intended upright canvas and show where the hands end."
       },
       "targets": [
         "brief",
@@ -64,7 +67,9 @@
         "delivery"
       ],
       "checks": {
-        "still": "Check the hands, spool and intended headroom inside the actual 9:16 crop."
+        "still": "Check the hands, spool and intended headroom inside the actual 9:16 crop.",
+        "video": "Play the widest hand gesture and final hold in the upright crop. Neither the action nor its target loses a critical edge.",
+        "board": "The start and landing panels preserve the object, hand and any reserved delivery-safe area."
       }
     },
     {
@@ -91,7 +96,8 @@
         "delivery"
       ],
       "checks": {
-        "still": "The bowl and both working areas fit inside the square boundary."
+        "still": "The bowl and both working areas fit inside the square boundary.",
+        "video": "Watch the full travel in the square crop and confirm entry, turning point and exit fit its equal dimensions."
       }
     },
     {
@@ -118,7 +124,8 @@
         "delivery"
       ],
       "checks": {
-        "still": "The intended 4:5 crop retains the eyes, chest and letter together."
+        "still": "The intended 4:5 crop retains the eyes, chest and letter together.",
+        "video": "At peak reach the intended headroom and hand detail survive the 4:5 crop."
       }
     },
     {
@@ -145,7 +152,8 @@
         "delivery"
       ],
       "checks": {
-        "still": "The lintel and the child's stance both remain legible in the 4:3 crop."
+        "still": "The lintel and the child's stance both remain legible in the 4:3 crop.",
+        "video": "The figures remain arranged in depth or width so the decisive change fits the 4:3 view at the cut."
       }
     },
     {
@@ -173,7 +181,8 @@
         "delivery"
       ],
       "checks": {
-        "still": "Both people and the letter occupy the intended positions inside the scope master."
+        "still": "Both people and the letter occupy the intended positions inside the scope master.",
+        "video": "Check heads, hands and the vertical extent of the key action through the shallow scope frame."
       }
     },
     {
@@ -407,7 +416,8 @@
         "delivery"
       ],
       "checks": {
-        "still": "The named subject and exit sign survive the agreed 3:2 master frame."
+        "still": "The named subject and exit sign survive the agreed 3:2 master frame.",
+        "video": "The intended picture boundaries survive the move in 3:2 and the landing leaves the planned subject margin."
       }
     },
     {
@@ -434,7 +444,8 @@
         "delivery"
       ],
       "checks": {
-        "still": "All outer workstation actions fit inside the actual display raster."
+        "still": "All outer workstation actions fit inside the actual display raster.",
+        "video": "The action reads from end to end of the broad frame without a vertical reveal escaping its limited height."
       }
     }
   ]

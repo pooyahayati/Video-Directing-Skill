@@ -1,17 +1,21 @@
 # Video Directing project guide
 
-Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. This guide describes the published [0.1.0 release](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.1.0). For installation and a first message, use the [quick start](../README.md#get-started).
+Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. This guide covers version 0.2.0. The release includes the installable skill and a separate offline example. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.2.0) · [Quick start](../README.md#get-started)
 
 ## What the filmmaker takes away
 
 | Starting material | What the director can deliver |
 | --- | --- |
-| An idea, a few assets or a description | An audience goal, a review of available material and feasible story ideas with distinct openings and payoffs. |
-| A selected idea or an approved script | Timed scenes and an ordered storyboard. Each shot has an ID, a purpose, a starting state and an end state. A board can be delivered as labeled text panels. |
+| An idea, a few assets or a description | An audience goal, an asset review and at least three different story ideas when the concept is open. |
+| A selected idea or an approved script | A selected-concept brief for approval, production constraints and an actual visual storyboard in edit order. An already approved script enters at the first missing production decision. |
 | A selected shot or reference image | A single-frame image prompt, motion instructions for a clip, or an edit direction for usable footage. Each comes with a detail to check. A structured shot plan is available in JSON. |
 | A voice track, music, or a rough cut | A cue sheet, narration or timed dubbing lines as needed, and an edit plan that distinguishes time in the source clip from time on the finished timeline. |
 
 The director works in the filmmaker's language. A user can request English prompts while keeping spoken dialogue in Persian. When a file is private or unavailable, the filmmaker can describe it. The director records which details come from that account. A generated take can be reviewed once the clip is available.
+
+## A worked beginner project
+
+In [One Last Drop](../examples/one-last-drop/README.md), a simulated first-time filmmaker starts with a yellow paper boat and no source images. Follow the actual concept, brief and picture approvals, then open the illustrated storyboard and use the shot packets. The three edit windows last one, five and six seconds. Each uses part of a planned eight-second take.
 
 ## How a scene becomes a usable shot
 
@@ -19,7 +23,7 @@ Suppose a potter pulls a thumb away from a newly shaped rim. If an existing clip
 
 The same distinction applies to tool settings. The skill can deliver a model-independent plan. To submit a request to a named generator, the director checks which inputs and controls its selected interface accepts. The [shot guide](../video-directing/references/shot-packets.md) includes a planning JSON example, reference roles and take-review instructions.
 
-For work across chats, the current skill asks the director to keep the confirmed choices, asset and shot IDs, open question and next action together. A filmmaker can bring this summary back with the selected take. A reusable project file and an automated timeline check are proposed on the [roadmap](ROADMAP.md).
+For work across chats, the current skill asks the director to keep the confirmed choices, asset and shot IDs, open question and next action together. A filmmaker can bring this summary back with the selected take. Multi-shot plans can include board pictures, edit windows, input roles and per-shot motion prompts. The offline assembler checks panel files and interval order. Source-to-edit reconciliation against real takes remains on the [roadmap](ROADMAP.md).
 
 ## Where changes belong
 
@@ -28,10 +32,11 @@ For work across chats, the current skill asks the director to keep the confirmed
 | Entry rules, stages and handoffs for the AI director | [Skill instructions](../video-directing/SKILL.md) |
 | What a beginner sends and receives at each stage | [Filmmaker walkthrough](../video-directing/references/first-video.md) and [instructions for the director](../video-directing/references/guided-workflow.md) |
 | Technique definitions, directing examples and acceptance checks | [Bank books](../video-directing/references/bank/) and [coverage index](../video-directing/references/bank-scope.json). Follow the [bank maintenance guide](../video-directing/references/bank-maintenance.md) when changing a card or alias. |
+| Locations, look selection and visual panel delivery | [Production design](../video-directing/references/production-design.md), [visual storyboard guide](../video-directing/references/visual-storyboard.md) and [offline panel assembler](../video-directing/scripts/storyboard.py) |
 | Offline lookup and validation | [Bank browser](../video-directing/scripts/bank.py) |
 | Public presentation and attribution | The English [repository README](../README.md) shows the stages of AI filmmaking in an illustrated cover above the title. Its final **Author and license** section credits Pooya Hayati, links to his website and names the [MIT license](../LICENSE). |
 
-The installable unit is the entire `video-directing/` folder. Keep references used by the agent inside it so links still resolve when that folder is copied into another project. Repository pages and the cover live outside the installable unit.
+The installable unit is the entire `video-directing/` folder. Keep references used by the agent inside it so links still resolve when that folder is copied into another project. The skill archive includes the license and the [offline installation guide](INSTALL.md) as its README. The worked example has its own download.
 
 ## Working with companion skills
 
@@ -47,9 +52,9 @@ Both companions are optional and distributed separately. An existing reference p
 Run these commands from the **repository root** with Python 3.10 or later. The browser uses the Python standard library. The Markdown and JSON guides can also be read directly.
 
 ```sh
-python video-directing/scripts/bank.py check
+python video-directing/scripts/bank.py check --motion-coverage
 python video-directing/scripts/bank.py show butterfly-lighting --target still
 python video-directing/scripts/bank.py show butterfly-lighting --target video
 ```
 
-The first command checks the books and their indexed terms. The two lookups illustrate why the output destination matters. The still asks for a short shadow centered under the nose. The video starts in that pose and describes how the shadow moves when the face turns. To assess the creative result, compare the actual image or clip with the check returned for its destination.
+The first command checks the books, their indexed terms and explicit video cues and checks. The two lookups illustrate why the output destination matters. The still asks for a short shadow centered under the nose. The video starts in that pose and describes how the shadow moves when the face turns. To assess the creative result, compare the actual image or clip with the check returned for its destination.

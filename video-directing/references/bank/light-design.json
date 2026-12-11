@@ -30,7 +30,8 @@
         "video": "The hand slides the pale bowl forward. Preserve its contour and the shallow contact shadow across the bright table."
       },
       "checks": {
-        "still": "The two whites stay distinct at the bowl edge and the contact shadow is light but visible."
+        "still": "The two whites stay distinct at the bowl edge and the contact shadow is light but visible.",
+        "video": "As the subject moves through the bright set, light surfaces retain their contours and a readable contact shadow."
       }
     },
     {
@@ -49,7 +50,8 @@
         "video": "The hand pulls the drawer into a narrow pool of light, revealing the handwriting while most of the room stays dark."
       },
       "checks": {
-        "still": "The latch or writing can still be found in the selected light amid the dark surroundings."
+        "still": "The latch or writing can still be found in the selected light amid the dark surroundings.",
+        "video": "The decisive action remains readable when it enters the light and the surrounding dark areas retain their intended depth."
       }
     },
     {
@@ -65,7 +67,8 @@
         "video": "As the figure crosses the threshold, the cheek enters a distinct patch of light before the other shoulder does."
       },
       "checks": {
-        "still": "The lit cheek separates from a deliberate dark mass and the intended facial evidence remains clear."
+        "still": "The lit cheek separates from a deliberate dark mass and the intended facial evidence remains clear.",
+        "video": "During the crossing, the boundary between the light and dark masses reveals the chosen face or detail on cue."
       }
     },
     {
@@ -81,7 +84,8 @@
         "video": "The demonstrator holds the card toward the lens and keeps small lettering evenly exposed through the slight tilt."
       },
       "checks": {
-        "still": "Lettering is equally readable at both edges and folds add little shadow."
+        "still": "Lettering is equally readable at both edges and folds add little shadow.",
+        "video": "Through the turn, contrast stays deliberately low while the feature that communicates the action remains visible."
       }
     },
     {
@@ -97,7 +101,8 @@
         "video": "Track the reader past the window so the cool patch passes over the coat while the wall lamp remains fixed."
       },
       "checks": {
-        "still": "The window and practical plausibly account for the direction and color of the visible light."
+        "still": "The window and practical plausibly account for the direction and color of the visible light.",
+        "video": "Changes on the moving subject can be traced to the established location sources across the shot and cut."
       }
     },
     {
@@ -113,7 +118,8 @@
         "video": "The performer steps into the warm patch as the violet rim continues along the shoulder."
       },
       "checks": {
-        "still": "The warm accent and colored rim occupy their chosen planes without obscuring the hand."
+        "still": "The warm accent and colored rim occupy their chosen planes without obscuring the hand.",
+        "video": "The chosen color or shaped-light rule remains legible as the performer moves and changes at the intended story beat."
       }
     },
     {
@@ -129,7 +135,8 @@
         "video": "Let the hand cross the table toward the same left window, growing brighter as the thread rises into the light."
       },
       "checks": {
-        "still": "The cast shadow falls away from the same window that lights the cheek."
+        "still": "The cast shadow falls away from the same window that lights the cheek.",
+        "video": "At the start and landing, highlights and cast shadows agree with the same window wall even if the camera shifts."
       }
     },
     {
@@ -149,7 +156,8 @@
         "video": "The figure lifts the cup. Preserve a slim gap between its outline and the face until contact."
       },
       "checks": {
-        "still": "The profile and object can be recognized by their outlines at the chosen overlap."
+        "still": "The profile and object can be recognized by their outlines at the chosen overlap.",
+        "video": "The outline separates from the bright background through the gesture, especially when limbs or props overlap."
       }
     },
     {
@@ -169,7 +177,8 @@
         "video": "The walker passes through the visible shaft. The body interrupts it briefly before the beam reappears."
       },
       "checks": {
-        "still": "The visible shaft traces back to its opening and the chair interrupts it naturally."
+        "still": "The visible shaft traces back to its opening and the chair interrupts it naturally.",
+        "video": "As the camera or subject crosses the beam, its visible volume stays anchored to the source and the atmosphere."
       }
     },
     {
@@ -188,7 +197,8 @@
         "video": "The subject moves through the fixed stripes. The pattern stays attached to the set light and shifts over the clothing."
       },
       "checks": {
-        "still": "The pattern sits plausibly across the wall and the changing plane of the sleeve."
+        "still": "The pattern sits plausibly across the wall and the changing plane of the sleeve.",
+        "video": "The subject moves through the pattern or the pattern moves for a visible reason. Its geometry remains attached to the set."
       }
     },
     {
@@ -207,7 +217,8 @@
         "video": "The performer turns from window to lamp. Each color grows or recedes according to the fixed position of its source."
       },
       "checks": {
-        "still": "The two colors remain separable and each belongs to its intended source direction."
+        "still": "The two colors remain separable and each belongs to its intended source direction.",
+        "video": "As the subject moves between the two color zones, each hue stays tied to its source and their dividing line changes coherently."
       }
     },
     {
@@ -246,7 +257,8 @@
         "video": "Rotate the bottle a small amount. Let the reflection travel along its curve while the central lettering stays clear."
       },
       "checks": {
-        "still": "The strip describes the object's curvature and the required label stays legible."
+        "still": "The strip describes the object's curvature and the required label stays legible.",
+        "video": "During the rotation a controlled highlight describes the curve and leaves the important marking legible at the landing."
       }
     },
     {
@@ -265,7 +277,8 @@
         "video": "The slice tilts against the same backlight. The glow follows its thickness and the rim keeps its shape."
       },
       "checks": {
-        "still": "Interior veins are visible through the material and denser parts transmit less light."
+        "still": "Interior veins are visible through the material and denser parts transmit less light.",
+        "video": "Light continues to pass through the intended material as its thickness or orientation changes."
       }
     },
     {
@@ -284,7 +297,8 @@
         "video": "The walker leaves the awning for the sun. The face changes from broad sky fill to a directional lit cheek."
       },
       "checks": {
-        "still": "The face and environmental shadows agree about sun and sky conditions."
+        "still": "The face and environmental shadows agree about sun and sky conditions.",
+        "video": "Across the movement the source direction and ambient level remain consistent with the established exterior or window."
       }
     },
     {
@@ -300,7 +314,8 @@
         "video": "A broad soft patch travels smoothly over the wrist as it turns. Shadows retain a gradual edge."
       },
       "checks": {
-        "still": "The shadow edge is gradual, with a tighter shadow at physical contact."
+        "still": "The shadow edge is gradual, with a tighter shadow at physical contact.",
+        "video": "The shadow edge stays broad as the subject turns and the intended facial or material detail remains legible."
       }
     },
     {
@@ -316,7 +331,8 @@
         "video": "As the latch turns, its crisp shadow rotates on the door in step with the object."
       },
       "checks": {
-        "still": "The latch shadow has a crisp edge and a plausible direction from the named source."
+        "still": "The latch shadow has a crisp edge and a plausible direction from the named source.",
+        "video": "The moving edge casts a crisp shadow whose displacement agrees with the fixed source."
       }
     },
     {
@@ -332,7 +348,8 @@
         "video": "The cyclist crosses from a tree shadow into direct sun. The moving wheel throws a clean shadow on the path."
       },
       "checks": {
-        "still": "Separate sunlit and shaded areas clearly, with one consistent sun-shadow direction."
+        "still": "Separate sunlit and shaded areas clearly, with one consistent sun-shadow direction.",
+        "video": "Watch the shadow at entry, midpoint and exit. It remains consistent with one sun direction over the brief action."
       }
     },
     {
@@ -351,7 +368,8 @@
         "video": "The subject looks toward the opening and the eyes brighten under the broad sky."
       },
       "checks": {
-        "still": "The upper and open sides of the face receive the broadest cool illumination."
+        "still": "The upper and open sides of the face receive the broadest cool illumination.",
+        "video": "When the face turns, the broad overhead sky contribution remains plausible and the shaded features stay readable."
       }
     },
     {
@@ -370,7 +388,8 @@
         "video": "The walker crosses the square under the same high cloud. Distant and nearby shadows keep soft edges."
       },
       "checks": {
-        "still": "The path is evenly lit and the darkest local areas are near contact."
+        "still": "The path is evenly lit and the darkest local areas are near contact.",
+        "video": "Soft modeling and low shadow contrast continue through the walk without sudden patches of hard sun."
       }
     },
     {
@@ -386,7 +405,8 @@
         "video": "The actor follows the shaded edge under the arcade. Preserve the open-street reflection in the eyes."
       },
       "checks": {
-        "still": "No direct sun patch crosses the shaded face and its eye reflection points toward the open street."
+        "still": "No direct sun patch crosses the shaded face and its eye reflection points toward the open street.",
+        "video": "The subject stays in shade while the brighter surroundings retain the agreed separation during movement."
       }
     },
     {
@@ -406,7 +426,8 @@
         "video": "The figure steps away from the brick wall and the reflected warmth weakens on the sleeve."
       },
       "checks": {
-        "still": "The surface facing the brick or ground carries the corresponding local warmth."
+        "still": "The surface facing the brick or ground carries the corresponding local warmth.",
+        "video": "The reflected tint or fill grows or weakens plausibly as the subject approaches or leaves the reflecting surface."
       }
     },
     {
@@ -422,7 +443,8 @@
         "video": "The subject walks across the long post shadow. The low sun stays in its established direction."
       },
       "checks": {
-        "still": "Long shadows and warm low-angle highlights agree on the sun's position."
+        "still": "Long shadows and warm low-angle highlights agree on the sun's position.",
+        "video": "Long shadows and warm low-angle highlights retain one sun position throughout the short action and its join."
       }
     },
     {
@@ -438,7 +460,8 @@
         "video": "As the person reaches the door, retain enough blue sky detail to read the roofline beside the warm window."
       },
       "checks": {
-        "still": "The sky still defines the roofline while the practical reads warm by comparison."
+        "still": "The sky still defines the roofline while the practical reads warm by comparison.",
+        "video": "Cool ambient exposure and visible practical lights remain balanced from entry to landing."
       }
     },
     {
@@ -457,7 +480,8 @@
         "video": "For an intentional flash event, give the frame a brief frontal burst and let the room return to its existing ambient level."
       },
       "checks": {
-        "still": "The nearby face has a small frontal highlight and the wall shadow aligns with the short subject-to-wall gap."
+        "still": "The nearby face has a small frontal highlight and the wall shadow aligns with the short subject-to-wall gap.",
+        "video": "At the pulse or chosen flash-lit beat, the near subject and cast shadow agree with the camera-side source."
       }
     },
     {
@@ -473,7 +497,8 @@
         "video": "As the speaker leans toward the lens, keep the circular reflection coherent with the frontal source."
       },
       "checks": {
-        "still": "A round reflection sits in the eye and the shadow hugs the face."
+        "still": "A round reflection sits in the eye and the shadow hugs the face.",
+        "video": "Reflection or catchlight shape follows the facing angle as the subject turns and remains attributable to the centered source."
       }
     },
     {
@@ -489,7 +514,8 @@
         "video": "Let the performer step out of the bounded pool and disappear gradually beyond its edge."
       },
       "checks": {
-        "still": "The chair and the boundary of its light pool both read against the darker floor."
+        "still": "The chair and the boundary of its light pool both read against the darker floor.",
+        "video": "The light pool stays on its marked surface or tracks its target as directed. The subject's entrance and exit remain visible."
       }
     },
     {
@@ -505,7 +531,8 @@
         "video": "As the flame flickers, let the warm highlights tremble gently on the nearby hand without flashing the whole room."
       },
       "checks": {
-        "still": "The warm pool reaches nearby fingers and falls off plausibly with distance."
+        "still": "The warm pool reaches nearby fingers and falls off plausibly with distance.",
+        "video": "The small warm fluctuations stay linked to the candle while the face or object remains legible at the important beat."
       }
     }
   ]

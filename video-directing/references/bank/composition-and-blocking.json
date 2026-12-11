@@ -50,7 +50,8 @@
         "video": "Hold the speaker along the left third while the other person's hand reaches into the open space."
       },
       "checks": {
-        "still": "The speaker's eyes and available looking space support the chosen off-center framing."
+        "still": "The speaker's eyes and available looking space support the chosen off-center framing.",
+        "video": "At entry and landing check where the subject sits relative to the selected third. Any crossing of the line has a readable purpose."
       }
     },
     {
@@ -66,7 +67,8 @@
         "video": "Let the hand follow the bench edge toward the latch so motion and converging lines point to the same clue."
       },
       "checks": {
-        "still": "Following the bench edges with the eye leads to the marked latch."
+        "still": "Following the bench edges with the eye leads to the marked latch.",
+        "video": "As the subject travels, the lines continue to lead to the intended point or reveal the next point at the planned moment."
       }
     },
     {
@@ -82,7 +84,8 @@
         "video": "Keep the right side empty for a beat, then let the visitor enter that space without reframing."
       },
       "checks": {
-        "still": "The open doorway space is immediately distinguishable from the occupied side."
+        "still": "The open doorway space is immediately distinguishable from the occupied side.",
+        "video": "The reserved empty area remains readable until the action or reveal intentionally enters it."
       }
     },
     {
@@ -101,7 +104,8 @@
         "video": "Hold the doorway as an internal frame while the worker steps into its central opening."
       },
       "checks": {
-        "still": "The inner doorway encloses the action without cutting through its important detail."
+        "still": "The inner doorway encloses the action without cutting through its important detail.",
+        "video": "The surrounding frame keeps defining the inner view and does not accidentally clip the decisive gesture."
       }
     },
     {
@@ -120,7 +124,8 @@
         "video": "Track the tightening thread along its diagonal until the far kite shifts."
       },
       "checks": {
-        "still": "The diagonal can be followed from the spool to the kite without losing the knot."
+        "still": "The diagonal can be followed from the spool to the kite without losing the knot.",
+        "video": "The diagonal still carries the eye toward the action as the moving elements change position."
       }
     },
     {
@@ -146,7 +151,8 @@
         "video": "Keep the title area clear through the full lift. The hand stays away from the editor's reserved region."
       },
       "checks": {
-        "still": "The intended text area is clear at the actual crop and the hands fit their working area."
+        "still": "The intended text area is clear at the actual crop and the hands fit their working area.",
+        "video": "Check the intended title area at both ends and during the widest gesture against the actual delivery crop."
       }
     },
     {
@@ -165,7 +171,8 @@
         "video": "From overhead, remove the tools in sequence without disturbing the alignment of the remaining pieces."
       },
       "checks": {
-        "still": "Each tool is separately identifiable and the order of use is legible."
+        "still": "Each tool is separately identifiable and the order of use is legible.",
+        "video": "When an item is moved, the viewer can follow it from its assigned position and see the resulting change in the arrangement."
       }
     },
     {
@@ -184,7 +191,8 @@
         "video": "Move sideways a little so the near jamb slides past faster than the hand and rear window."
       },
       "checks": {
-        "still": "The near, middle and far planes are distinguishable without losing the hand."
+        "still": "The near, middle and far planes are distinguishable without losing the hand.",
+        "video": "During the move, foreground edges reveal or conceal the subject on cue and never hide the required action."
       }
     },
     {
@@ -204,7 +212,8 @@
         "video": "Preserve room ahead of the gaze until the offscreen speaker steps into that space."
       },
       "checks": {
-        "still": "Space lies ahead of the nose in the established direction of gaze."
+        "still": "Space lies ahead of the nose in the established direction of gaze.",
+        "video": "When the gaze shifts, the intended amount of space remains on the viewing side or changes for a clear beat."
       }
     },
     {
@@ -220,7 +229,8 @@
         "video": "The maker steps aside, revealing the cabinet and clearing a direct path for the helper."
       },
       "checks": {
-        "still": "The helper, maker, cabinet and exit have clearly distinguishable positions."
+        "still": "The helper, maker, cabinet and exit have clearly distinguishable positions.",
+        "video": "At each significant move the performers' new positions clarify the relationship and preserve the critical sightline."
       }
     },
     {
@@ -241,7 +251,8 @@
         "video": "Keep the cyclist traveling left to right across adjoining views or show the change of direction within a shot."
       },
       "checks": {
-        "still": "The cyclist points right relative to the established landmark and has room ahead."
+        "still": "The cyclist points right relative to the established landmark and has room ahead.",
+        "video": "Track the subject from departure through the actual cut. Its direction remains intelligible against a fixed landmark."
       }
     },
     {
@@ -257,7 +268,8 @@
         "video": "Hold the child's glance up-right. In the reverse angle place the adult looking down-left at a compatible height."
       },
       "checks": {
-        "still": "The child's gaze would reach the established position and height of the offscreen adult."
+        "still": "The child's gaze would reach the established position and height of the offscreen adult.",
+        "video": "Compare the gaze at departure with the implied height and direction of its target in the answering view."
       }
     },
     {
@@ -276,7 +288,8 @@
         "video": "Record the same hand, ring orientation and phase of the slide on both sides of the planned cut."
       },
       "checks": {
-        "still": "Compare the ring, gripping fingers and marked peg with the matching action phase in the other panel."
+        "still": "Compare the ring, gripping fingers and marked peg with the matching action phase in the other panel.",
+        "video": "Compare the last usable action phase with the next entry. Grip, contact, object state and direction match around the cut."
       }
     },
     {

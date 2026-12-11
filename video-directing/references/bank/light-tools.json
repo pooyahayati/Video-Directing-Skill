@@ -32,7 +32,8 @@
         "video": "As the actor leans toward the broad bright area, the cheek opens gently while the backdrop stays dark."
       },
       "checks": {
-        "still": "Confirm the broad shadow edge on the face and the limited spill behind it."
+        "still": "Confirm the broad shadow edge on the face and the limited spill behind it.",
+        "video": "As the subject crosses the chosen beam, the highlight and shadow edge reflect the actual modifier and do not pulse between frames."
       }
     },
     {
@@ -48,7 +49,8 @@
         "video": "The tile tilts in the hand. The rectangular reflection moves smoothly across the glaze."
       },
       "checks": {
-        "still": "Look for a wide rectangular reflection and the corresponding soft shadow edge."
+        "still": "Look for a wide rectangular reflection and the corresponding soft shadow edge.",
+        "video": "Soft panel reflections or catchlights follow surface orientation and hold a consistent color during the move."
       }
     },
     {
@@ -67,7 +69,8 @@
         "video": "The bottle turns slowly. The narrow stripe follows the glass curvature and clears the center of the label."
       },
       "checks": {
-        "still": "The vertical reflection tracks the bottle contour and leaves the label clear."
+        "still": "The vertical reflection tracks the bottle contour and leaves the label clear.",
+        "video": "The elongated source reflection bends or shifts with the moving surface while staying tied to the same tube position."
       }
     },
     {
@@ -86,7 +89,8 @@
         "video": "As the actor steps from the window toward the bench, the skin takes on the warmer light near the lamp."
       },
       "checks": {
-        "still": "The bench-side pool looks warm in relation to the established daylight."
+        "still": "The bench-side pool looks warm in relation to the established daylight.",
+        "video": "The warm contribution remains traceable to the lamp as the subject enters its pool and leaves it."
       }
     },
     {
@@ -105,7 +109,8 @@
         "video": "The actor crosses the daylight shaft. The window-frame shadow stays anchored to the floor."
       },
       "checks": {
-        "still": "The window pattern and directional daylight read from the same opening."
+        "still": "The window pattern and directional daylight read from the same opening.",
+        "video": "The daylight-like beam retains its direction and stable output through the moving subject's usable interval."
       }
     },
     {
@@ -124,7 +129,8 @@
         "video": "The walker passes beneath successive ceiling strips. Highlights follow those positions along the coat."
       },
       "checks": {
-        "still": "The long reflections and face lighting agree with the overhead strips."
+        "still": "The long reflections and face lighting agree with the overhead strips.",
+        "video": "The chosen overhead or strip appearance stays consistent through the take, with no unplanned cycling across the frame."
       }
     },
     {
@@ -140,7 +146,8 @@
         "video": "Let the group move under the broad overhead glow with a gradual falloff at its edge."
       },
       "checks": {
-        "still": "Several figures fall inside the broad overhead pool with a gentle transition to the dark perimeter."
+        "still": "Several figures fall inside the broad overhead pool with a gentle transition to the dark perimeter.",
+        "video": "The large elevated pool covers the travel area evenly enough for the action and keeps its soft downward modeling."
       }
     },
     {
@@ -160,7 +167,8 @@
         "video": "Bring the rear stage lamps up in a planned sequence as the performer steps onto the mark."
       },
       "checks": {
-        "still": "The visible practical lamps belong to the stage and separate the intended performance plane."
+        "still": "The visible practical lamps belong to the stage and separate the intended performance plane.",
+        "video": "Each visible cue change belongs to the correct fixture or group and reaches its intended target on time."
       }
     },
     {
@@ -179,7 +187,8 @@
         "video": "The actor steps from the dim edge into the focused pool at the chair. The wall light stays fixed."
       },
       "checks": {
-        "still": "The pool isolates the chair and has a deliberately controlled edge."
+        "still": "The pool isolates the chair and has a deliberately controlled edge.",
+        "video": "The defined pool and its edge hold their intended placement as the subject crosses from edge to center."
       }
     },
     {
@@ -199,7 +208,8 @@
         "video": "The actor crosses the fixed projection, interrupting its grid with a moving silhouette."
       },
       "checks": {
-        "still": "The projected grid has the intended shape and focal sharpness on the wall."
+        "still": "The projected grid has the intended shape and focal sharpness on the wall.",
+        "video": "Projected detail remains registered to the set and bends only where the moving subject intercepts it."
       }
     },
     {
@@ -215,7 +225,8 @@
         "video": "Let the hand set the watch inside the fixed pool and withdraw into shadow."
       },
       "checks": {
-        "still": "The small pool isolates the watch face without lighting the entire table."
+        "still": "The small pool isolates the watch face without lighting the entire table.",
+        "video": "The small isolated pool reaches the specified detail at the key beat without spilling onto the competing feature."
       }
     },
     {
@@ -234,7 +245,8 @@
         "video": "As the worker moves a card across the cutoff, its far side drops into shade while the table remains lit."
       },
       "checks": {
-        "still": "A clear cutoff keeps light off the area intended to stay dark."
+        "still": "A clear cutoff keeps light off the area intended to stay dark.",
+        "video": "The controlled beam edge stays off the protected surface through the subject's full movement."
       }
     },
     {
@@ -254,7 +266,8 @@
         "video": "The actor tips their chin within the soft beam. Preserve the dark wall beside them."
       },
       "checks": {
-        "still": "The face has a broad soft key while the adjacent wall stays comparatively dark."
+        "still": "The face has a broad soft key while the adjacent wall stays comparatively dark.",
+        "video": "Subject motion within the soft pool remains modeled while the background stays consistently protected from spill."
       }
     },
     {
@@ -270,7 +283,8 @@
         "video": "As the actor turns, the broad catchlight and gentle shadow travel consistently across the face."
       },
       "checks": {
-        "still": "The eye reflection is broad and rectangular and the cheek shadow has a graduated edge."
+        "still": "The eye reflection is broad and rectangular and the cheek shadow has a graduated edge.",
+        "video": "The broad highlight and soft shadow travel with the moving form in a way consistent with one soft source."
       }
     },
     {
@@ -286,7 +300,8 @@
         "video": "The portrait subject gives a slight nod. The compact near-round reflections remain consistent with one broad source."
       },
       "checks": {
-        "still": "The near-round reflection and gradual falloff agree on a single broad source position."
+        "still": "The near-round reflection and gradual falloff agree on a single broad source position.",
+        "video": "The large rounded catchlight and smooth transition stay plausible through the portrait turn."
       }
     },
     {
@@ -305,7 +320,8 @@
         "video": "During a small product turn, the elongated reflection moves along the edge without swallowing the engraved mark."
       },
       "checks": {
-        "still": "The narrow elongated highlight describes the curve and avoids the inscription."
+        "still": "The narrow elongated highlight describes the curve and avoids the inscription.",
+        "video": "As the product rotates, the long reflection describes its edge without spreading across the protected label."
       }
     },
     {
@@ -321,7 +337,8 @@
         "video": "As the hand rises from the paper, its shadow grows softer and lighter in a gradual transition."
       },
       "checks": {
-        "still": "The lifted hand shadow feathers naturally while its contact areas remain defined."
+        "still": "The lifted hand shadow feathers naturally while its contact areas remain defined.",
+        "video": "Shadow edges stay appropriately softened at the moving contact and exposure does not jump as the hand turns."
       }
     },
     {
@@ -337,7 +354,8 @@
         "video": "The pair swap positions within the soft patch and stay evenly modeled across the width of the scene."
       },
       "checks": {
-        "still": "Both performers share broad directional light across the planned area of action."
+        "still": "Both performers share broad directional light across the planned area of action.",
+        "video": "Across the covered travel area the subject keeps the intended softness or visibly exits it at the planned boundary."
       }
     },
     {
@@ -353,7 +371,8 @@
         "video": "As two people lean together, both faces remain inside the broad pool and the wall retains modest spill."
       },
       "checks": {
-        "still": "Both faces read inside one generous pool with the expected modest background spill."
+        "still": "Both faces read inside one generous pool with the expected modest background spill.",
+        "video": "As the subject changes position, broad fill remains credible and uncontrolled spill does not draw attention at the key beat."
       }
     },
     {
@@ -373,7 +392,8 @@
         "video": "Keep the shared pool steady as diners lean in from opposite sides."
       },
       "checks": {
-        "still": "Several sides of the table receive the broad central light and chins carry gentle shadows."
+        "still": "Several sides of the table receive the broad central light and chins carry gentle shadows.",
+        "video": "A person moving around the central source remains wrapped in soft light with plausible changes in falloff."
       }
     },
     {
@@ -392,7 +412,8 @@
         "video": "The subject turns toward the open book. A gentle neutral fill keeps the far eye legible."
       },
       "checks": {
-        "still": "The far eye has gained neutral detail and the key-side cheek remains brighter."
+        "still": "The far eye has gained neutral detail and the key-side cheek remains brighter.",
+        "video": "The shadow side gains soft neutral detail as the subject turns toward the bounce and loses it naturally when turning away."
       }
     },
     {
@@ -408,7 +429,8 @@
         "video": "The actor enters the reflected patch and a clear glint reaches the cheek before falling away."
       },
       "checks": {
-        "still": "A distinct reflected glint is visible at the intended cheek without dominating the key."
+        "still": "A distinct reflected glint is visible at the intended cheek without dominating the key.",
+        "video": "Watch the reflected accent through the turn. It remains controlled at its brightest moment and does not clip the key detail."
       }
     },
     {
@@ -428,7 +450,8 @@
         "video": "The spool rises away from the table. Let the lower fill weaken with distance."
       },
       "checks": {
-        "still": "The lower surface picks up neutral bounce while the spool keeps a contact shadow."
+        "still": "The lower surface picks up neutral bounce while the spool keeps a contact shadow.",
+        "video": "Near the board the returning fill preserves a neutral shadow-side detail, then falls away with distance."
       }
     },
     {
@@ -444,7 +467,8 @@
         "video": "The subject approaches the cream wall and the reflected side grows warmer and brighter."
       },
       "checks": {
-        "still": "The surface facing the cream wall carries its weak warm cast."
+        "still": "The surface facing the cream wall carries its weak warm cast.",
+        "video": "The wall-side illumination changes plausibly with distance and the reflected color stays tied to that wall."
       }
     },
     {
@@ -460,7 +484,8 @@
         "video": "As the group crosses the room, retain a continuous broad overhead base instead of independent pools."
       },
       "checks": {
-        "still": "The room has a broad overhead base and mild shadows beneath the brows."
+        "still": "The room has a broad overhead base and mild shadows beneath the brows.",
+        "video": "The broad top fill remains spatially consistent as the performer traverses the room and pauses."
       }
     },
     {
@@ -480,7 +505,8 @@
         "video": "The actors exchange places in the broad reflected light and keep a consistent side to their highlights."
       },
       "checks": {
-        "still": "Both actors show a consistent broad reflected direction over the required width."
+        "still": "Both actors show a consistent broad reflected direction over the required width.",
+        "video": "During movement the reflected texture and color stay consistent with the chosen material and bounce position."
       }
     },
     {
@@ -496,7 +522,8 @@
         "video": "As the book tilts, a broad feathered highlight rolls across the cover while its embossed letters stay legible."
       },
       "checks": {
-        "still": "The smooth broad reflection reveals the cover's shape while its embossing stays readable."
+        "still": "The smooth broad reflection reveals the cover's shape while its embossing stays readable.",
+        "video": "As the face or object turns, the large soft gradient remains continuous with no second hard shadow emerging."
       }
     },
     {
@@ -515,7 +542,8 @@
         "video": "As the actor turns through the fixed backlight, retain the bright edge and a clear dark background."
       },
       "checks": {
-        "still": "The coat keeps its useful rim while the lens-facing dark area stays free of flare."
+        "still": "The coat keeps its useful rim while the lens-facing dark area stays free of flare.",
+        "video": "The unwanted reflection or spill stays blocked across the required move without clipping the wanted highlight."
       }
     },
     {
@@ -534,7 +562,8 @@
         "video": "The hand passes from the lit bench into its protected shadow without the background changing."
       },
       "checks": {
-        "still": "The lit and protected areas of the bench meet at the intended boundary."
+        "still": "The lit and protected areas of the bench meet at the intended boundary.",
+        "video": "The blocked area remains dark through the move while the main action still receives its agreed light."
       }
     },
     {
@@ -554,7 +583,8 @@
         "video": "As the vessel turns, the dark reflection follows the curvature and continues to separate its edge."
       },
       "checks": {
-        "still": "The dark band and adjoining bright edge give the shiny vessel a readable contour."
+        "still": "The dark band and adjoining bright edge give the shiny vessel a readable contour.",
+        "video": "The dark-side separation holds as the subject approaches the absorbent surface without changing the source direction."
       }
     },
     {
@@ -575,7 +605,8 @@
         "video": "Keep the wall patch subdued as the subject crosses the foreground. Its brightness stays localized."
       },
       "checks": {
-        "still": "The selected patch is dimmer but still has compatible color and shadow character."
+        "still": "The selected patch is dimmer but still has compatible color and shadow character.",
+        "video": "Brightness drops in the intended region while the character crosses it, with no obvious moving seam or color shift."
       }
     },
     {
@@ -595,7 +626,8 @@
         "video": "Keep the directional modeling intact as the subject nods. The lit skin retains highlight detail."
       },
       "checks": {
-        "still": "The bright skin retains detail and its shadow still has the original outline and direction."
+        "still": "The bright skin retains detail and its shadow still has the original outline and direction.",
+        "video": "The moderated output remains steady during the take and keeps the original beam direction and shadow character."
       }
     },
     {
@@ -611,7 +643,8 @@
         "video": "Keep the projected pattern rooted to the wall. Let the subject briefly mask one shape when crossing it."
       },
       "checks": {
-        "still": "The projected shape is recognizable where the audience needs to read it."
+        "still": "The projected shape is recognizable where the audience needs to read it.",
+        "video": "As the character enters the shaped pool, the projected outline stays on its receiving surfaces and breaks plausibly over the body."
       }
     },
     {
@@ -631,7 +664,8 @@
         "video": "The actor passes through alternating patches of light and shade from the same fixed breakup."
       },
       "checks": {
-        "still": "The broken shapes feel irregular and remain tied to the chosen light direction."
+        "still": "The broken shapes feel irregular and remain tied to the chosen light direction.",
+        "video": "The irregular breakup remains coherent against set landmarks unless the source or breakup is deliberately moving."
       }
     },
     {
@@ -650,7 +684,8 @@
         "video": "The actor turns under fixed blind shadows. The bands bend around the shoulder rather than sliding with the camera."
       },
       "checks": {
-        "still": "Parallel bands retain their spacing on the wall and wrap plausibly across the sleeve."
+        "still": "Parallel bands retain their spacing on the wall and wrap plausibly across the sleeve.",
+        "video": "Stripes on the wall stay registered while the moving face or hand crosses them in the expected order."
       }
     },
     {
@@ -670,7 +705,8 @@
         "video": "A light breeze shifts only the leafy shadow pattern as the seated person holds still."
       },
       "checks": {
-        "still": "The patterned shade reads as an interruption between source and pavement."
+        "still": "The patterned shade reads as an interruption between source and pavement.",
+        "video": "Moving patches of light follow the suggested branch motion while stationary set details remain fixed."
       }
     },
     {
@@ -689,7 +725,8 @@
         "video": "The subject moves in front of the amber background pool while skin color remains consistent in its neutral key."
       },
       "checks": {
-        "still": "The tinted patch is localized and the face keeps its intended color."
+        "still": "The tinted patch is localized and the face keeps its intended color.",
+        "video": "The intended source hue remains localized as subjects cross its pool and does not alter every surface in the shot."
       }
     },
     {
@@ -709,7 +746,8 @@
         "video": "The paper slides from the corrected window beam into the lamp pool without an abrupt cool-to-orange step."
       },
       "checks": {
-        "still": "The corrected window patch and the warm desk pool are close enough for the intended match."
+        "still": "The corrected window patch and the warm desk pool are close enough for the intended match.",
+        "video": "The warmed source-side light remains distinct from untreated sources through the move and matches the adjacent shot."
       }
     },
     {
@@ -729,7 +767,8 @@
         "video": "A hand crosses into the cool side light. Maintain the warm background contrast."
       },
       "checks": {
-        "still": "The corrected side light reads cooler than the uncorrected background practical."
+        "still": "The corrected side light reads cooler than the uncorrected background practical.",
+        "video": "The cooled source retains its intended relationship to warmer practicals as the subject changes position."
       }
     },
     {
@@ -749,7 +788,8 @@
         "video": "As the actor moves toward the window, hold visible curtain detail and its established color."
       },
       "checks": {
-        "still": "The curtain weave and indoor facial detail are both visible without an unintended color shift."
+        "still": "The curtain weave and indoor facial detail are both visible without an unintended color shift.",
+        "video": "The reduced light level persists from start to finish without shifting the protected hue or pattern."
       }
     },
     {
@@ -803,7 +843,8 @@
         "video": "The hand moves from the warm desk pool into the cool doorway. Preserve the relative colors of the sources."
       },
       "checks": {
-        "still": "The warm-to-cool source relationship can be identified on comparable surfaces."
+        "still": "The warm-to-cool source relationship can be identified on comparable surfaces.",
+        "video": "When the subject moves between sources, warmth or coolness changes in relation to those sources and matches the next angle."
       }
     },
     {
@@ -822,7 +863,8 @@
         "video": "Keep the chosen white reference stable as the actor passes the warm practical and returns to the window."
       },
       "checks": {
-        "still": "The chosen reference object appears neutral under the intended main source."
+        "still": "The chosen reference object appears neutral under the intended main source.",
+        "video": "A neutral reference keeps its intended appearance through the take unless a deliberate balance change is timed to the story."
       }
     },
     {
@@ -842,7 +884,8 @@
         "video": "Preserve neutral skin in the work area as the subject leans briefly into the slightly green corridor spill."
       },
       "checks": {
-        "still": "The key-lit gray apron looks neutral while any corridor tint remains localized."
+        "still": "The key-lit gray apron looks neutral while any corridor tint remains localized.",
+        "video": "Inspect a neutral surface and skin at both endpoints. The chosen tint relationship stays consistent across the source transition."
       }
     },
     {

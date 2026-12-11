@@ -32,7 +32,8 @@
         "video": "Keep that light-dark separation as the thread crosses the cloth. The tonal contrast leads the eye."
       },
       "checks": {
-        "still": "Thread and cloth remain distinct by luminance when viewed without color."
+        "still": "Thread and cloth remain distinct by luminance when viewed without color.",
+        "video": "Through the move the principal subject stays separated by luminance and the intended tonal reveal survives without color."
       }
     },
     {
@@ -51,7 +52,8 @@
         "video": "As the actor reaches for the latch keep the value distinction clear within the same blue family."
       },
       "checks": {
-        "still": "The latch and wall are readable through value within the same hue family."
+        "still": "The latch and wall are readable through value within the same hue family.",
+        "video": "The family of hues stays unified as the object changes angle and value differences continue to identify the key action."
       }
     },
     {
@@ -67,7 +69,8 @@
         "video": "Keep the sepia treatment stable as the folded letter opens. Preserve legibility as light catches the paper."
       },
       "checks": {
-        "still": "Ink and paper remain separable inside the warm tonal range."
+        "still": "Ink and paper remain separable inside the warm tonal range.",
+        "video": "The warm brown treatment remains stable through changing exposure while essential dark and light details stay distinct."
       }
     },
     {
@@ -86,7 +89,8 @@
         "video": "The dark mark travels across soft pastel sheets without blending into a background edge."
       },
       "checks": {
-        "still": "The dark graphite mark is easy to find among the pale surfaces."
+        "still": "The dark graphite mark is easy to find among the pale surfaces.",
+        "video": "At the brightest point of movement the pale subject retains an edge against the light background."
       }
     },
     {
@@ -106,7 +110,8 @@
         "video": "Keep the restrained colors stable as the subject moves from the wall to the wooden bench."
       },
       "checks": {
-        "still": "Reduced intensity preserves the difference between skin, wall and wood."
+        "still": "Reduced intensity preserves the difference between skin, wall and wood.",
+        "video": "Muted colors stay consistent through the take and the planned accent or value change still reads."
       }
     },
     {
@@ -126,7 +131,8 @@
         "video": "Let the saturated spool roll across the blue cloth while the red weave retains texture."
       },
       "checks": {
-        "still": "The spool and fabric keep material detail in the strongest colors."
+        "still": "The spool and fabric keep material detail in the strongest colors.",
+        "video": "Moving vivid areas retain detail and separation where hues meet instead of clipping or bleeding at the key beat."
       }
     },
     {
@@ -145,7 +151,8 @@
         "video": "A passerby crosses the colored reflections, first catching the cyan edge and then the pink."
       },
       "checks": {
-        "still": "Pink and cyan belong to distinct patches and the important face still reads."
+        "still": "Pink and cyan belong to distinct patches and the important face still reads.",
+        "video": "Luminous colors stay tied to their sources and the subject remains distinguishable when moving through a saturated patch."
       }
     },
     {
@@ -164,7 +171,8 @@
         "video": "Hold the earthy color relationships as the wet clay changes from a dull surface to a darker sheen."
       },
       "checks": {
-        "still": "The hand separates from the bowl and linen through hue or value."
+        "still": "The hand separates from the bowl and linen through hue or value.",
+        "video": "The warm material families stay distinct by texture or value as hands and objects move against the set."
       }
     },
     {
@@ -180,7 +188,8 @@
         "video": "Carry the warm family across the handoff so the paper remains the lightest point of interest."
       },
       "checks": {
-        "still": "The paper remains distinct within the amber, copper and apricot surroundings."
+        "still": "The paper remains distinct within the amber, copper and apricot surroundings.",
+        "video": "Warmth remains consistent with the look and source positions throughout a move, with key details still separated."
       }
     },
     {
@@ -196,7 +205,8 @@
         "video": "Maintain the cool room colors as the subject steps toward the doorway. Keep skin color plausible for the sources."
       },
       "checks": {
-        "still": "The neutral face can be separated clearly from the cool wall and cloth."
+        "still": "The neutral face can be separated clearly from the cool wall and cloth.",
+        "video": "The cool range stays coherent through the gesture without hiding the intended skin or material contrast."
       }
     },
     {
@@ -215,7 +225,8 @@
         "video": "As the kite rises, keep the warm shape readable against the cooler wall and sky."
       },
       "checks": {
-        "still": "The warm kite holds attention against its cooler surroundings."
+        "still": "The warm kite holds attention against its cooler surroundings.",
+        "video": "The two main hues continue to separate the moving subject from its surroundings at the intended reveal."
       }
     },
     {
@@ -234,7 +245,8 @@
         "video": "Keep neutral surroundings stable as the blue marker moves between positions."
       },
       "checks": {
-        "still": "The blue instructional mark stands out against the neutral objects."
+        "still": "The blue instructional mark stands out against the neutral objects.",
+        "video": "Whites, grays and the chosen accent stay stable as the subject crosses the frame and comes to rest."
       }
     },
     {
@@ -250,7 +262,8 @@
         "video": "The subject moves from shadow toward the bright doorway. Keep the change legible at the threshold."
       },
       "checks": {
-        "still": "The face retains the needed detail alongside the bright doorway and dark hall."
+        "still": "The face retains the needed detail alongside the bright doorway and dark hall.",
+        "video": "Play the darkest and brightest phases of the motion. The information required to read the event survives both."
       }
     },
     {
@@ -266,7 +279,8 @@
         "video": "Use consistent fine film-like grain through the shot, without grain sticking to the moving person's skin."
       },
       "checks": {
-        "still": "At viewing size the grain is visible in the mids and preserves eyes and lettering."
+        "still": "At viewing size the grain is visible in the mids and preserves eyes and lettering.",
+        "video": "At playback speed grain has a coherent scale and character without becoming a fixed pattern on a moving face."
       }
     },
     {
@@ -286,7 +300,8 @@
         "video": "Carry coarse small-gauge grain and mild gate weave through the short memory while the kite stays identifiable."
       },
       "checks": {
-        "still": "The grain and softness suggest the intended format while the silhouette remains readable."
+        "still": "The grain and softness suggest the intended format while the silhouette remains readable.",
+        "video": "The small-gauge texture and chosen gate movement stay coherent across motion without losing the subject at the peak beat."
       }
     },
     {
@@ -306,7 +321,8 @@
         "video": "Keep the film texture stable as the worker walks into the brighter yard, preserving detail in the face."
       },
       "checks": {
-        "still": "Compare grain scale with the fine fabric and check that both remain distinguishable."
+        "still": "Compare grain scale with the fine fabric and check that both remain distinguishable.",
+        "video": "Grain and tonal response stay consistent through the take and the important facial or material detail reads in motion."
       }
     },
     {
@@ -326,7 +342,8 @@
         "video": "Maintain a consistent tape-era treatment. Use a brief tracking disturbance away from the decisive gesture."
       },
       "checks": {
-        "still": "The tape characteristics remain subordinate to recognition of the doorway."
+        "still": "The tape characteristics remain subordinate to recognition of the doorway.",
+        "video": "The intended analog disturbance follows its signal-like rhythm while the central gesture and landing remain intelligible."
       }
     },
     {
@@ -345,7 +362,8 @@
         "video": "Repeat the chosen era's color treatment as the package turns. Protect the lettering needed for the story."
       },
       "checks": {
-        "still": "Package colors and treatment are compatible with the particular period in the brief."
+        "still": "Package colors and treatment are compatible with the particular period in the brief.",
+        "video": "Period-specific surface and color cues remain consistent when a new part of the room enters view."
       }
     },
     {
@@ -364,7 +382,8 @@
         "video": "Keep pores and creases attached to the face through the smile, especially around the eyes."
       },
       "checks": {
-        "still": "Pores and creases follow actual facial planes with natural variation."
+        "still": "Pores and creases follow actual facial planes with natural variation.",
+        "video": "Pores and features stay attached to the skin during the head turn without crawling, smoothing away or changing identity."
       }
     },
     {
@@ -384,7 +403,8 @@
         "video": "The bag turns. The same uneven stitch and worn corners stay attached to their real positions."
       },
       "checks": {
-        "still": "The same two worn corners and uneven stitch identify the referenced bag."
+        "still": "The same two worn corners and uneven stitch identify the referenced bag.",
+        "video": "The same scratch, wrinkle or asymmetry travels with its surface as the subject shifts and returns."
       }
     },
     {
@@ -403,7 +423,8 @@
         "video": "As the cloth bends, the weave follows the fold continuously without crawling across it."
       },
       "checks": {
-        "still": "The weave wraps around the fold and preserves its scale."
+        "still": "The weave wraps around the fold and preserves its scale.",
+        "video": "The weave follows folds and tension during movement without sliding across the garment or flickering at the cut."
       }
     },
     {
@@ -419,7 +440,8 @@
         "video": "Dust drifts through the fixed side shaft and disappears into the darker air beyond it."
       },
       "checks": {
-        "still": "The specks cluster in the illuminated shaft and do not fill all dark areas."
+        "still": "The specks cluster in the illuminated shaft and do not fill all dark areas.",
+        "video": "Particles become visible inside the beam and drift according to the agreed air movement while the beam remains fixed."
       }
     },
     {
@@ -438,7 +460,8 @@
         "video": "One droplet merges with its neighbor and runs downward. Other beads keep their positions."
       },
       "checks": {
-        "still": "Beads touch plausible surfaces and reflect the same light source."
+        "still": "Beads touch plausible surfaces and reflect the same light source.",
+        "video": "Track a distinctive drop as the surface tilts. It clings, merges or runs plausibly in response to gravity."
       }
     },
     {
@@ -458,7 +481,8 @@
         "video": "As the handle turns, worn patches rotate with it and catch light according to their real orientation."
       },
       "checks": {
-        "still": "The worn thumb area and protected recesses match the way the handle is used."
+        "still": "The worn thumb area and protected recesses match the way the handle is used.",
+        "video": "A distinctive worn patch remains in the same physical position as the object turns into and out of light."
       }
     },
     {
@@ -477,7 +501,8 @@
         "video": "Keep the notch clear during the last small turn without sharpening soft skin or the background."
       },
       "checks": {
-        "still": "The alignment notch and seam resolve without a distracting sharpened halo."
+        "still": "The alignment notch and seam resolve without a distracting sharpened halo.",
+        "video": "At the exact instant of the intended reveal, the specified detail remains sharp without sharpening unrelated moving edges."
       }
     },
     {
@@ -497,7 +522,8 @@
         "video": "Steam rises from the cup, bends slightly into the draft and gradually disperses."
       },
       "checks": {
-        "still": "The plume begins at the cup and separates against the dark wall."
+        "still": "The plume begins at the cup and separates against the dark wall.",
+        "video": "The plume begins at its physical source and drifts or dissipates in the agreed direction through the shot."
       }
     },
     {
@@ -523,7 +549,8 @@
         "video": "Maintain the same daylight-negative treatment from shadow to brighter sky. Keep skin and paper distinguishable."
       },
       "checks": {
-        "still": "Skin, pale paper and bright highlights retain distinct tones in the chosen treatment."
+        "still": "Skin, pale paper and bright highlights retain distinct tones in the chosen treatment.",
+        "video": "Daylight highlights and neutral colors keep the intended film response through the transition into shade."
       }
     },
     {
@@ -550,7 +577,8 @@
         "video": "As the headlight crosses, let its halo follow that bright source and keep the street shadows stable."
       },
       "checks": {
-        "still": "Bright practicals carry the restrained warm halo and shadow details stay distinct."
+        "still": "Bright practicals carry the restrained warm halo and shadow details stay distinct.",
+        "video": "Night practicals and their halation remain tied to the same sources as faces or objects cross the frame."
       }
     }
   ]

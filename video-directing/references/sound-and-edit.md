@@ -4,6 +4,8 @@
 
 Ask which of speech, music, environment and effects are wanted only when the brief leaves it open. Wordless work can contain wind, movement and music. Total silence excludes every track. Respect no-on-screen-text separately. If a supplied song or speech drives the cut, work from its actual file and marked beats, phrases or breaths before locking the board. Otherwise sketch provisional cues and refine them once the picture timing is known.
 
+Before issuing motion prompts, settle the sound route once for the film and identify shot exceptions. Ask whether ambience, contact effects, music, offscreen narration or a visible speaking character belong here. For a visible speaker confirm who speaks, exact wording and language, whether a performance/recording exists, the sync window and the detail to check (such as the lip closure on a particular syllable). Native synchronized audio, a separate performance/lip-sync pass and post-production are different routes. Verify which route the actual tool supports. When sound is being added in post, keep its cues on the handoff sheet and arrange to mute or discard any unwanted native track. Offscreen voice needs no mouth match.
+
 Give each **cue sheet** entry an ID, linked shot or edit revision, estimated or measured in/out, layer, source or creation method, dramatic task, onset and exit, relationship to other cues and a listening check. Mark temporary tracks. Distinguish an original score plan from a playable audio file.
 
 ### Music
