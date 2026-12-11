@@ -2,7 +2,7 @@
 name: video-directing
 description: Guide an AI-assisted video from available assets and audience goals through ideas, screenplay, storyboard, shot-specific image and motion prompts, sound and edit handoff. Use for first-time filmmakers, partial projects, a named film technique or a shot that needs a directing decision.
 metadata:
-  version: "0.2.0-dev.1"
+  version: "0.2.0"
 ---
 
 # Video Directing

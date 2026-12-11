@@ -1,6 +1,6 @@
 # Video Directing project guide
 
-Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. This guide describes the development checkout, `0.2.0-dev.1`. The [0.1.0 release](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.1.0) predates the visual-board workflow. For installation and a first message, use the [quick start](../README.md#get-started).
+Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. This guide covers version 0.2.0. The release includes the installable skill and a separate offline example. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.2.0) · [Quick start](../README.md#get-started)
 
 ## What the filmmaker takes away
 
@@ -36,7 +36,7 @@ For work across chats, the current skill asks the director to keep the confirmed
 | Offline lookup and validation | [Bank browser](../video-directing/scripts/bank.py) |
 | Public presentation and attribution | The English [repository README](../README.md) shows the stages of AI filmmaking in an illustrated cover above the title. Its final **Author and license** section credits Pooya Hayati, links to his website and names the [MIT license](../LICENSE). |
 
-The installable unit is the entire `video-directing/` folder. Keep references used by the agent inside it so links still resolve when that folder is copied into another project. Repository pages and the cover live outside the installable unit.
+The installable unit is the entire `video-directing/` folder. Keep references used by the agent inside it so links still resolve when that folder is copied into another project. The skill archive includes the license and the [offline installation guide](INSTALL.md) as its README. The worked example has its own download.
 
 ## Working with companion skills
 

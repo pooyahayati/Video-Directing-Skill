@@ -6,7 +6,7 @@ Turn an idea, a photo, a voice recording or an existing script into a plan you c
 
 ## Get started
 
-1. For the workflow described here, use the `video-directing` folder from this checkout (`0.2.0-dev.1`). The earlier [0.1.0 release archive](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.1.0) contains the original workflow.
+1. Download and extract the [Video Directing 0.2.0 skill archive](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.2.0/video-directing-0.2.0.zip).
 2. In your video project, create `.agents/skills/` if needed. Copy the entire `video-directing` folder into it. You should now have `.agents/skills/video-directing/SKILL.md` alongside the skill's `references/`, `scripts/` and `agents/` folders. [Codex skill locations](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 3. Open that project in Codex and start a chat. Try the message below in your own language.
 
@@ -26,14 +26,14 @@ Tell the director who will watch, what you want them to see or feel, and what yo
 
 ## Look up a technique
 
-Ask a practical question such as “How do I light clear glass against a dark background?” or “Give me a still prompt and a motion prompt for a face turning toward a window.” The technique bank covers 614 entries in 25 collections in this checkout. Each card explains when to use a technique, when to switch, how to direct it and what to check.
+Ask a practical question such as “How do I light clear glass against a dark background?” or “Give me a still prompt and a motion prompt for a face turning toward a window.” The bank contains 614 techniques in 25 collections across the filmmaking workflow. Of these, 363 include a shot-specific motion cue and a check for the resulting clip. Each card explains when to use its technique, when to switch and what to check in its intended output.
 
 ## Documentation
 
 | What you want to do | Guide |
 | --- | --- |
 | Know what to send and what happens next | [Your first video, step by step](video-directing/references/first-video.md) |
-| Follow one film from three ideas to a visual board and prompts | [One Last Drop, a worked beginner project](examples/one-last-drop/README.md) |
+| Follow one film from three ideas to a visual board and prompts | [One Last Drop, a worked beginner project](examples/one-last-drop/README.md) · [Download the offline example](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.2.0/one-last-drop-0.2.0.zip) |
 | Write a scene and turn it into shots and prompts | [Story and staging](video-directing/references/story-and-staging.md) · [Storyboards and shot prompts](video-directing/references/shot-packets.md) |
 | Design a missing location and deliver a board with actual pictures | [Production design](video-directing/references/production-design.md) · [Visual storyboard](video-directing/references/visual-storyboard.md) |
 | Choose a camera, lighting, performance or editing technique | [Directing with the technique bank](video-directing/references/bank-guide.md) |
