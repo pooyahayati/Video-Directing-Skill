@@ -254,7 +254,7 @@
       "check": "The highlight bends with the form and leaves the important marking visible.",
       "cues": {
         "still": "A continuous white strip follows the curved metal edge, with a dark gap separating it from the readable label.",
-        "video": "Rotate the bottle a small amount. Let the reflection travel along its curve while the central lettering stays clear."
+        "video": "Hold level with the bottle's shoulder. As the hand turns the glass, a strip of window reflection crosses the curve and stops short of the printed name. Hold the readable label through the cut."
       },
       "checks": {
         "still": "The strip describes the object's curvature and the required label stays legible.",

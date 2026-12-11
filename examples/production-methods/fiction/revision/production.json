@@ -1,0 +1,306 @@
+{
+  "kind": "shot_handoff",
+  "version": 1,
+  "title": "رد شد | بازنگریِ دو نمای پایان",
+  "language": "fa",
+  "directionality": "rtl",
+  "prompt_language": "en",
+  "delivery": {
+    "aspect_ratio": "16:9",
+    "size": "۶۴۰ × ۳۶۰",
+    "duration_s": 10
+  },
+  "brief": "این دو برگه فقط پایانِ فیلم ده‌ثانیه‌ای را پوشش می‌دهند. هفت ثانیهٔ آغاز به نگاه به در و عبور سایه اختصاص دارد. ساعت تدوین اینجا از ۷ تا ۱۰ ادامه دارد. چهار تصویر بازنگری طرح‌های پیشنهادی‌اند. تأیید زاویه‌های تازه، برداشت‌ها و زمان‌های واقعی برش هنوز در انتظارند.",
+  "proof": "دو طرحِ میانه را برای مقایسهٔ جهت حرکت و محل شست کنار هم ببین و زاویه‌ها را تأیید یا اصلاح کن. بعد از آماده شدن تصویر آغاز، نخست نمای باز را امتحان کن. نتیجهٔ واقعیِ برش راهنمای طراحی قاب شروعِ نمای نزدیک است.",
+  "storyboard_file": "board.html",
+  "assets": {
+    "wide-opening-drawing": {
+      "file": "wide-opening.png"
+    },
+    "wide-cut-drawing": {
+      "file": "wide-cut.png"
+    },
+    "front-cut-drawing": {
+      "file": "close-cut.png"
+    },
+    "front-end-drawing": {
+      "file": "close-end.png"
+    },
+    "character-source": {
+      "file": "references/portrait.png"
+    },
+    "room-source": {
+      "file": "references/doorway.png"
+    },
+    "ticket-source": {
+      "file": "references/ticket.png"
+    },
+    "overhead-before": {
+      "file": "references/ticket-flat.png"
+    },
+    "overhead-after": {
+      "file": "references/ticket-fold.png"
+    },
+    "wide-opening-approved": {
+      "request": "فایل پیشنهادی wide-start-approved.png پس از تأیید یا اصلاح قاب باز لازم است. تصویرهای اصلی به‌تنهایی دست‌ها و شخصیت را کنار در در یک نمای باز نشان نمی‌دهند.",
+      "still_prompt": "A single landscape 16:9 cut-paper illustration, wide at chest height. The dark-haired school performer stands left of the closed brown door and holds the flat yellow ticket at chest height. The right thumb touches its upper-left corner on screen left. The other hand supports the lower-right margin. Show the round print on screen right, the existing door-handle and warm gap at the threshold. Soft light from screen left."
+    },
+    "wide-cut-observed": {
+      "from_shot": "S03W",
+      "request": "از برداشت بازِ بازبینی‌شده، آخرین قابِ نگه‌داشته‌شده پیش از نقطهٔ برش و زمان واقعی آن را ثبت کن. باید میزان دقیق تا و تماس شست در آن مشخص باشد. هنوز برداشتی برای این استخراج نداریم."
+    },
+    "front-midfold-approved": {
+      "request": "فایل پیشنهادی front-midfold-approved.png پس از بازبینی برداشت باز و تأیید زاویهٔ روبه‌روی دست لازم است. از قابِ واقعیِ نمای باز برای تطبیق مرحلهٔ حرکت استفاده کن. یک تصویر جدا از روبه‌روی دست بساز.",
+      "still_prompt": "Single straight-on close-up at hand height, printed face of the ticket toward the viewer, dark shirt behind it. Match the reviewed wide cut’s actual amount of curl, thumb contact, screen direction and stamp location. Show the thin pale underside already visible at the upper-left corner. The performer’s right thumb remains on screen left, the round mark stays on screen right. Fixed soft light from screen left."
+    },
+    "front-folded-approved": {
+      "request": "فایل پیشنهادی front-folded-approved.png باید همان زاویهٔ روبه‌روی دست را با تای روشنِ حدود یک‌پنجم عرض کاغذ، شست کناررفته و مهر سمت راست نشان دهد. تصویر بالای دست از زاویه‌ای دیگر است و این پایان به تأیید هنرجو نیاز دارد.",
+      "still_prompt": "Single still in the same frontal hand-height close-up, the same chest and hands behind the same printed ticket. The upper-left corner is folded inward, revealing a clear pale triangle about one fifth of the ticket width. The right thumb has withdrawn toward screen left. The holding hand and the round mark stay on screen right. Match the opening angle and soft light from screen left."
+    }
+  },
+  "tools": {
+    "flow-omni-frames": {
+      "label": "Google Flow web · Omni Flash 1.2 · Video › Frames",
+      "range_s": [
+        3,
+        5
+      ],
+      "timed_text": false,
+      "slots": {
+        "first_frame": "+ Add start frame",
+        "last_frame": "+ Add end frame"
+      },
+      "settings": "نسخهٔ وب، قاب افقی شانزده به نه و کیفیت ۳۶۰ خط. مدت خام نمای باز ۴ ثانیه و نمای نزدیک ۳ ثانیه است. سقف ۵ ثانیه شرط انجمن است. صدای برداشت در تدوین خاموش می‌شود.",
+      "source": "https://support.google.com/flow/answer/16352836?hl=en",
+      "slot_source": "https://support.google.com/flow/answer/16353334?hl=en",
+      "checked_on": "2026-12-11"
+    }
+  },
+  "shots": [
+    {
+      "sequence_id": "SQ1",
+      "sequence_title": "انتظار پشت در · بازنگری پایان",
+      "tool": "flow-omni-frames",
+      "source_range_s": null,
+      "audio": "سکوت کامل در نسخهٔ نمایش. صدای همراه برداشت را در تدوین خاموش کن.",
+      "shot_id": "S03W",
+      "title": "نمای بازِ شروع تا",
+      "method": "image-to-video",
+      "method_reason": "قاب آغاز، جای بدن، بلیت و در را مشخص می‌کند. حرکتِ شست باید پس از لحظهٔ برش ادامه پیدا کند تا بتوان همان مرحله را در دو برداشت پیدا کرد. خانهٔ پایان خالی می‌ماند.",
+      "edit_range_s": [
+        7,
+        8.25
+      ],
+      "generation_duration_s": 4,
+      "planned_source_range_s": [
+        1.5,
+        2.75
+      ],
+      "inputs": [
+        {
+          "asset": "wide-opening-approved",
+          "role": "first_frame",
+          "purpose": "تنها ورودی تولید این نما. تصویر نهاییِ مورد تأیید هنرجو را پس از بازبینی جای شخصیت، در و دست‌ها به خانهٔ شروع بده."
+        },
+        {
+          "asset": "wide-opening-drawing",
+          "role": "board",
+          "purpose": "طرح پیشنهادی برای بررسی جای شخصیت و بلیت به ارتفاع سینه."
+        },
+        {
+          "asset": "wide-cut-drawing",
+          "role": "board",
+          "purpose": "مرحلهٔ پیشنهادیِ تا در نقطهٔ برش. تصویر میانی به کادر پایان ابزار نمی‌رود."
+        },
+        {
+          "asset": "character-source",
+          "role": "check",
+          "purpose": "چهره، رنگ مو و لباس را هنگام طراحی قاب جدید با ورودی شخصیت بسنج."
+        },
+        {
+          "asset": "room-source",
+          "role": "check",
+          "purpose": "شکل در، دستگیره و نوار نور را با ورودی اصلی اتاق مقایسه کن."
+        },
+        {
+          "asset": "ticket-source",
+          "role": "check",
+          "purpose": "رنگ، خط چاپی و جای مهرِ بلیت را با تصویر اصلی بررسی کن."
+        }
+      ],
+      "direction": {
+        "camera": "Lock a wide view from chest height. Keep the character’s whole body left of the closed brown door and the printed ticket visible against the dark shirt.",
+        "light": "Keep the soft light fixed from screen left.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              1.5
+            ],
+            "action": "The character holds the flat ticket at chest height and briefly looks down."
+          },
+          {
+            "raw_s": [
+              1.5,
+              2
+            ],
+            "action": "The performer’s right thumb, on screen left, catches the upper-left corner."
+          },
+          {
+            "raw_s": [
+              2,
+              2.5
+            ],
+            "action": "It lifts and turns the corner inward toward the center in one continuous motion."
+          },
+          {
+            "raw_s": [
+              2.5,
+              2.75
+            ],
+            "action": "As a thin pale underside first appears, the thumb is still touching the paper and still travelling rightward."
+          },
+          {
+            "raw_s": [
+              2.75,
+              4
+            ],
+            "action": "Carry on past that point into the fold. The other hand anchors the ticket at lower right and the round mark stays on screen right."
+          }
+        ]
+      },
+      "join": {
+        "kind": "cut",
+        "note": "بعد از روشن شدن کامل نوار نور در پایانِ نمای در، در ثانیهٔ ۷ به نمای باز شخصیت و بلیت برش می‌زنیم. در خروج، حرکت تا هنوز ادامه دارد."
+      },
+      "technique_ids": [
+        "locked-off-shot",
+        "hand-object-contact",
+        "cut-on-action"
+      ],
+      "technique_reason": "نمای بازِ ثابت، شخصیت و در را کنار هم نگه می‌دارد. بالا آمدنِ گوشهٔ کاغذ حرکت کوچکی است که نگاه را به دست می‌برد و جای برش به نمای نزدیک را مشخص می‌کند.",
+      "acceptance": "در آخرین قابِ قابل‌نگه‌داشتِ نمای باز، باریکهٔ روشنِ پشت کاغذ پیداست، شست هنوز در تماس است و نوک گوشه به سمت مرکز می‌رود. مهر و دستِ نگه‌دارنده در سمت راست قابند.",
+      "next": "طرح‌های دو سوی برش را ببین. پس از تأیید قاب باز، نخست همین برداشت را بگیر. لحظهٔ پیدا شدن باریکه و آخرین قابِ نگه‌داشته‌شده پیش از برش را ثبت کن."
+    },
+    {
+      "sequence_id": "SQ1",
+      "sequence_title": "انتظار پشت در · بازنگری پایان",
+      "tool": "flow-omni-frames",
+      "source_range_s": null,
+      "audio": "سکوت کامل در نسخهٔ نمایش. صدای همراه برداشت را در تدوین خاموش کن.",
+      "shot_id": "S03",
+      "title": "نمای نزدیکِ روبه‌روی دست",
+      "method": "first-last",
+      "method_reason": "زاویهٔ روبه‌روی دست به قاب آغاز تازه‌ای نیاز دارد که مرحلهٔ تا را از نمای باز تحویل بگیرد. قاب پایانِ همین زاویه شکل کامل تا و جای شست و مهر را برای یک ثانیهٔ آخر فیلم تعیین می‌کند.",
+      "edit_range_s": [
+        8.25,
+        10
+      ],
+      "generation_duration_s": 3,
+      "planned_source_range_s": [
+        0,
+        1.75
+      ],
+      "inputs": [
+        {
+          "asset": "front-midfold-approved",
+          "role": "first_frame",
+          "purpose": "قاب آغازِ جداگانه، از مقابلِ دست‌ها، با تماس شست، جهت حرکت و مقدار تای واقعی در برشِ نمای باز."
+        },
+        {
+          "asset": "front-folded-approved",
+          "role": "last_frame",
+          "purpose": "قاب پایانِ همان زاویه، با تای مثلثی کامل و شستِ کناررفته. از ثانیهٔ ۰٫۷۵ خام باید به این حالت رسیده باشیم."
+        },
+        {
+          "asset": "wide-cut-observed",
+          "role": "check",
+          "purpose": "پس از بازبینی نمای باز، این تصویر فقط برای تطبیق دست، مقدار برگشتگی، جهت و جای مهر کنار دست تدوینگر می‌ماند."
+        },
+        {
+          "asset": "front-cut-drawing",
+          "role": "board",
+          "purpose": "طرح پیشنهادیِ زاویهٔ روبه‌رو در لحظهٔ اتصال، پیش از آنکه برداشت باز برای سنجش موجود باشد."
+        },
+        {
+          "asset": "front-end-drawing",
+          "role": "board",
+          "purpose": "طرح پیشنهادیِ پایان بازنگری، برای بررسی شکل تا در همین زاویه."
+        },
+        {
+          "asset": "ticket-source",
+          "role": "check",
+          "purpose": "مهر گرد و خط چاپ را با اصل بلیت بسنج."
+        },
+        {
+          "asset": "overhead-before",
+          "role": "check",
+          "purpose": "قاب بالای دستِ نسخهٔ قبلی برای وارسی رنگ و سطحِ بلیت صاف."
+        },
+        {
+          "asset": "overhead-after",
+          "role": "check",
+          "purpose": "قاب بالای دستِ نسخهٔ قبلی برای اندازهٔ تا و خوانایی مهر."
+        }
+      ],
+      "direction": {
+        "camera": "Start in a locked, straight-on close-up at hand height, with the printed face of the ticket toward the camera and the dark shirt behind it.",
+        "light": "Preserve the soft light from screen left.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              0.1
+            ],
+            "action": "Begin already moving: the performer’s right thumb touches the partly raised upper-left corner on screen left, with a thin strip of pale underside showing."
+          },
+          {
+            "raw_s": [
+              0.1,
+              0.35
+            ],
+            "action": "Continue that inward motion toward screen right immediately."
+          },
+          {
+            "raw_s": [
+              0.35,
+              0.6
+            ],
+            "action": "The thumb presses the crease once and withdraws to the left."
+          },
+          {
+            "raw_s": [
+              0.6,
+              0.75
+            ],
+            "action": "Uncover the complete pale triangle within the first three quarters of a second; keep the printed round mark on screen right."
+          },
+          {
+            "raw_s": [
+              0.75,
+              3
+            ],
+            "action": "Hold the full end pose, both hands steady, through the rest of the take."
+          }
+        ]
+      },
+      "endpoint": {
+        "at_s": 0.75,
+        "reason": "در ثانیهٔ ۹ فیلم، شست کنار رفته و تای روشن کامل است. از ثانیهٔ ۰٫۷۵ تا ۱٫۷۵ خام یک ثانیهٔ خوانا را نگه می‌داریم. همان حالت در ادامهٔ برداشت هم ثابت می‌ماند."
+      },
+      "join": {
+        "kind": "match-action",
+        "from": "S03W",
+        "note": "در ثانیهٔ ۸٫۲۵ روی نخستین باریکهٔ روشنِ کاغذ به زاویهٔ تازه می‌آییم. شستِ بازیگر در چپ قاب همچنان به سمت مرکز می‌رود. چاپ و دست نگه‌دارنده در راست‌اند. تماشاگر ادامهٔ حرکت را می‌بیند و شروع تا تکرار نمی‌شود."
+      },
+      "technique_ids": [
+        "action-continuity",
+        "cut-on-action",
+        "hand-object-contact"
+      ],
+      "technique_reason": "قاب نزدیک، تماس انگشت و پشت روشنِ کاغذ را در مقیاس بزرگ نشان می‌دهد. تطبیقِ همان مرحله روی برش حرکت را خوانا می‌کند. ثابت ماندن دوربین فرصت دیدن تای پایان را می‌دهد.",
+      "acceptance": "دو سوی برش را قاب‌به‌قاب بسنج. باریکهٔ روشن، همان شستِ در تماس و حرکت به سوی مرکز در هر دو دیده شوند. تا از ثانیهٔ ۰٫۷۵ خام کامل و در ثانیهٔ ۹ تا ۱۰ فیلم پیوسته در دید بماند.",
+      "next": "پس از ثبت قاب واقعیِ خروج از نمای باز، قاب شروعِ روبه‌روی دست‌ها را با همان مرحله طراحی و برای تأیید عرضه کن. سپس برداشت نزدیک را با دو ورودیِ تأییدشده امتحان کن."
+    }
+  ]
+}

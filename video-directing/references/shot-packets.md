@@ -8,6 +8,8 @@ Pick the proof shot first when identity, hand-object contact, a novel look or an
 
 ## Choose a method
 
+Use the [production handoff decisions](production-handoff.md) to record the reason, input inventory and cut dependency once. The [editable record](production-record.md) produces the full sequence table, timed JSON and copy-ready operator instructions after board approval.
+
 | Material and requirement | Use | Hand off |
 |---|---|---|
 | An existing take already shows the event | Real footage or trim | Source file, observed range, destination and cut check. Omit a generation prompt unless requested as an alternative. |
@@ -48,6 +50,8 @@ When the motion direction feels generic, compare two ways to show the same beat.
 **Editor instruction.** Cut from the taut thread to the actual upward flight. If the brief allows location sound, bring the courtyard wind in just before the picture cut. Neither the cut nor split audio belongs in a still prompt.
 
 ## Neutral packet and provider export
+
+Look up the selected model **and the surface that will run it** in the [video model field guide](video-models.md). Its handoff table maps the approved action to slots, settings and a prompt for the filmmaker. For timed direction, place beats on the raw take timeline and make the required action visible before the edit out. Maintain a separate field for the actual source trim until a take has been reviewed.
 
 Use the model, mode and interface recorded during production setup. Ask only for a missing fact that affects the handoff. For an exploratory one-shot request with no known model, give a portable motion paragraph and label generation controls provisional. JSON is a representation, not a universal model input. If the user names a model, verify its current **specific interface** for available modes, image slot roles, duration, frame shape, audio behavior and documented fields. A web form, app and API may differ. Separate checks, filenames, duration of use in the edit and creative rationale from text pasted into a generation field. Explicitly label unsupported first/last frames, negative prompts, seeds, locks or numeric optics rather than silently promising them. A multi-shot sequence normally contains separate shot packets. Output one generator call for several shots only when the chosen interface supports that level of control and the user wants it.
 

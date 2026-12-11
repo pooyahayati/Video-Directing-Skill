@@ -1,0 +1,271 @@
+{
+  "kind": "shot_handoff",
+  "version": 1,
+  "title": "رد شد | برگهٔ تولید انجمن نمایش",
+  "language": "fa",
+  "directionality": "rtl",
+  "prompt_language": "en",
+  "delivery": {
+    "aspect_ratio": "16:9",
+    "size": "۶۴۰ × ۳۶۰",
+    "duration_s": 10
+  },
+  "brief": "شبیه‌سازی یک پروژه برای انجمن نمایش مدرسه. شخصیتی به در چشم می‌دوزد. سایه‌ای لحظه‌ای مکث می‌کند و می‌گذرد. شخصیت گوشهٔ بلیت را تا می‌کند. هنرجوی فرضی قاب‌نمای ۲، نقش‌های تخت و سکوت کامل را پذیرفت. همهٔ زمان‌های برداشت پیشنهادی‌اند.",
+  "proof": "اول نمای سوم را با دو تصویر بلیت امتحان کن. شکل تا و یک ثانیه مکث اهمیت دارد. نتیجه را با تصویر پایانی بسنج و نخستین لحظهٔ خوانا را گزارش کن.",
+  "storyboard_file": "board.html",
+  "assets": {
+    "portrait": {
+      "file": "inputs/portrait.png"
+    },
+    "face-turn-board": {
+      "file": "art/face-turn-board.png"
+    },
+    "door-crop": {
+      "file": "art/threshold.png"
+    },
+    "shadow": {
+      "file": "art/passing-shadow.png"
+    },
+    "door-front": {
+      "file": "art/threshold-front.png"
+    },
+    "ticket-flat": {
+      "file": "art/ticket-flat.png"
+    },
+    "ticket-fold": {
+      "file": "art/ticket-fold.png"
+    },
+    "ticket-ref": {
+      "file": "inputs/ticket.png"
+    }
+  },
+  "tools": {
+    "omni-flow-frames": {
+      "label": "Google Flow web · Omni Flash 1.2 · Video › Frames",
+      "range_s": [
+        3,
+        5
+      ],
+      "slots": {
+        "first_frame": "+ Add start frame",
+        "last_frame": "+ Add end frame"
+      },
+      "timed_text": false,
+      "settings": "افقی، نسبت شانزده به نه، کیفیت ۳۶۰ خط و مدت هر برداشت طبق همین برگه. سقف پنج‌ثانیه‌ای از سفارش انجمن آمده است. اگر مدل صدایی ساخت، آن را در تدوین خاموش کن.",
+      "source": "https://support.google.com/flow/answer/16352836?hl=en",
+      "slot_source": "https://support.google.com/flow/answer/16353334?hl=en",
+      "checked_on": "2026-12-11"
+    }
+  },
+  "shots": [
+    {
+      "sequence_id": "SQ1",
+      "sequence_title": "انتظار پشت در",
+      "shot_id": "S01",
+      "title": "نگاه به در",
+      "method": "image-to-video",
+      "method_reason": "چهره، لباس و قاب شروع در تصویر اصلی حاضرند. پایان این نما با جهت نگاه مشخص می‌شود و به یک تصویر انتهایی دقیق نیاز ندارد.",
+      "edit_range_s": [
+        0,
+        3
+      ],
+      "generation_duration_s": 4,
+      "planned_source_range_s": [
+        0.5,
+        3.5
+      ],
+      "source_range_s": null,
+      "tool": "omni-flow-frames",
+      "inputs": [
+        {
+          "asset": "portrait",
+          "role": "first_frame",
+          "purpose": "قاب آغاز و ظاهر شخصیت. همان تصویر اصلی را در خانهٔ شروع بگذار."
+        },
+        {
+          "asset": "face-turn-board",
+          "role": "board",
+          "purpose": "فقط جهت چرخش را با این طرح کنار دستت مقایسه کن."
+        }
+      ],
+      "direction": {
+        "camera": "Lock the close-up on the shoulders and face. Keep the two shoulders in their opening positions.",
+        "light": "Keep the diagonal warm band on the wall pinned in place and preserve the flat, cut-paper colors.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              0.5
+            ],
+            "action": "Begin with the illustrated character still, looking straight ahead."
+          },
+          {
+            "raw_s": [
+              0.5,
+              2.4
+            ],
+            "action": "The eyes shift first, then the chin turns a little toward the closed door off screen to the right."
+          },
+          {
+            "raw_s": [
+              2.4,
+              3.5
+            ],
+            "action": "Hold that rightward look with the mouth closed and level."
+          },
+          {
+            "raw_s": [
+              3.5,
+              4
+            ],
+            "action": "Let the eyes stay fixed on the door through the tail."
+          }
+        ]
+      },
+      "join": {
+        "kind": "independent",
+        "note": "فیلم از صورت شروع می‌شود. در انتهای نما نگاه روی درِ بیرون قاب می‌ایستد."
+      },
+      "technique_ids": [
+        "eyeline-match",
+        "locked-off-shot"
+      ],
+      "audio": "در نسخهٔ نمایش، صدای هر دو کانال صفر است. صدای همراه برداشت را در تدوین خاموش کن.",
+      "acceptance": "از ثانیهٔ ۲٫۴ تا ۳٫۵ برداشت، نگاه به راست خوانا باشد و شانه‌ها و نوار مایل پس‌زمینه جابه‌جا نشوند.",
+      "next": "برداشت را از نیم‌ثانیه تا ثانیهٔ ۳٫۵ ببین. در لحظهٔ تثبیت نگاه به نمای در برش بزن.",
+      "technique_reason": "قاب ثابت اجازه می‌دهد چرخش سر و توقف نگاه، جای درِ خارج از تصویر را معرفی کند."
+    },
+    {
+      "sequence_id": "SQ1",
+      "sequence_title": "انتظار پشت در",
+      "shot_id": "S02",
+      "title": "سایه می‌گذرد",
+      "method": "edit",
+      "method_reason": "برای عبور سایه تنها جای افقی یک لایه عوض می‌شود. با تصویر ثابت در، دستگیره و خط نور در تمام چهار ثانیه دقیقاً سر جای خود می‌مانند.",
+      "edit_range_s": [
+        3,
+        7
+      ],
+      "source_range_s": null,
+      "inputs": [
+        {
+          "asset": "door-crop",
+          "role": "source",
+          "purpose": "لایهٔ پایین. این برشِ تصویر اصلی اتاق، قاب مورد تأیید هنرجوی فرضی را تعیین می‌کند."
+        },
+        {
+          "asset": "shadow",
+          "role": "post",
+          "purpose": "لایهٔ میانیِ شفاف. دو شکل تیره سایهٔ پاها هستند. فقط جای افقی این لایه را تغییر بده."
+        },
+        {
+          "asset": "door-front",
+          "role": "post",
+          "purpose": "لایهٔ بالا. از همان برش ساخته شده و فقط نوار نور آن شفاف است. سایه فقط از همین شکاف دیده می‌شود."
+        }
+      ],
+      "instruction": "در پروژهٔ ۶۴۰ در ۳۶۰، سه تصویر هم‌اندازه را بدون تغییر اندازه به مدت چهار ثانیه روی هم بگذار. در از پایین، سایه در وسط و نسخهٔ دارای شکاف شفاف از بالا قرار می‌گیرند. زمان‌ها را از ابتدای همین نما بخوان. سایه را تا ثانیهٔ ۰٫۴۵ به اندازهٔ ۲۷۰ پیکسل به چپِ محل اصلی‌اش ببر و ثابت نگه دار. در ثانیهٔ ۱٫۶۵ به ۸۵ پیکسل سمت راستِ محل اصلی برس و تا ثانیهٔ ۲٫۱۵ همان‌جا نگه دار. در ثانیهٔ ۳٫۲۵ به ۲۷۵ پیکسل سمت راستِ محل اصلی برس. تا پایان ثانیهٔ چهارم صبر کن. ارتفاع و اندازهٔ هر سه لایه ثابت است. گذار بین موقعیت‌های متفاوت خطی باشد.",
+      "join": {
+        "kind": "cut",
+        "from": "S01",
+        "note": "با جهت نگاه به نمای نزدیکِ پایین در برش بزن. این تصویر سرنخ نگاه است و برداشت تازه‌ای از همان صورت به شمار نمی‌آید."
+      },
+      "technique_ids": [
+        "eyeline-match",
+        "locked-off-shot"
+      ],
+      "audio": "تمام چهار ثانیه بی‌صداست.",
+      "acceptance": "سایه فقط در نوار نور دیده شود، نیم‌ثانیه زیر دستگیره بماند و در سه‌چهارم ثانیهٔ آخر، خط نور از سر تا سر روشن باشد.",
+      "next": "نمای در را بی‌صدا ببین. اگر سایه روی چوب افتاده، ترتیب لایه‌ها و قرارگیری شکاف شفاف را بررسی کن.",
+      "technique_reason": "جهت نگاه نمای قبل با نوار نور زیر در جور درمی‌آید. فقط سایه حرکت می‌کند تا مکث و عبورش خوانا بماند."
+    },
+    {
+      "sequence_id": "SQ1",
+      "sequence_title": "انتظار پشت در",
+      "shot_id": "S03",
+      "title": "تای بلیت",
+      "method": "first-last",
+      "method_reason": "آخرین تصویر فیلم شکل معینی دارد. تای روشن باید حدود یک‌پنجم عرض بلیت باشد و پس از کنار رفتن شست یک ثانیه کامل دیده شود. دو تصویر هم‌اندازه، ظاهر کاغذ و جای دست نگه‌دارنده را تعیین می‌کنند.",
+      "edit_range_s": [
+        7,
+        10
+      ],
+      "generation_duration_s": 4,
+      "planned_source_range_s": [
+        1,
+        4
+      ],
+      "source_range_s": null,
+      "tool": "omni-flow-frames",
+      "inputs": [
+        {
+          "asset": "ticket-flat",
+          "role": "first_frame",
+          "purpose": "آغاز با بلیت صاف و شست در تماس با گوشهٔ بالا سمت چپ."
+        },
+        {
+          "asset": "ticket-fold",
+          "role": "last_frame",
+          "purpose": "پایان با تای روشن و شست کناررفته. از ثانیهٔ سوم خام باید به این حالت رسیده باشی."
+        },
+        {
+          "asset": "ticket-ref",
+          "role": "check",
+          "purpose": "طرح اصلی را کنار دست نگه دار. جای مهر گرد و بخش قابل‌دید خط چاپ را با برداشت بسنج."
+        }
+      ],
+      "direction": {
+        "camera": "Use a locked overhead close-up of both hands and the ticket. Keep the right-hand grip and the paper nearly stationary.",
+        "light": "Preserve the even, flat illustration lighting and the pale underside of the folded paper.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              1
+            ],
+            "action": "Hold the flat ticket, with the left thumb resting on its upper-left corner."
+          },
+          {
+            "raw_s": [
+              1,
+              2.5
+            ],
+            "action": "The left thumb folds only that corner inward along a single diagonal, exposing a pale triangular flap. The round mark on the right stays visible."
+          },
+          {
+            "raw_s": [
+              2.5,
+              3
+            ],
+            "action": "The thumb presses the crease once and withdraws to the left until the whole light triangle is uncovered by the three-second mark."
+          },
+          {
+            "raw_s": [
+              3,
+              4
+            ],
+            "action": "Hold that exact end pose for the final full second. Keep the ticket steady in the other hand."
+          }
+        ]
+      },
+      "endpoint": {
+        "reason": "تای مثلثی روشن و جای ثابتِ مهر، آخرین نشانهٔ انتظارند. شکل پایانِ قاب‌نمای دوم باید از ثانیهٔ سوم برداشت تا پایان روی پرده بماند.",
+        "at_s": 3
+      },
+      "join": {
+        "kind": "cut",
+        "from": "S02",
+        "note": "پس از روشن شدن دوبارهٔ نوار زیر در، به سطح زرد بلیت برش مستقیم بزن. اولین وضعیتِ دست‌ها مستقل از تصویر در است."
+      },
+      "technique_ids": [
+        "hand-object-contact",
+        "insert-shot",
+        "silent-visual-payoff"
+      ],
+      "audio": "در نسخهٔ نمایش، صدای هر دو کانال صفر است. صدای همراه برداشت را در تدوین خاموش کن.",
+      "acceptance": "در ثانیهٔ ۳٫۰ خام، شست از روی تای روشن کنار رفته و مهر سمت راست پابرجا باشد. مثلث تا پایان ثانیهٔ چهارم در دید بماند. زمان نمایش این مکث، ثانیهٔ ۹ تا ۱۰ فیلم است.",
+      "next": "ابتدا فقط همین برداشت را امتحان کن. اگر تا دیر ظاهر شد، در بازبینی زمان اولین قابِ دارای تای کامل را یادداشت کن. برای آزمون بعدی حرکت تا را زودتر بخواه یا تصویر پایانیِ پذیرفته‌شده را در تدوین تا یک ثانیه نگه دار.",
+      "technique_reason": "نمای نزدیک از تماس شست با گوشهٔ بلیت، تصمیم شخصیت را بدون یک کلمه آشکار می‌کند. نگه‌داشتن تا، زمان خواندن این پایان است."
+    }
+  ]
+}

@@ -315,7 +315,11 @@
       "choose_when": "The film is watched muted, the user requests wordless storytelling, or a gesture is more specific than a line.",
       "switch_when": "If the outcome depends on a precise technical or legal distinction that the image cannot show, supply approved text or another means within the brief.",
       "direction": "Early, the student cannot fit the ring. End with the same fingers lifting the assembled part while the ring stays in its groove.",
-      "check": "The outcome can be identified with speech and music muted, and it answers the earlier setup."
+      "check": "The outcome can be identified with speech and music muted, and it answers the earlier setup.",
+      "cues": {
+        "script": "At first she watches the empty second chair. When the ticket slides underneath the door, her eyes find the chair again; she draws it closer to her own.",
+        "board": "Show the empty chair in her eyeline, the arriving ticket, then the smaller gap between the chairs. Mark the gaze change before the cut."
+      }
     },
     {
       "id": "evidence-led-documentary-beat",

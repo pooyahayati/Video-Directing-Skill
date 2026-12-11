@@ -1,0 +1,153 @@
+"""Present validated production records as an offline, localized handoff."""
+from html import escape
+import json
+import os
+from pathlib import Path
+import re
+from string import Template
+from urllib.parse import quote
+
+
+# One dictionary keeps operator labels together for a new translation.
+LABELS = {
+    "table": ("Sequence and shot table", "جدول سکانس‌ها و نماها"),
+    "cards": ("Shot instructions", "دستور اجرای هر نما"),
+    "sequence": ("Sequence", "سکانس"), "shot": ("Shot", "نما"), "method": ("Method", "روش ساخت"),
+    "raw": ("Generate (s)", "مدت تولید (ثانیه)"), "planned": ("Planned source in/out (s)", "بازهٔ پیشنهادی از منبع"),
+    "actual": ("Reviewed source in/out (s)", "بازهٔ بازبینی‌شده از منبع"),
+    "edit": ("Length · timeline (s)", "مدت · جایگاه در تدوین"), "resources": ("Resources", "منابع"),
+    "why": ("Why this method", "دلیل روش ساخت"), "join": ("Continuity", "اتصال نماها"),
+    "empty": ("Leave empty", "خالی بگذار"), "sound": ("Sound", "صدا"), "tool": ("Tool and settings", "ابزار و تنظیمات"),
+    "checktake": ("Check the result", "معیار بازبینی"), "next": ("Your next step", "قدم بعدی"),
+    "proof": ("First trial", "اولین آزمون"), "boardlink": ("Open the picture storyboard", "باز کردن استوری‌بورد تصویری"),
+    "prompt": ("Paste into the generator", "متن برای کادر پرامپت ابزار"), "instruction": ("Operator instruction", "دستور تدوین یا ضبط"),
+    "json": ("Timed directing record (JSON)", "برنامهٔ ساخت‌یافتهٔ نما"), "techniques": ("Techniques", "انتخاب‌های کارگردانی"),
+    "copy": ("Copy", "کپی"), "done": ("Copied", "کپی شد"), "selected": ("Text selected; copy it", "متن انتخاب شد؛ کپی کن"),
+    "waiting": ("Needed before this shot", "پیش از اجرای این نما لازم است"), "ready": ("Inputs ready", "ورودی‌ها آماده‌اند"),
+    "pending": ("Pending", "در انتظار"), "none": ("None", "ندارد"), "unreviewed": ("Awaiting take review", "پس از بازبینی برداشت"),
+    "first_frame": ("Opening frame", "قاب آغاز"), "last_frame": ("Ending frame", "قاب پایان"), "keyframe": ("Timed frame", "قاب میانی"),
+    "source": ("Source", "منبع تدوین یا ضبط"), "board": ("Board only", "برای استوری‌بورد"),
+    "check": ("Visual check only", "فقط برای تطبیق"), "post": ("Post-production", "در تدوین"),
+    "image_reference": ("Image reference", "مرجع تصویری"), "video_reference": ("Motion reference", "مرجع حرکتی"),
+    "audio_reference": ("Audio reference", "مرجع صوتی"), "video_input": ("Input clip", "ویدیوی ورودی"),
+    "landing": ("Required landing", "وضعیت پایانی لازم"), "take": ("Selected take", "برداشت انتخاب‌شده"),
+    "new_still": ("Prompt for the missing still", "پرامپت عکس موردنیاز"), "retime": ("Playback timing", "تغییر سرعت"),
+    "text-to-video": ("Text to video", "تولید از متن"), "image-to-video": ("Animate an opening image", "متحرک‌سازی عکس آغاز"),
+    "first-last": ("First and last frames", "قاب آغاز و پایان"), "last-frame": ("Ending frame", "هدایت با قاب پایان"),
+    "keyframes": ("Guided keyframes", "هدایت با قاب‌های کلیدی"), "reference-to-video": ("Generate with references", "تولید با مرجع"),
+    "video-edit": ("Transform a source clip", "تغییر برداشت موجود"), "extend": ("Extend a clip", "ادامهٔ برداشت"),
+    "footage": ("Use existing footage", "استفاده از ویدیوی موجود"), "capture": ("Record a pickup", "ضبط نمای تکمیلی"),
+    "edit_method": ("Edit or composite", "تدوین یا ترکیب تصویر"), "seconds": ("seconds", "ثانیه"),
+}
+
+
+def asset_link(root, output_dir, relative, label=None):
+    target = (root / relative).resolve()
+    try:
+        href = quote(Path(os.path.relpath(target, output_dir)).as_posix(), safe="/")
+    except ValueError:  # Moving output to a different Windows drive.
+        href = target.as_uri()
+    name = escape(label) if label else f'<bdi><code>{escape(relative)}</code></bdi>'
+    return f'<a href="{escape(href, quote=True)}">{name}</a>'
+
+
+def render(plan, packets, root, output_dir):
+    lang = plan.get("language", "en")
+    prompt_lang = plan.get("prompt_language", "en")
+    if not all(isinstance(s, str) and re.fullmatch(r"[a-zA-Z0-9-]+", s) for s in (lang, prompt_lang)):
+        raise ValueError("invalid language tag")
+    fa = lang.lower().split("-")[0] == "fa"
+    direction = plan.get("directionality", "rtl" if fa else "ltr")
+    if direction not in {"rtl", "ltr", "auto"}:
+        raise ValueError("invalid writing direction")
+    labels = {key: pair[int(fa)] for key, pair in LABELS.items()}
+    for key, value in plan.get("labels", {}).items():
+        if key not in labels or not isinstance(value, str) or not value.strip():
+            raise ValueError(f"invalid translated label: {key}")
+        labels[key] = value
+    def label(key):
+        return escape(labels[key], quote=True)
+    def num(value):
+        s = f"{value:g}"
+        return s.translate(str.maketrans("0123456789.", "۰۱۲۳۴۵۶۷۸۹٫")) if fa else s
+    def span(times):
+        return (" تا " if fa else " – ").join(num(t) for t in times) if times else "—"
+    def note(key, message):
+        return f'<p><b>{label(key)}</b> · {message}</p>'
+    def copy_block(key, value, block_id, language, code=False):
+        align = "ltr" if code else "auto"
+        return (f'<h3>{label(key)}</h3><button type="button" data-copy="{block_id}" data-done="{label("done")}" '
+                f'data-selected="{label("selected")}">{label("copy")}</button>'
+                f'<pre id="{block_id}" dir="{align}" lang="{language}" class="{"json" if code else "text"}">{escape(value)}</pre>')
+    def resource(item, details):
+        role = item["role"]
+        destination = f'<bdi>{escape(item["slot"])}</bdi>' if item["slot"] else label(role)
+        desc = asset_link(root, output_dir, item["file"]) if "file" in item else f'<span class="pending">{label("pending")} · {escape(item["asset"])}</span>'
+        timing = f' · {num(item["at_s"])} {label("seconds")}' if "at_s" in item else ""
+        result = f"{destination}{timing} · {desc}"
+        if details:
+            result += " · " + escape(item["purpose"])
+            if item.get("request"):
+                result += " · " + escape(item["request"])
+            if item.get("still_prompt"):
+                result += note("new_still", f'<bdi>{escape(item["still_prompt"])}</bdi>')
+        return result
+
+    rows, cards = [], []
+    columns = ("sequence", "shot", "method", "raw", "planned", "actual", "edit", "resources")
+    intro = []
+    if plan.get("brief"):
+        intro.append(f'<p>{escape(plan["brief"])}</p>')
+    if plan.get("storyboard_file"):
+        intro.append(f'<p>{asset_link(root, output_dir, plan["storyboard_file"], labels["boardlink"])}</p>')
+    if plan.get("proof"):
+        intro.append('<div class="info">'+note("proof", escape(plan["proof"]))+'</div>')
+    for i, shot in enumerate(packets, 1):
+        block_id = f"shot-{i}"
+        title = f'<bdi><code>{escape(shot["shot_id"])}</code></bdi> · {escape(shot["title"])}'
+        sequence = f'<bdi>{escape(shot["sequence_id"])}</bdi> · {escape(shot["sequence_title"])}'
+        method = label("edit_method" if shot["method"] == "edit" else shot["method"])
+        resources = shot["resources"]
+        short = "<br>".join(resource(item, False) for item in resources) or label("none")
+        review_only = {"board", "check", "post"} if shot["tool_profile"] else {"board", "check"}
+        delay = any("file" not in item and item["role"] not in review_only for item in resources)
+        edit = shot["edit_range_s"]
+        placed = num(edit[1]-edit[0]) + " · " + span(edit)
+        reviewed = span(shot.get("source_range_s")) if shot.get("source_range_s") is not None else label("unreviewed")
+        row = [sequence, f'<a href="#{block_id}">{title}</a>', method,
+               num(shot["generation_duration_s"]) if shot["tool_profile"] else "—",
+               span(shot.get("planned_source_range_s")), reviewed, placed, short]
+        rows.append('<tr>'+''.join(f'<td>{cell}</td>' for cell in row)+'</tr>')
+        content = [note("why", escape(shot["method_reason"])), note("join", escape(shot["join"]["note"]))]
+        tool = shot["tool_profile"]
+        if tool:
+            content.append(note("tool", f'<bdi>{escape(tool["label"])}</bdi> · {escape(tool["settings"])} · {num(shot["generation_duration_s"])} {label("seconds")}'))
+        content.append(f'<h3>{label("resources")}</h3>')
+        content.append('<ul class="assets">'+''.join(f'<li>{resource(item, True)}</li>' for item in resources)+'</ul>' if resources else f'<p>{label("none")}</p>')
+        if shot["empty_slots"]:
+            content.append(note("empty", " · ".join(f'<bdi>{escape(s)}</bdi>' for s in shot["empty_slots"])))
+        if shot.get("endpoint"):
+            content.append(note("landing", num(shot["endpoint"]["at_s"]) + " · " + escape(shot["endpoint"]["reason"])))
+        if shot.get("take"):
+            content.append(note("take",asset_link(root, output_dir, plan["assets"][shot["take"]]["file"])+" · "+reviewed))
+        if shot.get("retime_note"):
+            content.append(note("retime",escape(shot["retime_note"])))
+        content += [note("sound",escape(shot["audio"])), note("checktake",escape(shot["acceptance"])),
+                    '<div class="info">'+note("next",escape(shot["next"]))+'</div>']
+        content.append(copy_block("prompt" if tool else "instruction",shot["operator_text"],block_id+"-text",prompt_lang if tool else lang))
+        export = {"kind": "directing_plan", "delivery":plan["delivery"], **shot}
+        content.append(copy_block("json",json.dumps(export,ensure_ascii=False,indent=2),block_id+"-json","en",True))
+        choices = " · ".join(f'<code dir="ltr">{escape(cid)}</code>' for cid in shot["technique_ids"])
+        if shot.get("technique_reason"):
+            choices += " · " + escape(shot["technique_reason"])
+        content.append(note("techniques", choices))
+        status = label("waiting" if delay else "ready")
+        cards.append(f'<details class="shot" id="{block_id}"><summary>{title} · <small>{method} · {status}</small></summary><div class="body">{"".join(content)}</div></details>')
+    delivery = plan["delivery"]
+    format_text = (f'<bdi dir="ltr">{escape(delivery["aspect_ratio"])}</bdi> · <bdi>{escape(delivery["size"])}</bdi> · '
+                   f'{num(delivery["duration_s"])} {label("seconds")}')
+    template = (Path(__file__).resolve().parents[1] / "assets" / "production-page.html").read_text(encoding="utf-8")
+    return Template(template).substitute(language=lang,direction=direction,title=escape(plan["title"]),format=format_text,
+                                         intro="".join(intro),table_heading=label("table"),cards_heading=label("cards"),
+                                         head="".join(f'<th scope="col">{label(col)}</th>' for col in columns),
+                                         rows="".join(rows),cards="".join(cards))
