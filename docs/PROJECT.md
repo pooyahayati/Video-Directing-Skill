@@ -1,6 +1,6 @@
 # Video Directing project guide
 
-Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. This guide covers version 0.2.0. The release includes the installable skill and a separate offline example. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.2.0) · [Quick start](../README.md#get-started)
+Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. Version 0.3.0 includes the installable skill and two separate downloads with offline examples. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.3.0) · [Quick start](../README.md#get-started)
 
 ## What the filmmaker takes away
 
@@ -32,14 +32,14 @@ For work across chats, keep the confirmed choices, asset and shot IDs, open ques
 | Repeat the novice production trials | [Four project handoffs](../examples/production-methods/README.md) cover fiction, teaching a real interface, animation and a music-led edit. |
 | Entry rules, stages and handoffs for the AI director | [Skill instructions](../video-directing/SKILL.md) |
 | Methods, asset roles, continuity and operator handoff in this checkout | [Production decisions](../video-directing/references/production-handoff.md), [record format](../video-directing/references/production-record.md) and [offline HTML builder](../video-directing/scripts/production.py). Keep the skill's `assets/` directory when copying the checkout. |
-| Model-specific inputs, prompt examples, settings and retired routes | [Video model field guide](../video-directing/references/video-models.md) and its dated provider profiles. This checkout adds the guide after the 0.2.0 release. |
+| Model-specific inputs, prompt examples, settings and retired routes | [Video model field guide](../video-directing/references/video-models.md) and its dated provider profiles. |
 | What a beginner sends and receives at each stage | [Filmmaker walkthrough](../video-directing/references/first-video.md) and [instructions for the director](../video-directing/references/guided-workflow.md) |
 | Technique definitions, directing examples and acceptance checks | [Bank books](../video-directing/references/bank/) and [coverage index](../video-directing/references/bank-scope.json). Follow the [bank maintenance guide](../video-directing/references/bank-maintenance.md) when changing a card or alias. |
 | Locations, look selection and visual panel delivery | [Production design](../video-directing/references/production-design.md), [visual storyboard guide](../video-directing/references/visual-storyboard.md) and [offline panel assembler](../video-directing/scripts/storyboard.py) |
 | Offline lookup and validation | [Bank browser](../video-directing/scripts/bank.py) |
 | Public presentation and attribution | The English [repository README](../README.md) shows the stages of AI filmmaking in an illustrated cover above the title. Its final **Author and license** section credits Pooya Hayati, links to his website and names the [MIT license](../LICENSE). |
 
-The installable unit is the entire `video-directing/` folder. Keep references used by the agent inside it so links still resolve when that folder is copied into another project. The skill archive includes the license and the [offline installation guide](INSTALL.md) as its README. The worked example has its own download.
+The installable unit is the entire `video-directing/` folder. Keep references used by the agent inside it so links still resolve when that folder is copied into another project. The skill archive includes the license and the [offline installation guide](INSTALL.md) as its README. One Last Drop and the four-project collection each have their own download.
 
 ## Working with companion skills
 

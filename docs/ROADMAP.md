@@ -1,6 +1,6 @@
 # Development roadmap
 
-Version 0.2.0 adds separate concept and brief decisions, early tool and canvas choices, production design, an illustrated storyboard and shot-specific motion checks. The next production test calls for real takes and a playable cut. [Release 0.2.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.2.0) · [Project guide](PROJECT.md)
+Version 0.3.0 adds a model field guide, a per-shot production handoff and a playable screen tutorial. The next production test follows a first-time filmmaker and their returned generator footage through the edit. [Release 0.3.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.3.0) · [Project guide](PROJECT.md)
 
 The [One Last Drop sample](../examples/one-last-drop/README.md) exercises the concept, brief, visual approvals and per-shot prompt handoff with a simulated novice. The next pilot can start from that handoff and review returned footage or involve a first-time filmmaker in the full production.
 
