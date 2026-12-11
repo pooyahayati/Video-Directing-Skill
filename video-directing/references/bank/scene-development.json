@@ -28,7 +28,13 @@
       "levels": [
         "project",
         "sequence"
-      ]
+      ],
+      "cues": {
+        "brief": "For an open concept sketch at least three different beat patterns grounded in the same asset. Show what triggers each payoff and let the filmmaker choose which to develop."
+      },
+      "checks": {
+        "brief": "The alternatives change the audience's question or how it is answered. The selected idea is identifiable before outlining scenes."
+      }
     },
     {
       "id": "three-act-structure",
@@ -349,7 +355,14 @@
       "levels": [
         "project",
         "sequence"
-      ]
+      ],
+      "cues": {
+        "brief": "After concept selection, pitch this treatment's audience effect, opening, turn, ending, assets, proposed look and setting. Ask the filmmaker to approve or revise this brief before scripting.",
+        "board": "Use the approved treatment's decisive event to pick which moment the pictures must reveal."
+      },
+      "checks": {
+        "brief": "The filmmaker can name the intended ending and which proposed look and place were accepted."
+      }
     }
   ]
 }

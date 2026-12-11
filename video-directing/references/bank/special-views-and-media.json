@@ -29,7 +29,8 @@
         "video": "The speaker turns their wrist slightly to include the workbench, then restores the face to its original position."
       },
       "checks": {
-        "still": "The arm, gaze and field of view agree with someone holding the camera at arm's length."
+        "still": "The arm, gaze and field of view agree with someone holding the camera at arm's length.",
+        "video": "The relationship between face, arm and lens stays plausible as the holder repositions the camera."
       }
     },
     {
@@ -45,7 +46,8 @@
         "video": "Keep the mirror fixed as the reflected hand lowers the phone naturally and its reflection follows."
       },
       "checks": {
-        "still": "The real mirror edge, reflected hand and phone agree on one reflection plane."
+        "still": "The real mirror edge, reflected hand and phone agree on one reflection plane.",
+        "video": "As the holder or phone moves, the reflected phone, body and room respond with consistent mirror geometry."
       }
     },
     {
@@ -65,7 +67,8 @@
         "video": "Glide near the doorframe to reveal the bench. Preserve straight structural lines through the move."
       },
       "checks": {
-        "still": "The foreground-to-background scale is pronounced and the doorframe stays straight."
+        "still": "The foreground-to-background scale is pronounced and the doorframe stays straight.",
+        "video": "Straight environmental edges stay straight through the move and the protected subject avoids unexpected edge stretching."
       }
     },
     {
@@ -84,7 +87,8 @@
         "video": "Stay close enough for the maker's expression while giving their reach room to lead the eye back to the press."
       },
       "checks": {
-        "still": "The maker's face and the press can both be identified from this frame."
+        "still": "The maker's face and the press can both be identified from this frame.",
+        "video": "The person and the landmark identifying their work or place remain readable together through the gesture."
       }
     },
     {
@@ -103,7 +107,8 @@
         "video": "Hold the expression from conversational distance. Let a small turn reveal the far eye without distorting the face."
       },
       "checks": {
-        "still": "Facial proportions stay natural and the intended near eye is clearly sharp."
+        "still": "Facial proportions stay natural and the intended near eye is clearly sharp.",
+        "video": "Facial proportions and background separation stay consistent as the subject turns to the intended landing."
       }
     },
     {
@@ -122,7 +127,8 @@
         "video": "For an architectural move retain corrected verticals as the subject crosses the building base. Keep the chosen focus plane stable."
       },
       "checks": {
-        "still": "The relevant architectural verticals remain parallel and the selected planes are readable."
+        "still": "The relevant architectural verticals remain parallel and the selected planes are readable.",
+        "video": "The selected focus band or corrected verticals remain coherent as the action passes through the frame."
       }
     },
     {
@@ -142,7 +148,8 @@
         "video": "Maintain enough depth for the two hands to meet on the knot without losing contact detail."
       },
       "checks": {
-        "still": "Both fingertips and the knot lie within the chosen sharp band."
+        "still": "Both fingertips and the knot lie within the chosen sharp band.",
+        "video": "At entry, focus crossing and exit confirm that the intended plane is readable and exposure remains continuous."
       }
     }
   ]

@@ -30,7 +30,8 @@
         "video": "Hold the full snow field as the small red figure advances a little against its scale."
       },
       "checks": {
-        "still": "The figure can be located quickly, but the environment dominates its apparent size."
+        "still": "The figure can be located quickly, but the environment dominates its apparent size.",
+        "video": "At the most distant point, the moving subject can still be found against a stable scale landmark."
       }
     },
     {
@@ -51,7 +52,8 @@
         "video": "Keep the maker and door in view throughout the walk so the distance traveled is apparent."
       },
       "checks": {
-        "still": "The bench, door, maker and full route across the room are legible together."
+        "still": "The bench, door, maker and full route across the room are legible together.",
+        "video": "The path, important surroundings and subject are visible together at the decisive change of position."
       }
     },
     {
@@ -72,7 +74,8 @@
         "video": "Keep the full body inside the frame through the misstep and recovery, especially the feet."
       },
       "checks": {
-        "still": "Both head and feet fit with room for the action at the floor."
+        "still": "Both head and feet fit with room for the action at the floor.",
+        "video": "The subject's head, feet and key gesture fit when their body reaches its largest extension."
       }
     },
     {
@@ -93,7 +96,8 @@
         "video": "Maintain enough room for both hands and the step forward as the tool changes owners."
       },
       "checks": {
-        "still": "The hands and tool have space for a handoff without losing lower-body context."
+        "still": "The hands and tool have space for a handoff without losing lower-body context.",
+        "video": "Follow the action to the landing and confirm both the bodily gesture and useful setting remain legible."
       }
     },
     {
@@ -112,7 +116,8 @@
         "video": "Hold the waist-up composition as the speaker unfolds the note and raises their gaze."
       },
       "checks": {
-        "still": "The face, torso and letter all read while incidental surroundings stay secondary."
+        "still": "The face, torso and letter all read while incidental surroundings stay secondary.",
+        "video": "Hands and torso communicate the main act at its peak without a critical contact leaving the frame."
       }
     },
     {
@@ -132,7 +137,8 @@
         "video": "Hold both eyes and the letter edge as the reader moves from reading to looking at their friend."
       },
       "checks": {
-        "still": "The face remains primary and the letter edge can still motivate its gaze."
+        "still": "The face remains primary and the letter edge can still motivate its gaze.",
+        "video": "The face and relevant shoulder or hand gesture remain readable through the reaction."
       }
     },
     {
@@ -152,7 +158,8 @@
         "video": "Stay close while the gaze travels from the hidden page to the friend. Allow the reaction time to settle."
       },
       "checks": {
-        "still": "The face carries the intended emotion and the direction of gaze is clear."
+        "still": "The face carries the intended emotion and the direction of gaze is clear.",
+        "video": "The revealing facial or object detail stays in frame and sharp enough to read when it changes."
       }
     },
     {
@@ -172,7 +179,8 @@
         "video": "Hold the torn fibers in view as a fingertip nudges the loose end once."
       },
       "checks": {
-        "still": "The torn fibers and a scale cue are visible within the narrow detail view."
+        "still": "The torn fibers and a scale cue are visible within the narrow detail view.",
+        "video": "The selected small detail remains identifiable through motion and the viewer can recognize its exact change."
       }
     },
     {
@@ -191,7 +199,8 @@
         "video": "Stay at the seated person's eye height throughout the reply so the relationship remains conversational."
       },
       "checks": {
-        "still": "The camera height matches the seated eyes and the relationship feels level."
+        "still": "The camera height matches the seated eyes and the relationship feels level.",
+        "video": "As the subject moves, the intended equality of viewpoint holds or changes only at the dramatic beat."
       }
     },
     {
@@ -210,7 +219,8 @@
         "video": "From above and slightly to one side, hold both compartments as the maker moves the ring between them."
       },
       "checks": {
-        "still": "The contents of both compartments can be seen from above at the intended oblique angle."
+        "still": "The contents of both compartments can be seen from above at the intended oblique angle.",
+        "video": "The higher view continues to expose the needed spatial relationship as the subject crosses the area."
       }
     },
     {
@@ -229,7 +239,8 @@
         "video": "Keep the low viewpoint as the adult crouches until the height difference closes."
       },
       "checks": {
-        "still": "The near crate and the adult's height are clear from the upward viewpoint."
+        "still": "The near crate and the adult's height are clear from the upward viewpoint.",
+        "video": "The upward viewpoint maintains the intended silhouette against its background during the key gesture."
       }
     },
     {
@@ -250,7 +261,8 @@
         "video": "Hold directly overhead as the right hand pulls the upper thread through the loop."
       },
       "checks": {
-        "still": "The threads cross in a readable order without a perspective obstruction."
+        "still": "The threads cross in a readable order without a perspective obstruction.",
+        "video": "The subject and moving hands stay legible in plan. Their overlap never hides the decisive contact."
       }
     },
     {
@@ -270,7 +282,8 @@
         "video": "Roll the framing slightly at the moment of disorientation and hold the final tilted view long enough to register."
       },
       "checks": {
-        "still": "A known vertical gives the intentional frame tilt an unmistakable reference."
+        "still": "A known vertical gives the intentional frame tilt an unmistakable reference.",
+        "video": "The chosen tilt stays deliberate during movement and any return to level coincides with the planned beat."
       }
     },
     {
@@ -290,7 +303,8 @@
         "video": "Keep the near shoulder as a stable reference as the listener reacts and shifts their gaze toward the speaker."
       },
       "checks": {
-        "still": "One shoulder anchors the near plane and the other face owns the shot."
+        "still": "One shoulder anchors the near plane and the other face owns the shot.",
+        "video": "The foreground shoulder retains screen side while the speaking or reacting face remains readable."
       }
     },
     {
@@ -310,7 +324,8 @@
         "video": "The view follows the reader's glance down to the envelope. The near hand enters from a plausible position."
       },
       "checks": {
-        "still": "Eye height, hand position and view of the table are plausible for the stated character."
+        "still": "Eye height, hand position and view of the table are plausible for the stated character.",
+        "video": "The camera's look or approach matches the established observer's height, direction and target at the cut."
       }
     },
     {
@@ -329,7 +344,8 @@
         "video": "Travel beside the rolling spool at floor level until the person's shoe enters its path."
       },
       "checks": {
-        "still": "The floor-level position reveals an underside that an eye-height view would hide."
+        "still": "The floor-level position reveals an underside that an eye-height view would hide.",
+        "video": "Near contact and overhead silhouettes stay coherent as the subject passes the low viewpoint."
       }
     },
     {
@@ -345,7 +361,8 @@
         "video": "Hold the room long enough to place the maker and door before the maker crosses between them."
       },
       "checks": {
-        "still": "A viewer can locate the maker, bench and exit before seeing closer views."
+        "still": "A viewer can locate the maker, bench and exit before seeing closer views.",
+        "video": "Before cutting away the viewer can locate the subject, the destination and the relation between the two."
       }
     },
     {
@@ -364,7 +381,8 @@
         "video": "Cover the entire exchange without losing either speaker, the envelope handoff or the final reaction."
       },
       "checks": {
-        "still": "Both performers and the handoff position sit within a readable spatial arrangement."
+        "still": "Both performers and the handoff position sit within a readable spatial arrangement.",
+        "video": "The complete event, including entrances, important contacts and exits, remains usable as continuous coverage."
       }
     },
     {
@@ -383,7 +401,8 @@
         "video": "Keep both people visible while one reacts and the other waits for the response."
       },
       "checks": {
-        "still": "Both faces are legible and their eyelines connect across the shared frame."
+        "still": "Both faces are legible and their eyelines connect across the shared frame.",
+        "video": "At the decisive exchange both people's reactions or the distance between them remain visible together."
       }
     },
     {
@@ -399,7 +418,8 @@
         "video": "Hold on the child after the offscreen event, allowing recognition to register before the wave begins."
       },
       "checks": {
-        "still": "The expression and stopped gesture suggest that the offscreen event has just registered."
+        "still": "The expression and stopped gesture suggest that the offscreen event has just registered.",
+        "video": "The reaction lands after the cause and holds long enough to show what changed for the listener."
       }
     },
     {
@@ -419,7 +439,8 @@
         "video": "Hold close as the notch aligns with the base mark. Finish on the seated edge."
       },
       "checks": {
-        "still": "Both the notch and its matching mark are clear enough to compare."
+        "still": "Both the notch and its matching mark are clear enough to compare.",
+        "video": "Across entry, contact and release the detail reads clearly and matches the object state in adjoining coverage."
       }
     },
     {
@@ -435,7 +456,8 @@
         "video": "Cut away to the same clock as its minute hand reaches the mark, then return to the waiting character."
       },
       "checks": {
-        "still": "The detail can be identified and linked to the scene by an established feature."
+        "still": "The detail can be identified and linked to the scene by an established feature.",
+        "video": "The secondary view carries the intended interval and the return to the main action feels chronologically plausible."
       }
     },
     {
@@ -455,7 +477,8 @@
         "video": "Follow a single bun from rack to counter as observational cover for the baker's account."
       },
       "checks": {
-        "still": "The detail gives specific evidence of this location or activity."
+        "still": "The detail gives specific evidence of this location or activity.",
+        "video": "The selected interval contains the specific supporting action and fits the claim or voice line it accompanies."
       }
     },
     {
@@ -474,7 +497,8 @@
         "video": "Keep the side outline legible during the spoken line. Leave room ahead of the face."
       },
       "checks": {
-        "still": "The face reads in side outline against the chosen background."
+        "still": "The face reads in side outline against the chosen background.",
+        "video": "The silhouette and facing direction stay legible through the turn or exchange with the offscreen target."
       }
     },
     {
@@ -493,7 +517,8 @@
         "video": "Begin at a three-quarter view and hold on the near eye as the actor makes a small turn toward the speaker."
       },
       "checks": {
-        "still": "Both eyes remain visible with a distinctly narrower far cheek."
+        "still": "Both eyes remain visible with a distinctly narrower far cheek.",
+        "video": "The face or object's front and side maintain distinct readable planes at the key point of the turn."
       }
     }
   ]

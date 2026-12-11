@@ -17,7 +17,7 @@ ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 DESTINATIONS = {
     "brief": "Use the example to state the viewer outcome, production implication and reason to choose this approach.",
     "script": "Write the action, line, observation or sound that changes what the audience understands.",
-    "board": "Describe a visible instant. Add a second panel or an arrow and timing note when a change matters.",
+    "board": "Stage a visible instant in an actual panel for a visual board. Add an end panel or an arrow when the change or join needs it.",
     "still": "Adapt the single-frame example to the actual subject, source reference, moment and image boundaries.",
     "video": "Specify a starting state, what changes, a consistent camera relationship and an end state. For a supplied first image emphasize change.",
     "capture": "Translate the direction into an on-set position, performance or instrument task and check it on an actual take.",
@@ -207,6 +207,7 @@ def main():
     show.add_argument("--target", choices=sorted(TARGETS), help="return only instructions applicable to this destination")
     check = subs.add_parser("check", help="validate all books and optionally detect lost IDs")
     check.add_argument("--baseline", type=Path, help="previous version's bank directory")
+    check.add_argument("--motion-coverage", action="store_true", help="require an explicit motion cue and video check for every video destination")
     args = parser.parse_args()
     books, entries = load_bank(args.bank)
     scope_path = args.scope or args.bank.parent / "bank-scope.json"
@@ -214,6 +215,10 @@ def main():
     if not terms and (args.scope or args.action == "check"):
         raise CatalogError(f"coverage index does not exist: {scope_path}")
     if args.action == "check":
+        if args.motion_coverage:
+            for entry in entries.values():
+                if "video" in entry.targets and any("video" not in entry.card.get(field, {}) for field in ("cues", "checks")):
+                    raise CatalogError(f"{entry.card['id']}: a video destination needs its own motion cue and temporal check")
         if args.baseline:
             _, old = load_bank(args.baseline)
             missing = sorted(old.keys() - entries.keys())

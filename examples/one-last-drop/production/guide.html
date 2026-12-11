@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>یک چکه جا ماند | عکس‌ها و راهنمای سه نما</title>
+<style>
+*{box-sizing:border-box}html{background:#f7f3e7;color:#23393a}body{width:min(94%,760px);margin:2rem auto;font:17px/1.9 Tahoma,Arial,sans-serif}h1,h2,h3{line-height:1.55}
+h1{margin:.4rem 0}h2{margin:0}h3{margin:1rem 0 .25rem;font-size:1.08rem}p{margin:.5rem 0}a{color:#125f67;text-underline-offset:.2em}
+section{margin:2rem 0;padding:1.4rem;background:#fffdf6;border:1px solid #c8d4c8;border-radius:.5rem}
+.images{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}figure{margin:.7rem 0}img{display:block;width:100%;height:auto}figcaption{font-size:.92em}.time{font-weight:normal;font-size:.73em;padding-inline-start:1rem}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;text-align:left;background:#edf3ee;border-inline-start:3px solid #8a9e80;padding:1rem}
+code,pre{unicode-bidi:isolate;font-family:Consolas,monospace}
+code[dir="ltr"],a[dir="ltr"]{display:inline-block;direction:ltr;white-space:nowrap}
+.resource-links{display:grid;justify-items:start;gap:.15rem;margin:.75rem 0 1.15rem}
+@media(max-width:440px){section{padding:.85rem}.images{gap:.55rem}}
+</style><main><h1>یک چکه جا ماند</h1>
+<p>راهنمای تولید، نسخهٔ ۲. پنج عکس و سه متن برای فیلم عمودی ۱۲ ثانیه‌ای آماده است. برای دیدن عکس در اندازهٔ اصلی، روی آن بزن.</p>
+<nav class="resource-links" aria-label="فایل‌های این فیلم">
+  <a href="production-plan.json">پروندهٔ قابل‌ویرایش طرح</a>
+  <a href="../board-v1/storyboard.html">طرح تصویری تأییدشده</a>
+  <a href="../board-v1/landing.jpg">الگوی محل برخورد دوم</a>
+</nav>
+<h2>تنظیم فرم</h2>
+<p>در صفحهٔ ساخت ویدیو، «تصویر به ویدیو» <code dir="ltr">Image-to-video</code> و مدل استاندارد <code dir="ltr">veo-3.1-generate-001</code> را انتخاب کن. هر نما یک برداشت ۸ ثانیه‌ای با قاب عمودی <code dir="ltr">9:16</code> و یک خروجی دارد. اگر انتخاب وضوح در فرم هست، <code dir="ltr">1080p</code> را بزن. هدف نهایی عرض ۱۰۸۰ و ارتفاع ۱۹۲۰ پیکسل است.</p>
+<p>برای نمای ۱ فقط عکس آغاز را در <code dir="ltr">Start</code> بگذار. کادر پایان <code dir="ltr">End</code> برای این نما خالی می‌ماند. برای نماهای ۲ و ۳ عکس آغاز و پایان همان نما را در دو کادر بگذار. متن انگلیسی هر نما را در کادر توضیح <code dir="ltr">Prompt</code> بچسبان.</p>
+<nav class="resource-links" aria-label="راهنمای رسمی ابزار">
+  <a href="https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-an-image">راهنمای رسمی ویدیو با یک عکس آغاز</a>
+  <a href="https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-first-and-last-frames">راهنمای رسمی دو جایگاه عکس</a>
+  <a href="https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate">مشخصات مدل در گوگل کلاد</a>
+</nav>
+<section><h2>نمای ۱ <span class="time">ثانیهٔ ۰ تا ۱</span></h2>
+<p>یک عکس آغاز، قایق و جای قطره را مشخص می‌کند. فیلم پیش از بازگشت قایق به حالت صاف برش می‌خورد، پس کادر پایان را خالی بگذار.</p><div class="images"><figure><a href="images/S01-start.jpg"><img width="1080" height="1920" src="images/S01-start.jpg" alt="قطره کمی بالای نوک راست قایق است. شکل قایق و جای برخورد را این قاب تعیین می‌کند."></a><figcaption>عکس آغاز در کادر <code dir="ltr">Start</code><br><a dir="ltr" href="images/S01-start.jpg"><code>S01-start.jpg</code></a><br>قطره کمی بالای نوک راست قایق است. شکل قایق و جای برخورد را این قاب تعیین می‌کند.</figcaption></figure></div><p>کادر پایان <code dir="ltr">End</code> را خالی بگذار. اگر از دفعهٔ قبل عکسی در آن هست، همان عکس را از کادر بردار.</p>
+<h3>متن حرکت برای کادر <code dir="ltr">Prompt</code></h3>
+<pre dir="ltr" lang="en" tabindex="0">Hold the close camera still. Give the single pale drop a brief pause above the yellow boat. Then let it fall straight onto the very tip of the bow on the viewer&#x27;s right. Keep the fall, contact and first downward tilt close enough to read in one second. The hull dips as one folded piece just after contact. Let it float naturally afterward. Keep the soft light on the upper-left folds.</pre>
+<p><a href="prompts/S01.txt">باز کردن متن انگلیسی این نما</a></p>
+<h3>بررسی برداشت</h3><p>لحظهٔ تماس روی لبهٔ راست است. تا پایان یک‌ثانیهٔ انتخابی نوک باید پایین برود و درز تای کاغذ باید پیوسته بماند.</p>
+<p>در سرعت عادی، با انتخاب یک ثانیه که به پایین‌رفتن نوک می‌رسد، هم نزدیک‌شدن قطره و هم تماس دیده شود.</p><p>انتهای یک‌ثانیهٔ منتخب، نوک رو به پایین است. آغاز نمای باز بعدی همان وضعیت، مسیر راست و نور از بالای چپ را دارد. بلافاصله پس از پایین رفتن نوک برش بزن.</p></section><section><h2>نمای ۲ <span class="time">ثانیهٔ ۱ تا ۶</span></h2>
+<p>نمای باز جای قایق و برگ را در یک قاب ثابت نشان می‌دهد. دو عکس، فاصلهٔ لغزش و محل توقف را مشخص می‌کنند.</p><div class="images"><figure><a href="images/S02-start.jpg"><img width="1080" height="1920" src="images/S02-start.jpg" alt="همان شیرجهٔ نمای قبل، از نمای بازتر و همان سوی آب. قایق سمت چپ و زیر برگ هنوز خالی است."></a><figcaption>عکس آغاز در کادر <code dir="ltr">Start</code><br><a dir="ltr" href="images/S02-start.jpg"><code>S02-start.jpg</code></a><br>همان شیرجهٔ نمای قبل، از نمای بازتر و همان سوی آب. قایق سمت چپ و زیر برگ هنوز خالی است.</figcaption></figure><figure><a href="images/S02-end.jpg"><img width="1080" height="1920" src="images/S02-end.jpg" alt="قایق ثابت زیر برگ، با نوک راست دقیقاً پایین لبهٔ خمیده. این وضعیت به نمای بعد می‌رسد."></a><figcaption>عکس پایان در کادر <code dir="ltr">End</code><br><a dir="ltr" href="images/S02-end.jpg"><code>S02-end.jpg</code></a><br>قایق ثابت زیر برگ، با نوک راست دقیقاً پایین لبهٔ خمیده. این وضعیت به نمای بعد می‌رسد.</figcaption></figure></div>
+<h3>متن حرکت برای کادر <code dir="ltr">Prompt</code></h3>
+<pre dir="ltr" lang="en" tabindex="0">Keep the wide camera still. Begin with the right bow already dipping. Let it rise, then let the whole yellow boat glide steadily to the right, from open water into the leaf&#x27;s shadow. Bring it to rest with its right tip directly under the pointed end of the leaf within about five seconds. Hold that position. The leaf, the bank and the soft light from the upper left stay fixed. Preserve the boat&#x27;s folded shape.</pre>
+<p><a href="prompts/S02.txt">باز کردن متن انگلیسی این نما</a></p>
+<h3>بررسی برداشت</h3><p>شروع، نوکِ پایین‌رفته با خروج نمای اول هم‌فاز است. بعد قایق به‌راستی حرکت می‌کند و پیش از برش، نوک راست آن در امتداد لبهٔ برگ می‌ایستد.</p>
+<p>پنج ثانیهٔ پیوسته شامل بالا آمدن نوک، حرکت به راست و رسیدن به توقف انتخاب شود.</p><p>از قاب ثابتِ باز به قاب ثابت و نزدیک برش بزن. قایق توقف کرده و لبهٔ برگ بالای نوک راست است. قاب جدید همان وضعیت را از همان سو بزرگ‌تر نشان می‌دهد.</p></section><section><h2>نمای ۳ <span class="time">ثانیهٔ ۶ تا ۱۲</span></h2>
+<p>دو عکس قاب نزدیک را ثابت نگه می‌دارند تا مسیر قطره و آرام گرفتن قایق خوانا باشد.</p><div class="images"><figure><a href="images/S03-start.jpg"><img width="1080" height="1920" src="images/S03-start.jpg" alt="قایق آرام، نوک زرد زیر لبهٔ برگ. دانهٔ کوچک آب هنوز روی سطح برگ است و در قاب نزدیک دیده می‌شود."></a><figcaption>عکس آغاز در کادر <code dir="ltr">Start</code><br><a dir="ltr" href="images/S03-start.jpg"><code>S03-start.jpg</code></a><br>قایق آرام، نوک زرد زیر لبهٔ برگ. دانهٔ کوچک آب هنوز روی سطح برگ است و در قاب نزدیک دیده می‌شود.</figcaption></figure><figure><a href="images/S03-end.jpg"><img width="1080" height="1920" src="images/S03-end.jpg" alt="همان قاب، قایق صاف و قطره رفته است. موج کوچک باقی‌مانده پایان آرام را نشان می‌دهد."></a><figcaption>عکس پایان در کادر <code dir="ltr">End</code><br><a dir="ltr" href="images/S03-end.jpg"><code>S03-end.jpg</code></a><br>همان قاب، قایق صاف و قطره رفته است. موج کوچک باقی‌مانده پایان آرام را نشان می‌دهد.</figcaption></figure></div>
+<h3>متن حرکت برای کادر <code dir="ltr">Prompt</code></h3>
+<pre dir="ltr" lang="en" tabindex="0">Hold the close camera still and keep the leaf tip and the boat&#x27;s right tip sharp together. After a short pause, the small bead on the green leaf slides to its pointed end and hangs there. The single drop detaches, falls straight down through the clear gap and touches the very tip of the yellow bow. Only then does the intact boat dip once and rise level again. Let this action finish in about five seconds, then hold on the settled boat. Keep the soft upper-left light and an unobstructed view of the landing.</pre>
+<p><a href="prompts/S03.txt">باز کردن متن انگلیسی این نما</a></p>
+<h3>بررسی برداشت</h3><p>در رها شدن و تماس، قطره در یک خط با نوک راست است. قایق بعد از تماس یک بار شیرجه می‌زند و پیش از پایان برمی‌گردد و صاف می‌ماند.</p>
+<p>شش ثانیهٔ پیوسته شامل مکث، حرکت قطره، تماس، یک بار شیرجه و مکث کوتاه آخر انتخاب شود.</p><p>پایان روی قایق آرام می‌ماند. شیبِ برگ و جهتِ نوک و نور با نمای باز قبلی هم‌خوان باشند.</p></section>
+<h2>برش و صدا</h2>
+<p>فیلم را از سه تکهٔ ۱، ۵ و ۶ ثانیه‌ای در سرعت عادی بچین. ابتدای دقیق تکه‌ها را پس از دیدن فایل‌های واقعی انتخاب کن و در پروندهٔ طرح ثبت کن. صدای احتمالیِ خود برداشت‌ها را در تدوین خاموش کن. صدای آرام آب را از اول تا آخر ادامه بده و هر «چِلپ» را روی فریم تماس بگذار.</p>
+<p>یک بار بی‌صدا روی گوشی ببین. دو برخورد باید پیدا باشند. بعد با صدا ببین تا «چِلپ» زودتر از تماس شنیده نشود. اگر ایرادی دیدی، شناسهٔ نما، فایل و اولین ثانیه‌ای را که اتفاق اشتباه می‌افتد یادداشت کن.</p></main></html>

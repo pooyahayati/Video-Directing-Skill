@@ -1,6 +1,8 @@
 # Development roadmap
 
-[Version 0.1.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.1.0) ships the guided filmmaking workflow, technique bank and offline browser. The following work is proposed for subsequent development. Version 0.2.0 is a candidate milestone. The [project guide](PROJECT.md) describes the capabilities available today.
+[Version 0.1.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.1.0) ships the guided filmmaking workflow, technique bank and offline browser. The `0.2.0-dev.1` checkout adds separate concept and brief decisions, early tool and canvas choices, production design, visual board delivery and destination-specific motion checks. The [project guide](PROJECT.md) covers this checkout. The next production test calls for real takes and a playable cut.
+
+The [One Last Drop sample](../examples/one-last-drop/README.md) exercises the concept, brief, visual approvals and per-shot prompt handoff with a simulated novice. The next pilot can start from that handoff and review returned footage or involve a first-time filmmaker in the full production.
 
 ## Pilot a film with a first-time filmmaker
 
@@ -17,7 +19,7 @@ A reviewable pilot includes the source inventory, chosen script, numbered storyb
 | 4 | Exercise one generator handoff with the filmmaker's chosen interface, then test a companion handoff when a reference view or production route is missing. | Another filmmaker can identify the exact input file, input slot, prompt, returned take and acceptance check. Record the model, interface and test date alongside the result. |
 | 5 | Make common directing scenarios repeatable and run the bank integrity check whenever the bank changes. | Recheck a bare idea, a locked script, private assets, a short source clip and a dubbing-only request. Confirm that each returns the requested deliverable, respects its limits and gives a usable next action. |
 
-For a first 0.2.0 review, bring the pilot, a project record that survives a change of chat, and the card revisions that address observed problems. The generator and companion trials can then target the remaining gaps in that film.
+For the next review, bring actual selected takes, a project record that survives a change of chat, and any card revisions justified by the observed results. The generator and companion trials can then target the remaining gaps in that film.
 
 ## Which examples to improve first
 

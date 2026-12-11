@@ -30,7 +30,8 @@
         "video": "The listener tracks the reaching hand with their eyes, keeping the mouth at rest until the hand stops."
       },
       "checks": {
-        "still": "The eyes have a clear target and the mouth is relaxed."
+        "still": "The eyes have a clear target and the mouth is relaxed.",
+        "video": "Across the listening beat the gaze stays on its target and small movements do not turn attention into a different emotion."
       }
     },
     {
@@ -49,7 +50,8 @@
         "video": "Recognition reaches the eyes first, then a small smile settles without widening into a grin."
       },
       "checks": {
-        "still": "The slight change at the mouth and eyes reads as a small private smile."
+        "still": "The slight change at the mouth and eyes reads as a small private smile.",
+        "video": "The mouth corners rise gradually from rest and the final look remains gentle through the hold."
       }
     },
     {
@@ -69,7 +71,8 @@
         "video": "The held breath breaks into one laugh, shoulders rising and releasing before the character looks back at their friend."
       },
       "checks": {
-        "still": "The eyes, jaw and shoulders agree on the same instant of laughter."
+        "still": "The eyes, jaw and shoulders agree on the same instant of laughter.",
+        "video": "The breath, cheeks and body response build into the laugh and settle together without an abrupt frozen face."
       }
     },
     {
@@ -88,7 +91,8 @@
         "video": "The character glances at the winning move, lifts one corner of the mouth and returns their gaze to the opponent."
       },
       "checks": {
-        "still": "The asymmetry in the mouth is legible while the gaze remains steady."
+        "still": "The asymmetry in the mouth is legible while the gaze remains steady.",
+        "video": "The asymmetric change develops on the same side and holds just long enough for the response to register."
       }
     },
     {
@@ -109,7 +113,8 @@
         "video": "The eyes follow the thread toward the needle, pause at contact and release their tension when it passes through."
       },
       "checks": {
-        "still": "The brow tension and gaze refer to the specific needle contact point."
+        "still": "The brow tension and gaze refer to the specific needle contact point.",
+        "video": "The gaze remains on the task across the key action and releases only when the intended decision is reached."
       }
     },
     {
@@ -129,7 +134,8 @@
         "video": "The reader looks away from the last line, holds a short thinking pause and returns to a particular word."
       },
       "checks": {
-        "still": "The gaze has left the page and the mouth rests in a believable thinking pause."
+        "still": "The gaze has left the page and the mouth rests in a believable thinking pause.",
+        "video": "The shift of attention precedes the small facial response, with a readable pause before the next action."
       }
     },
     {
@@ -149,7 +155,8 @@
         "video": "A slow exhale lowers the shoulders. The subject remains alert to the view outside."
       },
       "checks": {
-        "still": "The shoulders and eyes read as at rest while the subject remains awake."
+        "still": "The shoulders and eyes read as at rest while the subject remains awake.",
+        "video": "At normal speed, breathing and small eye movements sustain the calm hold without flattening into a still image."
       }
     },
     {
@@ -168,7 +175,8 @@
         "video": "At the sound, the hand stops first, the eyes widen briefly, then the character locates its source."
       },
       "checks": {
-        "still": "The stopped hand and widened eyes support the same discovery."
+        "still": "The stopped hand and widened eyes support the same discovery.",
+        "video": "The brief reaction follows the triggering event and reaches a readable peak before recovery."
       }
     },
     {
@@ -188,7 +196,8 @@
         "video": "The eyes follow the cup's wobble. The brow tightens and a steadying hand begins to reach."
       },
       "checks": {
-        "still": "The gaze and brow point toward the object that might fall."
+        "still": "The gaze and brow point toward the object that might fall.",
+        "video": "A specific tightening or glance develops after the cue and remains oriented toward the source of concern."
       }
     },
     {
@@ -208,7 +217,8 @@
         "video": "On noticing the empty seat the gaze drops, holds, then returns to the doorway without a forced tear."
       },
       "checks": {
-        "still": "The posture and gaze direct attention to the empty seat."
+        "still": "The posture and gaze direct attention to the empty seat.",
+        "video": "The pace of the lowered gaze and the following hold preserve the intended restraint through the cut."
       }
     },
     {
@@ -228,7 +238,8 @@
         "video": "After the accusation the speaker pauses, tightens the jaw and lets the reply out on a controlled breath."
       },
       "checks": {
-        "still": "The set jaw and fixed gaze communicate the specified intensity."
+        "still": "The set jaw and fixed gaze communicate the specified intensity.",
+        "video": "The visible tension builds from the trigger and the release or hold stays consistent with the performance."
       }
     },
     {
@@ -247,7 +258,8 @@
         "video": "After the friend's glance, close one eye briefly, reopen it and return to the shared task."
       },
       "checks": {
-        "still": "One eyelid is shut and the open eye still addresses the intended person."
+        "still": "One eyelid is shut and the open eye still addresses the intended person.",
+        "video": "The intended eye closes once and reopens cleanly while the rest of the face remains identifiable."
       }
     },
     {
@@ -267,7 +279,8 @@
         "video": "Keep the mouth and breath in time with the supplied performance. Let the gesture settle when the phrase ends."
       },
       "checks": {
-        "still": "The mouth shape is physically plausible for the indicated speech moment."
+        "still": "The mouth shape is physically plausible for the indicated speech moment.",
+        "video": "Mouth, gaze and emphasis follow the spoken phrase and resolve at the actual pause."
       }
     }
   ]

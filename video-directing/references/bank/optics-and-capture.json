@@ -30,7 +30,8 @@
         "video": "Start close to the handle and move past it. Foreground crosses quickly against the distant maker."
       },
       "checks": {
-        "still": "The handle is large relative to the far person and the corridor still has credible geometry."
+        "still": "The handle is large relative to the far person and the corridor still has credible geometry.",
+        "video": "Near details enlarge and pass distant landmarks coherently during travel without deforming the protected subject."
       }
     },
     {
@@ -49,7 +50,8 @@
         "video": "Walk beside the subject at an even natural viewing distance while the workbench slips behind."
       },
       "checks": {
-        "still": "The person and bench have believable proportions at the stated viewing distance."
+        "still": "The person and bench have believable proportions at the stated viewing distance.",
+        "video": "Check the approach and landing for the familiar relative scale and perspective selected for the scene."
       }
     },
     {
@@ -69,7 +71,8 @@
         "video": "Track the distant runner in a tight field while background landmarks drift slowly past."
       },
       "checks": {
-        "still": "The distant viewpoint, framing and apparent spacing of the background agree."
+        "still": "The distant viewpoint, framing and apparent spacing of the background agree.",
+        "video": "Compressed layers remain legible as the subject moves between them and the chosen focus holds when needed."
       }
     },
     {
@@ -89,7 +92,8 @@
         "video": "Hold on the seam as one fingertip rotates the ring a fraction. Keep the critical edge in focus."
       },
       "checks": {
-        "still": "The tiny seam and its relevant edge lie within the visible plane of focus."
+        "still": "The tiny seam and its relevant edge lie within the visible plane of focus.",
+        "video": "The tiny contact crosses the intended focus plane and remains readable at its most important instant."
       }
     },
     {
@@ -108,7 +112,8 @@
         "video": "Let the skater pass close to the fixed low lens. Distortion increases toward the curved edges of the view."
       },
       "checks": {
-        "still": "Peripheral lines show deliberate curvature and the intended subject remains recognizable."
+        "still": "Peripheral lines show deliberate curvature and the intended subject remains recognizable.",
+        "video": "Curved edges respond consistently to position as the subject crosses the frame and the center detail stays readable."
       }
     },
     {
@@ -127,7 +132,8 @@
         "video": "Move past the practical lamp in the wide frame, retaining consistent oval bokeh and restrained source-motivated flare."
       },
       "checks": {
-        "still": "The wide view and oval highlights support the intended look while faces retain coherent proportions."
+        "still": "The wide view and oval highlights support the intended look while faces retain coherent proportions.",
+        "video": "The chosen widescreen characteristics remain consistent through the move and passing highlights do not bury the subject."
       }
     },
     {
@@ -146,7 +152,8 @@
         "video": "Keep the field of view constant while the maker leans nearer, letting distance change the apparent scale."
       },
       "checks": {
-        "still": "Verify that the chosen field of view includes the subject and required tool at this position."
+        "still": "Verify that the chosen field of view includes the subject and required tool at this position.",
+        "video": "A change in scale follows actual camera or subject distance, with the expected change in perspective."
       }
     },
     {
@@ -165,7 +172,8 @@
         "video": "From that same balcony position tighten the field of view on the runner. Keep foreground/background geometry consistent."
       },
       "checks": {
-        "still": "The tight field includes the runner from the specified balcony viewpoint."
+        "still": "The tight field includes the runner from the specified balcony viewpoint.",
+        "video": "The focal change begins and stops on cue while stationary objects retain a coherent viewpoint."
       }
     },
     {
@@ -185,7 +193,8 @@
         "video": "Hold sharpness on the near eye as the actor sways slightly. Leave the distant shelves soft."
       },
       "checks": {
-        "still": "The intended near eye is distinctly sharper than the shelves behind."
+        "still": "The intended near eye is distinctly sharper than the shelves behind.",
+        "video": "At the decisive beat the subject sits in the chosen sharp plane. The background stays separated as the subject moves."
       }
     },
     {
@@ -205,7 +214,8 @@
         "video": "Keep both planes legible as the hand lifts the thread and the second person appears in the doorway."
       },
       "checks": {
-        "still": "Inspect both the near thread and the far doorway for the required readable detail."
+        "still": "Inspect both the near thread and the far doorway for the required readable detail.",
+        "video": "Foreground action and the important background response remain readable at the same instant."
       }
     },
     {
@@ -245,7 +255,8 @@
         "video": "Keep the fingers and knot within usable focus as the hands draw slightly together."
       },
       "checks": {
-        "still": "Fingertips and knot are both legible, with gentle separation from the distant shelves."
+        "still": "Fingertips and knot are both legible, with gentle separation from the distant shelves.",
+        "video": "The important near and middle actions stay clear while the planned background separation survives their movement."
       }
     },
     {
@@ -265,7 +276,8 @@
         "video": "Keep the arm's-length framing and allow a small natural correction as the speaker turns to show the doorway."
       },
       "checks": {
-        "still": "The speaker and doorway fit a plausible arm's-length framing."
+        "still": "The speaker and doorway fit a plausible arm's-length framing.",
+        "video": "Review the moving subject for focus or exposure jumps at the transition into brighter light."
       }
     },
     {
@@ -284,7 +296,8 @@
         "video": "Keep the eye sharp through a small lean, with the framing and background treatment consistent with the chosen lens."
       },
       "checks": {
-        "still": "The eye, background separation and skin detail agree with the intended lens and lighting."
+        "still": "The eye, background separation and skin detail agree with the intended lens and lighting.",
+        "video": "Check the moving detail at its closest and farthest marks for focus loss or distracting changes in rendering."
       }
     },
     {
@@ -303,7 +316,8 @@
         "video": "Follow the slow approach while holding the eye and the chosen background separation."
       },
       "checks": {
-        "still": "The near eye is sharp and the background lamps remain distinct from the face."
+        "still": "The near eye is sharp and the background lamps remain distinct from the face.",
+        "video": "Through the selected travel the intended blur and separation stay coherent while the focus follows the correct subject."
       }
     },
     {
@@ -322,7 +336,8 @@
         "video": "Hold a deliberate, stable composition while the hand turns the paper. Keep its fine surface detail coherent."
       },
       "checks": {
-        "still": "Fine paper fibers and tonal transitions read at the intended viewing size."
+        "still": "Fine paper fibers and tonal transitions read at the intended viewing size.",
+        "video": "Fine tonal separation survives subject movement and the landing preserves the deliberate detail and framing."
       }
     },
     {
@@ -341,7 +356,8 @@
         "video": "Observe the exchange from a discreet fixed position and allow the participants to cross the chosen frame."
       },
       "checks": {
-        "still": "The candid viewpoint retains the useful street context around the central gesture."
+        "still": "The candid viewpoint retains the useful street context around the central gesture.",
+        "video": "The observer's unobtrusive viewpoint and chosen focus distance remain useful when the decisive action crosses."
       }
     },
     {
@@ -360,7 +376,8 @@
         "video": "Hold controlled exposure as the actor passes from the doorway into the room, preserving the planned tonal transition."
       },
       "checks": {
-        "still": "The doorway and face both preserve the specific tonal details needed by the scene."
+        "still": "The doorway and face both preserve the specific tonal details needed by the scene.",
+        "video": "The chosen motion cadence, highlight detail and shadow separation hold across the complete move."
       }
     },
     {
@@ -379,7 +396,8 @@
         "video": "For a sequence of deliberate snapshot moments, keep the same close flash character and grain between positions."
       },
       "checks": {
-        "still": "Frontal flash, grain and corner behavior are coherent across this snapshot."
+        "still": "Frontal flash, grain and corner behavior are coherent across this snapshot.",
+        "video": "The intended snapshot character persists between beats without introducing arbitrary changes to identity or flash direction."
       }
     },
     {
@@ -399,7 +417,8 @@
         "video": "Retain the same soft print character across the slow change of pose. Keep the subject's outlines recognizable."
       },
       "checks": {
-        "still": "The print treatment retains the outline and useful detail of the subject."
+        "still": "The print treatment retains the outline and useful detail of the subject.",
+        "video": "The palette, borders if used and soft tonal response remain consistent while the subject moves within the picture."
       }
     },
     {
@@ -418,7 +437,8 @@
         "video": "Let the close subject move into the phone light against a dark background, with falloff tied to distance."
       },
       "checks": {
-        "still": "The nearby face and dark distance show plausible falloff from a small near-camera light."
+        "still": "The nearby face and dark distance show plausible falloff from a small near-camera light.",
+        "video": "The near subject stays lit from the camera side as distance changes and the far background retains its intended falloff."
       }
     }
   ]

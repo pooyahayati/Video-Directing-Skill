@@ -21,7 +21,13 @@
       "choose_when": "An actual event, exact physical interaction or observed testimony matters.",
       "switch_when": "If access is missing, request a specific pickup or mark a representation as a reconstruction.",
       "direction": "Capture the hand actually lifting the spool in one clean pass with both contact points visible.",
-      "check": "The asset exists and shows the claimed action in usable focus."
+      "check": "The asset exists and shows the claimed action in usable focus.",
+      "checks": {
+        "video": "Compare the event in the actual recording and the selected usable interval. The decisive action is present before the cut."
+      },
+      "cues": {
+        "video": "Use the recorded take in which the baker lifts the lid and steam first reaches the window."
+      }
     },
     {
       "id": "studio-shoot",
@@ -30,7 +36,13 @@
       "choose_when": "Multiple matched angles or accurate object appearance are necessary.",
       "switch_when": "For a specific genuine location, use location footage or a documented reconstruction.",
       "direction": "Mark the table, camera side and key direction before collecting the master and insert.",
-      "check": "Direction, object position and exposure match across setups."
+      "check": "Direction, object position and exposure match across setups.",
+      "checks": {
+        "video": "Across repeated action, controlled reflections and background cues remain in their intended positions through the landing."
+      },
+      "cues": {
+        "video": "Stage the cup turn on the marked plinth. Keep the rear strip reflection at its edge as the handle turns forward."
+      }
     },
     {
       "id": "location-shoot",
@@ -39,7 +51,13 @@
       "choose_when": "Place affects the story or supplies factual evidence.",
       "switch_when": "If access or sound is unavailable, adjust the coverage or propose a clearly designed alternative.",
       "direction": "Establish the doorway, record the actual room tone and cover the action from the same world direction.",
-      "check": "The location's visual and acoustic identity survives the edits."
+      "check": "The location's visual and acoustic identity survives the edits.",
+      "checks": {
+        "video": "Check a fixed landmark and real light direction before and after the performer crosses the space."
+      },
+      "cues": {
+        "video": "Follow the guide from the real arch to the blue gate. Let both landmarks identify the route."
+      }
     },
     {
       "id": "mobile-filmmaking",
@@ -51,7 +69,13 @@
       "choose_when": "The user can obtain a small, specific pickup with equipment already available.",
       "switch_when": "If low light or distance makes the action unreadable, improve the light or move to a feasible angle.",
       "direction": "Rest the phone on a stable support, fill the frame with both hands and record a little before and after the action.",
-      "check": "The actual clip has usable framing, exposure, sound where needed and cut handles."
+      "check": "The actual clip has usable framing, exposure, sound where needed and cut handles.",
+      "checks": {
+        "video": "Review the moving take for framing shifts, rolling vertical edges and exposure jumps as the phone crosses light levels."
+      },
+      "cues": {
+        "video": "Follow the tray through the service window at walking speed. Settle before the bright exterior fills the frame."
+      }
     },
     {
       "id": "single-camera-production",
@@ -63,7 +87,13 @@
       "choose_when": "Controlled performance and repeatable action permit multiple viewpoints.",
       "switch_when": "For an unrepeatable event prioritize the continuous essential view or add another camera.",
       "direction": "Record the full action from one side, reset the exact prop state and repeat for the insert.",
-      "check": "The reset and action phase match across takes."
+      "check": "The reset and action phase match across takes.",
+      "checks": {
+        "video": "At a cut assembled from separate performances the hand, eyeline and object state agree at the matching phase."
+      },
+      "cues": {
+        "video": "Stage the handover in the wide take, then repeat its direction and grip for the closer angle."
+      }
     },
     {
       "id": "multi-camera-production",
@@ -75,7 +105,13 @@
       "choose_when": "An unrepeated performance or conversation needs synchronous coverage.",
       "switch_when": "If angles cross the axis or do not match time, orient them and sync before cutting.",
       "direction": "Hold one master and two distinct faces while recording a common synchronization cue.",
-      "check": "All camera views correspond to the same event time and screen geography."
+      "check": "All camera views correspond to the same event time and screen geography.",
+      "checks": {
+        "video": "The same transient gesture lands on the same instant across synchronized angles without reversing screen direction."
+      },
+      "cues": {
+        "video": "Cover the one-time paper tear with a wide view and a detail view. Use the same rip to align both."
+      }
     },
     {
       "id": "aerial-filming",
@@ -88,7 +124,13 @@
       "choose_when": "Terrain, route or changing scale is important.",
       "switch_when": "If a genuine aerial asset or permitted shoot is unavailable, use a map or grounded establishing view.",
       "direction": "Follow the actual river bend from above and hold the bridge that fixes the destination.",
-      "check": "The shot clarifies geography and source status is known."
+      "check": "The shot clarifies geography and source status is known.",
+      "checks": {
+        "video": "The route, scale reveal and endpoint are readable against ground landmarks. Check horizon and orientation through the turn."
+      },
+      "cues": {
+        "video": "Move above the winding path until the small footbridge appears behind the trees. Settle with the crossing in view."
+      }
     },
     {
       "id": "archival-footage",
@@ -172,7 +214,13 @@
       "choose_when": "An exact UI, command result or interaction needs evidence.",
       "switch_when": "If no actual version is available, draw a labeled concept or describe the action conditionally.",
       "direction": "Record the real setting being changed and preserve the before and after states on screen.",
-      "check": "The visible controls, text and resulting state match the cited version."
+      "check": "The visible controls, text and resulting state match the cited version.",
+      "checks": {
+        "video": "Cursor, control state and resulting screen change appear in the right order with time to read the response."
+      },
+      "cues": {
+        "video": "Record the cursor selecting the blue layer, pausing while its properties open, then dragging the single handle."
+      }
     },
     {
       "id": "live-action-plus-animation",
@@ -184,7 +232,13 @@
       "choose_when": "An annotation or imagined element must coexist with a real environment.",
       "switch_when": "When the real action is already sufficient, avoid an overlay that obstructs evidence.",
       "direction": "Anchor the drawn route to the actual tabletop edges as the camera moves.",
-      "check": "The overlay tracks, occludes and scales consistently with the plate."
+      "check": "The overlay tracks, occludes and scales consistently with the plate.",
+      "checks": {
+        "video": "The designed mark tracks the right real surface through movement and occlusion and exits with its cause."
+      },
+      "cues": {
+        "video": "As the real drawer slides open, track a fine animated outline around the exposed compartment and fade it when the hand enters."
+      }
     },
     {
       "id": "compositing",
@@ -193,7 +247,13 @@
       "choose_when": "One shot needs controlled elements, labels or reliable identity preservation.",
       "switch_when": "If perspective, lighting or occlusion cannot be reconciled, change source or redesign the shot.",
       "direction": "Match plate perspective and shadow direction before placing the separate foreground element.",
-      "check": "Edges, color, contact and grain hold up at playback size."
+      "check": "Edges, color, contact and grain hold up at playback size.",
+      "checks": {
+        "video": "Watch the boundary during motion and occlusion. Contact shadows and motion blur continue as the layers cross."
+      },
+      "cues": {
+        "video": "Composite the illustrated bird behind the real railing, letting each bar hide it in turn."
+      }
     },
     {
       "id": "green-screen",
@@ -205,7 +265,13 @@
       "choose_when": "Exact performance must be combined with a different environment.",
       "switch_when": "Green spill, transparent materials or similarly colored clothes may require a different screen or masking.",
       "direction": "Record a clean plate and match the subject's key direction to the replacement environment.",
-      "check": "Hair, transparent edges and contact areas composite without a distracting fringe."
+      "check": "Hair, transparent edges and contact areas composite without a distracting fringe.",
+      "checks": {
+        "video": "Inspect fast edges, gaps and moving shadows. The replacement stays behind the subject with no flickering fringe."
+      },
+      "cues": {
+        "video": "Place the keyed figure on the platform and preserve the gap between the swinging arm and torso as the train passes behind."
+      }
     },
     {
       "id": "practical-effects",
@@ -214,7 +280,13 @@
       "choose_when": "Material contact or synchronized reactions are more credible when performed physically.",
       "switch_when": "If the requested effect cannot be staged appropriately, represent it with framing, sound or a composite.",
       "direction": "Let a real paper curtain lift in a controlled breeze while the observer reacts in the same take.",
-      "check": "Movement, shadow and reaction line up in the recorded source."
+      "check": "Movement, shadow and reaction line up in the recorded source.",
+      "checks": {
+        "video": "The effect begins from its intended physical cause and its residual motion settles naturally within the usable take."
+      },
+      "cues": {
+        "video": "Use the take where a concealed fan catches the corner of the page, turns it once and lets it settle."
+      }
     },
     {
       "id": "miniatures",
@@ -227,7 +299,13 @@
       "choose_when": "A tangible environment can be built and controlled at smaller scale.",
       "switch_when": "If surface detail, depth cues or motion reveal unintended scale, adjust staging or present it explicitly as a model.",
       "direction": "Use an appropriate camera height relative to the model's doors and add consistent surface detail.",
-      "check": "Texture scale, camera height and movement support the chosen illusion."
+      "check": "Texture scale, camera height and movement support the chosen illusion.",
+      "checks": {
+        "video": "Movement rate, depth cues and material response sustain the intended apparent scale through the reveal."
+      },
+      "cues": {
+        "video": "Track low beside the model tram and let its slow arrival uncover the tiny station clock."
+      }
     },
     {
       "id": "virtual-production",
@@ -240,7 +318,13 @@
       "choose_when": "Live performers need interactive light or a matched environment on set.",
       "switch_when": "With a simple static screen, restrict camera travel or composite later if perspective would break.",
       "direction": "Align the background horizon with the camera and test parallax during the planned move.",
-      "check": "Foreground perspective, backdrop motion and interactive light agree."
+      "check": "Foreground perspective, backdrop motion and interactive light agree.",
+      "checks": {
+        "video": "Perspective and light from the virtual set respond coherently to the real camera path and performer."
+      },
+      "cues": {
+        "video": "Track past the real window frame while the rendered waterfront changes perspective behind the glass."
+      }
     },
     {
       "id": "text-to-image",
@@ -299,7 +383,13 @@
       "choose_when": "No exact start image is required and the action can be described clearly.",
       "switch_when": "For strict identity or geometry, use an approved start frame or actual footage.",
       "direction": "In a quiet room with light from the left window, a hand enters frame and lifts one blank sheet. Hold on the uncovered table.",
-      "check": "The start state is legible, the action completes and the end state can cut to the next view."
+      "check": "The start state is legible, the action completes and the end state can cut to the next view.",
+      "checks": {
+        "video": "From the first frames the space and subject are identifiable. The requested action reaches the specified end once."
+      },
+      "cues": {
+        "video": "Across an empty tiled courtyard, a yellow leaf rolls to the drain. Keep the camera low and settle as its stem catches."
+      }
     },
     {
       "id": "image-to-video",
@@ -311,7 +401,13 @@
       "choose_when": "The starting composition, subject or product identity is important.",
       "switch_when": "When the action would expose unseen critical geometry, restrict the move or supply an additional reference using a supported mode.",
       "direction": "From this frame, the right hand lifts the spool once. Keep the table fixed and end on the taut thread.",
-      "check": "Opening state matches the source and identity survives the movement."
+      "check": "Opening state matches the source and identity survives the movement.",
+      "checks": {
+        "video": "The entry matches the supplied frame. Inspect the first movement and landing for changing identity, geometry or lighting side."
+      },
+      "cues": {
+        "video": "From the supplied picture the door opens a palm's width. A stripe of light spreads over the fixed tiles and comes to rest."
+      }
     },
     {
       "id": "video-to-video",
@@ -323,7 +419,13 @@
       "choose_when": "Existing timing or performance should be preserved with a new treatment.",
       "switch_when": "If faithful geometry is essential and the transformation drifts, use a controlled grade or composite.",
       "direction": "Preserve the performer's path and timing from the clip while simplifying the background into flat color fields.",
-      "check": "Silhouette, contacts and important timing still align with the original."
+      "check": "Silhouette, contacts and important timing still align with the original.",
+      "checks": {
+        "video": "Compare source and result at entry, a mid-action landmark and exit. Retained timing and geometry survive the surface change."
+      },
+      "cues": {
+        "video": "Keep the recorded folding motion and its timing. Render the moving hands and paper as clean ink contours."
+      }
     },
     {
       "id": "first-and-last-frames",
@@ -334,9 +436,18 @@
       ],
       "meaning": "Two specified images constrain endpoints of a generated transition or take when supported.",
       "choose_when": "Exact entry and exit compositions matter and a plausible action connects them.",
-      "switch_when": "Incompatible viewpoints or identities tend to morph. Split the shot or use a cut.",
+      "switch_when": "If only the opening and a mid-take action will be edited in, a start frame can be sufficient. For incompatible viewpoints or identities, split the shot or use a cut.",
       "direction": "Start with the closed book and end with the supplied open-page frame. Move the cover around its hinge once.",
-      "check": "Both endpoint states are recognizable and the intervening action is physically plausible."
+      "check": "Both endpoint states are recognizable and the intervening action is physically plausible.",
+      "checks": {
+        "video": "Compare the selected take with both provided endpoints and scrub the interval for a plausible path, stable identity and contact.",
+        "board": "A reader can see both endpoint states and recognize the same prop and set anchors."
+      },
+      "cues": {
+        "video": "Join the supplied closed and half-open box views by rotating the lid about its rear hinge. Settle exactly at the pictured opening.",
+        "board": "Show the two boundary pictures in order and mark the physical link that changes between them.",
+        "edit": "Compare the chosen take's actual last clean frame to the next entry before choosing the cut."
+      }
     },
     {
       "id": "multi-reference-generation",
@@ -348,7 +459,13 @@
       "choose_when": "One image cannot convey all required constraints.",
       "switch_when": "When references disagree, assign ownership by feature or request the user's priority before generating.",
       "direction": "Use image A for the person's face, image B for the coat and image C only for the doorway layout.",
-      "check": "Each reference influences its assigned feature without importing unrelated details."
+      "check": "Each reference influences its assigned feature without importing unrelated details.",
+      "checks": {
+        "video": "Through the move the subject keeps the identity reference and the room keeps the geography reference, including at the landing."
+      },
+      "cues": {
+        "video": "Use the approved teapot for its spout and the room plate for the window. Slide across the table until the spout overlaps the sill."
+      }
     },
     {
       "id": "ai-avatar",
@@ -361,7 +478,13 @@
       "choose_when": "A repeatable presenter format suits the audience and source permissions.",
       "switch_when": "For real testimony or a likeness without a suitable basis, use the actual speaker or an original design.",
       "direction": "Keep the selected presenter in a stable medium close-up and pause after the approved first sentence.",
-      "check": "Presenter identity, wording, gesture and source status are clear."
+      "check": "Presenter identity, wording, gesture and source status are clear.",
+      "checks": {
+        "video": "Look at breathing, eye focus and gestures around phrase boundaries. The identity and gaze remain consistent when speech stops."
+      },
+      "cues": {
+        "video": "Let the speaker look up from the card, deliver the approved line and finish looking at the listener."
+      }
     },
     {
       "id": "lip-sync",
@@ -380,7 +503,15 @@
         "audio",
         "edit",
         "review"
-      ]
+      ],
+      "checks": {
+        "video": "Compare the assigned speaker's visible closure and release on a marked syllable against the approved recording at normal speed.",
+        "audio": "The marked closure in the visible speaker agrees with the approved syllable and the next pause stays clear."
+      },
+      "cues": {
+        "video": "Start the visible response on the recorded intake of breath, meet the lips on the marked consonant and keep the pause after the final word.",
+        "audio": "Identify the visible speaker, approved line, language, performance or recording, sync window and a distinct closure. Choose native audio, performance transfer or post according to the tool."
+      }
     },
     {
       "id": "generated-and-live-intercut",
@@ -392,7 +523,37 @@
       "choose_when": "A missing insert can be added while preserving real evidence in neighboring footage.",
       "switch_when": "If the synthetic insert would misrepresent a real event, label the reconstruction or use truthful coverage.",
       "direction": "Match the actual clip's travel direction, light side, object scale and cadence in the generated insert.",
-      "check": "The cut preserves visual continuity and the provenance of each shot is recorded."
+      "check": "The cut preserves visual continuity and the provenance of each shot is recorded.",
+      "checks": {
+        "video": "Watch both sides of the actual cut for matched motion phase, object state, scale and light direction."
+      },
+      "cues": {
+        "video": "Use the generated close view for the screw beginning to turn, then cut on the same rotation into the real wide take."
+      }
+    },
+    {
+      "id": "matched-frame-handoff",
+      "name": "Matched-frame handoff",
+      "meaning": "Use the accepted exit of a generated take as an input or a matching reference for the next shot.",
+      "choose_when": "An adjacent take must continue a gesture or land on a precise shared state.",
+      "switch_when": "At a deliberate change of viewpoint, make a matching new composition from the approved original references and cut on the action.",
+      "direction": "Inspect the outgoing take for the last clean frame before the hand releases. Use that actual image for a continuous restart and keep the original prop reference to detect drift.",
+      "check": "The join preserves contact, landmark, light side and travel direction when played across the cut.",
+      "targets": [
+        "board",
+        "video",
+        "edit",
+        "review"
+      ],
+      "cues": {
+        "board": "Put the outgoing landing beside the next entry and identify the same contact point.",
+        "video": "Start from the selected clean contact frame. The hand completes its release and withdraws in the established direction while the base stays planted.",
+        "edit": "Trim duplicate contact holds and cut at the matching phase of the outgoing and incoming movement."
+      },
+      "checks": {
+        "board": "Both boundary pictures show compatible grip and prop state.",
+        "video": "Compare the outgoing last clean frame and the first moving frames. The grip continues without a jump, repeated release or changed prop."
+      }
     }
   ]
 }

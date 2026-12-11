@@ -51,8 +51,8 @@ This illustrative book shows the complete data shape. Check the relevant book fo
 - A book requires `schema_version`, `group`, `title`, `targets`, `guide` and `cards`. The optional `levels` list assigns its default decision level. Groups are `narrative`, `look`, `camera`, `editing`, `production` and `delivery`.
 - A card requires `id`, `name`, `meaning`, `choose_when`, `switch_when`, `direction` and `check`. It can add `aliases`, `targets`, `levels`, `cues` and `checks`. Use lowercase ASCII words or digits separated by single hyphens for IDs. Names and aliases preserve normal English spelling.
 - Decision levels are `project`, `sequence`, `scene`, `shot` and `join`. List the levels at which selecting this choice changes the work. Card-level lists replace the book defaults.
-- `cues` maps an applicable target to an English example. Every card routed to `still` must provide a single-instant `still` cue. A card routed to both `still` and `video` must also supply a distinct `video` cue. For other destinations the reader uses an explicit cue when supplied or combines the main direction with destination guidance. Review defaults to the observable check.
-- `checks` refines the success condition for individual destinations. Every card routed to a still requires a `still` check that can be judged from one image. A motion check can depend on the passage of time. Other destinations use the main observable check unless they have an override.
+- `cues` maps an applicable target to an English example. Give each still target a single instant and each video target a change through time. For other destinations the reader uses an explicit cue when supplied or combines the main direction with destination guidance. Review defaults to the observable check.
+- `checks` refines the success condition for individual destinations. Each still check must be judged from one frame. Each video check identifies what to inspect during the take or at its join. Other destinations use the main observable check unless they have an override.
 - Targets are `brief`, `script`, `board`, `still`, `video`, `capture`, `audio`, `edit`, `delivery` and `review`. Use `capture` for an on-set instruction, `edit` for a timeline decision and `review` for an inspection. For an image prompt, include only what can be pictured in one instant.
 - The index has `schema_version` and `sections`. Each section maps English terms to a nonempty list of current IDs. Stable IDs take precedence in `show`. A compound index term can return several complete cards in a `choices` array. Use a single ID for a precise shot decision.
 
@@ -75,6 +75,7 @@ Run from the skill folder. Substitute the path of any installed Python 3.10+ int
 
 ```text
 python scripts/bank.py check
+python scripts/bank.py check --motion-coverage
 python scripts/bank.py topics
 python scripts/bank.py show rembrandt-lighting
 python scripts/bank.py show rembrandt-lighting --target video
@@ -88,5 +89,7 @@ The check rejects duplicate JSON keys or IDs, empty directing fields, invalid de
 ```text
 python scripts/bank.py --bank "../candidate/references/bank" --scope "../candidate/references/bank-scope.json" check
 ```
+
+Use `check --motion-coverage` for current bank changes, including in combination with `--baseline`. Every card eligible for video gets a dedicated motion cue and a check the filmmaker can apply over time. For a light, name what should happen to the shadow or highlight as the subject or camera moves. For a camera path, check a spatial landmark at the start and the landing. Retain the plain version 1 structural check for older banks.
 
 A successful structure check does not evaluate the filmmaking advice. For a lighting change, read one card as an operator planning the setup and one as a generator receiving only the visual result. For a narrative change, try turning the direction into an actual beat and test whether the audience could tell that anything changed. For a new schema version, update the reader, migrate the books and scope together, and test against a copy of the previous release before distribution.

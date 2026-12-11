@@ -38,6 +38,9 @@
       "cues": {
         "audio": "Record the target line for the same speaker and thought, keeping the stressed word inside the visible mouth-open interval.",
         "edit": "Align the target breath, stressed syllable and release to the observed line window, then listen at normal speed."
+      },
+      "checks": {
+        "audio": "Check the correct visible speaker, entrance, lip closure and final syllable against the approved target language recording."
       }
     },
     {
@@ -51,6 +54,9 @@
       "cues": {
         "audio": "Perform a light cloth rub and a short metal click separately, in time with the sleeve passing the latch.",
         "edit": "Place the first cloth contact at sleeve movement and align the separate click with the moment the latch seats."
+      },
+      "checks": {
+        "audio": "Play the contact at normal speed and verify that the transient belongs to the actual touch or release on screen."
       }
     },
     {
@@ -64,7 +70,14 @@
       "choose_when": "Cuts between angles need one credible room, street or field.",
       "switch_when": "For a subjective drop to silence, deliberately shape the departure from the bed.",
       "direction": "Carry the quiet workshop air beneath the changing close views.",
-      "check": "Room character stays consistent until the location changes."
+      "check": "Room character stays consistent until the location changes.",
+      "cues": {
+        "audio": "Choose generator ambience or a separate room or exterior bed. Establish the base sound before the action and maintain its location across the cut.",
+        "edit": "Carry the same location bed through the join unless the story intentionally changes acoustic space."
+      },
+      "checks": {
+        "audio": "Listen across the cut for a believable location bed without accidental speech, music or a repeated contact sound."
+      }
     },
     {
       "id": "sound-design",
@@ -144,6 +157,9 @@
       "cues": {
         "audio": "Leave all sound layers empty for the requested interval, including generated ambience and residual music.",
         "edit": "Mute or remove every track over the specified window and listen to the actual export for tails."
+      },
+      "checks": {
+        "audio": "Play the intended silent interval in the final mix and check the native clip track, music, effects and tails."
       }
     },
     {

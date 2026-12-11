@@ -32,7 +32,8 @@
         "video": "When the hand lifts the handle, maintain credible joint movement, weight and contact with the door."
       },
       "checks": {
-        "still": "Compare hand, handle, chair height and contact shadows against the same physical space."
+        "still": "Compare hand, handle, chair height and contact shadows against the same physical space.",
+        "video": "At contact and release the ordinary object keeps its weight, material and proportions across frames."
       }
     },
     {
@@ -52,7 +53,8 @@
         "video": "As the hand turns the paper, keep its grain attached to the sheet and move the window reflection according to the angle."
       },
       "checks": {
-        "still": "Check surface grain, reflections and contact points at the scale of the final image."
+        "still": "Check surface grain, reflections and contact points at the scale of the final image.",
+        "video": "Inspect moving reflections, fine edges and contact shadows as the view changes. They remain attached to the right surfaces."
       }
     },
     {
@@ -72,7 +74,8 @@
         "video": "Let the maker find the tool with an ordinary unhurried gesture. Keep the surroundings plausibly lived in."
       },
       "checks": {
-        "still": "The apron, window and work setting are consistent with an ordinary working day."
+        "still": "The apron, window and work setting are consistent with an ordinary working day.",
+        "video": "The small gesture and its recovery read as observed behavior under consistent available-looking light."
       }
     },
     {
@@ -91,7 +94,8 @@
         "video": "Stay with the uninterrupted action. Allow a small operator correction when the maker reaches unexpectedly."
       },
       "checks": {
-        "still": "The frame contains enough unforced environmental evidence to explain the observed work."
+        "still": "The frame contains enough unforced environmental evidence to explain the observed work.",
+        "video": "The camera reacts to the event while maintaining enough stable geography to understand what happened."
       }
     },
     {
@@ -111,7 +115,8 @@
         "video": "Follow the worker through uneven practical light while keeping the essential hand movement readable."
       },
       "checks": {
-        "still": "Wear and rough light establish the setting while the essential hand detail remains clear."
+        "still": "Wear and rough light establish the setting while the essential hand detail remains clear.",
+        "video": "Texture and rough camera response persist through motion without masking the decisive action."
       }
     },
     {
@@ -131,7 +136,8 @@
         "video": "The speaker raises the item into view and makes one small framing correction in a casual handheld shot."
       },
       "checks": {
-        "still": "The framing suggests a person filming themself and still includes the item they intend to show."
+        "still": "The framing suggests a person filming themself and still includes the item they intend to show.",
+        "video": "The handheld adjustment follows the person's intention and the subject is still recognizable when the phone settles."
       }
     },
     {
@@ -150,7 +156,8 @@
         "video": "Hold on the foreground hand until it opens, then let depth and the doorway guide our attention toward the reader."
       },
       "checks": {
-        "still": "The chosen light and depth direct attention from the hand to the reader."
+        "still": "The chosen light and depth direct attention from the hand to the reader.",
+        "video": "The chosen scale, light and camera movement guide the eye to the story event and leave a readable landing."
       }
     },
     {
@@ -169,7 +176,8 @@
         "video": "Maintain the empty gap until the first person crosses it in response to the news."
       },
       "checks": {
-        "still": "The bright face and empty intervening space make the relationship readable."
+        "still": "The bright face and empty intervening space make the relationship readable.",
+        "video": "The strongest contrast or change in framing coincides with the turning point and leaves time for the response."
       }
     },
     {
@@ -188,7 +196,8 @@
         "video": "Let the travelers cross slowly against the vast stable arch so their motion reveals the scale."
       },
       "checks": {
-        "still": "A person provides a recognizable scale reference against the much larger architecture."
+        "still": "A person provides a recognizable scale reference against the much larger architecture.",
+        "video": "A persistent scale reference survives the reveal from the near subject to the wider environment."
       }
     },
     {
@@ -207,7 +216,8 @@
         "video": "Rotate the product through one clean reveal, keeping the label legible and reflections controlled."
       },
       "checks": {
-        "still": "The edge, surface finish and approved mark survive the polished lighting treatment."
+        "still": "The edge, surface finish and approved mark survive the polished lighting treatment.",
+        "video": "Throughout the hero move, the product outline, approved mark and controlled highlight remain readable."
       }
     },
     {
@@ -226,7 +236,8 @@
         "video": "Let the clasp rotate slowly enough for one highlight to travel across the workmanship."
       },
       "checks": {
-        "still": "The fine highlight reveals the clasp workmanship and separates it from the dark fabric."
+        "still": "The fine highlight reveals the clasp workmanship and separates it from the dark fabric.",
+        "video": "Check the slow move at the reflective edge. The highlight travels deliberately while the craftsmanship remains visible."
       }
     },
     {
@@ -245,7 +256,8 @@
         "video": "The person sets the mug beside the newspaper and turns a page, keeping the familiar morning rhythm."
       },
       "checks": {
-        "still": "The ordinary action, props and room belong to the same usable situation."
+        "still": "The ordinary action, props and room belong to the same usable situation.",
+        "video": "The person's action remains plausible in the setting and naturally brings attention to the relevant object."
       }
     },
     {
@@ -264,7 +276,8 @@
         "video": "Let the bottle make one small turn against the seamless background while its base and label remain stable."
       },
       "checks": {
-        "still": "The outline, ground shadow and label stay clear against the controlled sweep."
+        "still": "The outline, ground shadow and label stay clear against the controlled sweep.",
+        "video": "The clean background, silhouette separation and product position hold through the showcase movement."
       }
     },
     {
@@ -280,7 +293,8 @@
         "video": "The model changes weight once so the garment's silhouette opens against the stairs."
       },
       "checks": {
-        "still": "The pose reveals the important seam and relates it to the stair geometry."
+        "still": "The pose reveals the important seam and relates it to the stair geometry.",
+        "video": "The change in pose or camera angle reveals the intended garment line without losing the defining construction details."
       }
     },
     {
@@ -300,7 +314,8 @@
         "video": "Hold the uncluttered frame while the thread gently tightens. The knot remains the only point of change."
       },
       "checks": {
-        "still": "The knot is easy to find and the empty surface reinforces that choice."
+        "still": "The knot is easy to find and the empty surface reinforces that choice.",
+        "video": "The one intended change draws attention without stray objects or background activity appearing during the hold."
       }
     },
     {
@@ -319,7 +334,8 @@
         "video": "Let the actor move through the layered patterns while a clear patch of light keeps the face easy to follow."
       },
       "checks": {
-        "still": "The face remains identifiable among the competing patterns and objects."
+        "still": "The face remains identifiable among the competing patterns and objects.",
+        "video": "At the busiest point the viewer can still track the principal moving shape through surrounding detail."
       }
     },
     {
@@ -338,7 +354,8 @@
         "video": "The hand moves the bowl along the rough table. Maintain the material textures and grounded contact."
       },
       "checks": {
-        "still": "Wood, linen and ceramic retain distinct material and wear characteristics."
+        "still": "Wood, linen and ceramic retain distinct material and wear characteristics.",
+        "video": "Weathering follows the object as it moves and stays consistent when a different surface enters light."
       }
     },
     {
@@ -357,7 +374,8 @@
         "video": "As the object turns, the same irregular stitch and tool mark remain anchored to its surface."
       },
       "checks": {
-        "still": "The handmade object's identifying irregularities appear at the specified locations."
+        "still": "The handmade object's identifying irregularities appear at the specified locations.",
+        "video": "Material seams and small irregularities travel with the object as it turns rather than crawling across it."
       }
     },
     {
@@ -373,7 +391,8 @@
         "video": "Anticipate the reach with a small backward lean, extend the arm and settle into a clean final pose."
       },
       "checks": {
-        "still": "The pose reads in silhouette and the hand outlines communicate the hesitation."
+        "still": "The pose reads in silhouette and the hand outlines communicate the hesitation.",
+        "video": "At the most exaggerated in-between pose the character remains recognizable and resolves into a readable silhouette."
       }
     },
     {
@@ -389,7 +408,8 @@
         "video": "Hold the gaze for a beat, then give the hand one clean decisive movement while preserving the drawn character design."
       },
       "checks": {
-        "still": "The eyes and character silhouette remain identifiable against the painted background."
+        "still": "The eyes and character silhouette remain identifiable against the painted background.",
+        "video": "The held pose, accented action and reaction keep screen direction, facial identity and the chosen timing rhythm."
       }
     },
     {
@@ -408,7 +428,8 @@
         "video": "Keep the ink line weight and halftone scale stable as the figure moves from one expressive pose to the next."
       },
       "checks": {
-        "still": "Contour weight and halftone preserve the focal feature at final display size."
+        "still": "Contour weight and halftone preserve the focal feature at final display size.",
+        "video": "Ink outlines, hatching and graphic shadows register to the moving forms through the decisive pose."
       }
     },
     {
@@ -424,7 +445,8 @@
         "video": "Move the blue ring over the base using clean silhouette changes and stable flat colors."
       },
       "checks": {
-        "still": "The hand, ring and base remain distinct through overlap and color alone."
+        "still": "The hand, ring and base remain distinct through overlap and color alone.",
+        "video": "Shapes remain clearly separated as layers overlap and the final graphic arrangement is legible."
       }
     },
     {
@@ -440,7 +462,8 @@
         "video": "Animate the pull with steady line weight and preserve the gap between the thread and fingers until contact."
       },
       "checks": {
-        "still": "The knot, fingertips and free thread can be followed through the linework."
+        "still": "The knot, fingertips and free thread can be followed through the linework.",
+        "video": "The important contour stays continuous around moving joints without unrelated strokes appearing or vanishing."
       }
     },
     {
@@ -456,7 +479,8 @@
         "video": "Keep the paper fixed and let washes drift subtly within the kite's silhouette as it lifts."
       },
       "checks": {
-        "still": "Color blooms stay compatible with the visible paper and the kite remains recognizable."
+        "still": "Color blooms stay compatible with the visible paper and the kite remains recognizable.",
+        "video": "Color washes follow the established forms through movement and the landing retains the intended soft edge."
       }
     },
     {
@@ -475,7 +499,8 @@
         "video": "Maintain the direction and scale of the brushwork as the hand withdraws from the letter."
       },
       "checks": {
-        "still": "Brush scale varies enough for the letter-hand contact to remain clear."
+        "still": "Brush scale varies enough for the letter-hand contact to remain clear.",
+        "video": "Brushwork retains its scale and attachment to moving forms instead of shimmering independently."
       }
     },
     {
@@ -494,7 +519,8 @@
         "video": "Move the paper arm at its hinge, keeping the layered order and the shadow attached to the cut edge."
       },
       "checks": {
-        "still": "Cut edges, layering and their small shadows agree on which piece sits above another."
+        "still": "Cut edges, layering and their small shadows agree on which piece sits above another.",
+        "video": "Fold lines and cut edges maintain the same physical connections as the piece turns or bends."
       }
     },
     {
@@ -513,7 +539,8 @@
         "video": "Draw the route of the ring one stroke at a time. Let a faint trace remain when the first mark is erased."
       },
       "checks": {
-        "still": "Both positions of the ring and the instructional gap are legible against the dusty board."
+        "still": "Both positions of the ring and the instructional gap are legible against the dusty board.",
+        "video": "New marks appear from the intended stroke and the existing diagram remains registered through the reveal."
       }
     },
     {
@@ -532,7 +559,8 @@
         "video": "Move the character along the same pixel grid. Keep sprite proportions and palette stable between frames."
       },
       "checks": {
-        "still": "The character and handle align to the same grid and their contact point can be located."
+        "still": "The character and handle align to the same grid and their contact point can be located.",
+        "video": "Moving sprites stay on a coherent pixel grid and hold their recognizable silhouette at the landing."
       }
     },
     {
@@ -551,7 +579,8 @@
         "video": "As the camera moves around the glass, let reflections and refractions change with the view while thickness persists."
       },
       "checks": {
-        "still": "The glass thickness, refraction and contact are consistent with the placed object."
+        "still": "The glass thickness, refraction and contact are consistent with the placed object.",
+        "video": "Reflections, contact and material response remain consistent with the invented object's geometry as it moves."
       }
     },
     {
@@ -567,7 +596,8 @@
         "video": "Preserve the solid character proportions as the hand makes a broad, legible gesture."
       },
       "checks": {
-        "still": "Simplified form and materials still describe a coherent solid character."
+        "still": "Simplified form and materials still describe a coherent solid character.",
+        "video": "The character's designed volumes and surface finish remain consistent through the turn and final pose."
       }
     },
     {
@@ -586,7 +616,8 @@
         "video": "As the object rotates, facet boundaries stay fixed on its surface and light shifts across their planes."
       },
       "checks": {
-        "still": "The important handle and notch remain readable within the faceted silhouette."
+        "still": "The important handle and notch remain readable within the faceted silhouette.",
+        "video": "Facets rotate with the mesh and their lighting changes with orientation without topology flicker."
       }
     },
     {
@@ -605,7 +636,8 @@
         "video": "Keep the parallel projection fixed as the worker walks between the bench and door."
       },
       "checks": {
-        "still": "The room and objects share the same parallel projection and consistent scale."
+        "still": "The room and objects share the same parallel projection and consistent scale.",
+        "video": "As elements travel, the chosen parallel axes and relative scale stay consistent across the plane."
       }
     },
     {
@@ -621,7 +653,8 @@
         "video": "As the arm bends, the flat shadow boundary moves with the form while the line weight stays consistent."
       },
       "checks": {
-        "still": "Shadow bands fall on the intended planes and the outline preserves the sleeve shape."
+        "still": "Shadow bands fall on the intended planes and the outline preserves the sleeve shape.",
+        "video": "Shadow bands move in response to the object's turn and stay on the correct planes at the landing."
       }
     },
     {
@@ -640,7 +673,8 @@
         "video": "Let the figure lift one arm with slight handmade variation. Fingerprints and clay volume stay coherent."
       },
       "checks": {
-        "still": "Finger impressions and rounded volume describe the same material across the figure."
+        "still": "Finger impressions and rounded volume describe the same material across the figure.",
+        "video": "The tactile surface remains attached during deformation and the sculpted features return to a coherent resting shape."
       }
     },
     {
@@ -660,7 +694,8 @@
         "video": "Move the tiny hinged door through one believable arc and let the miniature room stay stable around it."
       },
       "checks": {
-        "still": "Hinges, seams and proportions provide a consistent scale cue."
+        "still": "Hinges, seams and proportions provide a consistent scale cue.",
+        "video": "The scale cues, materials and movement rhythm continue to suggest the same miniature world."
       }
     },
     {
@@ -679,7 +714,8 @@
         "video": "Rotate the shell so the mesh reveals curvature without slipping relative to the geometry."
       },
       "checks": {
-        "still": "The mesh follows the shell's curvature and the visible front surface reads clearly."
+        "still": "The mesh follows the shell's curvature and the visible front surface reads clearly.",
+        "video": "Mesh edges stay connected through rotation and the silhouette agrees with the depicted geometry."
       }
     },
     {
@@ -698,7 +734,8 @@
         "video": "Let one drop slide off the tiny umbrella into the cup, keeping the playful rule consistent."
       },
       "checks": {
-        "still": "The disproportionate umbrella and ordinary cup form one understandable visual joke."
+        "still": "The disproportionate umbrella and ordinary cup form one understandable visual joke.",
+        "video": "The playful visual surprise follows its established rule and lands clearly enough to read the joke."
       }
     },
     {
@@ -717,7 +754,8 @@
         "video": "Move toward the doorway as the far room changes softly. Keep the chair as a stable orientation point."
       },
       "checks": {
-        "still": "The chair remains identifiable across the deliberately ambiguous spatial cues."
+        "still": "The chair remains identifiable across the deliberately ambiguous spatial cues.",
+        "video": "The intended drift in time or space is readable and the anchor motif stays recognizable across the transition."
       }
     },
     {
@@ -736,7 +774,8 @@
         "video": "The figure opens the freestanding door on the water. Its reflection responds coherently to the impossible action."
       },
       "checks": {
-        "still": "The impossible object placement is easy to locate and the reflection tells the same story."
+        "still": "The impossible object placement is easy to locate and the reflection tells the same story.",
+        "video": "The unexpected transformation occurs at the intended moment and preserves the visual anchor needed to follow it."
       }
     },
     {
@@ -755,7 +794,8 @@
         "video": "Let the nearest two shapes compress their gap, meet once and change the balance of the composition."
       },
       "checks": {
-        "still": "The shapes and spacing are distinct enough to communicate the intended visual tension."
+        "still": "The shapes and spacing are distinct enough to communicate the intended visual tension.",
+        "video": "The organizing color or shape relationship remains identifiable as the composition moves into its final state."
       }
     },
     {
@@ -774,7 +814,8 @@
         "video": "Introduce one brief localized displacement at the signal break, then restore the stable original geometry."
       },
       "checks": {
-        "still": "The localized displacement is visible while the hand and key detail can still be read."
+        "still": "The localized displacement is visible while the hand and key detail can still be read.",
+        "video": "The interruption lands on its intended beat and the subject or signal returns in the planned state."
       }
     },
     {
@@ -790,7 +831,8 @@
         "video": "The courier passes the kiosk. Its colored light moves across the coat according to the fixed screen position."
       },
       "checks": {
-        "still": "The worn kiosk, infrastructure and colored reflections describe a coherent street."
+        "still": "The worn kiosk, infrastructure and colored reflections describe a coherent street.",
+        "video": "Through the move, signs and practical light stay attached to the city geometry and the subject remains separated."
       }
     },
     {
@@ -806,7 +848,8 @@
         "video": "Turning the handwheel advances the visible linkage once. Each joint responds in a plausible order."
       },
       "checks": {
-        "still": "The visible linkage has a plausible mechanical connection to the handwheel."
+        "still": "The visible linkage has a plausible mechanical connection to the handwheel.",
+        "video": "Linked mechanical parts keep a believable relationship as their motion reveals the design."
       }
     },
     {
@@ -825,7 +868,8 @@
         "video": "The operator flips a real-looking switch and an analog display responds using the same design language."
       },
       "checks": {
-        "still": "Control surfaces and switches share the chosen period's design vocabulary."
+        "still": "Control surfaces and switches share the chosen period's design vocabulary.",
+        "video": "The period-specific shapes and future-facing function stay recognizable while the device operates."
       }
     },
     {
@@ -841,7 +885,8 @@
         "video": "The figure approaches the pale charm. Dark branches remain anchored while the charm provides a visual guide."
       },
       "checks": {
-        "still": "The figure silhouette and pale charm stay readable in the dark arch."
+        "still": "The figure silhouette and pale charm stay readable in the dark arch.",
+        "video": "The silhouette and story object remain distinguishable in the dark values through the action."
       }
     },
     {
@@ -860,7 +905,8 @@
         "video": "The occupant checks the repaired latch and portions the remaining supplies, revealing the world's conditions through use."
       },
       "checks": {
-        "still": "Repairs and rationed objects show something specific about how the occupants live."
+        "still": "Repairs and rationed objects show something specific about how the occupants live.",
+        "video": "Damage and wear remain registered to landmarks as the moving subject reveals a different part of the space."
       }
     },
     {
@@ -885,7 +931,8 @@
         "video": "Retain a consistent painted surface as the hand opens, with strokes following its new planes."
       },
       "checks": {
-        "still": "The painted impasto and thin folds distinguish the knuckles from the coat."
+        "still": "The painted impasto and thin folds distinguish the knuckles from the coat.",
+        "video": "The brush structure follows the moving planes and the final highlights remain anchored to those forms."
       }
     },
     {
@@ -911,7 +958,8 @@
         "video": "Keep the paper still as the pencil-drawn finger unfolds, preserving line hierarchy and hatch direction."
       },
       "checks": {
-        "still": "Hatching follows the finger's form and the knot has a legible contour."
+        "still": "Hatching follows the finger's form and the knot has a legible contour.",
+        "video": "Graphite contours and hatching track the gesture without boiling enough to obscure the final pose."
       }
     }
   ]

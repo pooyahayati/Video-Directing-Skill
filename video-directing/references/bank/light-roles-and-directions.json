@@ -30,7 +30,8 @@
         "video": "The maker leans toward the handle. The cheek grows brighter as it approaches the same left window. Keep the shadow rooted to that source."
       },
       "checks": {
-        "still": "Trace the nose and hand shadows back to the same window side."
+        "still": "Trace the nose and hand shadows back to the same window side.",
+        "video": "Across the subject's turn, the main shadow and dominant modeling remain consistent with the intended primary source."
       }
     },
     {
@@ -49,7 +50,8 @@
         "video": "As the subject looks down, the shadowed eye stays readable without losing the left-to-right modeling."
       },
       "checks": {
-        "still": "Check for detail in the far eye and a visible brightness difference between cheeks."
+        "still": "Check for detail in the far eye and a visible brightness difference between cheeks.",
+        "video": "Shadow-side detail remains readable at peak turn without becoming brighter than the established key."
       }
     },
     {
@@ -68,7 +70,8 @@
         "video": "The performer takes one small step toward the dark wall. The far cheek darkens while the near cheek keeps its window light."
       },
       "checks": {
-        "still": "The shadow cheek is deep while the near eye stays clear and the key retains its direction."
+        "still": "The shadow cheek is deep while the near eye stays clear and the key retains its direction.",
+        "video": "As the subject approaches the dark side, shadow depth increases plausibly while the important outline stays readable."
       }
     },
     {
@@ -88,7 +91,8 @@
         "video": "The reader steps between the window and camera. The glow remains behind the head as the shoulders settle."
       },
       "checks": {
-        "still": "The light reads as coming from behind the head and the face retains the agreed level of detail."
+        "still": "The light reads as coming from behind the head and the face retains the agreed level of detail.",
+        "video": "The lit contour stays on the source-facing rear edge through the turn and does not jump to the front."
       }
     },
     {
@@ -107,7 +111,8 @@
         "video": "As the shoulder turns, the slim highlight slides along its outer edge without spreading across the front of the jacket."
       },
       "checks": {
-        "still": "The bright line stays on the outer edge, leaving the jacket front distinct."
+        "still": "The bright line stays on the outer edge, leaving the jacket front distinct.",
+        "video": "A narrow edge persists or disappears with orientation and never detaches as the silhouette moves."
       }
     },
     {
@@ -126,7 +131,8 @@
         "video": "The head turns toward the desk. The rear-side highlight briefly picks up the cheekbone, then settles on the collar."
       },
       "checks": {
-        "still": "The highlight touches a cheek or shoulder plane from behind and to the side."
+        "still": "The highlight touches a cheek or shoulder plane from behind and to the side.",
+        "video": "The angled rear accent travels across the cheek or object in a way that follows the turn."
       }
     },
     {
@@ -142,7 +148,8 @@
         "video": "The subject lowers their head. The light travels over the crown and leaves the forehead at its previous brightness."
       },
       "checks": {
-        "still": "Individual curls separate at the top without a competing bright patch on the forehead."
+        "still": "Individual curls separate at the top without a competing bright patch on the forehead.",
+        "video": "The hair separates on its intended side as the head moves, with no bright patch drifting onto the background."
       }
     },
     {
@@ -158,7 +165,8 @@
         "video": "Keep the warm wall patch fixed while the subject crosses in front and uncovers it."
       },
       "checks": {
-        "still": "The pool belongs to the wall at the intended position and the subject keeps its own light."
+        "still": "The pool belongs to the wall at the intended position and the subject keeps its own light.",
+        "video": "A landmark on the set keeps its intended brightness and position while the foreground subject moves past."
       }
     },
     {
@@ -174,7 +182,8 @@
         "video": "As the fingers approach, the latch remains the brightest small detail until the hand briefly interrupts its gleam."
       },
       "checks": {
-        "still": "The eye lands on the latch without a brighter accidental accent nearby."
+        "still": "The eye lands on the latch without a brighter accidental accent nearby.",
+        "video": "The highlighted detail attracts attention at the planned moment and retains its surface shape when the subject moves."
       }
     },
     {
@@ -193,7 +202,8 @@
         "video": "When the actor raises their gaze, a small matching glint becomes visible in each eye without brightening both cheeks."
       },
       "checks": {
-        "still": "The eyes remain readable in the shadowed face and the added glint is restrained."
+        "still": "The eyes remain readable in the shadowed face and the added glint is restrained.",
+        "video": "The chosen eye stays readable through the glance and its small highlight changes plausibly with gaze."
       }
     },
     {
@@ -209,7 +219,8 @@
         "video": "As the gaze shifts toward the doorway, let the reflected window move naturally across the curved eye."
       },
       "checks": {
-        "still": "The reflection shape and location agree with the visible or established window."
+        "still": "The reflection shape and location agree with the visible or established window.",
+        "video": "Compare the eyes before and after the head turn. Reflections follow their curved surfaces and the same source."
       }
     },
     {
@@ -225,7 +236,8 @@
         "video": "As the walker crosses the courtyard shade, the cool base remains stable between brighter openings."
       },
       "checks": {
-        "still": "The underside of the table has plausible base illumination and soft contact shadows."
+        "still": "The underside of the table has plausible base illumination and soft contact shadows.",
+        "video": "The baseline level of the room remains consistent as the subject passes in and out of local sources."
       }
     },
     {
@@ -244,7 +256,8 @@
         "video": "The reader presses the lamp switch. The shade glows and the pool spreads over the envelope at that instant."
       },
       "checks": {
-        "still": "The lamp and its local warm pool occupy compatible positions."
+        "still": "The lamp and its local warm pool occupy compatible positions.",
+        "video": "The visible lamp and its illumination agree in timing, color and direction as the subject passes it."
       }
     },
     {
@@ -260,7 +273,8 @@
         "video": "The door opens wider. The stripe broadens across the sleeve from the direction of that same doorway."
       },
       "checks": {
-        "still": "The sleeve highlight and cast shadows can be traced to the pictured or established doorway."
+        "still": "The sleeve highlight and cast shadows can be traced to the pictured or established doorway.",
+        "video": "The change in illumination follows its story cause. Check the lit surface immediately before and after the source moves or opens."
       }
     },
     {
@@ -276,7 +290,8 @@
         "video": "As the notice is held up, its face stays turned toward the frontal light so the small handwriting remains legible."
       },
       "checks": {
-        "still": "The notice reads evenly and most of its cast shadow falls behind it."
+        "still": "The notice reads evenly and most of its cast shadow falls behind it.",
+        "video": "The near-frontal source keeps the chosen features legible as the subject rotates away and returns."
       }
     },
     {
@@ -295,7 +310,8 @@
         "video": "As the reader lifts their chin, hold the front-side direction and let the nose shadow shift down the far cheek."
       },
       "checks": {
-        "still": "Both eyes read while the cheek and nose have a coherent side-to-side gradation."
+        "still": "Both eyes read while the cheek and nose have a coherent side-to-side gradation.",
+        "video": "When the head turns, the modeled light and shadow shift smoothly across the planes facing the angled source."
       }
     },
     {
@@ -311,7 +327,8 @@
         "video": "The actor turns toward the side window. The previously dark cheek gradually receives more light."
       },
       "checks": {
-        "still": "The brightest facial plane faces the window and the opposite cheek carries the shadow."
+        "still": "The brightest facial plane faces the window and the opposite cheek carries the shadow.",
+        "video": "A rotating surface gains and loses a sculpting edge from the same world side, with the key texture readable at the reveal."
       }
     },
     {
@@ -330,7 +347,8 @@
         "video": "The paper slides beneath the fixed low source. Letters emerge in relief as they reach the bright strip."
       },
       "checks": {
-        "still": "Raised letter edges cast small consistent shadows on the paper."
+        "still": "Raised letter edges cast small consistent shadows on the paper.",
+        "video": "As the surface turns, small ridges gain thin, directional shadows. The reveal stays attached to the actual relief."
       }
     },
     {
@@ -349,7 +367,8 @@
         "video": "As the coat rotates, keep the rear shoulder brighter than the chest and let the cheek edge fall out of the beam."
       },
       "checks": {
-        "still": "The rear shoulder and part of the near contour catch the source while the chest stays quieter."
+        "still": "The rear shoulder and part of the near contour catch the source while the chest stays quieter.",
+        "video": "The rear-side highlight stays on the appropriate contour as the subject or camera changes angle."
       }
     },
     {
@@ -368,7 +387,8 @@
         "video": "The actor steps beneath the overhead source. The top of the head brightens before the chest."
       },
       "checks": {
-        "still": "The crown and shoulders receive light from above and the chin casts downward shadow."
+        "still": "The crown and shoulders receive light from above and the chin casts downward shadow.",
+        "video": "The moving brow, rim or raised hand casts downward shadows that follow its position beneath the source."
       }
     },
     {
@@ -388,7 +408,8 @@
         "video": "The actor lowers the lit phone from chin to chest. Its upward glow weakens while the background stays dark."
       },
       "checks": {
-        "still": "The brightest planes face the phone and the nose shadow angles upward."
+        "still": "The brightest planes face the phone and the nose shadow angles upward.",
+        "video": "Upward shadows change coherently with head or object motion and preserve the intended unusual source position."
       }
     },
     {
@@ -404,7 +425,8 @@
         "video": "Keep the two light directions fixed while the two readers lean in. Each remains separated from the background."
       },
       "checks": {
-        "still": "Each figure separates from the background and both source directions make sense across the table."
+        "still": "Each figure separates from the background and both source directions make sense across the table.",
+        "video": "Across the movement the two source directions remain distinguishable and the subject does not acquire a third wandering shadow."
       }
     },
     {
@@ -491,7 +513,8 @@
         "video": "Keep the upper light dominant while the subject lifts their face slightly. Lower fill softens the chin shadow without reversing its direction."
       },
       "checks": {
-        "still": "The upper reflection dominates and the chin keeps gentle downward modeling despite fill from below."
+        "still": "The upper reflection dominates and the chin keeps gentle downward modeling despite fill from below.",
+        "video": "During the allowed head movement, the downward key and lower fill keep the eyes clear and the chin shadow softly contained."
       }
     },
     {

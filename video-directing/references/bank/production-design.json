@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "group": "look",
+  "title": "Production design, locations and visual development",
+  "levels": [
+    "project",
+    "scene",
+    "shot"
+  ],
+  "targets": [
+    "brief",
+    "board"
+  ],
+  "guide": "Find the spatial or material fact that makes the beat possible. Confirm whether the location is real or invented, who owns each design choice, and what must match across camera positions. Lock delivery shape before making environment or board images. Open a card for the actual decision, then compare the selected design in the intended action.",
+  "cards": [
+    {
+      "id": "location-breakdown",
+      "name": "Location breakdown",
+      "meaning": "Extract the spatial requirements of an action from the chosen story.",
+      "choose_when": "A new place is needed and the story depends on what the character can see, reach or cross.",
+      "switch_when": "If an actual location is mandatory, survey its available views and fit the staging to its constraints.",
+      "direction": "For a missed delivery, list the doorway, line of sight to the street and shelf that can conceal the parcel. Mark which are shown in source photos.",
+      "check": "Every indispensable action has a reachable place or a stated missing view.",
+      "targets": [
+        "brief",
+        "script",
+        "board"
+      ],
+      "cues": {
+        "brief": "List the required sightline and ask which real doorway must be preserved.",
+        "script": "Let the door open onto an empty street before the character sees the parcel on the inner shelf.",
+        "board": "Draw the threshold and shelf in one orienting view before cutting closer."
+      },
+      "checks": {
+        "board": "The panel shows why the parcel can remain hidden from the first camera position."
+      }
+    },
+    {
+      "id": "location-treatment",
+      "name": "Location treatment comparison",
+      "meaning": "Compare workable settings for the same approved premise before committing resources.",
+      "choose_when": "Changing the space would change how the viewer reads the action.",
+      "switch_when": "If the filmmaker already fixed the location, compare staging choices within that location.",
+      "direction": "Show how a farewell at a crowded platform can be interrupted, while the same farewell in a quiet doorway can hold on the hands. Recommend one and record the choice.",
+      "check": "The filmmaker can name the chosen place, its dramatic effect and what it requires.",
+      "targets": [
+        "brief",
+        "board"
+      ],
+      "cues": {
+        "brief": "Offer the two places with a one-sentence audience consequence and the required reference for each.",
+        "board": "Sketch the same departing gesture at both distances, with one recognizable landmark in each."
+      },
+      "checks": {
+        "board": "A reader can see which version separates the characters and which keeps them close."
+      }
+    },
+    {
+      "id": "style-frame-comparison",
+      "name": "Style frame comparison",
+      "meaning": "Compare treatments using a representative frame of the same story event.",
+      "choose_when": "A filmmaker can describe the feeling but has not chosen a visual style.",
+      "switch_when": "If an approved look or brand frame already owns the treatment, use it as the reference.",
+      "direction": "Keep the hand, hinge and camera position. Compare a documentary window-lit frame with a flat ink illustration of the same reveal.",
+      "check": "The viewer can compare the look without having to imagine a different event.",
+      "targets": [
+        "brief",
+        "board",
+        "still",
+        "video"
+      ],
+      "cues": {
+        "brief": "Ask which treatment best supports the intended audience response and record the selected frame.",
+        "board": "Set two pictures of the same hand opening the lid beside each other.",
+        "still": "Draw the half-open lid with a single ink edge and a flat warm interior on cool paper.",
+        "video": "The lid opens along its inked hinge. The warm paper interior grows into view while the flat shadow stays attached to the lid."
+      },
+      "checks": {
+        "still": "The hand, hinge and opening are legible in this frame.",
+        "video": "At half-open and fully open positions the selected material, palette and edge treatment still match the approved frame."
+      }
+    },
+    {
+      "id": "set-floor-plan",
+      "name": "Set floor plan and camera axis",
+      "meaning": "A simplified overhead drawing locates fixed objects, subject travel, light sources and camera positions.",
+      "choose_when": "Several angles must describe one space or a moving subject passes a meaningful boundary.",
+      "switch_when": "For a single isolated insert with no spatial dependency, record the nearest landmark and light side.",
+      "direction": "Mark the window wall, the long bench and the aisle. Trace the walk to the vise and place both camera marks on the intended side of that path.",
+      "check": "A reader can reconstruct the next viewpoint and tell which wall supplies the light.",
+      "targets": [
+        "brief",
+        "board",
+        "capture"
+      ],
+      "cues": {
+        "board": "Draw an overhead diagram and pair it with the first eye-level picture. Mark the entrance, stopping point and window wall.",
+        "capture": "Check both camera positions against the actual doorway and ask a stand-in to walk the planned path."
+      },
+      "checks": {
+        "board": "The direction of travel and the visible side of the bench can be predicted from the map."
+      }
+    },
+    {
+      "id": "action-led-set-dressing",
+      "name": "Set dressing for action",
+      "meaning": "Choose and place furnishings, surfaces and objects to support a specific story event.",
+      "choose_when": "A location feels generic or a decisive movement has no clear physical cause.",
+      "switch_when": "If dressing hides evidence or obstructs the hand path, simplify the set first.",
+      "direction": "Against bare timber a blue screw is obvious. Dress a felt-lined tray with one brass divider so tilting it reveals the screw without a search through clutter.",
+      "check": "The relevant prop has a plausible starting place and a visible route to discovery.",
+      "targets": [
+        "script",
+        "board",
+        "still",
+        "video"
+      ],
+      "cues": {
+        "script": "A watchmaker tips the tray and the missing screw slides out from the divider.",
+        "board": "Draw the fingertip, the catching groove and the unobstructed slope between them.",
+        "still": "Place one blue screw at the inner foot of a brass divider on dark felt, with a finger poised below the near rim.",
+        "video": "The near rim rises. The screw rolls out from the divider across the felt and stops at the opposite lip."
+      },
+      "checks": {
+        "board": "The groove and the direction in which the screw can travel are both visible.",
+        "still": "The divider touches the tray and leaves the blue screw partly visible.",
+        "video": "The screw starts in the same groove, follows the downhill surface and stops against the physical lip."
+      }
+    },
+    {
+      "id": "environment-plate",
+      "name": "Environment reference plate",
+      "meaning": "A reusable view establishes a place's layout, material, light and scale for subsequent images.",
+      "choose_when": "A recurring room or exterior will be generated from different angles.",
+      "switch_when": "If the location is documented, use the authorized real wide view and request only missing coverage.",
+      "direction": "Build a picture of the workshop bench with the tall window on the rear wall, the chipped vise near the door and an open work area between them.",
+      "check": "The two landmarks and the light source can be recovered in a later view.",
+      "targets": [
+        "brief",
+        "board",
+        "still",
+        "video"
+      ],
+      "cues": {
+        "board": "Place the actor and action path over a copy of the approved wide reference to check what remains visible.",
+        "still": "Wide upright workshop view. The window sits above the back bench and a chipped vise is bolted to the door end. The work surface is clear between them.",
+        "video": "Track along the bench from the vise to the window. The near jaw crosses the distant sill faster and the window highlight stays on the same side of the tools."
+      },
+      "checks": {
+        "board": "The proposed camera sees both the starting landmark and the actor's destination.",
+        "still": "Both landmarks have a fixed position and the bench surface is available for the key action.",
+        "video": "At the start, middle and landing the vise stays bolted to the same end and the light continues to come from the window wall."
+      }
+    },
+    {
+      "id": "prop-continuity-reference",
+      "name": "Prop continuity reference",
+      "meaning": "Record the authoritative appearance and changing state of a story object.",
+      "choose_when": "An object recurs across shots or a hidden surface will become important.",
+      "switch_when": "If the critical side has no reference, obtain one or design coverage that keeps it unseen.",
+      "direction": "Photograph or draw the stamped face, chipped rim and handle angle. Record that the lid is closed at entry and loose at the cut.",
+      "check": "The matching features and permitted state change can be checked independently.",
+      "targets": [
+        "board",
+        "still",
+        "video",
+        "review"
+      ],
+      "cues": {
+        "board": "Show the handle at the same clock position on both sides of the action cut.",
+        "still": "Close view of the closed lid, with the approved chip at the handle side and the stamp partly visible.",
+        "video": "The handle turns one quarter turn and stops at the chip. Preserve the mark on the same piece as the lid loosens."
+      },
+      "checks": {
+        "board": "The hand is on the same side of the handle at the join.",
+        "still": "The chip and the stamp agree with the approved view.",
+        "video": "The chip travels with the lid through the turn and the object enters the next shot in its observed exit state."
+      }
+    },
+    {
+      "id": "thumbnail-storyboard",
+      "name": "Thumbnail storyboard",
+      "meaning": "Small sequential images show staging, framing and the change between shots before production.",
+      "choose_when": "A filmmaker needs to judge a full visual sequence or a critical cut.",
+      "switch_when": "For an explicit written-shot-list request, supply the written list. For a missing picture retain its pending status.",
+      "direction": "Draw the hand at the tray's edge, the tray tipped toward the window, then the screw caught at the lip. Label each actual picture with its shot ID and timing.",
+      "check": "A reviewer can point at the panel where orientation, attention or action goes wrong.",
+      "targets": [
+        "brief",
+        "board",
+        "review"
+      ],
+      "cues": {
+        "board": "Pair the start and landing pictures of the tilt. Under the second image mark the click that motivates the cut.",
+        "review": "Open the delivered file and compare the actual panel pictures, their IDs and the contact point at the cut."
+      },
+      "checks": {
+        "board": "Every shot has a viewable picture. The tilt and its landing are distinguishable without reading the full script."
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+# Deliver a visual storyboard
+
+For a full novice project, move from the approved script and output shape to a viewable board. For an explicit text-only shot list, deliver the requested list. Preserve an approved board when the user enters later in production.
+
+1. Stage each shot in delivery aspect. Use a permitted photo, an original scene-specific sketch or a generated panel. Show the character or object, their position relative to a landmark, scale, light side and the action at one instant. Even a rough drawing must let the viewer judge framing and where the subject is. Boxes of prose cannot show this.
+2. Give every shot at least one actual picture. Add an end or intermediate picture when a reveal, visible gesture, constrained endpoint or incoming cut depends on it. If two shots share a continuous frame, reuse the **same file** where appropriate. For a change of angle, draw the new view with the matched action or eyeline.
+3. Put the shot ID, edit interval, visible action, camera direction or lock, important sound and join beside the picture. Add arrows or a second image where the motion is ambiguous. Board thumbnails and final generator inputs may differ. Identify each by its real file and role.
+4. Deliver an accessible preview or file. Open it, count shots and inspect their order, aspect and critical joins. Ask which panel to revise or whether this specific board revision is approved. A camera, setting or timing change can also affect an adjacent panel. Only proceed to final generation inputs after approval or explicit delegation.
+5. If image generation is unavailable, use authorized existing images or draw actual rough panels locally. If no visual route is available, mark the board **pictures pending**, name the affected shots and the missing route, and provide their panel directions. A request to wait for approval remains active.
+
+## Package existing panel art offline
+
+The standard-library [board assembler](../scripts/storyboard.py) embeds local PNG, JPEG or WebP panel images in one HTML file that can be opened offline or printed. Draw or generate the art first. Put selected copies beside the plan or in a subfolder. The assembler reads a group of shot packets and uses only the fields needed to show the board. Duration values are seconds on the edit timeline. Supply native panel captions and action notes in the filmmaker's language. ISO language and direction are optional.
+
+```json
+{
+  "kind": "directing_plan",
+  "title": "Finding the screw · Board 1",
+  "language": "en",
+  "delivery_aspect": "9:16",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "edit_range_s": [0, 3],
+      "action": "Locked view. The hand tips the tray toward the window.",
+      "sound_note": "Felt scrapes against wood. Cut when the screw catches the light.",
+      "panels": [
+        {"file": "frames/tray-start.png", "label": "Start", "alt": "Fingers catch the near edge of a flat tray."},
+        {"file": "frames/tray-end.png", "label": "End", "alt": "The tilted tray reveals a blue screw against the brass divider."}
+      ]
+    }
+  ]
+}
+```
+
+With the selected files in place, run from the skill folder:
+
+```text
+python scripts/storyboard.py path/to/plan.json path/to/board.html
+```
+
+A missing image or malformed interval keeps the board pending. Other light-weight layouts, drawings or approved storyboard tools are equally usable if the filmmaker can open the actual pictures. [ScreenSkills on storyboard panels and shot continuity](https://www.screenskills.com/job-profiles/browse/animation/pre-production/storyboard-artist/)
