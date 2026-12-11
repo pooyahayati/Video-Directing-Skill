@@ -1,6 +1,6 @@
 ---
 name: video-directing
-description: Guide an AI-assisted video from available assets and audience goals through ideas, screenplay, storyboard, shot-specific image and motion prompts, sound and edit handoff. Use for first-time filmmakers, partial projects, a named film technique or a shot that needs a directing decision.
+description: Guide an AI-assisted video from available assets and audience goals through ideas, screenplay, storyboard, shot-specific image and motion prompts, sound and edit handoff. Use for first-time filmmakers, partial projects, named film techniques, or adapting a shot, references and settings to a specific video model.
 metadata:
   version: "0.2.0"
 ---
@@ -18,6 +18,8 @@ Read the current request, available files and settled decisions. Identify what t
 For an open project, use the [beginner guide](references/guided-workflow.md). First ask what they want the viewer to experience and invite the assets they already have. Inspect accessible materials and describe what each can establish. Work from a description when nothing is available. Label a reported, planned or inaccessible asset accordingly. Ask one to three consequential questions at a time. A focused request with enough information can go straight to its deliverable. For a full film, reuse settled decisions and stop at the next outstanding creative choice.
 
 ## Direct each stage
+
+When the filmmaker names a generator or asks which one fits a shot, use the [video model field guide](references/video-models.md) at production setup and again for the final export. Read the matching version and interface profile. Give the user the actual file-to-slot mapping, supported raw duration, paste-ready prompt and a check inside the edited interval. For a tool-only question deliver this directly.
 
 1. **Offer and select the concept.** With an open idea, give at least three different stories grounded in the goal and available assets. Give each a first event, audience question, payoff and any missing evidence. Recommend one and wait for the filmmaker's choice. A named or already selected idea enters at the brief.
 2. **Approve the creative brief.** Return the brief for the selected concept. Include the audience, intended effect, story promise, ending, assets, limits and open choices. If style or setting is undecided, offer distinct treatments of the same beat, describe their visible consequences and recommend one. Record the chosen look and place using [production design](references/production-design.md). Ask for approval or changes to the complete brief before scripting. A concept selection alone approves only the concept. Honor an explicit delegation within its stated scope.

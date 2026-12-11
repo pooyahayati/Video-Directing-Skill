@@ -18,6 +18,8 @@ If a file is private, describe the important part. Say which photo has the real 
 
 **Example.** If the tool gives you an eight-second clip, you can still use only the best one second. The director tells you how much the edit needs and how long a take to generate. The exact trim is chosen after watching it.
 
+**If your video tool is open.** Send the model name shown in its picker, whether you are in a website, app or local workflow, and the opening picture if you have one. A screenshot of its image slots and clip lengths is enough. Try “I see HappyWan in Runway and I have one photo. Which slot do I use for a three-second lift?” The director uses the [model field guide](video-models.md) to give you the file to attach, the settings to choose, the words to paste and the moment to check. Bring back that take or describe the first thing that changed incorrectly.
+
 **If pictures cannot be made yet.** The director can use available images, draw a rough board or explain which panel is pending and what will complete it. You can explicitly ask for a written shot list instead.
 
 **If a step does not fit.** If you already have a script, send it and ask for the shots. If you have real video, describe what each clip shows and how long it lasts. If you only need music, a dub, a prompt or an explanation of one technique, ask for that directly.

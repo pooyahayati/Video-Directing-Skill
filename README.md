@@ -16,6 +16,8 @@ With this message, expect the director to ask for the photo and clip, or for a s
 
 To try this checkout directly, open it in Codex and ask it to use `video-directing/SKILL.md` for your project.
 
+The [video model field guide](video-directing/references/video-models.md) is available in this checkout. To use it in another video project, copy the complete `video-directing/` folder from this checkout into that project's `.agents/skills/` directory. The published 0.2.0 archive predates the guide.
+
 ## Make your first video
 
 Tell the director who will watch, what you want them to see or feel, and what you already have. If you have no footage yet, a sentence is enough. If you already have a script or storyboard, send it and say which part you want help with.
@@ -33,6 +35,7 @@ Ask a practical question such as “How do I light clear glass against a dark ba
 | What you want to do | Guide |
 | --- | --- |
 | Know what to send and what happens next | [Your first video, step by step](video-directing/references/first-video.md) |
+| Know where a reference goes and what to paste in a particular video tool | [Video model field guide](video-directing/references/video-models.md). For example, ask “I use HappyWan in Runway and have one product photo. How do I set up this shot?” |
 | Follow one film from three ideas to a visual board and prompts | [One Last Drop, a worked beginner project](examples/one-last-drop/README.md) · [Download the offline example](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.2.0/one-last-drop-0.2.0.zip) |
 | Write a scene and turn it into shots and prompts | [Story and staging](video-directing/references/story-and-staging.md) · [Storyboards and shot prompts](video-directing/references/shot-packets.md) |
 | Design a missing location and deliver a board with actual pictures | [Production design](video-directing/references/production-design.md) · [Visual storyboard](video-directing/references/visual-storyboard.md) |

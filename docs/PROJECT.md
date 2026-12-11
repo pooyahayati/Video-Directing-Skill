@@ -30,6 +30,7 @@ For work across chats, the current skill asks the director to keep the confirmed
 | Project material | Maintained location |
 | --- | --- |
 | Entry rules, stages and handoffs for the AI director | [Skill instructions](../video-directing/SKILL.md) |
+| Model-specific inputs, prompt examples, settings and retired routes | [Video model field guide](../video-directing/references/video-models.md) and its dated provider profiles. This checkout adds the guide after the 0.2.0 release. |
 | What a beginner sends and receives at each stage | [Filmmaker walkthrough](../video-directing/references/first-video.md) and [instructions for the director](../video-directing/references/guided-workflow.md) |
 | Technique definitions, directing examples and acceptance checks | [Bank books](../video-directing/references/bank/) and [coverage index](../video-directing/references/bank-scope.json). Follow the [bank maintenance guide](../video-directing/references/bank-maintenance.md) when changing a card or alias. |
 | Locations, look selection and visual panel delivery | [Production design](../video-directing/references/production-design.md), [visual storyboard guide](../video-directing/references/visual-storyboard.md) and [offline panel assembler](../video-directing/scripts/storyboard.py) |

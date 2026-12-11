@@ -4,6 +4,8 @@ Start with the change the audience needs to notice. For a first visit to a works
 
 ## How to consult the bank
 
+When a named generator will make the shot, carry the selected card's observable cue and check into the [video model field guide](video-models.md). For example, a small change in reflection can be directed in the motion text while the model's real image slot supplies the opening composition.
+
 1. Locate the decision in the tables below. Open the relevant book or use the offline browser. Each book starts with guidance that applies to its cards.
 2. Read the card's meaning, reason to choose it, circumstances for switching, sample direction and observable check. Use its stable ID in working notes. An established name or alias also works for lookup.
 3. Match the recommendation to this moment, available assets and the user's explicit direction. Put the result in the screenplay, storyboard, image prompt, motion prompt, physical capture notes, edit or sound sheet according to its targets. Rewrite the sample with the actual subject, environment and action. One well-specified cue can carry a shot.
