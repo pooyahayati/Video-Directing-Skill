@@ -461,10 +461,12 @@
       "direction": "Use image A for the person's face, image B for the coat and image C only for the doorway layout.",
       "check": "Each reference influences its assigned feature without importing unrelated details.",
       "checks": {
-        "video": "Through the move the subject keeps the identity reference and the room keeps the geography reference, including at the landing."
+        "video": "Through the move the subject keeps the identity reference and the room keeps the geography reference, including at the landing.",
+        "board": "Each proposed upload controls a distinct ambiguity and the picture reads without reference labels."
       },
       "cues": {
-        "video": "Use the approved teapot for its spout and the room plate for the window. Slide across the table until the spout overlaps the sill."
+        "video": "Use the approved teapot for its spout and the room plate for the window. Slide across the table until the spout overlaps the sill.",
+        "board": "Separate the figure silhouette, jacket closure and doorway reference in the notes. Draw their combined pose as a story panel only."
       }
     },
     {
@@ -506,11 +508,15 @@
       ],
       "checks": {
         "video": "Compare the assigned speaker's visible closure and release on a marked syllable against the approved recording at normal speed.",
-        "audio": "The marked closure in the visible speaker agrees with the approved syllable and the next pause stays clear."
+        "audio": "The marked closure in the visible speaker agrees with the approved syllable and the next pause stays clear.",
+        "board": "The mouth remains visible during the anchor sound. The response belongs to the listener.",
+        "edit": "The visible mouth is closed at the pause and the full approved line is audible exactly once."
       },
       "cues": {
         "video": "Start the visible response on the recorded intake of breath, meet the lips on the marked consonant and keep the pause after the final word.",
-        "audio": "Identify the visible speaker, approved line, language, performance or recording, sync window and a distinct closure. Choose native audio, performance transfer or post according to the tool."
+        "audio": "Identify the visible speaker, approved line, language, performance or recording, sync window and a distinct closure. Choose native audio, performance transfer or post according to the tool.",
+        "board": "Mark the visible speaker, the first open mouth and one closing consonant against the recorded line. Keep the listener distinct.",
+        "edit": "Align the first mouth opening, stressed vowel and closure to the approved recording. Move a cutaway onto any unfixable tail only if permitted."
       }
     },
     {

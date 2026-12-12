@@ -129,10 +129,12 @@
       "direction": "Move one measured step toward the seated listener and stop when the eyes fill the upper frame.",
       "check": "Foreground shifts relative to background as the distance decreases.",
       "checks": {
-        "video": "Near edges shift against the background during the approach. Stop with the full story detail intact and hold it long enough to read."
+        "video": "The turn reveals the stamp before the camera closes the distance. Near edges shift against the background and every ray remains visible through the stop.",
+        "board": "The larger face reveals a reaction and the remaining door edge preserves direction."
       },
       "cues": {
-        "video": "Ease the camera toward the half-visible maker's stamp as the hand turns the cup. Settle when all rays are visible."
+        "video": "Begin at hand height with the cup and the maker in one frame. As the hand finishes its turn, ease forward on the newly exposed stamp. Let the rim widen against the soft background. Stop with every ray of the stamp inside the frame and hold the side-lit impression.",
+        "board": "Keep the child on one eye line. Mark the change from both shoulders and the door to just the face, settling before the blink."
       }
     },
     {
@@ -168,10 +170,14 @@
       "direction": "Slide right behind the books until the reader appears through the gap.",
       "check": "Foreground crosses faster than the far wall and the endpoint is clear.",
       "checks": {
-        "video": "Near and far landmarks slide at different rates. The move ends on the intended spatial relationship without rotating into a pan."
+        "video": "The near and far edges travel at different rates. The key stays planted and completely clear at the stop. The camera height stays level as the viewing position changes.",
+        "board": "Both panels retain the same bench and horizon. Only the second exposes the seat and the space beside it.",
+        "capture": "The edge moves faster than the far wall and the operator can stop without overshooting the hand."
       },
       "cues": {
-        "video": "Slide right along the counter until the foreground jar clears the missing key. Hold as its teeth appear."
+        "video": "Begin low at counter height with a dark foreground jar hiding the key. Track right parallel to the counter. Let the jar slip left faster than the tiles. Decelerate as the last tooth of the key catches a sliver of window light and hold the complete key in the gap.",
+        "board": "Pair the edge hiding the empty stool with the instant it clears the seat. The near piano edge travels left faster than the back wall as the camera moves right.",
+        "capture": "Mark a lateral start behind the jamb and stop when the hand clears it. Rehearse with the actual foreground distance."
       }
     },
     {
@@ -187,10 +193,12 @@
       "direction": "Track beside the bicycle until it reaches the open gate and let it move ahead.",
       "check": "Subject, travel direction and destination remain understandable.",
       "checks": {
-        "video": "The distance to the chosen subject remains purposeful throughout travel and its direction reads across background landmarks."
+        "video": "Verify a common speed change, believable wheel rotation and a single stop at the line. The hub never switches direction or jumps in size.",
+        "board": "The door changes position relative to the runner and the final look has space ahead."
       },
       "cues": {
-        "video": "Travel beside the bicycle at its pace until the front wheel reaches the painted line and both settle."
+        "video": "Travel parallel to the bicycle at axle height, keeping the front hub just left of center and space ahead. Fence posts stream behind it. When the rider brakes, slow with the wheel and settle as the tire touches the painted line. Leave the line bright and unobstructed.",
+        "board": "Draw the runner passing a lit doorway and the later instant she outruns the frame. Place the same doorway behind her in the second view."
       }
     },
     {

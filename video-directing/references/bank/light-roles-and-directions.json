@@ -67,11 +67,13 @@
       "check": "The shadow deepens without moving the key shadow.",
       "cues": {
         "still": "The cheek away from the window falls into a deep, clean shadow. The window-side eye remains bright.",
-        "video": "The performer takes one small step toward the dark wall. The far cheek darkens while the near cheek keeps its window light."
+        "video": "Hold a three-quarter close view. The performer leans toward the dark wall as the reply ends. Let the far cheek fall into a deeper shadow while the near cheek keeps its window light. Settle before the eyes lift, retaining one small catchlight.",
+        "board": "Place the lit cheek against the quiet wall. Deepen the far cheek without losing the narrow eye catchlight."
       },
       "checks": {
         "still": "The shadow cheek is deep while the near eye stays clear and the key retains its direction.",
-        "video": "As the subject approaches the dark side, shadow depth increases plausibly while the important outline stays readable."
+        "video": "Only the far cheek loses reflected light. The expression remains readable without a change in overall exposure or skin colour.",
+        "board": "The face separates from the wall without a new bright outline."
       }
     },
     {
@@ -253,11 +255,13 @@
       "check": "Visible source, color and falloff form a credible relationship.",
       "cues": {
         "still": "A table lamp is visible beside the envelope. Its warm pool reaches the paper and fades toward the wall.",
-        "video": "The reader presses the lamp switch. The shade glows and the pool spreads over the envelope at that instant."
+        "video": "Keep the desk lamp visible near the edge of frame. A hand pivots its shade toward the sealed envelope. The warm pool leaves the empty notebook, reaches the seal and stops. Hold the cool wall and the lamp base steady while the hand withdraws.",
+        "board": "Position a desk shade above the pool it creates. Keep the far book in cool room light until the shade turns."
       },
       "checks": {
         "still": "The lamp and its local warm pool occupy compatible positions.",
-        "video": "The visible lamp and its illumination agree in timing, color and direction as the subject passes it."
+        "video": "Watch the shade and the two surfaces together. The notebook dims as the seal becomes legible. The light stops with the shade and no second source appears.",
+        "board": "The visible fixture accounts for the direction and reach of the warm patch."
       }
     },
     {
@@ -270,11 +274,13 @@
       "check": "The apparent direction and color match a source the viewer can infer.",
       "cues": {
         "still": "A visible doorway at right admits a long stripe of light over the worker's sleeve. Shadows point back toward its opening.",
-        "video": "The door opens wider. The stripe broadens across the sleeve from the direction of that same doorway."
+        "video": "Start in a dim workshop with cool fill. As the door on screen right opens, its warm strip widens across the bench and catches the worker’s knuckles. The hand pauses. Keep the unlit wall at the same level as the door comes to rest.",
+        "board": "Show the passing bus masking the window and the matching band of shade on the desk. Leave the ceiling light unchanged."
       },
       "checks": {
         "still": "The sleeve highlight and cast shadows can be traced to the pictured or established doorway.",
-        "video": "The change in illumination follows its story cause. Check the lit surface immediately before and after the source moves or opens."
+        "video": "The change begins at the opening door, travels in the correct direction and ends when the door stops. The pause reads as a reaction to the new light.",
+        "board": "A viewer can point to the source of the change and one unaffected background area."
       }
     },
     {

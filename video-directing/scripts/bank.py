@@ -191,10 +191,12 @@ def load_questions(directory, entries):
     if not isinstance(questions, list) or not questions:
         raise CatalogError("expected a nonempty scene question list")
     for row in questions:
-        if not isinstance(row, dict) or set(row) - {"prefer"} != {"question", "signals", "choices"} or not has_text(row["question"]):
+        if not isinstance(row, dict) or set(row) - {"prefer", "exclude"} != {"question", "signals", "choices"} or not has_text(row["question"]):
             raise CatalogError("invalid scene question")
         if not isinstance(row["signals"], list) or not row["signals"]:
             raise CatalogError(f"missing word groups for {row['question']}")
+        if "exclude" in row:
+            check_strings(row["exclude"])
         for group in row["signals"]:
             check_strings(group)
         choices = row["choices"]
@@ -205,11 +207,25 @@ def load_questions(directory, entries):
     return questions
 
 
+def operational_query(words):
+    """Distinguish file operations and ordinary opening hours from scene design."""
+    return any(s in words for s in (
+        " opening hours ", " what time does ", " store hours ", " قیمت گوشی ",
+        " upload ", " uploading ", " بارگذاری ", " آپلود ", " ذخیره کنم ", " ذخیره کردن ",
+        " camera settings for ", " camera brands ", " equal parts ", " دو قسمت مساوی ",
+        " file format ", " file size ", " audio files together ", " save the file ",
+    ))
+
+
 def scene_choices(query, questions, target=None):
     """Match at least one whole phrase in every meaning group; prefer more specific matches."""
     words = " " + scene_words(query) + " "
+    if operational_query(words):
+        return {}
     found = {}
     for row in questions:
+        if any(has_signal(words, phrase) for phrase in row.get("exclude", [])):
+            continue
         sizes = [max((len(phrase.split()) for phrase in group if has_signal(words, phrase)), default=0)
                  for group in row["signals"]]
         if min(sizes) == 0:
@@ -342,7 +358,10 @@ def main():
             if score:
                 candidates.append((-score, tuple(-s for s in specificity), order, e.card["id"], e, reason))
         if not candidates:
-            print("No matches. Try a simpler term or browse topics.")
+            if operational_query(" " + scene_words(args.query) + " "):
+                print("No scene suggestion. Check the tool or file operation separately.")
+            else:
+                print("No matches. Describe one visible change, use a technique name or browse topics.")
             return 1
         for _, _, _, key, e, reason in sorted(candidates)[:args.limit]:
             print(f"{key} [{e.book}] {e.card['name']} — {reason or e.card['meaning']}")

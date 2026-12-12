@@ -37,10 +37,13 @@
       "check": "Speaker, meaning, timing, pronunciation and important lip closures fit the picture.",
       "cues": {
         "audio": "Record the target line for the same speaker and thought, keeping the stressed word inside the visible mouth-open interval.",
-        "edit": "Align the target breath, stressed syllable and release to the observed line window, then listen at normal speed."
+        "edit": "Align the target breath, stressed syllable and release to the observed line window, then listen at normal speed.",
+        "script": "Give the reader the speaker, addressee, intention and the exact approved words. Mark a breathing place before the final appeal."
       },
       "checks": {
-        "audio": "Check the correct visible speaker, entrance, lip closure and final syllable against the approved target language recording."
+        "audio": "Check the correct visible speaker, entrance, lip closure and final syllable against the approved target language recording.",
+        "script": "A timed read keeps the intended stress and the last word within the visible speaking window.",
+        "edit": "The entrance and last syllable both match. A residual mismatch is reported with its duration."
       }
     },
     {
@@ -184,10 +187,14 @@
       "direction": "Let the bell sound muffled behind the door, then clearer when the door opens.",
       "check": "A listener can infer the change of distance or obstruction.",
       "cues": {
-        "audio": "On the turn toward the speaker, let the crowd recede while the nearby voice and room tone stay present. Restore distance on the wider view."
+        "audio": "On the turn toward the speaker, let the crowd recede while the nearby voice and room tone stay present. Restore distance on the wider view.",
+        "script": "Outside, the rehearsal is muffled. As she opens the door a single recognizable voice emerges and she stops.",
+        "edit": "Carry the distant laughter up to the latch, then lower the direct sound as the door closes. Preserve a little room tone."
       },
       "checks": {
-        "audio": "With the picture hidden, the shift suggests a listening position. Every required word survives the change."
+        "audio": "With the picture hidden, the shift suggests a listening position. Every required word survives the change.",
+        "script": "The change of listening position explains the pause without dialogue.",
+        "edit": "The listener changes position at the same instant the sound changes distance."
       }
     },
     {

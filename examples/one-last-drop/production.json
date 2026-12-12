@@ -1,0 +1,256 @@
+{
+  "kind": "shot_handoff",
+  "version": 1,
+  "title": "یک چکه جا ماند",
+  "language": "fa",
+  "prompt_language": "en",
+  "brief": "فیلمی ۱۲ ثانیه‌ای برای خواهر کوچک فیلم‌ساز. قایق زرد پس از نخستین چکه زیر برگ باغچه پناه می‌برد و قطرهٔ دوم دوباره به همان نوک می‌رسد. سبک کاغذِ بریده.",
+  "proof": "اول نمای برخورد را با یک تصویر بساز. فقط اگر تماس و واکنش در یک ثانیه جا می‌شوند سراغ نمای باز برو.",
+  "storyboard_plan": "board-v1/plan.json",
+  "storyboard_file": "board-v1/storyboard.html",
+  "delivery": {
+    "aspect_ratio": "9:16",
+    "size": "1080 × 1920",
+    "duration_s": 12
+  },
+  "assets": {
+    "S01-start": {
+      "file": "production/images/S01-start.jpg"
+    },
+    "S02-start": {
+      "file": "production/images/S02-start.jpg"
+    },
+    "S02-end": {
+      "file": "production/images/S02-end.jpg"
+    },
+    "S03-start": {
+      "file": "production/images/S03-start.jpg"
+    },
+    "S03-end": {
+      "file": "production/images/S03-end.jpg"
+    }
+  },
+  "tools": {
+    "boat-frames": {
+      "label": "Google Cloud console · Veo 3.1 Standard",
+      "settings": "عمودی، هشت ثانیه، یک خروجی. صدای مولد را در تدوین خاموش کن.",
+      "lengths_s": [
+        8
+      ],
+      "slots": {
+        "first_frame": "Start",
+        "last_frame": "End"
+      },
+      "source": "https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-first-and-last-frames"
+    }
+  },
+  "shots": [
+    {
+      "shot_id": "S01",
+      "sequence_id": "SQ1",
+      "sequence_title": "پناه زیر برگ",
+      "title": "ضربهٔ اول",
+      "method": "image-to-video",
+      "method_reason": "یک عکس آغاز، قایق و جای قطره را مشخص می‌کند. فیلم پیش از بازگشت قایق به حالت صاف برش می‌خورد، پس کادر پایان را خالی بگذار.",
+      "edit_range_s": [
+        0,
+        1
+      ],
+      "generation_duration_s": 8,
+      "planned_source_range_s": [
+        0,
+        1
+      ],
+      "source_range_s": null,
+      "tool": "boat-frames",
+      "inputs": [
+        {
+          "asset": "S01-start",
+          "role": "first_frame",
+          "purpose": "قطره کمی بالای نوک راست قایق است. شکل قایق و جای برخورد را این قاب تعیین می‌کند.",
+          "approved_reference": "تصویر مستقل آمادهٔ تولید متناسب با طرح S01-A"
+        }
+      ],
+      "direction": {
+        "camera": "Hold the close camera still.",
+        "light": "Keep the soft light on the upper-left folds.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              1
+            ],
+            "action": "Give the single pale drop a brief pause above the yellow boat. Then let it fall straight onto the very tip of the bow on the viewer's right. Keep the fall, contact and first downward tilt close enough to read in one second. The hull dips as one folded piece just after contact."
+          },
+          {
+            "raw_s": [
+              1,
+              8
+            ],
+            "action": "Let the bow rise naturally and the small ripple spread."
+          }
+        ]
+      },
+      "join": {
+        "kind": "independent",
+        "note": "با قطره‌ای نزدیک نوک آغاز کن."
+      },
+      "audio_mode": "post",
+      "audio": "صدای آرام آب و یک «چِلپ» روی لحظهٔ تماس، در تدوین.",
+      "acceptance": "لحظهٔ تماس روی لبهٔ راست است. تا پایان یک‌ثانیهٔ انتخابی نوک باید پایین برود و درز تای کاغذ باید پیوسته بماند.",
+      "next": "در سرعت عادی، با انتخاب یک ثانیه که به پایین‌رفتن نوک می‌رسد، هم نزدیک‌شدن قطره و هم تماس دیده شود.",
+      "technique_ids": [
+        "close-up",
+        "locked-off-shot",
+        "soft-light"
+      ],
+      "technique_reason": "نمای نزدیک برای خواندن برخورد، قاب ثابت برای تشخیص چرخش و نور پخش از بالای چپ برای جدا ماندن دو سطح زرد."
+    },
+    {
+      "shot_id": "S02",
+      "sequence_id": "SQ1",
+      "sequence_title": "پناه زیر برگ",
+      "title": "زیر برگ",
+      "method": "first-last",
+      "method_reason": "نمای باز جای قایق و برگ را در یک قاب ثابت نشان می‌دهد. دو عکس، فاصلهٔ لغزش و محل توقف را مشخص می‌کنند.",
+      "edit_range_s": [
+        1,
+        6
+      ],
+      "generation_duration_s": 8,
+      "planned_source_range_s": [
+        0,
+        5
+      ],
+      "source_range_s": null,
+      "tool": "boat-frames",
+      "inputs": [
+        {
+          "asset": "S02-start",
+          "role": "first_frame",
+          "purpose": "همان شیرجهٔ نمای قبل، از نمای بازتر و همان سوی آب. قایق سمت چپ و زیر برگ هنوز خالی است.",
+          "approved_reference": "تصویر مستقل آمادهٔ تولید متناسب با طرح S02-A"
+        },
+        {
+          "asset": "S02-end",
+          "role": "last_frame",
+          "purpose": "قایق ثابت زیر برگ، با نوک راست دقیقاً پایین لبهٔ خمیده. این وضعیت به نمای بعد می‌رسد.",
+          "approved_reference": "تصویر مستقل آمادهٔ تولید متناسب با طرح S02-B"
+        }
+      ],
+      "direction": {
+        "camera": "Keep the wide camera still.",
+        "light": "Keep the soft upper-left light and the leaf shadow fixed. Preserve the paper folds.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              4.6
+            ],
+            "action": "Begin with the bow dipping to match the previous cut. Let it rise and glide from left to right into the leaf shadow. Slow to a stop with the right tip exactly below the pointed leaf by 4.6 seconds."
+          },
+          {
+            "raw_s": [
+              4.6,
+              8
+            ],
+            "action": "Hold the bow under the leaf tip. Keep the boat at rest."
+          }
+        ]
+      },
+      "join": {
+        "kind": "match-action",
+        "from": "S01",
+        "note": "انتهای یک‌ثانیهٔ منتخب، نوک رو به پایین است. آغاز نمای باز بعدی همان وضعیت، مسیر راست و نور از بالای چپ را دارد. بلافاصله پس از پایین رفتن نوک برش بزن."
+      },
+      "audio_mode": "post",
+      "audio": "صدای آرام آب بدون وقفه از برش عبور می‌کند.",
+      "acceptance": "شروع، نوکِ پایین‌رفته با خروج نمای اول هم‌فاز است. بعد قایق به‌راستی حرکت می‌کند و پیش از برش، نوک راست آن در امتداد لبهٔ برگ می‌ایستد.",
+      "next": "پنج ثانیهٔ پیوسته شامل بالا آمدن نوک، حرکت به راست و رسیدن به توقف انتخاب شود.",
+      "technique_ids": [
+        "wide-shot",
+        "locked-off-shot",
+        "soft-light"
+      ],
+      "technique_reason": "نمای باز مسیر چپ‌به‌راست را آشکار می‌کند. دوربین ثابت و نور یکدستِ سمت چپ جای لبهٔ برگ و سایه را مرجع می‌کنند.",
+      "endpoint": {
+        "at_s": 4.6,
+        "reason": "برش به قاب نزدیک وابسته به هم‌راستایی نوک و برگ است."
+      }
+    },
+    {
+      "shot_id": "S03",
+      "sequence_id": "SQ1",
+      "sequence_title": "پناه زیر برگ",
+      "title": "ضربهٔ دوم",
+      "method": "first-last",
+      "method_reason": "دو عکس قاب نزدیک را ثابت نگه می‌دارند تا مسیر قطره و آرام گرفتن قایق خوانا باشد.",
+      "edit_range_s": [
+        6,
+        12
+      ],
+      "generation_duration_s": 8,
+      "planned_source_range_s": [
+        0,
+        6
+      ],
+      "source_range_s": null,
+      "tool": "boat-frames",
+      "inputs": [
+        {
+          "asset": "S03-start",
+          "role": "first_frame",
+          "purpose": "قایق آرام، نوک زرد زیر لبهٔ برگ. دانهٔ کوچک آب هنوز روی سطح برگ است و در قاب نزدیک دیده می‌شود.",
+          "approved_reference": "تصویر مستقل آمادهٔ تولید متناسب با طرح S03-A"
+        },
+        {
+          "asset": "S03-end",
+          "role": "last_frame",
+          "purpose": "همان قاب، قایق صاف و قطره رفته است. موج کوچک باقی‌مانده پایان آرام را نشان می‌دهد.",
+          "approved_reference": "تصویر مستقل آمادهٔ تولید متناسب با طرح S03-D"
+        }
+      ],
+      "direction": {
+        "camera": "Hold the close camera still and keep the leaf tip and the boat's right tip sharp together.",
+        "light": "Keep the soft upper-left light and an unobstructed view of the landing.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              5
+            ],
+            "action": "After a short pause, the small bead on the green leaf slides to its pointed end and hangs there. The single drop detaches, falls straight down through the clear gap and touches the very tip of the yellow bow. Only then does the intact boat dip once and rise level again. Let this action finish in about five seconds, then hold on the settled boat."
+          },
+          {
+            "raw_s": [
+              5,
+              8
+            ],
+            "action": "Hold the level boat and let the last ripple settle."
+          }
+        ]
+      },
+      "join": {
+        "kind": "cut",
+        "from": "S02",
+        "note": "از قاب ثابتِ باز به قاب ثابت و نزدیک برش بزن. قایق توقف کرده و لبهٔ برگ بالای نوک راست است. قاب جدید همان وضعیت را از همان سو بزرگ‌تر نشان می‌دهد."
+      },
+      "audio_mode": "post",
+      "audio": "دومین «چِلپ» روی نخستین تماس در تدوین. صدای آرام آب تا پایان ادامه دارد.",
+      "acceptance": "در رها شدن و تماس، قطره در یک خط با نوک راست است. قایق بعد از تماس یک بار شیرجه می‌زند و پیش از پایان برمی‌گردد و صاف می‌ماند.",
+      "next": "شش ثانیهٔ پیوسته شامل مکث، حرکت قطره، تماس، یک بار شیرجه و مکث کوتاه آخر انتخاب شود.",
+      "technique_ids": [
+        "close-up",
+        "locked-off-shot",
+        "negative-space",
+        "deep-focus",
+        "soft-light"
+      ],
+      "technique_reason": "قاب نزدیک و ثابت، وضوحِ هم‌زمان دو نوک و فضای خالی میان آن‌ها مسیر قطره را قابل پیگیری می‌کنند. نور نرم بالای چپ تا پایان جای خود را حفظ می‌کند.",
+      "endpoint": {
+        "at_s": 5,
+        "reason": "پایان تأییدشده به قایقِ آرام و نبودن قطره وابسته است."
+      }
+    }
+  ]
+}

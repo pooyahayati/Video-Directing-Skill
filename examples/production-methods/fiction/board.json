@@ -16,11 +16,17 @@
         [
           "eyes shift",
           "gaze moves",
-          "eyes turn"
+          "eyes turn",
+          "eyes flick",
+          "gaze shifts"
         ],
         [
           "chin turns",
-          "head turns"
+          "head turns",
+          "turn of her chin",
+          "turn of his chin",
+          "turns her head",
+          "turns his head"
         ],
         [
           "to the right",
@@ -50,7 +56,13 @@
           "use": "story"
         }
       ],
-      "director_note": "قاب ثابت اجازه می‌دهد چرخش سر و توقف نگاه، جای درِ خارج از تصویر را معرفی کند."
+      "director_note": "قاب ثابت اجازه می‌دهد چرخش سر و توقف نگاه، جای درِ خارج از تصویر را معرفی کند.",
+      "locked_event": {
+        "subject": "the waiting character",
+        "action": "eyes lead the chin turn",
+        "screen_side": "right",
+        "target": "off-screen door"
+      }
     },
     {
       "shot_id": "S02",

@@ -53,10 +53,10 @@ class ProductionTests(unittest.TestCase):
         parser.feed(page)
         return page, parser.records
 
-    def add_input(self, key, role, content=None, **extra):
+    def add_input(self, key, role, content=None, suffix=".png", **extra):
         asset = {"request": "Use the reviewed source frame."}
         if content is not None:
-            filename = key + ".png"
+            filename = key + suffix
             (self.root / filename).write_bytes(content)
             asset = {"file": filename}
         self.plan["assets"][key] = {**asset, **extra}
@@ -144,12 +144,12 @@ class ProductionTests(unittest.TestCase):
         self.render()
 
     def test_real_footage_gets_operator_instructions_and_an_observed_trim(self):
-        self.add_input("recorded","source",b"fixture",duration_s=6)
+        self.add_input("recorded","source",b"fixture",duration_s=6,suffix=".mp4")
         for key in ("tool","generation_duration_s","direction","planned_source_range_s"):
             del self.shot[key]
         self.shot.update(method="footage",instruction="Cut on the actual filter change.",take="recorded",source_range_s=[1,4])
         _, blocks = self.render()
-        self.assertEqual(blocks["shot-1-text"],self.shot["instruction"])
+        self.assertEqual(blocks["shot-1-text"], self.shot["instruction"] + "\nSource trim, from 1 s up to but excluding 4 s.")
         self.assertIsNone(json.loads(blocks["shot-1-json"])["tool_profile"])
         self.shot["source_range_s"] = [5,8]
         with self.assertRaisesRegex(ValueError,"exceeds"):

@@ -94,7 +94,8 @@
         "board": "Use the same door-edge landmark in the setup and return view so the receipt's function reads."
       },
       "checks": {
-        "script": "The planted object is identifiable before the final use. The payoff resolves the same problem without a new explanation."
+        "script": "The planted object is identifiable before the final use. The payoff resolves the same problem without a new explanation.",
+        "board": "The second appearance explains the first without exposing the sender in advance."
       }
     },
     {

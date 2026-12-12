@@ -22,6 +22,12 @@ pre{font: .9rem/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflo
 <h2>$table_heading</h2><div class="table-wrap" tabindex="0"><table><thead><tr>$head</tr></thead><tbody>$rows</tbody></table></div>
 <h2>$cards_heading</h2>$cards</main>
 <script>
+let printClosed=[];
+addEventListener('beforeprint',()=>{
+  printClosed=Array.from(document.querySelectorAll('details.shot:not([open])'));
+  printClosed.forEach(shot=>shot.open=true);
+});
+addEventListener('afterprint',()=>{printClosed.forEach(shot=>shot.open=false);printClosed=[]});
 function openShot(hash){
   const node=document.getElementById(hash.slice(1));
   if(node&&node.matches('details.shot'))node.open=true;

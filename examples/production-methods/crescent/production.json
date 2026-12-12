@@ -1,0 +1,204 @@
+{
+  "kind": "shot_handoff",
+  "version": 1,
+  "title": "هلال روی لعاب",
+  "language": "fa",
+  "prompt_language": "en",
+  "brief": "تمرین معرفی تصویری فنجان خیالی در ۸ ثانیه. اول برجستگی هلال طلایی را کشف کن و بعد شکل کامل فنجان را ببین. اندازه و جهت دسته ثابت می‌ماند.",
+  "proof": "این تمرین از کنترل‌های فرضی استفاده می‌کند. ابتدا روی گوشی چک کن که سایهٔ مماس با هلال از خود نقش جدا دیده شود. اگر سایه فقط تغییر رنگ به نظر می‌رسد، قبل از تولید زاویهٔ نور را اصلاح کن.",
+  "delivery": {
+    "aspect_ratio": "16:9",
+    "size": "960 × 540",
+    "duration_s": 8,
+    "fps": 24
+  },
+  "storyboard_plan": "board.json",
+  "storyboard_file": "board.html",
+  "assets": {
+    "crescent-1": {
+      "file": "panels/1.jpg"
+    },
+    "crescent-4": {
+      "file": "panels/4.jpg"
+    }
+  },
+  "tools": {
+    "image-to-video": {
+      "label": "محیط فرضی تمرین · تصویر آغاز",
+      "settings": "برداشت ۶ ثانیه‌ای، افقی، ۲۴ فریم در ثانیه. عکس اول را بگذار. عکس دوم فقط برای مقایسه است.",
+      "source": "Simulated beginner control sheet in walkthrough.md. Verify the real interface separately.",
+      "lengths_s": [
+        6
+      ],
+      "slots": {
+        "first_frame": "Start"
+      },
+      "slot_limits": {
+        "first_frame": 1
+      }
+    },
+    "last-frame": {
+      "label": "محیط فرضی تمرین · فقط تصویر آخر",
+      "settings": "برداشت ۶ ثانیه‌ای، افقی، ۲۴ فریم در ثانیه. فقط اگر ابزار واقعاً جایگاه پایانِ مستقل دارد تصویر چهارم را در آن بگذار. در غیر این صورت روش تدوین را در راهنمای تمرین ببین.",
+      "source": "Simulated beginner control sheet in walkthrough.md. Verify the real interface separately.",
+      "lengths_s": [
+        6
+      ],
+      "slots": {
+        "last_frame": "End"
+      },
+      "slot_limits": {
+        "last_frame": 1
+      }
+    }
+  },
+  "shots": [
+    {
+      "shot_id": "S01",
+      "sequence_id": "SQ1",
+      "sequence_title": "هلال روی لعاب",
+      "title": "نور روی لبهٔ هلال",
+      "method": "image-to-video",
+      "method_reason": "تغییر در نور است و نیازی به تحمیل وضعیت نهایی ندارد. جابه‌جایی خود فنجان ممکن است نقش برجسته را عوض کند.",
+      "edit_range_s": [
+        0,
+        3
+      ],
+      "generation_duration_s": 6,
+      "planned_source_range_s": [
+        1,
+        4
+      ],
+      "source_range_s": null,
+      "tool": "image-to-video",
+      "inputs": [
+        {
+          "asset": "crescent-1",
+          "role": "first_frame",
+          "purpose": "نمای نزدیکِ لعاب، هلال و سایهٔ آغاز را با یک تصویر نگه می‌داریم."
+        }
+      ],
+      "direction": {
+        "camera": "Hold a tight, level macro view. Pin the gold crescent, fine blue speckles and rim to their original positions.",
+        "light": "A narrow warm source grazes from the upper left. Keep the opposite glaze deep teal and the top rim below clipping.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              1
+            ],
+            "action": "Hold the relief in shade. The cup remains still."
+          },
+          {
+            "raw_s": [
+              1,
+              3.25
+            ],
+            "action": "An off-camera flag moves aside. The soft shadow boundary travels left to right across the glaze, revealing a bright bevel and a short attached shadow below and right of the raised crescent."
+          },
+          {
+            "raw_s": [
+              3.25,
+              6
+            ],
+            "action": "Stop the sweep as the complete ridge reads. Hold the bevel and its narrow shadow together without changing exposure."
+          }
+        ]
+      },
+      "join": {
+        "kind": "independent",
+        "note": "روی شکل هلال بمان. در نمای بعدی همان شکل در همان قسمت قاب کوچک‌تر می‌شود."
+      },
+      "technique_ids": [
+        "dynamic-lighting",
+        "side-light",
+        "locked-off-shot"
+      ],
+      "technique_reason": "نور از پهلو نشان می‌دهد هلال از سطح جداست. نور روبه‌رو بافت را تخت می‌کند.",
+      "audio_mode": "post",
+      "audio": "فقط خش‌خش کوتاه کنار رفتن سایه‌بان در تدوین. صدا را پیش از مکث قطع کن.",
+      "acceptance": "لبه و سایه هر دو پیش از برش دیده شوند. نقطه‌های لعاب جابه‌جا نشوند و ضخامت هلال عوض نشود.",
+      "next": "فقط نمای نزدیکِ تاریک را بارگذاری کن. در نتیجه، حرکت مرز سایه را از حرکت خود شیء تشخیص بده."
+    },
+    {
+      "shot_id": "S02",
+      "sequence_id": "SQ1",
+      "sequence_title": "هلال روی لعاب",
+      "title": "پیدا شدن فنجان",
+      "method": "last-frame",
+      "method_reason": "پایان باید دقیقاً به تصویر کامل محصول برسد. شکل برگ‌ها در آغاز آزادی دارد. این حالت فرضی ورودی پایان مستقل دارد.",
+      "edit_range_s": [
+        3,
+        8
+      ],
+      "generation_duration_s": 6,
+      "planned_source_range_s": [
+        1,
+        6
+      ],
+      "source_range_s": null,
+      "tool": "last-frame",
+      "inputs": [
+        {
+          "asset": "crescent-4",
+          "role": "last_frame",
+          "purpose": "قاب کامل و نهاییِ مورد تأیید برای نمایش محصول. تصویر محو فقط طرح مسیر نگاه است."
+        }
+      ],
+      "direction": {
+        "camera": "Begin in a wider three-quarter view with a dark foreground sprig softly crossing the upper tip of the crescent. The whole blue cup sits on a wooden table, handle on screen right. Use the supplied frame as the final composition.",
+        "light": "Keep the warm key from upper left, the dark background and a narrow reflection along the handle. Preserve the speckled glaze.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              1
+            ],
+            "action": "Start with focus on the foreground leaves and the cup softly visible behind them."
+          },
+          {
+            "raw_s": [
+              1,
+              3
+            ],
+            "action": "Truck slightly right so the near leaves slide left faster than the cup and clear the gold crescent. Settle the camera with the complete handle visible."
+          },
+          {
+            "raw_s": [
+              3,
+              5
+            ],
+            "action": "With the camera still, shift focus once from the leaves to the raised crescent. Resolve the blue cup into the supplied final framing."
+          },
+          {
+            "raw_s": [
+              5,
+              6
+            ],
+            "action": "Hold the whole cup sharply in its final position. Keep the leaves soft outside its outline."
+          }
+        ]
+      },
+      "endpoint": {
+        "at_s": 5,
+        "min_frames": 24,
+        "reason": "برای شناخت محصول، یک ثانیهٔ آخر را با نمای کامل و واضح نگه دار."
+      },
+      "join": {
+        "kind": "cut",
+        "from": "S01",
+        "note": "با برش مستقیم از جزئیات به کل محصول برو. جهت نور و سمت باز هلال همان باشد. اگر برگ نقش را گم کرد، آن را کوتاه‌تر یا حذف کن."
+      },
+      "technique_ids": [
+        "truck-or-slide",
+        "rack-focus",
+        "parallax"
+      ],
+      "technique_reason": "در ابتدا اختلاف سرعت دو لایه، مانع را حذف می‌کند. سپس تغییر وضوح و توقف، نگاه را روی هلال نگه می‌دارند.",
+      "audio_mode": "post",
+      "audio": "صدای کوتاه عبور برگ در تدوین، سپس یک ثانیه آرامش. بدون موسیقی و گفتار.",
+      "acceptance": "دسته در راست و هلال روی بدنه ثابت بمانند. ۲۴ فریم انتهایی باید کامل و واضح باشند. اگر ابزار فقط در آخرین قاب به طرح رسید، مکث را با تصویر مصوب در تدوین بساز.",
+      "next": "قاب چهارم را فقط در جایگاه پایان بگذار. تطابق را یک ثانیه پیش از خروج بررسی کن."
+    }
+  ]
+}

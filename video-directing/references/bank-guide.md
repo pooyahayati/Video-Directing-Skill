@@ -56,6 +56,21 @@ python scripts/bank.py show cut-on-action --target edit
 
 Use the [creative review](creative-review.md) to turn the decision into a specific change and test it against adjacent shots.
 
+### When a question has more than one reading
+
+Separate software operations from craft. Answer a storage or upload question using the relevant interface guide. If the person also needs a reveal, search just that visual problem. Try the everyday phrasing and the destination first. If a suggestion conflicts with a locked choice, discard it. If the search misses, recast it as one observable event and open the closest book. A result list is a set of candidates, never a vote.
+
+| Novice problem | Compare | What decides |
+|---|---|---|
+| A shiny bottle hides its own name | reflective-product-lighting / negative-fill | Should a strip move to the edge, or should the print reflect a darker surface? |
+| Keep the frame still while the room changes | dynamic-lighting / motivated-lighting | What casts the moving shadow? Preserve exposure elsewhere. |
+| A gesture happens twice after a cut | action-continuity / cut-on-action | Is the source gesture inconsistent, or did the edit replay the same phase? |
+| A face or coat changes between views | prop-continuity-reference / blocking | What must match exactly and what can be protected by staging? |
+| A voice overruns the face | lip-sync / dubbing | Compare recorded closure timing with the intended performance before changing words. |
+| People see the ending but miss the reason | playable-action / silent-visual-payoff | Show the offer, then the response. A reader must be able to identify who acted first. |
+
+Use [visual direction](visual-direction.md) to turn a selected technique into the actual still, motion and review instructions.
+
 ## The four directing decisions
 
 Each card has a working level, such as a sequence, scene, shot or join between shots. Every still destination has a single-frame cue and check. Every video destination has a motion cue and its own temporal check, including techniques that apply only to moving images. For a selected destination the browser returns its cue, adaptation guidance, reason to use it, reason to switch and check. Use the full card when you want to compare destinations side by side. Hardware, editorial or sound-only decisions may have no image destination.

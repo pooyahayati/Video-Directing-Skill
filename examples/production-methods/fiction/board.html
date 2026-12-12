@@ -14,8 +14,9 @@ figcaption{font-size:.92rem;margin:.25rem 0}p{margin:.45rem 0}code,bdi{unicode-b
 .panel{position:relative}.arrow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #pictures-only:checked~main .annotation,#pictures-only:checked~dialog .annotation{display:none}
 body:has(#pictures-only:checked) h1{display:none}
-#pictures-only:checked~main{align-items:start}
-#pictures-only:checked~main .panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr))}
+#pictures-only:checked~main{align-items:start;grid-template-columns:minmax(0,1fr)}
+#pictures-only:checked~main .panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}
+@media screen and (max-width:36rem){body{padding:.75rem}section{padding:.55rem}.panels figure{flex-basis:100%}#pictures-only:checked~main .panels{grid-template-columns:minmax(0,1fr)}}
 main{margin-block-start:1rem}
 @media print{.view-choice,.view-choice+label{display:none}}
 @media print{body{padding:0;background:white}main{display:block}section{break-inside:avoid;margin-bottom:1rem}img{max-height:46vh}}
