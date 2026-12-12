@@ -77,6 +77,9 @@ def compose(plan_path):
     direction = plan.get("direction", "auto")
     if not isinstance(lang, str) or not re.fullmatch(r"[a-zA-Z0-9-]+", lang) or direction not in ("auto", "rtl", "ltr"):
         raise ValueError("invalid language or direction")
+    persian = lang.lower().split("-")[0] == "fa"
+    uses = ({"story": "برای فهم داستان", "compare": "برای تطبیق ظاهر", "upload": "برای بارگذاری در ابزار"}
+            if persian else {"story": "Story panel", "compare": "Visual comparison", "upload": "Upload to tool"})
     shots = plan.get("shots")
     if not isinstance(shots, list) or not shots:
         raise ValueError("provide at least one shot")
@@ -105,18 +108,25 @@ def compose(plan_path):
                 raise ValueError(f"{shot_id}: expected a panel object")
             image = panel_art(plan_path.parent, panel.get("file"), cache)
             alt, label = wording(panel, "alt"), wording(panel, "label")
-            figures.append(f'<figure><button class="panel" type="button" aria-haspopup="dialog"><img src="{image}" alt="{alt}"></button><figcaption>{label}</figcaption></figure>')
+            use = panel.get("use", "story")
+            if not isinstance(use, str) or use not in uses or ("slot" in panel and use != "upload"):
+                raise ValueError(f"{shot_id}: use story, compare or upload; a tool slot belongs to an upload")
+            purpose = uses[use]
+            if use == "upload":
+                purpose += f' · <bdi>{wording(panel, "slot")}</bdi>'
+            figures.append(f'<figure><button class="panel" type="button" aria-haspopup="dialog"><img src="{image}" alt="{alt}"></button>'
+                           f'<figcaption class="annotation">{label} · {purpose}</figcaption></figure>')
         time = f"{start:g}–{end:g} s"
-        if lang.lower().split("-")[0] == "fa":
+        if persian:
             time = f"{start:g} تا {end:g} ثانیه".translate(str.maketrans("0123456789.", "۰۱۲۳۴۵۶۷۸۹٫"))
         notes = [f'<p>{wording(shot, "action")}</p>']
-        for field in ("sound_note", "join"):
+        for field in ("director_note", "sound_note", "join"):
             if shot.get(field):
                 notes.append(f'<p>{wording(shot, field)}</p>')
-        sections.append(f'<section><h2><code dir="ltr">{shot_id}</code> · <bdi>{time}</bdi></h2>'
-                        f'<div class="panels">{"".join(figures)}</div>{"".join(notes)}</section>')
+        sections.append(f'<section><h2 class="annotation"><code dir="ltr">{shot_id}</code> · <bdi>{time}</bdi></h2>'
+                        f'<div class="panels">{"".join(figures)}</div><div class="annotation">{"".join(notes)}</div></section>')
     width, height = aspect.split(":")
-    persian = lang.lower().split("-")[0] == "fa"
+    pictures, notes_view = ("فقط تصاویر", "یادداشت‌های کارگردان") if persian else ("Pictures only", "Director’s notes")
     close, size, viewer = ("بستن", "اندازهٔ اصلی / جا دادن در صفحه", "نمای بزرگ پنل") if persian else ("Close", "Actual size / fit", "Enlarged panel")
     style = """
 *{box-sizing:border-box}body{max-width:76rem;margin:auto;padding:1.5rem;color:#242321;background:#faf9f6;font:17px/1.65 system-ui,Tahoma,sans-serif}
@@ -129,13 +139,22 @@ dialog{max-width:96vw;max-height:94vh;box-sizing:border-box;padding:.6rem;border
 dialog header{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-bottom:.5rem}dialog button{font:inherit;cursor:pointer}
 .enlarged{max-width:90vw;max-height:78vh;overflow:auto}.enlarged img{width:auto;height:auto;max-width:90vw;max-height:76vh;aspect-ratio:auto}.enlarged.native img{max-width:none;max-height:none}
 figcaption{font-size:.92rem;margin:.25rem 0}p{margin:.45rem 0}code,bdi{unicode-bidi:isolate}
+.view-choice{accent-color:#296459}.view-choice+label{display:inline-block;padding-block:.3rem;cursor:pointer;margin-inline-end:1rem}
+.view-choice:focus-visible+label{outline:2px solid #ac5a20}.view-choice:checked+label{font-weight:bold}
+#pictures-only:checked~main .annotation,#pictures-only:checked~dialog .annotation{display:none}
+#pictures-only:checked~main{align-items:start}
+#pictures-only:checked~main .panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr))}
+main{margin-block-start:1rem}
+@media print{.view-choice,.view-choice+label{display:none}}
 @media print{body{padding:0;background:white}main{display:block}section{break-inside:avoid;margin-bottom:1rem}img{max-height:46vh}}
 """
     return (f'<!doctype html><html lang="{lang}" dir="{direction}"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width, initial-scale=1"><title>{title}</title>'
             f'<style>:root{{--frame:{width}/{height}}}{style}</style></head>'
-            f'<body><h1>{title}</h1><main>{"".join(sections)}</main><dialog aria-label="{viewer}">'
-            f'<header><button id="close" type="button">{close}</button><button id="size" type="button">{size}</button><bdi id="caption"></bdi></header>'
+            f'<body><h1>{title}</h1><input class="view-choice" type="radio" name="board-view" id="pictures-only" aria-controls="storyboard" checked>'
+            f'<label for="pictures-only">{pictures}</label><input class="view-choice" type="radio" name="board-view" id="directors-notes" aria-controls="storyboard">'
+            f'<label for="directors-notes">{notes_view}</label><main id="storyboard">{"".join(sections)}</main><dialog aria-label="{viewer}">'
+            f'<header><button id="close" type="button">{close}</button><button id="size" type="button">{size}</button><bdi class="annotation" id="caption"></bdi></header>'
             '<div class="enlarged"></div></dialog><script>'
             'const modal=document.querySelector("dialog"),frame=modal.querySelector(".enlarged");'
             'document.addEventListener("click",event=>{const btn=event.target.closest(".panel");if(!btn)return;'

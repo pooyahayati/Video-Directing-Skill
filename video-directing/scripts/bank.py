@@ -13,6 +13,7 @@ TARGETS = {"brief", "script", "board", "still", "video", "capture", "audio", "ed
 GROUPS = {"narrative", "look", "camera", "editing", "production", "delivery"}
 LEVELS = {"project", "sequence", "scene", "shot", "join"}
 FIELDS = ("meaning", "choose_when", "switch_when", "direction", "check")
+QUERY_FILLER = frozenset("a an and are can could do does for how i in is it me my of on please shot should show that the to want we what when with you".split())
 ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 DESTINATIONS = {
     "brief": "Use the example to state the viewer outcome, production implication and reason to choose this approach.",
@@ -44,6 +45,20 @@ def unique_object(pairs):
 def normalized(value):
     text = unicodedata.normalize("NFKC", value).casefold()
     return " ".join(re.findall(r"[^\W_]+", text, flags=re.UNICODE))
+
+
+def scene_words(text):
+    return normalized(text.translate(str.maketrans("يك", "یک")))
+
+
+def has_signal(words, phrase):
+    phrase = scene_words(phrase)
+    if f" {phrase} " in words:
+        return True
+    if not re.search(r"[\u0600-\u06ff]", phrase) or len(phrase.split()[-1]) < 3:
+        return False
+    # Persian speakers often attach possession to the noun ("their hesitation").
+    return re.search(r" " + re.escape(phrase) + r"(?:م|ت|ش|مان|تان|شان|ی|ها|های|هایم|هایت|هایش) ", words) is not None
 
 
 def has_text(value):
@@ -165,6 +180,42 @@ def load_scope(path, entries):
     return terms
 
 
+def load_questions(directory, entries):
+    path = directory.parent / "scene-questions.json"
+    if not path.is_file() and directory.resolve() != BANK.resolve():
+        return []  # Older standalone banks only have a vocabulary index.
+    questions = json.loads(path.read_text(encoding="utf-8-sig"), object_pairs_hook=unique_object)
+    if not isinstance(questions, list) or not questions:
+        raise CatalogError("expected a nonempty scene question list")
+    for row in questions:
+        if not isinstance(row, dict) or set(row) != {"question", "signals", "choices"} or not has_text(row["question"]):
+            raise CatalogError("invalid scene question")
+        if not isinstance(row["signals"], list) or not row["signals"]:
+            raise CatalogError(f"missing word groups for {row['question']}")
+        for group in row["signals"]:
+            check_strings(group)
+        choices = row["choices"]
+        if not isinstance(choices, dict) or len(choices) < 2 or any(key not in entries or not has_text(reason) for key, reason in choices.items()):
+            raise CatalogError(f"scene question needs distinct known choices and reasons: {row['question']}")
+    return questions
+
+
+def scene_choices(query, questions):
+    """Match at least one whole phrase in every meaning group; prefer more specific matches."""
+    words = " " + scene_words(query) + " "
+    found = {}
+    for row in questions:
+        sizes = [max((len(phrase.split()) for phrase in group if has_signal(words, phrase)), default=0)
+                 for group in row["signals"]]
+        if min(sizes) == 0:
+            continue
+        specificity = (len(sizes), sum(sizes))
+        for order, (key, reason) in enumerate(row["choices"].items()):
+            if key not in found or specificity > found[key][0]:
+                found[key] = (specificity, order, reason)
+    return found
+
+
 def describe(entry, books, target=None):
     card, book = entry.card, books[entry.book]
     levels = card.get("levels", book.get("levels", []))
@@ -188,7 +239,11 @@ def rank(query, entry):
         return 80
     card = entry.card
     relevant = normalized(" ".join([*entry.names, entry.book, entry.group, card["meaning"], card["choose_when"]]))
-    return 40 if tokens <= set(relevant.split()) else 0
+    vocabulary = set(relevant.split())
+    if tokens <= vocabulary:
+        return 40
+    content = tokens - QUERY_FILLER
+    return 30 if content and content <= vocabulary else 0
 
 
 def main():
@@ -215,6 +270,7 @@ def main():
     if not terms and (args.scope or args.action == "check"):
         raise CatalogError(f"coverage index does not exist: {scope_path}")
     if args.action == "check":
+        load_questions(args.bank, entries)
         if args.motion_coverage:
             for entry in entries.values():
                 if "video" in entry.targets and any("video" not in entry.card.get(field, {}) for field in ("cues", "checks")):
@@ -261,18 +317,22 @@ def main():
         query = normalized(args.query)
         if not query or args.limit < 1:
             parser.error("search needs words and a positive limit")
+        choices = scene_choices(args.query, load_questions(args.bank, entries))
         candidates = []
         for e in entries.values():
             if args.group and e.group != args.group or args.target and args.target not in e.targets:
                 continue
             score = 100 if e.card["id"] in terms.get(query, []) else rank(query, e)
+            specificity, order, reason = choices.get(e.card["id"], ((0, 0), 0, ""))
+            if reason:
+                score = max(score, 90)
             if score:
-                candidates.append((-score, e.card["id"], e))
+                candidates.append((-score, -specificity[0], -specificity[1], order, e.card["id"], e, reason))
         if not candidates:
             print("No matches. Try a simpler term or browse topics.")
             return 1
-        for _, key, e in sorted(candidates)[:args.limit]:
-            print(f"{key} [{e.book}] {e.card['name']} — {e.card['meaning']}")
+        for _, _, _, _, key, e, reason in sorted(candidates)[:args.limit]:
+            print(f"{key} [{e.book}] {e.card['name']} — {reason or e.card['meaning']}")
     return 0
 
 

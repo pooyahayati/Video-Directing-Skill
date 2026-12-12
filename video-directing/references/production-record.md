@@ -1,6 +1,6 @@
 # Editable production record
 
-Create one UTF-8 JSON file in the film's folder. Keep reusable media under that folder. From the skill directory run `python scripts/production.py path/to/production.json path/to/production.html`. The output opens offline. The table and copyable prompts are derived from the same records. The HTML embeds the instructions and links to the local assets; keep the media when moving the package. Existing storyboards continue to use [the board assembler](visual-storyboard.md).
+Create one UTF-8 JSON file in the film's folder. Keep reusable media under that folder. From the skill directory run `python scripts/production.py path/to/production.json path/to/production.html`. The output opens offline. A beginner opens a shot to find the required inputs with their exact slots, tool settings and duration, the text to paste, the time to keep and the visible result to check. A missing input is named first. Capture and edit shots show work files and operator instructions. Other references and the expandable directing record stay separate. All views use the same shot record. The HTML embeds the instructions and links to the local assets; keep the media when moving the package. Existing storyboards continue to use [the board assembler](visual-storyboard.md).
 
 ## Small working example
 

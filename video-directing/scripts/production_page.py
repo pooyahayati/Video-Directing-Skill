@@ -21,6 +21,13 @@ LABELS = {
     "checktake": ("Check the result", "معیار بازبینی"), "next": ("Your next step", "قدم بعدی"),
     "proof": ("First trial", "اولین آزمون"), "boardlink": ("Open the picture storyboard", "باز کردن استوری‌بورد تصویری"),
     "prompt": ("Paste into the generator", "متن برای کادر پرامپت ابزار"), "instruction": ("Operator instruction", "دستور تدوین یا ضبط"),
+    "uploads": ("Attach these files to the named slots", "این فایل‌ها را در جایگاه مشخص‌شده بگذار"),
+    "no_uploads": ("This shot needs no uploads.", "این نما به بارگذاری فایل نیاز ندارد."),
+    "work_files": ("Files for the recording or edit", "فایل‌های لازم برای ضبط یا تدوین"),
+    "support": ("Other material and its purpose", "سایر منابع و کاربردشان"),
+    "keep": ("Use in the edit", "مدت استفاده در تدوین"), "settings": ("Choose in your tool", "در ابزار خود انتخاب کن"),
+    "draft_prompt": ("Motion prompt for after the input is ready", "پرامپت حرکت برای زمانی که ورودی آماده شد"),
+    "notes": ("Director’s notes and timed record", "یادداشت‌های کارگردان و برنامهٔ زمان‌بندی"),
     "json": ("Timed directing record (JSON)", "برنامهٔ ساخت‌یافتهٔ نما"), "techniques": ("Techniques", "انتخاب‌های کارگردانی"),
     "copy": ("Copy", "کپی"), "done": ("Copied", "کپی شد"), "selected": ("Text selected; copy it", "متن انتخاب شد؛ کپی کن"),
     "waiting": ("Needed before this shot", "پیش از اجرای این نما لازم است"), "ready": ("Inputs ready", "ورودی‌ها آماده‌اند"),
@@ -93,6 +100,9 @@ def render(plan, packets, root, output_dir):
                 result += note("new_still", f'<bdi>{escape(item["still_prompt"])}</bdi>')
         return result
 
+    def resource_list(items):
+        return '<ul class="assets">' + ''.join(f'<li>{resource(item, True)}</li>' for item in items) + '</ul>'
+
     rows, cards = [], []
     columns = ("sequence", "shot", "method", "raw", "planned", "actual", "edit", "resources")
     intro = []
@@ -109,8 +119,9 @@ def render(plan, packets, root, output_dir):
         method = label("edit_method" if shot["method"] == "edit" else shot["method"])
         resources = shot["resources"]
         short = "<br>".join(resource(item, False) for item in resources) or label("none")
-        review_only = {"board", "check", "post"} if shot["tool_profile"] else {"board", "check"}
-        delay = any("file" not in item and item["role"] not in review_only for item in resources)
+        tool = shot["tool_profile"]
+        review_only = {"board", "check", "post"} if tool else {"board", "check"}
+        missing = [item for item in resources if "file" not in item and item["role"] not in review_only]
         edit = shot["edit_range_s"]
         placed = num(edit[1]-edit[0]) + " · " + span(edit)
         reviewed = span(shot.get("source_range_s")) if shot.get("source_range_s") is not None else label("unreviewed")
@@ -118,30 +129,48 @@ def render(plan, packets, root, output_dir):
                num(shot["generation_duration_s"]) if shot["tool_profile"] else "—",
                span(shot.get("planned_source_range_s")), reviewed, placed, short]
         rows.append('<tr>'+''.join(f'<td>{cell}</td>' for cell in row)+'</tr>')
-        content = [note("why", escape(shot["method_reason"])), note("join", escape(shot["join"]["note"]))]
-        tool = shot["tool_profile"]
+        content = []
+        if missing:
+            requests = " · ".join(escape(item["request"]) for item in missing)
+            content.append('<div class="info pending">' + note("waiting", requests) + '</div>')
+        text_label = "instruction"
         if tool:
-            content.append(note("tool", f'<bdi>{escape(tool["label"])}</bdi> · {escape(tool["settings"])} · {num(shot["generation_duration_s"])} {label("seconds")}'))
-        content.append(f'<h3>{label("resources")}</h3>')
-        content.append('<ul class="assets">'+''.join(f'<li>{resource(item, True)}</li>' for item in resources)+'</ul>' if resources else f'<p>{label("none")}</p>')
+            text_label = "draft_prompt" if missing else "prompt"
+            content.append(note("settings", f'<bdi>{escape(tool["label"])}</bdi> · {escape(tool["settings"])}'))
+            content.append(note("raw", num(shot["generation_duration_s"])))
+        working = [item for item in resources if (item["slot"] if tool else item["role"] in {"source", "post"})]
+        supporting = [item for item in resources if item not in working]
+        if working:
+            content.append(f'<h3>{label("uploads" if tool else "work_files")}</h3>' + resource_list(working))
+        elif tool:
+            content.append(f'<p>{label("no_uploads")}</p>')
         if shot["empty_slots"]:
             content.append(note("empty", " · ".join(f'<bdi>{escape(s)}</bdi>' for s in shot["empty_slots"])))
+        content.append(copy_block(text_label, shot["operator_text"], block_id+"-text", prompt_lang if tool else lang))
+        content.append(note("keep", num(edit[1]-edit[0]) + " " + label("seconds")))
+        if shot.get("planned_source_range_s"):
+            content.append(note("planned", span(shot["planned_source_range_s"])))
+        content.append(note("checktake", escape(shot["acceptance"])))
+        content.append(note("sound", escape(shot["audio"])))
+        if supporting:
+            content.append(f'<h3>{label("support")}</h3>' + resource_list(supporting))
+        content.append('<div class="info">' + note("next", escape(shot["next"])) + '</div>')
+        content.append(f'<details class="direction"><summary>{label("notes")}</summary>')
+        content.extend([note("why", escape(shot["method_reason"])), note("join", escape(shot["join"]["note"]))])
         if shot.get("endpoint"):
             content.append(note("landing", num(shot["endpoint"]["at_s"]) + " · " + escape(shot["endpoint"]["reason"])))
         if shot.get("take"):
             content.append(note("take",asset_link(root, output_dir, plan["assets"][shot["take"]]["file"])+" · "+reviewed))
         if shot.get("retime_note"):
             content.append(note("retime",escape(shot["retime_note"])))
-        content += [note("sound",escape(shot["audio"])), note("checktake",escape(shot["acceptance"])),
-                    '<div class="info">'+note("next",escape(shot["next"]))+'</div>']
-        content.append(copy_block("prompt" if tool else "instruction",shot["operator_text"],block_id+"-text",prompt_lang if tool else lang))
         export = {"kind": "directing_plan", "delivery":plan["delivery"], **shot}
         content.append(copy_block("json",json.dumps(export,ensure_ascii=False,indent=2),block_id+"-json","en",True))
         choices = " · ".join(f'<code dir="ltr">{escape(cid)}</code>' for cid in shot["technique_ids"])
         if shot.get("technique_reason"):
             choices += " · " + escape(shot["technique_reason"])
         content.append(note("techniques", choices))
-        status = label("waiting" if delay else "ready")
+        content.append('</details>')
+        status = label("waiting" if missing else "ready")
         cards.append(f'<details class="shot" id="{block_id}"><summary>{title} · <small>{method} · {status}</small></summary><div class="body">{"".join(content)}</div></details>')
     delivery = plan["delivery"]
     format_text = (f'<bdi dir="ltr">{escape(delivery["aspect_ratio"])}</bdi> · <bdi>{escape(delivery["size"])}</bdi> · '

@@ -11,6 +11,14 @@ Use this when the approved concept needs a visual world, location or additional 
 5. Turn the approved setting into a reference with a stable ID. Record the action area, entry/exit, two landmarks, foreground and background, material and wear, time of day, source of light and its **set-relative** direction. Choose only details that change the story or continuity. For several camera positions, make a wide view or plan marking the subject path, camera side and practical light. Review the reference before deriving dependent views.
 6. For any new prop, wardrobe, background or character image give the asset ID, what it must show, the authoritative source for shape or identity, the feature free to design and one comparison check. Reuse an adequate original. Stage around an unseen critical detail or ask for it. Apply specific bank choices for framing, lighting and materials to the still prompt. Record the selected filename and version.
 
+## Carry story choices into the pictures
+
+For a recurring character, keep a short design note beside the approved reference. Record what the character wants in this scene, the physical behavior that gives it away, and what changes when they make their choice. Name the silhouette, garment or object that must match and the reference that establishes it. Translate that note into one drawable instant for a panel or still, then into a separate action for the motion prompt.
+
+Give the location one job in that action. A table between two sisters makes them reach across a gap. When one walks around it and sits beside the other, the new positions show a change in their relationship. A wide panel can establish the table and both chairs. A later close view can reuse the same wardrobe and window direction. For a tutorial the equivalent is the work area, the demonstrator's hand path and the result that has to remain visible.
+
+In the shot notes list which shots use each approved reference and what it controls. If the filmmaker changes the coat, revisit panels, still prompts and instructions showing it. A shot of an empty room can stay approved. One adequate photo can serve a single shot. Request an additional view only when the intended action exposes something the existing material cannot establish.
+
 ## Worked choice
 
 A watchmaker must find a dropped blue screw. An uncluttered white bench makes the search easy to follow but ends the discovery quickly. An old felt-lined tray lets the screw lodge against a brass divider, giving the worker a reason to tip the tray toward the window. Recommend the tray if the brief promises a discovery and confirm which bench the filmmaker wants.

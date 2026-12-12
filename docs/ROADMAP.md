@@ -1,6 +1,6 @@
 # Development roadmap
 
-Version 0.3.0 adds a model field guide, a per-shot production handoff and a playable screen tutorial. The next production test follows a first-time filmmaker and their returned generator footage through the edit. [Release 0.3.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.3.0) · [Project guide](PROJECT.md)
+Version 0.4.0 adds scene-question lookup, character and location guidance, and two ways to review a picture board. Each shot handoff gives the filmmaker the inputs and steps to use in their own tool. The next production test follows a first-time filmmaker and their returned footage through the edit. [Release 0.4.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.4.0) · [Project guide](PROJECT.md)
 
 The [One Last Drop sample](../examples/one-last-drop/README.md) exercises the concept, brief, visual approvals and per-shot prompt handoff with a simulated novice. The next pilot can start from that handoff and review returned footage or involve a first-time filmmaker in the full production.
 
@@ -8,7 +8,7 @@ The [four-project trial](../examples/production-methods/README.md) adds an eight
 
 ## Pilot a film with a first-time filmmaker
 
-A useful pilot would be a 20-second film about making a linocut print. The reveal happens when the printmaker lifts the paper. Start with a first-time filmmaker, source material they can share and the intended viewer. Agree on the tool for any missing shot. Use the existing skill to plan and assemble the film and note the first instruction that leaves the filmmaker unsure what to send or do.
+A useful pilot would be a 20-second film about making a linocut print. The reveal happens when the printmaker lifts the paper. Start with a first-time filmmaker, source material they can share and the intended viewer. Agree on the tool for any missing shot. Use the skill to direct the film. Have the filmmaker assemble the cut in their editor and record the first instruction that leaves them unsure what to send or do.
 
 A reviewable pilot includes the source inventory, chosen script, numbered storyboard, prompts actually used, selected takes and a playable cut. Watch the reveal at delivery size. Check the hand position, motif and light direction across adjoining shots, and compare the cut length with the brief. If a take needs a correction, keep its shot ID and record the one change that fixed it. The README cover illustrates the proposed subject. The pilot itself remains to be made.
 

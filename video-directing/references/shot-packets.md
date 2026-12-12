@@ -4,7 +4,7 @@
 
 For every sequence, identify its turning point. In edit order give each necessary shot a stable ID, approximate screen interval, purpose, source/method and an understandable panel. Place the subject in one instant, specifying pose, framing, key direction and the relevant surroundings. Add a middle or end panel if a single still cannot show the action or a join depends on its endpoint. For dialogue, mark eyelines and which character owns the reaction. In a full workflow, deliver and open the [visual storyboard](visual-storyboard.md) and ask the filmmaker to approve its revision. Keep a text-only request or a pending-image handoff clearly labeled. A storyboard thumbnail, an approved generation reference and a finished take can be different artifacts.
 
-Pick the proof shot first when identity, hand-object contact, a novel look or an uncertain model behavior determines several later shots. Direct one bounded trial if execution is authorized, review it and carry the useful decisions forward. A suggestion to use a tool does not authorize an upload or paid generation.
+Pick the proof shot first when identity, hand-object contact, a novel look or an uncertain model behavior determines several later shots. Give the filmmaker one test card naming the file, slot, duration, motion and visible pass condition. The filmmaker runs it in their video tool. If they return the result, use it to refine dependent shots.
 
 ## Choose a method
 
@@ -87,4 +87,4 @@ A null still prompt here means the available frame already meets the need. If th
 
 ## Review a take
 
-Compare the critical moment at entry, action, contact, exit and the join. Inspect identity, screen direction, setting, light side, deformation, unintended elements, audio and whether enough of the action survives the trim. Log shot/take ID, real file, observed defect/time, selected usable source range and one change for the next trial. If an issue falls outside the usable interval, trim rather than regenerating. When evidence is limited to a user's description, state the condition that would distinguish likely causes. A retry or rate limit alone is not a reason to submit a second paid job.
+Compare the critical moment at entry, action, contact, exit and the join. Inspect identity, screen direction, setting, light side, deformation, unintended elements, audio and whether enough of the action survives the trim. Log shot/take ID, real file, observed defect/time, selected usable source range and one change for the next trial. If an issue falls outside the usable interval, trim rather than regenerating. When evidence is limited to a user's description, state the condition that would distinguish likely causes. Give the filmmaker the smallest useful revision and let them decide whether to run another take.

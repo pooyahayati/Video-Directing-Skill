@@ -23,10 +23,14 @@ class Images(HTMLParser):
     def __init__(self):
         super().__init__()
         self.sources = []
+        self.views = {}
 
     def handle_starttag(self, tag, attrs):
         if tag == "img":
             self.sources.append(dict(attrs))
+        if tag == "input" and dict(attrs).get("name") == "board-view":
+            control = dict(attrs)
+            self.views[control["id"]] = "checked" in control
 
 
 class StoryboardTests(unittest.TestCase):
@@ -54,6 +58,7 @@ class StoryboardTests(unittest.TestCase):
         page = self.output.read_text(encoding="utf-8")
         images = Images()
         images.feed(page)
+        self.assertEqual(images.views, {"pictures-only": True, "directors-notes": False})
         self.assertEqual(len(images.sources), 3)
         for img in images.sources:
             self.assertEqual(base64.b64decode(img["src"].split(",", 1)[1]), PNG)
@@ -86,8 +91,44 @@ class StoryboardTests(unittest.TestCase):
             self.assertNotEqual(self.render().returncode, 0)
         self.assertFalse(self.output.exists())
 
+    def test_only_a_declared_upload_has_a_tool_slot(self):
+        self.shot["director_note"] = "Hold until the edge is clear."
+        self.shot["panels"] = [
+            dict(self.panel, use="upload", slot="Opening <image>"),
+            dict(self.panel, use="compare"),
+            self.panel,  # Existing story panels remain usable.
+        ]
+        result = self.render()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        document = self.output.read_text(encoding="utf-8")
+        self.assertEqual(document.count("Opening &lt;image&gt;"), 1)
+        self.assertIn(self.shot["director_note"], document)
+        self.assertIn("Visual comparison", document)
+        self.assertIn("Story panel", document)
+        for invalid in (dict(self.panel, use="upload"), dict(self.panel, use="compare", slot="Start")):
+            self.shot["panels"] = [invalid]
+            self.assertNotEqual(self.render().returncode, 0)
+            self.assertEqual(self.output.read_text(encoding="utf-8"), document)
+
 
 class BankTests(unittest.TestCase):
+    def test_everyday_queries_offer_applicable_choices(self):
+        cases = [
+            ("می‌خواهم تردیدش بدون حرف دیده شود", "board", {"playable-action", "prop-business"}),
+            ("دختر لحظه آخر منصرف می‌شود", "script", {"playable-action", "prop-business"}),
+            ("دستش به در می‌رسه ولی لحظهٔ آخر پشیمون می‌شه. چطور بی‌دیالوگ نشونش بدم؟", "board", {"playable-action", "prop-business"}),
+            ("I want a first-time viewer to see whether it worked", "board", {"comparative-narrative", "demonstration-with-evidence"}),
+            ("show a hand losing contact with a ticket", "video", {"hand-object-contact", "action-continuity"}),
+            ("reveal a clue without moving the camera", "video", {"reveal-by-occlusion", "rack-focus"}),
+            ("a character keeps waiting without saying a word", "script", {"silent-visual-payoff", "reaction-beat"}),
+        ]
+        for phrase, target, expected in cases:
+            with self.subTest(phrase=phrase):
+                result = run_tool("bank.py", "search", phrase, "--target", target, "--limit", 2)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertEqual({line.split()[0] for line in result.stdout.splitlines()}, expected)
+        self.assertEqual(run_tool("bank.py", "search", "xyzqvw").returncode, 1)
+
     def test_video_coverage_and_destination_lookup(self):
         result = run_tool("bank.py", "check", "--motion-coverage")
         self.assertEqual(result.returncode, 0, result.stderr)

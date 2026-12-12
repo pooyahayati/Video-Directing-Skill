@@ -80,11 +80,18 @@ class ProductionTests(unittest.TestCase):
         self.tool["slots"] = {"first_frame":"Start", "last_frame":"End"}
         self.add_input("opening","first_frame",b"fixture")
         self.add_input("detail","check",b"fixture")
-        _, blocks = self.render()
+        page, blocks = self.render()
         packet = json.loads(blocks["shot-1-json"])
         self.assertEqual(packet["empty_slots"],["End"])
         self.assertIsNone(packet["resources"][1]["slot"])
         self.assertNotIn("detail.png",blocks["shot-1-text"])
+        card = page.split('<details class="shot"', 1)[1]
+        uploads, supporting = re.findall(r'<ul class="assets">(.*?)</ul>', card, re.S)
+        self.assertIn("opening.png", uploads)
+        self.assertNotIn("detail.png", uploads)
+        self.assertIn("detail.png", supporting)
+        self.assertLess(card.index('id="shot-1-text"'), card.index('<details class="direction"'))
+        self.assertLess(card.index(self.shot["acceptance"]), card.index('<details class="direction"'))
 
     def test_endpoint_only_when_the_mode_accepts_it_and_the_edit_keeps_it(self):
         self.shot["method"] = "first-last"

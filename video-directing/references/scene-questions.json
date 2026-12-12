@@ -1,0 +1,93 @@
+[
+  {
+    "question": "How do I show hesitation without a line?",
+    "signals": [["hesitate", "hesitates", "hesitation", "hesitating", "second thoughts", "changes her mind", "changes his mind", "change their mind", "backs out", "unsure whether", "thinks twice", "تردید", "مکث دست", "دو دل", "دودل", "مردد", "منصرف", "پشیمان", "پشیمون", "دلش نمیاد", "دست دست"]],
+    "choices": {
+      "playable-action": "Keep the camera on a hand that starts a commitment, stops and withdraws. Choose this when the decision itself is the story.",
+      "prop-business": "Let the character put the envelope back in a pocket or set a second cup away. Choose this when a changed object state should carry the consequence into the next shot.",
+      "hand-object-contact": "Stay on the fingertips as they approach the slot and retreat with the envelope. Keep contact readable when the hand is the whole performance.",
+      "reaction-shot": "Hold on a listener who inhales to answer, closes their mouth and looks away. Use the face when the decision can be read without the object."
+    }
+  },
+  {
+    "question": "How can the viewer feel someone is still waiting?",
+    "signals": [["waiting", "keeps waiting", "still waits", "waits for", "منتظر", "انتظار"]],
+    "choices": {
+      "silent-visual-payoff": "Return to the untouched second cup after a visitor passes. Use the unresolved object to let the viewer discover the absence.",
+      "reaction-beat": "Stay on the listener as their hopeful glance drops. Use the reaction when their changing expectation matters most.",
+      "eyeline-match": "Follow a glance to the empty doorway and return to the same waiting face. Use the cut when the empty space carries the answer."
+    }
+  },
+  {
+    "question": "How do I show a hand letting go of an object?",
+    "signals": [["hand", "finger", "grip", "دست", "انگشت"], ["let go", "lets go", "letting go", "releases", "release", "losing contact", "leaves", "رها", "ول", "جدا", "کنار می کشد"]],
+    "choices": {
+      "hand-object-contact": "Hold one angle through the grip, release and first unsupported movement so the cause reads clearly.",
+      "action-continuity": "For a change of angle, match the same release phase and object direction across the cut."
+    }
+  },
+  {
+    "question": "How can I reveal a clue with a stationary camera?",
+    "signals": [["clue", "reveal", "uncover", "سرنخ", "آشکار", "کشف"], ["without moving", "camera still", "camera fixed", "camera stays", "static camera", "locked camera", "fixed camera", "stationary", "دوربین ثابت", "بدون حرکت دوربین", "تکان نخورد", "بدون حرکت دادن دوربین"]],
+    "choices": {
+      "reveal-by-occlusion": "Have a foreground object move aside. Choose this when a person's action should uncover the clue.",
+      "rack-focus": "Keep both depth planes in the composition and shift focus onto the clue. Choose this when attention changes while the objects stay still."
+    }
+  },
+  {
+    "question": "How can the audience know something first?",
+    "signals": [["audience", "viewer", "مخاطب", "تماشاگر", "بیننده"], ["before the character", "before she", "before he", "before they", "knows before", "first to know", "knows first", "know first", "finds out first", "sees it first", "ahead of", "زودتر", "اول بفهمد", "پیش از شخصیت"]],
+    "choices": {
+      "dramatic-irony": "Show the missing key behind the character before they look for it. Let the audience anticipate the mistake.",
+      "offscreen-action": "Let the audience hear the returning train while the character still faces the empty track. Use this when sound is part of the brief."
+    }
+  },
+  {
+    "question": "How can a learner tell the action worked?",
+    "signals": [["show", "see", "tell", "prove", "verify", "check", "learner", "آموزش", "بفهم", "ببیند", "ببین", "نشان", "ثابت"], ["worked", "works", "succeeded", "result", "correctly", "نتیجه", "درست کار", "موفق", "درست شد"]],
+    "choices": {
+      "demonstration-with-evidence": "Show the attempt and a readable success indicator in the same context. Use this when the viewer will repeat the steps.",
+      "comparative-narrative": "Set the old and new states side by side under the same conditions. Use this when their difference is the lesson."
+    }
+  },
+  {
+    "question": "How do I show who is speaking or listening?",
+    "signals": [["who", "which", "کدام", "کی", "چه کسی", "کیه"], ["speaks", "speaking", "listening", "talking", "گوینده", "حرف", "صحبت", "گوش"]],
+    "choices": {
+      "eyeline-match": "Introduce the speaker and follow the listener's glance across a consistent axis. Choose this when the space is unfamiliar.",
+      "reaction-beat": "Show the listener absorbing a particular word before answering. Choose this when the emotional response is the point."
+    }
+  },
+  {
+    "question": "How can the room show a relationship changing?",
+    "signals": [["room", "table", "space", "setting", "فاصله", "اتاق", "میز", "محیط"], ["relationship", "closer", "reconcile", "reconciliation", "رابطه", "نزدیک", "آشتی"]],
+    "choices": {
+      "action-led-set-dressing": "Place a table between them and leave one open path around it. Choose this when a visible obstacle can change meaning.",
+      "entrance-and-exit-blocking": "Let one person cross the gap and sit alongside the other. Choose this when a change in distance is the decision."
+    }
+  },
+  {
+    "question": "How can I show who the character is through behavior?",
+    "signals": [["character", "person", "شخصیت", "آدم"], ["introduce", "introducing", "behavior", "without explaining", "معرفی", "رفتار", "بدون توضیح"]],
+    "choices": {
+      "character-introduction": "Introduce the newcomer choosing whom to help first. Use one decision that reveals a priority.",
+      "exposition-through-behavior": "Show the same person automatically preparing a place for someone absent. Use a practiced routine when their history matters."
+    }
+  },
+  {
+    "question": "How can light reveal a face or surface gradually?",
+    "signals": [["light", "shadow", "reflection", "نور", "سایه", "بازتاب"], ["slowly", "gradually", "moving across", "crosses", "کم کم", "آرام", "به تدریج"]],
+    "choices": {
+      "reveal-by-occlusion": "Block the window with the actor's shoulder, then let its shadow retreat as they turn. Use a motivated change in light to disclose the detail.",
+      "reflective-product-lighting": "For a reflective object, let a small tilt move the highlight until the engraving reads. Choose this when the hand motivates the changing light."
+    }
+  },
+  {
+    "question": "How can I support a documentary claim?",
+    "signals": [["claim", "documentary", "observation", "مستند", "ادعا"], ["support", "evidence", "verify", "prove", "اثبات", "شاهد", "مدرک", "نشان"]],
+    "choices": {
+      "evidence-led-documentary-beat": "Place a verifiable source and its observable detail beside the claim. Use this when the source establishes the fact.",
+      "audiovisual-script": "Separate what we can show from what an identified person says. Use this when the recording and the picture carry different evidence."
+    }
+  }
+]
