@@ -20,6 +20,8 @@ A young viewer watches a yellow paper boat escape the rain by drifting under a g
 
 The simulated filmmaker chose a vertical 1080 × 1920 delivery, the standard Veo 3.1 manual form in Google Cloud, and an eight-second generation setting for each shot. The soft water bed and two contact splashes belong in the edit. The agreed soundtrack has no speech, lip sync or music. The fixed eight seconds in this case reflect the filmmaker's chosen preset.
 
+**Test the pause.** Let the boat settle beneath the leaf before the bead starts down. Cover the shelter beat and compare. If the second impact becomes just another drop, the pause was carrying the joke. Preserve the 1 / 5 / 6 second edit and the three original planned take lengths. Inspect motion only when a take exists.
+
 ## What the novice trial checked
 
 | Request | Evidence in this project |

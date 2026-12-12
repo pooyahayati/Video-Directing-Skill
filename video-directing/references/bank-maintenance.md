@@ -4,7 +4,9 @@ The source of truth for a technique is its card in [bank](bank/). The [coverage 
 
 ## Make the smallest useful addition
 
-For an everyday scene question, edit [scene-questions.json](scene-questions.json). Each word group supplies alternative whole words or phrases. A query must match one phrase from every group. Keep language-specific search terms here and write the choice guidance in English. Order the alternatives by usefulness and explain their different audience effects. Test a new paraphrase, an unrelated query and the applicable destinations. The bank check validates linked card IDs.
+For an everyday scene question, edit [scene-questions.json](scene-questions.json). Each word group supplies alternative whole words or phrases. A query must match one phrase from every group. Keep language-specific search terms here and write the choice guidance in English. Order the alternatives by usefulness and explain their different audience effects. Test a new paraphrase, an unrelated query and the applicable destinations. The bank check validates linked card IDs. The optional `prefer` destination prioritizes a question when a long request contains multiple possible goals. Every choice in that row must work at the preferred destination. Exact technique lookup retains priority.
+
+Keep general language separate from the test set. Try a new English and Persian paraphrase per problem with the intended destination and a three-result limit. Score a hit only after checking that the reason is usable for that brief. Include unrelated near-misses, colloquial endings and exact ID lookup. Log development retries separately from the first unseen pass. Preserve existing card IDs, terms, destinations and approved restrictions.
 
 1. Search for the concept and its likely synonyms. Add an alias if both labels describe the same decision. Add a separate card if the director must choose a different execution, observe a different result, or avoid a different failure. A dolly in and a dolly out have different story consequences and separate IDs.
 2. Place the card in the book that owns the decision. For a new topic, copy the version 1 book structure below, choose a descriptive filename, write book-level guidance and link it from the bank guide. Books are discovered automatically.
@@ -86,7 +88,7 @@ python scripts/bank.py search "shadow" --group look --target still
 python scripts/bank.py check --baseline "../previous-skill/references/bank"
 ```
 
-The check rejects duplicate JSON keys or IDs, empty directing fields, invalid destinations, dangling coverage references and unknown schema versions. Comparison with a previous bank detects removed card IDs. If the previous bank has an adjacent versioned scope index, the check also catches lost term-to-card mappings. For a staged or relocated candidate, supply the global paths before the command.
+The check rejects duplicate JSON keys or IDs, empty directing fields, invalid destinations, dangling coverage references and unknown schema versions. Comparison with a previous bank detects removed card IDs, normalized lookup names, aliases and destinations. If the previous bank has an adjacent versioned scope index, the check also catches lost term-to-card mappings. For a staged or relocated candidate, supply the global paths before the command.
 
 ```text
 python scripts/bank.py --bank "../candidate/references/bank" --scope "../candidate/references/bank-scope.json" check

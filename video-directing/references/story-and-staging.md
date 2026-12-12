@@ -8,6 +8,8 @@ For a new world, agree which visible features must stay consistent, including su
 
 Before assigning sequences or times, establish the final runtime and the actual generation mode and length options for any generated material. Ask about unknown limits. An untimed scene idea can continue while the tool is undecided. Size each shot for the event, then choose a supported take length with room to trim. A sequence can span multiple generations. Existing measured footage keeps its own source limits.
 
+Use the [opening comparison](creative-review.md#choose-an-entrance) during the selected brief. The audition changes only the way into that story. Keep a supplied opening. Compare the alternatives in words until a canvas has been confirmed.
+
 ## Write in units the editor can see
 
 A **sequence** pursues a dramatic or explanatory goal. A **scene** usually holds one continuous time and place. A **shot** is the view between picture cuts. A short film may need only one of each. Use stable IDs as soon as the project has multiple units. Keep the script readable without a list of camera settings.
@@ -19,6 +21,8 @@ A **sequence** pursues a dramatic or explanatory goal. A **scene** usually holds
 5. Turn the written action into coverage. Establish geography only where needed. Choose the most economical angle that shows the decisive fact and preserve enough surrounding context for the next cut. If a long take can reveal the answer by blocking alone, a separate close-up may be unnecessary.
 
 ## Sequence worksheet
+
+Before listing shots, [test the rhythm](creative-review.md#shape-the-rhythm). Give each retained beat a prediction, a cue, a change and a reason to keep its length. Merge repeated information. Repetition that builds expectation or lets a learner verify a result can earn its duration.
 
 For a selected idea that still needs a script, choose the form the filmmaker can use. For short fiction write a scene heading, present-tense action and the exact dialogue in separate blocks. For a voice-led demonstration use parallel time, picture and sound columns. For a documentary identify observed action, the source of each claim, and the interview or visual evidence still needed. The [scene-development bank](bank/scene-development.json) gives directions for these forms, causal links, choices, reveals and endings.
 

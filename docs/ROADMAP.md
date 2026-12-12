@@ -1,6 +1,8 @@
 # Development roadmap
 
-Version 0.4.0 adds scene-question lookup, character and location guidance, and two ways to review a picture board. Each shot handoff gives the filmmaker the inputs and steps to use in their own tool. The next production test follows a first-time filmmaker and their returned footage through the edit. [Release 0.4.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.4.0) · [Project guide](PROJECT.md)
+Version 0.5.0 brings creative review into the brief, storyboard and shot handoff. The next production test follows a first-time filmmaker and their returned footage through the edit. [Release 0.5.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.5.0) · [Project guide](PROJECT.md)
+
+Use the [creative review](../video-directing/references/creative-review.md) at the existing decision points. Compare two first events, test the rhythm of the middle, follow the eye across cuts, connect the look across the sequence, stage one difficult action two ways, search by audience problem and compare the selected action with the operator text. The [opening comparison](../examples/production-methods/fiction/openings.html) uses the same middle and ending. For a fair test give each new reader just one entrance first.
 
 The [One Last Drop sample](../examples/one-last-drop/README.md) exercises the concept, brief, visual approvals and per-shot prompt handoff with a simulated novice. The next pilot can start from that handoff and review returned footage or involve a first-time filmmaker in the full production.
 
@@ -10,7 +12,7 @@ The [four-project trial](../examples/production-methods/README.md) adds an eight
 
 A useful pilot would be a 20-second film about making a linocut print. The reveal happens when the printmaker lifts the paper. Start with a first-time filmmaker, source material they can share and the intended viewer. Agree on the tool for any missing shot. Use the skill to direct the film. Have the filmmaker assemble the cut in their editor and record the first instruction that leaves them unsure what to send or do.
 
-A reviewable pilot includes the source inventory, chosen script, numbered storyboard, prompts actually used, selected takes and a playable cut. Watch the reveal at delivery size. Check the hand position, motif and light direction across adjoining shots, and compare the cut length with the brief. If a take needs a correction, keep its shot ID and record the one change that fixed it. The README cover illustrates the proposed subject. The pilot itself remains to be made.
+A reviewable pilot includes the source inventory, chosen script, numbered storyboard, prompts actually used, selected takes and a playable cut. Watch the reveal at delivery size. Check the hand position, motif and light direction across adjoining shots, and compare the cut length with the brief. If a take needs a correction, keep its shot ID and record the one change that fixed it. The README cover illustrates the proposed subject. A simulated planning exercise can test the handoff. A pilot with a real filmmaker and returned takes remains open.
 
 ## Improvements to test
 
@@ -25,15 +27,15 @@ For the next review, bring actual selected takes, a project record that survives
 
 ## Which examples to improve first
 
-These figures describe the 0.2.0 bank. An **eligible card** lists the destination itself or inherits it from its book. A **dedicated example** is an explicit cue for that destination. Other eligible cards use their own general direction with the destination guidance. One card can serve several destinations.
+These figures describe the 0.5.0 bank. An **eligible card** lists the destination itself or inherits it from its book. A **dedicated example** is an explicit cue for that destination. Other eligible cards use their own general direction with the destination guidance. One card can serve several destinations.
 
 | Destination | Eligible cards | Cards with a dedicated example |
 | --- | ---: | ---: |
-| Screenplay | 248 | 18 |
-| Storyboard | 465 | 37 |
-| Still image | 310 | 310 |
-| Video | 363 | 363 |
-| Audio | 19 | 8 |
-| Edit | 154 | 18 |
+| Screenplay | 249 | 32 |
+| Storyboard | 467 | 53 |
+| Still image | 311 | 311 |
+| Video | 364 | 364 |
+| Audio | 19 | 9 |
+| Edit | 155 | 20 |
 
 Choose additions where a different instruction changes what the filmmaker can write, draw, record or cut. Each still-image card already includes a check that can be judged from one frame. The [bank maintenance guide](../video-directing/references/bank-maintenance.md) explains how to add or refine a cue while preserving its existing ID.

@@ -33,6 +33,29 @@ python scripts/bank.py show prop-business --target board
 
 A combined term can point to more than one choice. Read the listed IDs and select the intended effect. On Windows, an installed Python launcher can run these examples with `py -3` in place of `python`. Without Python, open the linked JSON book as text and search its names and aliases. The [coverage index](bank-scope.json) maps vocabulary, including compound terms, to card IDs. The skill and its bank work offline.
 
+## Find the audience problem
+
+Use `search` with a destination and read the first three results for relevance. Use `show` on the chosen ID to get the matching cue and check. If nothing fits, retain the filmmaker's constraints, retry a shorter description of the desired effect or use the topic list. Match reasons are suggestions. Reject an attractive suggestion that contradicts the brief. If only a prompt was requested, apply the technique inside that prompt.
+
+```text
+python scripts/bank.py search "The middle drags" --target edit --limit 3
+python scripts/bank.py search "چطور چشم بیننده رو بعد از کات هدایت کنم؟" --target edit --limit 3
+python scripts/bank.py show cut-on-action --target edit
+```
+
+| Problem | First comparison | Decision test |
+| --- | --- | --- |
+| Intriguing opening | cold-open / progressive-reveal | Which initial question does this ending answer? |
+| Subject noticed first | leading-lines / reveal-by-occlusion | Must it be identifiable immediately or on a cue? |
+| Dragging middle | fast-paced-editing / slow-paced-editing | Remove a redundant beat or give the turn time to register. |
+| Similar framing | wide-shot / insert-shot | Is the missing information geography or detail? |
+| Earned surprise | setup-and-payoff / plant-and-misdirection | Can a second viewing find the fair clue? |
+| Eye lost across a cut | match-cut / cut-on-action | Is the link a position or a gesture in progress? |
+| Detail lost on a phone | insert-shot / text-safe-composition | Can a viewer read the evidence at delivery size? |
+| Sound dropout | silence / sound-perspective | Which layer can leave while the promise is still kept? |
+
+Use the [creative review](creative-review.md) to turn the decision into a specific change and test it against adjacent shots.
+
 ## The four directing decisions
 
 Each card has a working level, such as a sequence, scene, shot or join between shots. Every still destination has a single-frame cue and check. Every video destination has a motion cue and its own temporal check, including techniques that apply only to moving images. For a selected destination the browser returns its cue, adaptation guidance, reason to use it, reason to switch and check. Use the full card when you want to compare destinations side by side. Hardware, editorial or sound-only decisions may have no image destination.

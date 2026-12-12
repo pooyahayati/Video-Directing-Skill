@@ -15,6 +15,8 @@ The [two-shot fiction revision](fiction/revision/production.html) repeats one ph
 
 The four cases use original practice material. The conversations and approvals are role-play. Only the screen tutorial was recorded and edited to a finished video. Generated takes and observed trims in the other cases stay pending. Boards are illustrations, and the screen panels are captures of the working practice interface.
 
+Open [two entrances to the waiting story](fiction/openings.html) with the adjacent art folders intact. Review one version before reading the comparison. The wide entrance is an experiment using existing art. All five current handoffs link an editable board revision through `storyboard_plan`. Keep the older example files for comparison.
+
 From the repository root, using Python 3.10 or later:
 
 ```sh

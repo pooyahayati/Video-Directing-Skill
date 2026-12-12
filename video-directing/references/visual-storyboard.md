@@ -8,6 +8,14 @@ For a full novice project, move from the approved script and output shape to a v
 4. Open the board in **Pictures only** and check whether the intended visual action reads in order. Then switch to **Director’s notes** for the framing rationale, timing and each image’s use. For a sound-led beat, separate what the pictures establish from what the sound will add. Ask which panel to revise or whether this specific board revision is approved. A camera, setting or timing change can also affect an adjacent panel. Only proceed to final generation inputs after approval or explicit delegation.
 5. If image generation is unavailable, use authorized existing images or draw actual rough panels locally. If no visual route is available, mark the board **pictures pending**, name the affected shots and the missing route, and provide their panel directions. A request to wait for approval remains active.
 
+## Optional review notes
+
+At a decisive cut give the shot an `attention` object with three short strings in the filmmaker's language. Its `first` is the first point of interest, `competes` is the strongest distraction, and `next` is the target to find next. These appear with director notes. Run the [clean read](creative-review.md#read-the-pictures-first) first. Leave out notes that cannot change a choice.
+
+For ambiguous motion, a panel may carry `"arrow": [0.68, 0.76, 0.86, 0.76]`. Use two distinct normalized points in the delivery rectangle, starting at the top left. Right increases x even in right-to-left layouts. This overlay is visible on the notes thumbnail only. The original, enlarged view and upload stay clean. Describe direction in the caption and actual content in the alt text. An arrow explains intent. It cannot prove the movement reads.
+
+When the approved action needs a wording check, add optional [action cues](production-record.md#compare-an-editable-board) to that shot. Keep them out of the picture captions.
+
 ## Package existing panel art offline
 
 The standard first delivery is the picture board. Multiple panels can explain motion within a shot while one or zero images go into the generator. For an animatic request, supply panel order, hold times and sound cues for the filmmaker to assemble externally. After approval, hand the selected images and shot IDs to the [production handoff](production-handoff.md).
@@ -26,6 +34,7 @@ The standard-library [board assembler](../scripts/storyboard.py) embeds local PN
       "edit_range_s": [0, 3],
       "action": "Locked view. The hand tips the tray toward the window.",
       "director_note": "Holding on the divider lets the viewer find the screw as the worker does.",
+      "attention": {"first": "Fingers on the near lip.", "competes": "Bright window edge.", "next": "Blue screw at the divider."},
       "sound_note": "Felt scrapes against wood. Cut when the screw catches the light.",
       "panels": [
         {"file": "frames/tray-start.png", "label": "Start", "use": "upload", "slot": "Start image", "alt": "Fingers catch the near edge of a flat tray."},

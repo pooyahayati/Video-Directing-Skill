@@ -48,7 +48,9 @@ def normalized(value):
 
 
 def scene_words(text):
-    return normalized(text.translate(str.maketrans("يك", "یک")))
+    # Accept Arabic keyboard forms and optional vowel marks without changing the exact index.
+    text = re.sub(r"[\u064b-\u065f\u0670ـ]", "", text.translate(str.maketrans("يك", "یک")))
+    return normalized(text)
 
 
 def has_signal(words, phrase):
@@ -57,8 +59,9 @@ def has_signal(words, phrase):
         return True
     if not re.search(r"[\u0600-\u06ff]", phrase) or len(phrase.split()[-1]) < 3:
         return False
-    # Persian speakers often attach possession to the noun ("their hesitation").
-    return re.search(r" " + re.escape(phrase) + r"(?:م|ت|ش|مان|تان|شان|ی|ها|های|هایم|هایت|هایش) ", words) is not None
+    # Attached possession/plural endings and the colloquial copula (منتظره).
+    suffix = r"(?:م|ت|ش|مان|تان|شان|ی|ها|های|هایم|هایت|هایش|ه|ن|ان|یه|اش|مون|تون|شون)"
+    return re.search(r" " + re.escape(phrase) + suffix + " ", words) is not None
 
 
 def has_text(value):
@@ -188,7 +191,7 @@ def load_questions(directory, entries):
     if not isinstance(questions, list) or not questions:
         raise CatalogError("expected a nonempty scene question list")
     for row in questions:
-        if not isinstance(row, dict) or set(row) != {"question", "signals", "choices"} or not has_text(row["question"]):
+        if not isinstance(row, dict) or set(row) - {"prefer"} != {"question", "signals", "choices"} or not has_text(row["question"]):
             raise CatalogError("invalid scene question")
         if not isinstance(row["signals"], list) or not row["signals"]:
             raise CatalogError(f"missing word groups for {row['question']}")
@@ -197,10 +200,12 @@ def load_questions(directory, entries):
         choices = row["choices"]
         if not isinstance(choices, dict) or len(choices) < 2 or any(key not in entries or not has_text(reason) for key, reason in choices.items()):
             raise CatalogError(f"scene question needs distinct known choices and reasons: {row['question']}")
+        if "prefer" in row and any(row["prefer"] not in entries[key].targets for key in choices):
+            raise CatalogError(f"all choices must support the preferred destination: {row['question']}")
     return questions
 
 
-def scene_choices(query, questions):
+def scene_choices(query, questions, target=None):
     """Match at least one whole phrase in every meaning group; prefer more specific matches."""
     words = " " + scene_words(query) + " "
     found = {}
@@ -209,7 +214,9 @@ def scene_choices(query, questions):
                  for group in row["signals"]]
         if min(sizes) == 0:
             continue
-        specificity = (len(sizes), sum(sizes))
+        # When a long request contains several problems, rank the requested task first.
+        preferred = target is not None and row.get("prefer") == target
+        specificity = (preferred, len(sizes), sum(sizes))
         for order, (key, reason) in enumerate(row["choices"].items()):
             if key not in found or specificity > found[key][0]:
                 found[key] = (specificity, order, reason)
@@ -280,6 +287,12 @@ def main():
             missing = sorted(old.keys() - entries.keys())
             if missing:
                 raise CatalogError("removed stable IDs: " + ", ".join(missing))
+            for key, previous in old.items():
+                current = entries[key]
+                if not set(previous.targets) <= set(current.targets):
+                    raise CatalogError(f"removed destination on {key}")
+                if not set(map(normalized, previous.names)) <= set(map(normalized, current.names)):
+                    raise CatalogError(f"lost lookup name or alias on {key}")
             old_index = args.baseline.parent / "bank-scope.json"
             if old_index.is_file():
                 for term, previous in load_scope(old_index, old).items():
@@ -317,21 +330,21 @@ def main():
         query = normalized(args.query)
         if not query or args.limit < 1:
             parser.error("search needs words and a positive limit")
-        choices = scene_choices(args.query, load_questions(args.bank, entries))
+        choices = scene_choices(args.query, load_questions(args.bank, entries), args.target)
         candidates = []
         for e in entries.values():
             if args.group and e.group != args.group or args.target and args.target not in e.targets:
                 continue
             score = 100 if e.card["id"] in terms.get(query, []) else rank(query, e)
-            specificity, order, reason = choices.get(e.card["id"], ((0, 0), 0, ""))
+            specificity, order, reason = choices.get(e.card["id"], ((False, 0, 0), 0, ""))
             if reason:
                 score = max(score, 90)
             if score:
-                candidates.append((-score, -specificity[0], -specificity[1], order, e.card["id"], e, reason))
+                candidates.append((-score, tuple(-s for s in specificity), order, e.card["id"], e, reason))
         if not candidates:
             print("No matches. Try a simpler term or browse topics.")
             return 1
-        for _, _, _, _, key, e, reason in sorted(candidates)[:args.limit]:
+        for _, _, _, key, e, reason in sorted(candidates)[:args.limit]:
             print(f"{key} [{e.book}] {e.card['name']} — {reason or e.card['meaning']}")
     return 0
 

@@ -1,6 +1,6 @@
 # Video Directing project guide
 
-Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. Version 0.4.0 includes the installable skill and two separate downloads with offline examples. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.4.0) · [Quick start](../README.md#get-started)
+Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. Version 0.5.0 includes the installable skill and two separate downloads with offline examples. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.5.0) · [Quick start](../README.md#get-started)
 
 ## What the filmmaker takes away
 
@@ -19,6 +19,8 @@ In [One Last Drop](../examples/one-last-drop/README.md), a simulated first-time 
 
 ## How a scene becomes a usable shot
 
+For a selected story with an open beginning, compare the first event and the question it raises. Keep the ending fixed. The [silent fiction comparison](../examples/production-methods/fiction/openings.html) reuses the pictures in the collection. Open one version before reading the notes. The [creative review guide](../video-directing/references/creative-review.md) explains how to check pace, attention at the cut, continuity of light and staging. Its two review passes fit within the existing board and handoff steps.
+
 Suppose a potter pulls a thumb away from a newly shaped rim. If an existing clip shows that moment, the director can give an editor a cue to cut on the release. If a still photograph is the starting point, the image prompt describes the thumb touching the rim at one instant. The motion prompt describes the thumb lifting while the shape of the rim holds. The review question is whether the rim keeps its shape when contact ends.
 
 The same distinction applies to tool settings. The skill can deliver a model-independent plan. The director prepares the exact inputs and controls for the selected interface. The filmmaker submits the request in their own tool. The [shot guide](../video-directing/references/shot-packets.md) includes a planning JSON example, reference roles and take-review instructions.
@@ -31,6 +33,7 @@ For work across chats, keep the confirmed choices, asset and shot IDs, open ques
 | --- | --- |
 | Repeat the novice production trials | [Four project handoffs](../examples/production-methods/README.md) cover fiction, teaching a real interface, animation and a music-led edit. |
 | Entry rules, stages and handoffs for the AI director | [Skill instructions](../video-directing/SKILL.md) |
+| Openings, rhythm, attention and comparison of the operator text with the board | [Creative review](../video-directing/references/creative-review.md) and [linked board check](../video-directing/references/production-record.md#compare-an-editable-board) |
 | Methods, asset roles, continuity and operator handoff | [Production decisions](../video-directing/references/production-handoff.md), [record format](../video-directing/references/production-record.md) and [offline HTML builder](../video-directing/scripts/production.py). Keep the skill's `assets/` directory when copying the skill. |
 | Model-specific inputs, prompt examples, settings and retired routes | [Video model field guide](../video-directing/references/video-models.md) and its dated provider profiles. |
 | What a beginner sends and receives at each stage | [Filmmaker walkthrough](../video-directing/references/first-video.md) and [instructions for the director](../video-directing/references/guided-workflow.md) |

@@ -28,6 +28,8 @@ Narration is a new voice over pictures. Dubbing replaces or revoices existing sp
 
 ## Picture and sound assembly
 
+Use the [rhythm test](creative-review.md#shape-the-rhythm) with the actual cue sheet. Compare a change just before contact with one on contact if both are allowed. Name which layer leaves, what remains, how it returns and the reason. A picture stop does not silence a continuing score. An approved silent piece stays silent.
+
 Keep distinct **source time** in a clip and **edit time** in the film. Use asset IDs and real filenames. Track take ID, source in/out, edit in/out, speed, transition/overlap, audio tracks and reason for selection. Use half-open ranges consistently. At normal speed source out minus source in equals the duration used on the timeline. For a constant 2× playback speed, four source seconds yield two screen seconds. Variable speed requires the actual retime curve. Count a picture dissolve's shared time once. A J- or L-cut alone does not add picture duration.
 
 For an unmade shot, mark the proposed edit window and trim handles, leaving source times pending. For a real file verify where the primary action starts and finishes. A contact sound should reference the event in the edit, not an arbitrary time inside the original clip. Preserve source clips. If a generator supplies audio and the agreed film uses a separate mix or silence, treat that audio as a separate decision and check the actual export.

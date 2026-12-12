@@ -104,7 +104,10 @@
       "check": "Viewers can still name what changed at the fast section's end.",
       "cues": {
         "board": "Give each short panel one instantly readable change rather than several competing facts.",
-        "edit": "Shorten the intervals between decisions, preserving the frame that proves each action actually happened."
+        "edit": "Try omitting the second empty stretch of pavement. Cut from the missed signal to the runner at the gate. Retain the train departure cue."
+      },
+      "checks": {
+        "edit": "The audience can still say why the runner is late and which obstacle changed the outcome."
       }
     },
     {
@@ -120,7 +123,10 @@
       "check": "Something perceptible changes within the duration.",
       "cues": {
         "board": "Hold one panel on the waiting hand and mark the subtle change the viewer should discover before cutting.",
-        "edit": "Leave time before and after the glance so the viewer can find the empty seat and register its consequence."
+        "edit": "Hold the dry boat under the leaf until it looks sheltered. Let the next drop enter after the hull settles. Borrow time from the approach if needed."
+      },
+      "checks": {
+        "edit": "The viewer can register relief before the next threat. End the pause if nothing more could change their expectation."
       }
     },
     {
@@ -158,7 +164,10 @@
       "check": "The chosen forms coincide at the actual cut point.",
       "cues": {
         "board": "End the outgoing panel with the circular spool at a defined size and position. Start the new panel with a matching wheel at that position.",
-        "edit": "Place the wheel over the outgoing spool's screen position at the cut, then let the new movement reveal the new space."
+        "edit": "Freeze the outgoing frame for review. Place the dial pin over the drum center at the cut. Let the moving pointer distinguish the new space."
+      },
+      "checks": {
+        "edit": "At playback size the eye lands on the dial without a search. Both objects remain distinguishable."
       }
     },
     {
@@ -174,10 +183,11 @@
       "check": "There is neither a repeated lift nor a missing phase.",
       "cues": {
         "board": "Match the ring, the same hand and the halfway-down position in the outgoing wide view and the incoming close view.",
-        "edit": "Cut on the downward push at compatible phases in both takes. Remove duplicated or missing motion around the join."
+        "edit": "Mark the first lift of the paper corner. Cut during the lift to the new angle with the thumb still touching the paper and the crease still forming."
       },
       "checks": {
-        "board": "The outgoing and incoming pictures show the same hand, the same object state and compatible phases of the movement."
+        "board": "The outgoing and incoming pictures show the same hand, the same object state and compatible phases of the movement.",
+        "edit": "The same thumb lifts the same corner exactly once. Allow a new composition if contact, motion and geography still read."
       }
     },
     {
