@@ -54,10 +54,11 @@ Before the normal board approval, do one separate read of the ordered panel art 
 - What did you notice first?
 - What did you expect next?
 - What happened at the end, and what showed you that?
+- What made the person act, or what caused the outcome? What in the pictures supports that reading?
 
 For a tutorial, ask for the operation and how success was recognized. For a product, ask what feature was visible. For a sound-led beat, record the limit of the silent read, then check the cue sheet. A still cannot verify timing, motion or actual playback. Record the reader type, revision and uncertainty. A model review gives a prediction, not retention data.
 
-Compare that reading to the brief. If an arrow or label is doing the storytelling, try one change: separate the silhouette, reduce a competing highlight, enlarge the evidence, change the cut phase or hold longer. Check adjacent shots again. If approved material would change, show the smallest proposed fix for approval. Keep the approved original. Use [board annotations](visual-storyboard.md#optional-review-notes) only in the notes view.
+Record **seen / inferred / unresolved** separately. If a reader sees the gesture but misses its cause, use the [visual direction test](visual-direction.md#repair-the-reading) before changing pace or effects. Compare that reading to the brief. If an arrow or label is doing the storytelling, try one change: separate the silhouette, reduce a competing highlight, enlarge the evidence, change the cut phase or hold longer. Check adjacent shots again. If approved material would change, show the smallest proposed fix for approval. Keep the approved original. Use [board annotations](visual-storyboard.md#optional-review-notes) only in the notes view.
 
 ## Compare the handoff
 
@@ -65,7 +66,8 @@ Before delivery read **only the actual text the operator will use**, without the
 
 1. Find the event and direction in a retained beat or in the real capture/edit instruction. Distinguish the performer's right from screen right. Light from the left can illuminate a rightward turn. Match phase and contact under a new angle. A held end pose alone cannot supply a missing turn.
 2. Name the visible effect of framing, movement and light. Replace “cinematic” or “beautiful” with what moves relative to what, which surface changes and what stays stable. Verify the pasted version still carries the action after model-specific shortening.
-3. Verify approved references against actual input roles and empty slots. Check planned raw time versus edit time, the place of any required landing, sound route and silence. Check observed trims against the real returned take separately. A planned raw cue cannot certify a recorded result.
-4. Use the [linked board check](production-record.md#compare-an-editable-board) when available. Resolve each issue as **shot · evidence · smallest repair · repeatable check**. A conflicting instruction needs correction. A possible misunderstanding needs a focused read or test. An unavailable take stays unverified. Carry pending work forward without withholding unrelated usable shots.
+3. After any change, rebuild from the editable record. Compare the selected take, actual in/out and visible event against the last review. If the evidence changed, inspect the new first and last included frames plus the event itself. Reopen dependent cuts, reference extractions and sound cues. Leave unaffected shots intact.
+4. Verify approved references against actual input roles and empty slots. Check planned raw time versus edit time, the place of any required landing, sound route and silence. Check observed trims against the real returned take separately. A planned raw cue cannot certify a recorded result.
+5. Use the [linked board check](production-record.md#compare-an-editable-board) when available. Resolve each issue as **shot · evidence · smallest repair · repeatable check**. A conflicting instruction needs correction. A possible misunderstanding needs a focused read or test. An unavailable take stays unverified. Carry pending work forward without withholding unrelated usable shots.
 
 Example: S01 shows a rightward turn. If the pasted text directs a left turn, restore the rightward action inside the kept interval and compare the cut to the door. If it says “turns toward the door” and the door is unseen, clarify the screen side. If the event is already clear and the camera simply moved to a new angle, check the matched action before proposing a change.

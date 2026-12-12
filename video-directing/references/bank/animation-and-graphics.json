@@ -633,10 +633,16 @@
       "direction": "Slide laterally so the close window frame passes faster than the hillside.",
       "check": "Relative motion agrees with near-to-far order.",
       "checks": {
-        "video": "Near details cross distant ones at a consistent relative rate. The destination remains readable after the move."
+        "video": "At the start the lamp is hidden. At the stop the entire glow separates from the edge. The background keeps its scale without a flat wipe.",
+        "script": "The gap changes what the passenger expects. Removing the foreground changes when we know it.",
+        "board": "The post clears the clue faster than the skyline and the window keeps the same proportions.",
+        "edit": "The audience gets one uninterrupted read between occluders."
       },
       "cues": {
-        "video": "Slide the view past the nearer gatepost until the distant lamp is uncovered, then hold."
+        "video": "Start with the dark near gatepost covering the distant lamp. Slide right at walking pace. Let the post cross left faster than the rail, easing to a stop just as a slim gap of air appears around the lamp. Hold the skyline level and the light constant.",
+        "script": "Passing trunks break up the view. For one clear interval the distant train is unmistakably empty.",
+        "board": "Put a close post across a distant window. In the next panel slide it beyond the glass while the far skyline barely moves.",
+        "edit": "End the foreground wipe when the platform sign becomes readable. Let the sign hold before the next cut."
       }
     },
     {

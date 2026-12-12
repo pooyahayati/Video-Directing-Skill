@@ -93,30 +93,7 @@
   {
     "question": "How can the opening raise a question worth staying for?",
     "prefer": "script",
-    "signals": [
-      [
-        "opening", "open", "start", "beginning", "first shot", "first frame", "first few seconds", "first seconds",
-        "first scene", "right away", "right from", "hook", "شروع", "همان اول", "همون اول", "اول فیلم", "اول ویدیو",
-        "اول کار", "ابتدا", "افتتاحیه", "ثانیه اول", "ثانیه های اول", "نمای اول", "قاب اول", "از اول", "اولش",
-        "opening scene", "intro", "first moment", "first moments", "first impression", "begin", "kick off",
-        "اولین ثانیه", "شروع فیلم", "focus of the frame", "actors", "child", "boy", "singer", "person in a crowd",
-        "main character", "موضوع", "بچه", "مرکز تصویر", "پیش زمینه", "first minute", "early on",
-        "hook the audience", "at first", "starts", "begins", "opening moments", "ابتدای کار", "اوایل",
-        "اولین لحظه"
-      ],
-      [
-        "intriguing", "interest", "interested", "curiosity", "curious", "hook them", "slow", "flat", "bland",
-        "dull", "boring", "grab", "grabs", "engaging", "engage", "wonder", "attention", "keep watching",
-        "watching", "scroll", "skip", "suspense", "pull", "draw", "کنجکاو", "کنجکاوی", "کسل", "جذاب", "بی حال",
-        "بی رمق", "خسته", "توجه", "نگه", "رد", "جذب", "هیجان", "میخکوب", "گیرایی", "گیراتر", "حوصله", "قلاب",
-        "بگیره", "تعلیق", "بمونه", "ول نکنه", "جلب", "stick around", "want to know", "find out", "wondering",
-        "care", "grip", "grabbed", "stay", "hook viewers", "bored", "lose", "skip past", "drawn in", "توی ذوق",
-        "جذبشون", "بکشم", "ادامه", "رد نکنه", "distracted", "directly", "first thing", "right to",
-        "attention first", "اول از همه", "جلوتر", "بعدش", "ببینه", "چه اتفاقی", "چی میشه", "بخواد", "چی می شه",
-        "دلش بخواد", "پا به پای", "بماند", "دلسرد", "دنبالش", "منتظر", "next", "keep them", "hooked", "want more",
-        "wonder what", "unexpected", "lose them"
-      ]
-    ],
+    "signals": [["opening", "start", "beginning", "first shot", "first frame", "first few seconds", "first seconds", "first scene", "right away", "right from", "hook", "شروع", "همان اول", "همون اول", "اول فیلم", "اول ویدیو", "اول کار", "ابتدا", "افتتاحیه", "ثانیه اول", "ثانیه های اول", "نمای اول", "قاب اول", "از اول", "اولش", "opening scene", "intro", "first moment", "first moments", "first impression", "begin", "kick off", "اولین ثانیه", "شروع فیلم", "first minute", "early on", "hook the audience", "at first", "starts", "begins", "opening moments", "ابتدای کار", "اوایل", "اولین لحظه"], ["intriguing", "interest", "interested", "curiosity", "curious", "hook them", "slow", "flat", "bland", "dull", "boring", "grab", "grabs", "engaging", "engage", "wonder", "attention", "keep watching", "watching", "scroll", "skip", "suspense", "pull", "draw", "کنجکاو", "کنجکاوی", "کسل", "جذاب", "بی حال", "بی رمق", "خسته", "توجه", "نگه", "رد", "جذب", "هیجان", "میخکوب", "گیرایی", "گیراتر", "حوصله", "قلاب", "بگیره", "تعلیق", "بمونه", "ول نکنه", "جلب", "stick around", "want to know", "find out", "wondering", "care", "grip", "grabbed", "stay", "hook viewers", "bored", "lose", "skip past", "drawn in", "توی ذوق", "جذبشون", "ادامه", "رد نکنه", "distracted", "بعدش", "ببینه", "چه اتفاقی", "چی میشه", "بخواد", "چی می شه", "دلش بخواد", "پا به پای", "بماند", "دلسرد", "دنبالش", "منتظر", "keep them", "hooked", "want more", "wonder what", "unexpected", "lose them"]],
     "choices": {
       "cold-open": "Start on an interrupted gesture. Delay its cause until the next cut when viewers can already see who might lose something.",
       "progressive-reveal": "Show an object before its owner. Choose this when a later view changes what the detail meant without hiding an essential step."
@@ -125,23 +102,7 @@
   {
     "question": "How do I make the subject the first thing people notice?",
     "prefer": "board",
-    "signals": [
-      [
-        "product", "item", "subject", "object", "bottle", "packaging", "hero", "foreground", "label", "brand",
-        "main detail", "logo", "cup", "محصول", "سوژه", "کالا", "شیء", "شی", "بسته", "بطری", "برند", "نشان", "لوگو",
-        "جعبه", "person", "character", "face", "child", "man", "woman", "actor", "figure", "person in", "people",
-        "crowd", "main thing", "busy frame", "first thing", "first place", "first glance", "دختر", "پسر", "زن",
-        "مرد", "آدم", "شخصیت", "بازیگر", "صورت", "چهره", "اول چشم", "اول نگاه", "اولین نگاه", "شلوغ", "جمعیت"
-      ],
-      [
-        "first", "immediately", "straight", "stands out", "stand out", "draw", "direct", "focus", "attention",
-        "notice", "eye", "eyes", "distracting", "lost", "pops", "distract", "before anything", "اول", "اولین",
-        "مستقیم", "قبل از", "جلب", "مرکز توجه", "تمرکز", "برجسته", "به چشم", "دیده", "تو چشم", "حواس", "واضح تر",
-        "گم", "first glance", "noticed", "immediate", "right away", "jumps out", "سریع", "قبل", "فورا", "زودتر",
-        "جلوه", "بهش بیفته", "repeats", "boredom", "stuck", "going nowhere", "flatlines", "takes too long",
-        "lose interest", "حوصله اش", "افت می کنه", "پایین", "کشه", "کشدار", "کشدارتر", "میوفته"
-      ]
-    ],
+    "signals": [["product", "item", "subject", "object", "bottle", "packaging", "hero", "foreground", "label", "brand", "main detail", "logo", "cup", "محصول", "سوژه", "کالا", "شیء", "شی", "بسته", "بطری", "برند", "نشان", "لوگو", "جعبه", "person", "character", "face", "child", "man", "woman", "actor", "figure", "person in", "people", "crowd", "main thing", "busy frame", "first thing", "first place", "first glance", "دختر", "پسر", "زن", "مرد", "آدم", "شخصیت", "بازیگر", "صورت", "چهره", "اول چشم", "اول نگاه", "اولین نگاه", "شلوغ", "جمعیت", "girl", "boy", "singer", "cast", "group", "team", "busy", "شخص", "چشم", "بچه", "وسط فیلم", "نفر"], ["first", "immediately", "straight", "stands out", "stand out", "draw", "direct", "focus", "attention", "notice", "eye", "eyes", "distracting", "lost", "pops", "distract", "before anything", "اول", "اولین", "مستقیم", "قبل از", "جلب", "مرکز توجه", "تمرکز", "برجسته", "به چشم", "دیده", "تو چشم", "حواس", "واضح تر", "گم", "first glance", "noticed", "immediate", "right away", "jumps out", "سریع", "قبل", "فورا", "زودتر", "جلوه", "بهش بیفته", "first to see", "see first", "دنبال کدوم", "دنبال کی", "نگاه کنه", "اول از همه"]],
     "choices": {
       "leading-lines": "Use the counter edge or a forearm to lead into the subject. Dim a brighter competing corner and check the first glance without a caption.",
       "reveal-by-occlusion": "When the product must appear on a cue, let the wrapping clear its identifying feature. Prefer an unobstructed start if it must read immediately."
@@ -150,24 +111,7 @@
   {
     "question": "How can I restore momentum in the middle?",
     "prefer": "edit",
-    "signals": [
-      [
-        "middle", "midway", "midpoint", "midsection", "halfway", "second act", "pace", "pacing", "rhythm", "وسط",
-        "میانه", "نیمه", "ریتم", "اواسط", "وسطای", "بخش میانی", "پرده دوم", "میون", "میانی", "midway through",
-        "center", "mid point", "mid way", "middle bit", "mid scene", "بخش دوم", "وسطش", "بخش وسط", "views",
-        "close ups", "shot after shot", "framing choices", "setups", "perspective", "تصویرا", "نماهام", "کادرها",
-        "صحنه ها"
-      ],
-      [
-        "drag", "drags", "dragging", "flat", "dies", "lost", "slow", "slows", "sags", "sag", "dull", "boring",
-        "bored", "stalls", "long", "loses", "lose", "losing", "steam", "repetitive", "dead", "lags", "tighten",
-        "stuck", "energy", "momentum", "attention", "کش", "افت", "می افته", "میافته", "می افتد", "کند", "طولانی",
-        "خسته", "کسل", "حوصله", "ریزه", "خواب", "می خوابه", "میخوابه", "شل", "بی رمق", "بی حال", "تکراری", "انرژی",
-        "هیجان", "حواس", "از دست", "running out", "wanders", "bogged", "falls off", "takes forever", "slack",
-        "sleepy", "drops", "loses energy", "ریتمش افتاده", "می خوام کوتاه", "می بره", "حوصله سر بر", "طول میکشه",
-        "افتاده", "monotonous", "visually varied", "خسته کننده", "یکسری", "خسته نشه"
-      ]
-    ],
+    "signals": [["middle", "midway", "midpoint", "midsection", "halfway", "second act", "pace", "pacing", "rhythm", "وسط", "میانه", "نیمه", "ریتم", "اواسط", "وسطای", "بخش میانی", "پرده دوم", "میون", "میانی", "midway through", "center", "mid point", "mid way", "middle bit", "mid scene", "بخش دوم", "وسطش", "بخش وسط", "views", "close ups", "shot after shot", "framing choices", "setups", "perspective", "تصویرا", "نماهام", "کادرها", "صحنه ها", "sequence", "montage", "between", "section", "روال", "میون فیلم", "half", "halfway point", "نصفه", "نیمه راه", "بعد از شروع", "بخش وسطش", "نصف فیلم", "از یه جایی", "از یه جا"], ["drag", "drags", "dragging", "flat", "dies", "lost", "slow", "slows", "sags", "sag", "dull", "boring", "bored", "stalls", "long", "loses", "lose", "losing", "steam", "repetitive", "dead", "lags", "tighten", "stuck", "energy", "momentum", "attention", "کش", "افت", "می افته", "میافته", "می افتد", "کند", "طولانی", "خسته", "کسل", "حوصله", "ریزه", "خواب", "می خوابه", "میخوابه", "شل", "بی رمق", "بی حال", "تکراری", "انرژی", "هیجان", "حواس", "از دست", "running out", "wanders", "bogged", "falls off", "takes forever", "slack", "sleepy", "drops", "loses energy", "ریتمش افتاده", "می خوام کوتاه", "می بره", "حوصله سر بر", "طول میکشه", "افتاده", "monotonous", "visually varied", "خسته کننده", "یکسری", "خسته نشه", "forever", "too much", "too many", "takes ages", "cut down", "trim it", "کوتاه", "زیادی", "زیاده", "اضافی", "skip ahead", "fast forward", "lose patience", "lose people", "zoning out", "skip through", "بزنم جلو", "می زنن جلو", "جلو بزنم", "جلو می زنن", "رد کنم", "رد می کنن", "از ریتم", "از نفس", "کسل می شه", "بی حوصله", "کند می شه"]],
     "choices": {
       "fast-paced-editing": "Try cutting the second view of an unchanged state. Compare at the same end cue and restore any missing cause.",
       "slow-paced-editing": "If the reversal goes unnoticed, shorten the setup and spend that time on one expectant pause. Leave when the expectation changes."
@@ -176,26 +120,7 @@
   {
     "question": "How can similar shots say different things?",
     "prefer": "board",
-    "signals": [
-      [
-        "shots", "frames", "angles", "visuals", "images", "framing", "compositions", "visual variety",
-        "shot sizes", "camera angles", "نماها", "نما", "قاب", "تصاویر", "تصویری", "تصویر", "پلان", "کادر", "زاویه",
-        "سکانس", "بصری", "فیلم", "shot", "view", "views", "angle", "composition", "viewpoint", "camera position",
-        "camera setup", "camera placement", "framed", "shot list", "storyboard", "تصویرها", "قاب بندی", "نماهای",
-        "محل دوربین", "زاویه دوربین", "film", "filming", "coverage", "pictures", "scenes", "scene", "perspectives",
-        "camera", "frame", "clips", "filmed", "footage", "sequences", "فیلمبرداری", "برداشت ها", "دوربین",
-        "زاویه ها"
-      ],
-      [
-        "alike", "similar", "identical", "same", "repetitive", "monotonous", "repetition", "repeating", "variety",
-        "vary", "different", "mix up", "break up", "uniform", "تکراری", "تکرار", "شبیه", "یکنواخت", "یک نواخت",
-        "تنوع", "متنوع", "یکسان", "مثل هم", "عین هم", "فرق", "یه شکل", "یک شکل", "یک جور", "مثل همن", "یه جور",
-        "monotony", "repeat", "repeats", "static", "mix things up", "one after another", "redundant", "stale",
-        "every time", "کپی", "هم شکل", "عین همن", "متفاوت", "همش یه", "look the same", "all the same", "sameness",
-        "break the monotony", "keep showing", "over and over", "sick of", "nothing but", "one view", "یه نما",
-        "تکرار میشه"
-      ]
-    ],
+    "signals": [["shots", "frames", "angles", "visuals", "images", "framing", "compositions", "visual variety", "shot sizes", "camera angles", "نماها", "نما", "قاب", "تصاویر", "تصویری", "تصویر", "پلان", "کادر", "زاویه", "سکانس", "بصری", "فیلم", "shot", "view", "views", "angle", "composition", "viewpoint", "camera position", "camera setup", "camera placement", "framed", "shot list", "storyboard", "تصویرها", "قاب بندی", "نماهای", "محل دوربین", "زاویه دوربین", "film", "filming", "coverage", "pictures", "scenes", "scene", "perspectives", "camera", "frame", "clips", "filmed", "footage", "sequences", "فیلمبرداری", "برداشت ها", "دوربین", "زاویه ها", "drawing", "panels", "drawings", "boards", "sketches", "صحنه", "طراحی", "draw", "plan", "sequence", "چند تصویر", "تصویرو", "صحنه ها"], ["alike", "similar", "identical", "same", "repetitive", "monotonous", "repetition", "repeating", "variety", "vary", "different", "mix up", "break up", "uniform", "تکراری", "تکرار", "شبیه", "یکنواخت", "یک نواخت", "تنوع", "متنوع", "یکسان", "مثل هم", "عین هم", "فرق", "یه شکل", "یک شکل", "یک جور", "مثل همن", "یه جور", "monotony", "repeat", "repeats", "static", "mix things up", "one after another", "redundant", "stale", "every time", "کپی", "هم شکل", "عین همن", "متفاوت", "همش یه", "look the same", "all the same", "sameness", "break the monotony", "keep showing", "over and over", "sick of", "nothing but", "one view", "یه نما", "تکرار میشه", "what else", "another way", "change things up", "switch it up", "چه جور دیگه", "جور دیگه", "همه شون", "همش", "هر دفعه", "different ways", "nothing changes", "again and again", "same thing", "change it up", "visual interest", "different each time", "varied", "بارها", "چند بار", "یه مدل", "یه جور نشه", "تنوعی", "تکرار نشه", "مثل قبلی", "متنوع تر", "همیشه یک", "خسته کننده نشه", "تکراری نشه"]],
     "choices": {
       "wide-shot": "When successive close views lose geography, include the gap between the person and the destination. Keep the existing screen axis.",
       "insert-shot": "If the space is clear, replace a repeated view with the exact detail that changes. Cut back only if a reaction adds information."
@@ -204,25 +129,7 @@
   {
     "question": "How can a surprise ending feel earned?",
     "prefer": "script",
-    "signals": [
-      [
-        "ending", "end", "finish", "finale", "twist", "payoff", "last shot", "final shot", "last scene",
-        "resolution", "climax", "پایان", "آخر", "آخرش", "ته فیلم", "تهش", "جمع بندی", "نمای آخر", "پایانی",
-        "نتیجه", "گره گشایی", "فینال", "پیچش", "انتها", "final moment", "final reveal", "last beat", "last frame",
-        "pay off", "پایان بندی", "صحنه آخر", "پایانش", "انتهاش"
-      ],
-      [
-        "surprise", "surprising", "earned", "fair", "logical", "believable", "sense", "predictable", "unexpected",
-        "out of nowhere", "random", "forced", "cheap", "convincing", "inevitable", "shock", "foreshadow",
-        "غافلگیر", "غافلگیری", "غافلگیرکننده", "غیرمنتظره", "غیر منتظره", "غافلگیرکنه", "منطقی", "باورپذیر",
-        "قانع کننده", "سورپرایز", "شوکه", "قابل پیش بینی", "تابلو", "قابل حدس", "تو ذوق", "بی ربط", "موجه", "الکی",
-        "ساختگی", "تصنعی", "توجیه", "unexpectedly", "sudden", "hindsight", "predict", "seed", "clues", "foresee",
-        "plausible", "arbitrary", "giving it away", "guess", "obvious", "جا بیفته", "رد پا", "یکهو", "ناگهانی",
-        "باور", "بی منطق", "لو", "حدس", "سرنخ", "در بیاد", "زمینه چینی", "جا بخوره", "جا بخورند", "از کجا اومد",
-        "از کجا آمد", "غیر قابل پیش بینی", "غافلگیر شه", "اعتراض", "بهت", "surprised", "shocked", "surprises",
-        "see it coming", "contrived", "cheated", "plant", "feels right", "لو نره", "قابل حدس نباشه"
-      ]
-    ],
+    "signals": [["ending", "end", "finish", "finale", "twist", "payoff", "last shot", "final shot", "last scene", "resolution", "climax", "پایان", "آخر", "آخرش", "ته فیلم", "تهش", "جمع بندی", "نمای آخر", "پایانی", "نتیجه", "گره گشایی", "فینال", "پیچش", "انتها", "final moment", "final reveal", "last beat", "last frame", "pay off", "پایان بندی", "صحنه آخر", "پایانش", "انتهاش"], ["surprise", "surprising", "earned", "fair", "logical", "believable", "sense", "predictable", "unexpected", "out of nowhere", "random", "forced", "cheap", "convincing", "inevitable", "shock", "foreshadow", "غافلگیر", "غافلگیری", "غافلگیرکننده", "غیرمنتظره", "غیر منتظره", "غافلگیرکنه", "منطقی", "باورپذیر", "قانع کننده", "سورپرایز", "شوکه", "قابل پیش بینی", "تابلو", "قابل حدس", "تو ذوق", "بی ربط", "موجه", "الکی", "ساختگی", "تصنعی", "توجیه", "unexpectedly", "sudden", "hindsight", "predict", "seed", "clues", "foresee", "plausible", "arbitrary", "giving it away", "guess", "obvious", "جا بیفته", "رد پا", "یکهو", "ناگهانی", "باور", "بی منطق", "لو", "حدس", "سرنخ", "در بیاد", "زمینه چینی", "جا بخوره", "جا بخورند", "از کجا اومد", "از کجا آمد", "غیر قابل پیش بینی", "غافلگیر شه", "اعتراض", "بهت", "surprised", "shocked", "surprises", "see it coming", "contrived", "cheated", "plant", "feels right", "لو نره", "قابل حدس نباشه", "give it away", "give away", "add up", "guessing", "hints", "hint", "give it all away", "only realise", "only realize", "find out", "نفهمه", "از قبل", "زمینه", "نشونه"]],
     "choices": {
       "setup-and-payoff": "Plant one ordinary detail early. Let its changed use answer the question in the final shot. Replay the beginning to check the clue was visible.",
       "plant-and-misdirection": "Give the visible clue a plausible first reading and reveal a second use at the end. Avoid this when a learner must copy the steps correctly."
@@ -231,28 +138,7 @@
   {
     "question": "How can the eye find its next target across the cut?",
     "prefer": "edit",
-    "signals": [
-      [
-        "cut", "cuts", "cutting", "edit", "transition", "next shot", "one shot to", "between shots", "next frame",
-        "shot change", "shot to shot", "کات", "برش", "قطع تصویر", "نمای بعد", "قاب بعد", "عوض میشه", "تغییر نما",
-        "بین دو نما", "تدوین", "پلان بعد", "بعدی", "از یه نما", "از یک نما", "switch shots", "angle change",
-        "splice", "next image", "match to", "new angle", "تغییر قاب", "نمای دوم", "عوض شدن نما", "shots together",
-        "two shots", "two views", "new shot", "join the shots", "second shot", "new frame", "when I switch",
-        "from one frame", "دو تا نما", "دو نما", "دو قاب", "وصل", "نمای جدید", "از این نما", "نما به نما", "اتصال",
-        "وقتی می رم", "از این قاب", "از نما", "two frames", "put together", "together", "join", "sequence",
-        "connecting", "connect", "transitioning", "between angles", "following shot", "second frame", "two images",
-        "from there", "after the switch", "تکه", "دو تیکه", "به هم", "دو تصویر", "تعویض", "دومی", "نمای تازه",
-        "تغییر زاویه"
-      ],
-      [
-        "eye", "eyes", "eyeline", "gaze", "attention", "focus", "look", "looking", "follow", "lost", "track",
-        "disoriented", "find", "چشم", "نگاه", "توجه", "گم", "دنبال", "حواس", "سرگردان", "تمرکز", "گیج", "ببینه",
-        "رد سوژه", "tracking", "find it", "search", "direction of attention", "eyesight", "attention jumps",
-        "سر در گم", "پیداش", "attention goes", "locate", "spot", "notice", "جستجو", "بگرده", "ردش",
-        "takes a while", "catch", "get lost", "distracted", "distracting", "direction", "look for", "پیداش کنه",
-        "جای سوژه", "گرده"
-      ]
-    ],
+    "signals": [["cut", "cuts", "cutting", "edit", "transition", "next shot", "one shot to", "between shots", "next frame", "shot change", "shot to shot", "کات", "برش", "قطع تصویر", "نمای بعد", "قاب بعد", "عوض میشه", "تغییر نما", "بین دو نما", "تدوین", "پلان بعد", "بعدی", "از یه نما", "از یک نما", "switch shots", "angle change", "splice", "next image", "match to", "new angle", "تغییر قاب", "نمای دوم", "عوض شدن نما", "shots together", "two shots", "two views", "new shot", "join the shots", "second shot", "new frame", "when I switch", "from one frame", "دو تا نما", "دو نما", "دو قاب", "وصل", "نمای جدید", "از این نما", "نما به نما", "اتصال", "وقتی می رم", "از این قاب", "از نما", "two frames", "put together", "together", "join", "sequence", "connecting", "connect", "transitioning", "between angles", "following shot", "second frame", "two images", "from there", "after the switch", "تکه", "دو تیکه", "به هم", "دو تصویر", "تعویض", "دومی", "نمای تازه", "تغییر زاویه", "two clips", "other view", "switch to", "changing angles", "next clip", "cutting to", "comes next", "زاویه دوم", "پشتش", "دو تا فیلم", "دو تا تیکه", "نمای بعدی", "switch", "switching", "cut from", "go from", "change from", "one angle", "camera changes", "move from", "switching between", "second view", "تغییر می کنه", "عوض می کنم", "می پرم", "جابه جا", "از زاویه"], ["eye", "eyes", "eyeline", "gaze", "attention", "focus", "look", "looking", "follow", "lost", "track", "disoriented", "find", "چشم", "نگاه", "توجه", "گم", "دنبال", "حواس", "سرگردان", "تمرکز", "گیج", "ببینه", "رد سوژه", "tracking", "find it", "search", "direction of attention", "eyesight", "attention jumps", "سر در گم", "پیداش", "attention goes", "locate", "spot", "notice", "جستجو", "بگرده", "ردش", "takes a while", "catch", "get lost", "distracted", "distracting", "direction", "look for", "پیداش کنه", "جای سوژه", "گرده", "lose", "easy to spot", "کجا رو", "بگردی", "پیدا", "بفهمه", "داره برای کی", "کدوم طرف", "rehunt", "hunt", "keep up", "lose sight", "see where", "scan", "lost track", "pick out", "who is", "گمش", "پیدا کنم", "بگردم", "سردرگم", "کجا نگاه"]],
     "choices": {
       "match-cut": "Mark the last fixation in the outgoing frame. Place the new clue there at the cut, keeping one recognizable shape or contrast boundary as the link.",
       "cut-on-action": "When motion pulls the eye, hand the gesture to the next angle in the same phase. Match its screen trajectory or motivate the reversal."
@@ -271,7 +157,7 @@
         "readable", "legible", "read", "see", "clear", "visible", "tiny", "lost", "miss", "make out", "detail",
         "details", "text", "label", "subtitle", "subtitles", "hard to spot", "جزییات", "جزئیات", "جزء", "نوشته",
         "متن", "علامت", "ریز", "معلوم", "کوچیک", "خوانا", "خوانده", "خوند", "گم", "وضوح", "دیده", "واضح", "مشخص",
-        "بخونه", "پیدا", "ببین", "خوانایی", "recognize", "recognise", "readability", "illegible", "unreadable",
+        "بخونه", "پیدا", "ببین", "خوانایی", "recognize", "recognise", "tell which", "tell who", "tell apart", "make sure", "pick out", "identify", "از هم تشخیص", "بفهمه کدوم", "کوچک", "readability", "illegible", "unreadable",
         "spot", "catch", "vanish", "distinguish", "درشت", "ریزتر", "بخواند", "ناخوانا", "بخونن", "خونده", "خواندن",
         "متوجه", "تشخیص"
       ]
@@ -284,25 +170,7 @@
   {
     "question": "Where should the sound drop out for emphasis?",
     "prefer": "audio",
-    "signals": [
-      [
-        "sound", "audio", "silence", "music", "silent", "mute", "noise", "ambience", "ambiance", "score",
-        "soundtrack", "quiet", "صدا", "سکوت", "موسیقی", "آهنگ", "افکت", "موزیک", "صوت", "صدارو", "بی صدا",
-        "sound effects", "atmosphere", "room tone", "background track", "سروصدا", "صدای", "صوتی", "sounds",
-        "ambient sounds", "soundscape", "background music", "hub bub", "noises", "room noise", "effects", "همهمه",
-        "سکوتی", "صداهارو", "سرو صدا"
-      ],
-      [
-        "drop", "drops", "cut", "remove", "stop", "go quiet", "go silent", "pull", "fade", "emphasis", "impact",
-        "punch", "hit", "stronger", "dramatic", "punchier", "powerful", "tension", "emotion", "land", "pause",
-        "قطع", "حذف", "ساکت", "کم", "خاموش", "مکث", "تاثیر", "تأثیر", "اثر", "سنگین", "ضربه", "اوج", "کجا", "قوی",
-        "تکان", "تاکید", "تأکید", "goes quiet", "goes silent", "sudden", "take out", "lower", "dip", "thin out",
-        "emphasize", "withhold", "drama", "more weight", "gone", "درام", "تاثیرگذار", "تأثیرگذار", "ببندم",
-        "بردارم", "بخوابونم", "ضعیف", "بذارم", "بگذارم", "برداشتن", "quieter", "muted", "disappear", "disappears",
-        "abruptly", "abrupt", "برداشت", "یهو", "افت", "تاثیرگذارتر", "drops out", "fades", "dips", "کمتر", "وقفه",
-        "قطعش", "حذفش"
-      ]
-    ],
+    "signals": [["sound", "audio", "silence", "music", "silent", "mute", "noise", "ambience", "ambiance", "score", "soundtrack", "quiet", "صدا", "سکوت", "موسیقی", "آهنگ", "افکت", "موزیک", "صوت", "صدارو", "بی صدا", "sound effects", "atmosphere", "room tone", "background track", "سروصدا", "صدای", "صوتی", "sounds", "ambient sounds", "soundscape", "background music", "hub bub", "noises", "room noise", "effects", "همهمه", "سکوتی", "صداهارو", "سرو صدا", "go quiet", "goes quiet", "everything goes silent", "go silent", "all goes silent", "mute everything", "هیچ صدایی", "صداها", "صدایی"], ["drop", "drops", "cut", "remove", "stop", "go quiet", "go silent", "pull", "fade", "emphasis", "impact", "punch", "hit", "stronger", "dramatic", "punchier", "powerful", "tension", "emotion", "land", "pause", "قطع", "حذف", "ساکت", "کم", "خاموش", "مکث", "تاثیر", "تأثیر", "اثر", "سنگین", "ضربه", "اوج", "کجا", "قوی", "تکان", "تاکید", "تأکید", "goes quiet", "goes silent", "sudden", "take out", "lower", "dip", "thin out", "emphasize", "withhold", "drama", "more weight", "gone", "درام", "تاثیرگذار", "تأثیرگذار", "ببندم", "بردارم", "بخوابونم", "ضعیف", "بذارم", "بگذارم", "برداشتن", "quieter", "muted", "disappear", "disappears", "abruptly", "abrupt", "برداشت", "یهو", "افت", "تاثیرگذارتر", "drops out", "fades", "dips", "کمتر", "وقفه", "قطعش", "حذفش", "stops", "stopped", "cuts out", "falls silent", "fades away", "fade out", "turn off", "ساکتش", "خاموشش", "hurt more", "impactful", "emotionally", "دل بشینه", "تاثیرش"]],
     "choices": {
       "silence": "Try dropping a permitted layer just before contact and returning on the reaction. Compare against keeping it through contact. Respect continuous music or a silent brief.",
       "sound-perspective": "When total dropout feels false, keep room tone and let distant activity recede as the listener turns. Preserve mandatory speech and music cues."
@@ -310,15 +178,82 @@
   },
   {
     "question": "How can the subject stay hidden until a physical reveal?",
-    "signals": [
-      ["hide", "hidden", "conceal", "concealed", "covered", "underneath", "out of sight", "پنهان", "مخفی", "زیر", "معلوم نشه", "لو نره", "دیده نشه"],
-      ["uncover", "reveal", "unveil", "lift", "lifts", "lifting", "peel", "pull back", "برداشتن", "بلند", "آشکار", "کنار می رود", "کنار می ره", "نمایان", "برداره"]
-    ],
+    "signals": [["hide", "hidden", "conceal", "concealed", "covered", "underneath", "out of sight", "پنهان", "مخفی", "زیر", "معلوم نشه", "لو نره", "دیده نشه"], ["uncover", "reveal", "unveil", "lift", "lifts", "lifting", "peel", "pull back", "برداشتن", "بلند", "آشکار", "کنار می رود", "کنار می ره", "نمایان", "برداره"]],
     "choices": {
       "reveal-by-occlusion": "Put the covering object between the viewer and the clue. Show the instant its edge clears the first recognizable detail and preserve the uncovered result.",
       "progressive-reveal": "Show an incomplete trace, then the whole image. Use this when the audience should guess before the reveal.",
       "insert-shot": "Move close to the lifting edge when the first exposed detail is too small to see. Preserve a hand or corner as a locator.",
       "rack-focus": "If the clue is already visible but soft, shift focus to it as the cover clears. Keep the clue physically covered if blur could give the surprise away."
+    }
+  },
+  {
+    "question": "How do I stop a hand or repeated gesture jumping across a cut?",
+    "signals": [["action continuity", "continuity", "hand", "gesture", "actor", "opens", "حرکت", "دست", "بازیگر", "باز کنه", "باز میشه"], ["continuity", "twice", "same action", "repeats", "wrong hand", "changes hands", "wrong side", "jump", "تداوم", "دو بار", "دوبار", "عوض", "به جای", "تکرار", "می پره"]],
+    "choices": {
+      "action-continuity": "Rehearse the same hand, direction and object contact on both sides. Match the first frame from the new angle to the last phase already seen.",
+      "continuity-editing": "Inspect both pieces at the join and remove a duplicate action or a missing phase. Preserve geography."
+    }
+  },
+  {
+    "question": "Where do I change angle during movement?",
+    "prefer": "edit",
+    "signals": [["cut on action", "برش روی حرکت", "برش حین حرکت", "کات روی حرکت", "match on action", "switching angles", "تغییر زاویه"]],
+    "choices": {
+      "cut-on-action": "Change views while the gesture is moving. Keep one point of contact visible across the join.",
+      "action-continuity": "Preserve which hand initiates the movement and where it is going even if its position in the frame changes."
+    }
+  },
+  {
+    "question": "Can the light move while the frame stays still?",
+    "signals": [["shadow", "shadows", "beam", "shaft", "light", "سایه", "پرتو", "نور"], ["slide", "move", "moves", "moving", "glide", "drift", "passes", "sweep", "sweeps", "walk", "locked", "ثابت", "راه بره", "حرکت", "عبور", "رد بشه", "بگذره", "جا به جا"]],
+    "choices": {
+      "dynamic-lighting": "Move a plausible source or let a flag cross it. Name the start and stop surfaces while exposure stays fixed.",
+      "motivated-lighting": "Tie the crossing shadow to an object in the story, such as a bus that briefly blocks the window."
+    }
+  },
+  {
+    "question": "How can glare leave the label readable?",
+    "signals": [["glass", "bottle", "label", "logo", "mirror", "packaging", "glossy", "شیشه", "عطر", "بطری", "اسم", "نوشته", "برچسب"], ["glare", "specular", "reflection", "reflections", "reflects", "highlight", "shine", "انعکاس", "بازتاب", "برق", "درخشش", "هایلایت"]],
+    "choices": {
+      "reflective-product-lighting": "Move the bright reflected strip off the letters and onto the outer contour. Check both ends of a turn.",
+      "negative-fill": "Use a dark reflected area to separate the print. Preserve enough lit glass edge to explain the shape."
+    }
+  },
+  {
+    "question": "How can speech fit the visible mouth movement?",
+    "prefer": "audio",
+    "signals": [["lip", "lips", "mouth", "dubbed", "dubbing", "dialogue", "دیالوگ", "دوبله", "لب", "لبها", "دهان"], ["sync", "timing", "longer", "long", "fit", "movement", "match", "late", "early", "هماهنگ", "هماهنگی", "سینک", "جا نمیشه", "جا نمی شه", "طولانی", "زمان", "نمی خونه"]],
+    "choices": {
+      "lip-sync": "Measure the actual opening and closure, then align a stressed syllable to a visible cue. Preserve approved speech.",
+      "dubbing": "Try a timed performance at the intended emotion. If it still exceeds the visible window, ask about changing the line or moving the cut."
+    }
+  },
+  {
+    "question": "How can I preserve a face or costume through different angles?",
+    "prefer": "board",
+    "signals": [["same", "same character", "same face", "same person", "same coat", "same outfit", "consistent", "changes", "changed", "continuity", "across", "ثابت بمونه", "ثابت نگه", "ثابت باشه", "عوض", "تغییر", "یکسان", "تداوم"], ["identity", "character", "costume", "face", "wardrobe", "outfit", "coat", "چهره", "لباس", "صورت", "شخصیت", "کاراکتر"]],
+    "choices": {
+      "prop-continuity-reference": "Record the side of the fastening, silhouette and colour in the approved reference. Mark any intentional state change.",
+      "blocking": "Stage the turn around a fixed actor and costume landmark, matching screen geography and scale across views."
+    }
+  },
+  {
+    "question": "Show a change of trust without a line",
+    "prefer": "script",
+    "signals": [["friend", "friends", "trust", "forgive", "forgiven", "reconcile", "make up", "making up", "آشتی", "بخشیده", "اعتماد", "دوست"], ["gesture", "silent", "no dialogue", "without", "say nothing", "wordless", "بدون", "نه", "ندارم", "بی کلام", "نشان", "نشون"]],
+    "choices": {
+      "playable-action": "Let one child offer the shared object again. Wait until the other accepts it before cutting.",
+      "silent-visual-payoff": "Repeat an established refusal with one changed choice. The response closes the question."
+    }
+  },
+  {
+    "question": "Would a camera move reveal something the audience cannot see?",
+    "exclude": ["without moving", "camera still", "camera fixed", "camera stays", "static camera", "locked camera", "fixed camera", "stationary", "دوربین ثابت", "بدون حرکت دوربین", "تکان نخورد", "بدون حرکت دادن دوربین", "without camera movement", "no camera movement", "locked off", "camera locked", "دوربین تکان نخورد", "دوربین نباید حرکت"],
+    "prefer": "video",
+    "signals": [["camera", "دوربین"], ["move", "moving", "slide", "track", "reveal", "کشف", "حرکت", "آشکار", "کنار بره", "جلو بره"]],
+    "choices": {
+      "truck-or-slide": "Slide past a near edge until a hidden detail clears it. Stop before the subject leaves its position in the composition.",
+      "dolly-in": "Close distance as the character makes a decision. Settle before the smallest reaction."
     }
   }
 ]

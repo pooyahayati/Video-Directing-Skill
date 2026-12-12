@@ -1,0 +1,199 @@
+{
+  "kind": "shot_handoff",
+  "version": 1,
+  "title": "جا برای دو نفر",
+  "language": "fa",
+  "prompt_language": "en",
+  "brief": "داستان بی‌کلام ۹ ثانیه‌ای در یک شب بارانی. بیننده اول چتر را می‌بیند و سپس متوجه کسی می‌شود که زیر باران مانده است. حرکت اول باید پیش از قدم دوم تمام شود.",
+  "proof": "این تمرین از کنترل‌های فرضی استفاده می‌کند. ابتدا ببین آیا ابزار واقعی مرجع تصویری آزاد از قاب شروع را می‌پذیرد. اگر نمی‌پذیرد، حرکت ستون را در تدوین روی تصویر دوم اجرا کن.",
+  "delivery": {
+    "aspect_ratio": "16:9",
+    "size": "960 × 540",
+    "duration_s": 9,
+    "fps": 24
+  },
+  "storyboard_plan": "board.json",
+  "storyboard_file": "board.html",
+  "assets": {
+    "rain-2": {
+      "file": "panels/2.jpg"
+    },
+    "rain-3": {
+      "file": "panels/3.jpg"
+    }
+  },
+  "tools": {
+    "reference-to-video": {
+      "label": "محیط فرضی تمرین · مرجع ظاهر",
+      "settings": "برداشت ۶ ثانیه‌ای، افقی، ۲۴ فریم در ثانیه. عکس دوم فقط مرجع ظاهر است. شروع را به آن قفل نکن.",
+      "source": "Simulated beginner control sheet in walkthrough.md. Verify the real interface separately.",
+      "lengths_s": [
+        6
+      ],
+      "slots": {
+        "image_reference": "Image reference"
+      },
+      "slot_limits": {
+        "image_reference": 1
+      }
+    },
+    "image-to-video": {
+      "label": "محیط فرضی تمرین · عکس آغاز",
+      "settings": "برداشت ۶ ثانیه‌ای، افقی، ۲۴ فریم در ثانیه. فقط تصویر سوم را به عنوان شروع بگذار.",
+      "source": "Simulated beginner control sheet in walkthrough.md. Verify the real interface separately.",
+      "lengths_s": [
+        6
+      ],
+      "slots": {
+        "first_frame": "Start"
+      },
+      "slot_limits": {
+        "first_frame": 1
+      }
+    }
+  },
+  "shots": [
+    {
+      "shot_id": "S01",
+      "sequence_id": "SQ1",
+      "sequence_title": "جا برای دو نفر",
+      "title": "پشت ستون",
+      "method": "reference-to-video",
+      "method_reason": "در عکس اول شخص دوم پشت ستون پنهان است. عکس دوم ظاهر هر دو را نشان می‌دهد و قاب آغاز و پایان را به ابزار تحمیل نمی‌کند.",
+      "edit_range_s": [
+        0,
+        3.5
+      ],
+      "generation_duration_s": 6,
+      "planned_source_range_s": [
+        0.75,
+        4.25
+      ],
+      "source_range_s": null,
+      "tool": "reference-to-video",
+      "inputs": [
+        {
+          "asset": "rain-2",
+          "role": "image_reference",
+          "purpose": "دو آدم، رنگ شال و چتر، سمت هر نفر و خط چراغ‌ها در این طرح دیده می‌شوند."
+        }
+      ],
+      "direction": {
+        "camera": "Start at shoulder height behind a dark post at the left of a rainy waterfront. Look at the backs of two adults. Hide the one on the left behind the post. Frame the red umbrella on the right, with a sliver of amber scarf at the far left.",
+        "light": "Cool blue street fill outlines both coats. Keep the distant amber lamps diffuse and the red canopy the strongest accent.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              0.75
+            ],
+            "action": "Hold the post across the left figure. Fine rain falls diagonally outside the canopy."
+          },
+          {
+            "raw_s": [
+              0.75,
+              3.5
+            ],
+            "action": "Track gently to the right. The near post slips left faster than the rail, uncovering the second adult in an amber scarf standing in the rain. Both adults stay planted."
+          },
+          {
+            "raw_s": [
+              3.5,
+              6
+            ],
+            "action": "Ease to a stop once the scarf clears the post. Keep a visible strip of rain between the two silhouettes."
+          }
+        ]
+      },
+      "join": {
+        "kind": "independent",
+        "note": "هر دو پشت به ما هستند. در قاب باز هم شال در چپ و چتر در راست بماند."
+      },
+      "technique_ids": [
+        "truck-or-slide",
+        "parallax",
+        "reveal-by-occlusion"
+      ],
+      "technique_reason": "ستون نزدیک سریع‌تر از نردهٔ دور کنار می‌رود تا علت تقسیم چتر را پیش از حرکت آدم‌ها ببینیم.",
+      "audio_mode": "silent",
+      "audio": "سکوت کامل در سراسر این نما.",
+      "acceptance": "در برش پیشنهادی شال کاملاً از ستون جداست، باران به نفر چپ می‌رسد و هنوز هیچ قدمی برداشته نشده.",
+      "next": "فقط تصویر دوم را در جایگاه مرجع ظاهر انتخاب کن. اگر ابزار قاب اول می‌خواهد، روش جایگزین را بخوان."
+    },
+    {
+      "shot_id": "S02",
+      "sequence_id": "SQ1",
+      "sequence_title": "جا برای دو نفر",
+      "title": "یک قدم برای دیگری",
+      "method": "image-to-video",
+      "method_reason": "قاب نزدیک قبلی پاها را نشان نمی‌دهد. نمای باز به تصویر آغاز خودش نیاز دارد. موقعیت نهایی باید خوانا باشد اما تطبیق دقیق تصویر پایان لازم نیست.",
+      "edit_range_s": [
+        3.5,
+        9
+      ],
+      "generation_duration_s": 6,
+      "planned_source_range_s": [
+        0.25,
+        5.75
+      ],
+      "source_range_s": null,
+      "tool": "image-to-video",
+      "inputs": [
+        {
+          "asset": "rain-3",
+          "role": "first_frame",
+          "purpose": "قاب باز، فاصلهٔ پاها و دست صاحب چتر را از همان سمت مشخص می‌کند."
+        }
+      ],
+      "direction": {
+        "camera": "Hold a full-length rear two-shot with the railing level. Keep both pairs of feet in view and the amber scarf on screen left.",
+        "light": "Preserve the cool wet pavement and small warm lamp reflections. Rain streaks remain visible outside the shelter.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              1
+            ],
+            "action": "Hold the gap between the figures. Rain strikes the scarf on the left."
+          },
+          {
+            "raw_s": [
+              1,
+              2.75
+            ],
+            "action": "The umbrella holder steps left first, extending the red canopy into the gap with a steady grip on its shaft."
+          },
+          {
+            "raw_s": [
+              2.75,
+              4.5
+            ],
+            "action": "Only then the person in the amber scarf steps right beneath the offered edge. Keep both figures facing the water."
+          },
+          {
+            "raw_s": [
+              4.5,
+              6
+            ],
+            "action": "Let both figures settle. Keep both shoulders sheltered while rain continues on either side."
+          }
+        ]
+      },
+      "join": {
+        "kind": "cut",
+        "from": "S01",
+        "note": "با حفظ سمت دو نفر به نمای بازتر برش بزن. قدم را پس از دیدن فاصله شروع کن."
+      },
+      "technique_ids": [
+        "blocking",
+        "reaction-beat",
+        "locked-off-shot"
+      ],
+      "technique_reason": "ثبت جای پاها و برتری زمانی قدم اول، پیشنهاد و پاسخ را از یک حرکت تصادفی متمایز می‌کند.",
+      "audio_mode": "silent",
+      "audio": "بدون دیالوگ، موسیقی و افکت. صدای خروجی را خاموش کن.",
+      "acceptance": "بدون یادداشت مشخص باشد که صاحب چتر ابتدا آن را پیشنهاد داده و نفر دوم بعد از او حرکت کرده است. جای دست روی میله نپرد.",
+      "next": "تصویر سوم را به ابزار بده. اگر حرکت دو نفر هم‌زمان شد، مکث نفر دوم را بیشتر کن و همان قاب را نگه دار."
+    }
+  ]
+}

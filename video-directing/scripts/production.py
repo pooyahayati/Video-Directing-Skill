@@ -9,7 +9,9 @@ import sys
 
 from bank import load_bank, normalized, unique_object
 from production_page import render
-from storyboard import review_fields, write_html
+from storyboard import compose, review_fields, write_html
+from shot_review import (check_audio, check_hold, check_locked_event, check_timeline,
+                         cut_instruction, review_take)
 
 
 EDITOR_ROLES = {"source", "board", "check", "post"}
@@ -87,6 +89,9 @@ def validate_tool(tool, raw):
     elif (not isinstance(limits, list) or len(limits) != 2 or not all(number(n) for n in limits)
           or not 0 < limits[0] <= raw <= limits[1]):
         raise ValueError("raw duration outside selected mode limits")
+    limits = mapping(tool.get("slot_limits", {}), "slot_limits")
+    if set(limits) - slots.keys() or any(type(n) is not int or n < 1 for n in limits.values()):
+        raise ValueError("use positive integer limits for known slots")
     return slots
 
 
@@ -187,6 +192,8 @@ def shot_packet(shot, tools, assets, previous, delivery, techniques):
     if (prior is not None or kind in {"match-action", "same-view"}) and prior not in previous:
         raise ValueError("the join needs a preceding shot")
     gen = method in GENERATED
+    if gen and not any("video" in techniques[key].targets for key in ids):
+        raise ValueError("include a video technique for the motion direction. Keep sound and edit choices alongside it")
     tool = tools.get(shot.get("tool")) if gen else None
     raw = shot.get("generation_duration_s")
     slots = validate_tool(tool, raw) if gen else {}
@@ -219,7 +226,7 @@ def shot_packet(shot, tools, assets, previous, delivery, techniques):
         if aid not in assets or role not in EDITOR_ROLES | set(slots):
             raise ValueError(f"unknown asset or unsupported input role: {aid} / {role}")
         asset = assets[aid]
-        if set(item) - {"asset", "role", "purpose", "at_s"}:
+        if set(item) - {"asset", "role", "purpose", "at_s", "approved_reference"}:
             raise ValueError("keep asset metadata in the inventory")
         if asset.get("from_shot"):
             origin = previous.get(asset["from_shot"])
@@ -235,6 +242,10 @@ def shot_packet(shot, tools, assets, previous, delivery, techniques):
     if any(a >= b for a, b in zip(key_times, key_times[1:])):
         raise ValueError("timed keyframes must appear in ascending order")
     check_method(method, roles, shot, planned)
+    if gen:
+        for role, limit in tool.get("slot_limits", {}).items():
+            if roles.count(role) > limit:
+                raise ValueError(f"{role} exceeds the selected slot limit of {limit}")
     if gen and kind == "same-view":
         required = "video_input" if method == "extend" else "first_frame"
         if not any(item["role"] == required and item.get("from_shot") == prior for item in resolved):
@@ -242,29 +253,52 @@ def shot_packet(shot, tools, assets, previous, delivery, techniques):
     if gen and kind == "match-action" and any(item["role"] == "first_frame" and item.get("from_shot") == prior for item in resolved):
         raise ValueError("a new angle needs its own composition; match the phase of action")
     packet = dict(shot)
+    for key in ("review_status", "recheck_join", "locked_event"):
+        packet.pop(key, None)
     if "attention" in packet:
         review_fields(packet)
     packet["resources"] = resolved
     packet["operator_text"] = motion_text(shot, tool) if gen else words(shot, "instruction")
+    check_audio(packet)
+    check_hold(packet, delivery)
+    check_wording(packet, [])
     packet["tool_profile"] = tool
     packet["empty_slots"] = [label for role, label in slots.items() if role not in roles]
     return packet
 
 
 def check_uploads(row, packet, board_dir, project_dir, output):
-    """Only panels explicitly assigned a tool slot promise the same input at handoff."""
+    """Compare supplied artwork both ways. An external reference needs a recorded decision."""
     panels = row.get("panels")
     if not isinstance(panels, list) or not panels:
         raise ValueError("linked board needs panel pictures")
+    declared, guides = [], []
     for panel in panels:
-        if mapping(panel, "panel").get("use") != "upload":
+        picture = local_file(board_dir, words(mapping(panel, "panel"), "file"), output)
+        if not picture.is_relative_to(project_dir):
+            raise ValueError("panel outside project")
+        if panel.get("use") != "upload":
+            guides.append(picture)
             continue
         slot = words(panel, "slot")
-        picture = local_file(board_dir, words(panel, "file"), output)
+        declared.append((slot, picture))
         options = [project_dir / item["file"] for item in packet["resources"]
                    if item["slot"] == slot and item.get("file")]
         if not any(picture == path.resolve() or filecmp.cmp(picture, path, shallow=False) for path in options):
             raise ValueError(f"board upload {panel['file']} missing from {slot!r}. Check the file and tool slot")
+
+    for item in packet["resources"]:
+        if not item["slot"] or not item.get("file"):
+            continue
+        path = project_dir / item["file"]
+        if any(slot == item["slot"] and filecmp.cmp(picture, path, shallow=False)
+               for slot, picture in declared):
+            continue
+        if any(filecmp.cmp(picture, path, shallow=False) for picture in guides):
+            raise ValueError(f"board-only picture in {item['slot']}. Confirm and change the panel's use first")
+        if not item.get("from_shot"):
+            if not isinstance(item.get("approved_reference"), str) or not item["approved_reference"].strip():
+                raise ValueError(f"confirm external input {item['asset']} with approved_reference or declare a board upload")
 
 
 def check_board(path, delivery, packets, project_dir, output):
@@ -286,7 +320,12 @@ def check_board(path, delivery, packets, project_dir, output):
                 raise ValueError(f"board edit {times} differs from handoff {packet['edit_range_s']}; reconcile the cut")
             review_fields(row)
             check_uploads(row, packet, path.parent, project_dir, output)
-            check_wording(packet, row.get("action_cues", []))
+            if "locked_event" in row:
+                if not row.get("action_cues"):
+                    raise ValueError("a locked_event needs action_cues")
+                packet["locked_event"] = row["locked_event"]
+            if row.get("action_cues"):
+                check_wording(packet, row["action_cues"], delivery.get("fps"))
             if "attention" in row:
                 packet["attention"] = row["attention"]
         except ValueError as exc:
@@ -295,11 +334,16 @@ def check_board(path, delivery, packets, project_dir, output):
         raise ValueError("board and handoff must cover the same shots; use matching revisions")
 
 
-def check_wording(packet, groups):
+GENERIC_WORDS = frozenset((
+    "use make the look looks lighting camera a beautiful cinematic framing wonderful shot light nice great "
+    "amazing very good perfect tbd todo عالی زیبا سینمایی نور دوربین خیلی خوب"
+).split())
+
+
+def check_wording(packet, groups, fps=None):
     """Flag explicit placeholders and missing locked phrases, never infer orientation from light or framing."""
     def concrete(field, value):
-        if normalized(value) in {"", "cinematic", "beautiful", "nice", "looks great", "good", "perfect",
-                                 "great", "tbd", "todo", "زیبا", "عالی", "سینمایی", "خوب"}:
+        if not set(normalized(value).split()) - GENERIC_WORDS:
             raise ValueError(f"{field} is a placeholder ({value!r}). Give an observable direction and recheck")
 
     concrete("acceptance", packet["acceptance"])
@@ -308,31 +352,36 @@ def check_wording(packet, groups):
         for field in ("camera", "light"):
             concrete(field, direction[field])
         start, stop = packet["planned_source_range_s"]
-        actions = [b["action"] for b in direction["beats"]
+        actions = [(b["action"], b["raw_s"]) for b in direction["beats"]
                    if b["raw_s"][0] < stop and b["raw_s"][1] > start]
         where = f"one action overlapping planned raw {start:g}–{stop:g}s"
     else:
-        actions = [packet["instruction"]]
+        actions = [(packet["instruction"], None)]
         where = "the operator instruction"
-    for action in actions:
+    for action, _ in actions:
         concrete("action", action)
     if not groups:
         return
-    for action in actions:
+    for action, beat in actions:
         text = f" {normalized(action)} "
         if all(any(f" {normalized(phrase)} " in text for phrase in group) for group in groups):
+            if "locked_event" in packet:
+                check_locked_event(packet["locked_event"], action, beat, packet.get("planned_source_range_s"),
+                                   packet["edit_range_s"], fps)
             return
     expected = " + ".join(" / ".join(group) for group in groups)
     raise ValueError(f"board cues missing together in {where}: {expected}. "
                      "Review the event, restore the intended action or confirm equivalent wording, then rebuild.")
 
 
-def assemble(plan_path, output):
+def assemble(plan_path, output, bundle=None):
     plan_path, output = plan_path.resolve(), output.resolve()
     if output.suffix.lower() not in {".htm", ".html"} or output == plan_path:
         raise ValueError("choose a separate HTML output file")
     plan = mapping(json.loads(plan_path.read_text(encoding="utf-8-sig"), object_pairs_hook=unique_object), "plan")
     if plan.get("kind") != "shot_handoff" or type(plan.get("version")) is not int or plan["version"] != 1:
+        if plan.get("kind") == "directing_plan":
+            raise ValueError("This is a directing export. Open the project production.json or follow the migration in references/production-record.md")
         raise ValueError("expected shot_handoff version 1; see references/production-record.md")
     words(plan, "title")
     for field in ("brief", "proof"):
@@ -341,7 +390,12 @@ def assemble(plan_path, output):
     delivery = mapping(plan.get("delivery"), "delivery")
     if not re.fullmatch(r"[1-9]\d*:[1-9]\d*", words(delivery, "aspect_ratio")):
         raise ValueError("invalid aspect ratio")
-    words(delivery, "size")
+    size = re.fullmatch(r"\s*(\d+)\s*[xX×]\s*(\d+)\s*", words(delivery, "size"))
+    if size:
+        width, height = map(int, size.groups())
+        x, y = map(int, delivery["aspect_ratio"].split(":"))
+        if min(width, height) <= 0 or not math.isclose(width / height, x / y, rel_tol=0.005):
+            raise ValueError("delivery dimensions conflict with the aspect ratio")
     total = delivery.get("duration_s")
     if not number(total) or total <= 0:
         raise ValueError("invalid final duration")
@@ -358,6 +412,7 @@ def assemble(plan_path, output):
         raise ValueError("supply at least one shot")
     _, techniques = load_bank(Path(__file__).resolve().parents[1] / "references" / "bank")
     packets = {}
+    hashes = {}
     last_start = -1
     for shot in shots:
         sid = words(mapping(shot, "shot"), "shot_id")
@@ -365,24 +420,46 @@ def assemble(plan_path, output):
             raise ValueError(f"duplicate shot ID {sid}")
         try:
             packet = shot_packet(shot, tools, assets, packets, delivery, techniques)
+            review_take(packet, assets, plan_path.parent, hashes)
+            if packet["method"] in LOCAL:
+                packet["operator_text"] = cut_instruction(packet["instruction"], packet.get("source_range_s"),
+                                                         words(plan, "language") if "language" in plan else "en")
             if packet["edit_range_s"][0] < last_start:
                 raise ValueError("shots must be in timeline order")
         except (ValueError, TypeError) as error:
             raise ValueError(f"{sid}: {error}") from error
         packets[sid] = packet
         last_start = packet["edit_range_s"][0]
+    ordered = list(packets.values())
+    check_timeline(ordered, delivery, plan.get("timeline_scope", "full"))
+    for i, current in enumerate(ordered):
+        if current.get("review_status") == "recheck":
+            for j, other in enumerate(ordered):
+                dependent = any(item.get("from_shot") == current["shot_id"] for item in other["resources"])
+                if dependent or abs(j - i) == 1 or other["join"].get("from") == current["shot_id"]:
+                    other["recheck_join"] = True
+    board_path = None
     if "storyboard_plan" in plan:
         board_path = local_file(plan_path.parent, plan["storyboard_plan"], output)
         check_board(board_path, delivery, packets, plan_path.parent, output)
-    write_html(output, render(plan, list(packets.values()), plan_path.parent, output.parent))
+        if plan.get("storyboard_file"):
+            linked = plan_path.parent / plan["storyboard_file"]
+            if compose(board_path) != linked.read_text(encoding="utf-8-sig"):
+                raise ValueError("storyboard page is stale. Rebuild the linked page from this board before handoff")
+    page = render(plan, ordered, plan_path.parent, output.parent, plan_path.name)
+    if bundle is not None:
+        from project_bundle import pack
+        pack(bundle, plan_path, plan, ordered, board_path)
+    write_html(output, page)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("plan", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--bundle", type=Path, help="also save a new portable project ZIP")
     args = parser.parse_args()
-    assemble(args.plan, args.output)
+    assemble(args.plan, args.output, args.bundle)
     print(f"Production page ready: {args.output}")
 
 

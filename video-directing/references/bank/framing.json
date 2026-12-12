@@ -417,11 +417,13 @@
       "check": "Reaction timing relates to a specific stimulus.",
       "cues": {
         "still": "The child's eyes are on the unseen kite, the raised hand paused halfway to a wave.",
-        "video": "Hold on the child after the offscreen event, allowing recognition to register before the wave begins."
+        "video": "Hold on the child after the offscreen event, allowing recognition to register before the wave begins.",
+        "board": "Show the hand reaching for the second cup, then stopping as the empty place comes into view. Keep the seat edge in frame."
       },
       "checks": {
         "still": "The expression and stopped gesture suggest that the offscreen event has just registered.",
-        "video": "The reaction lands after the cause and holds long enough to show what changed for the listener."
+        "video": "The reaction lands after the cause and holds long enough to show what changed for the listener.",
+        "board": "The change is visible without a caption and the direction connects it to the absence."
       }
     },
     {

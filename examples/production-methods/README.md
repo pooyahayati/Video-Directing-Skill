@@ -1,6 +1,17 @@
 # Choosing how to make each shot
 
-Open the [Persian shot-by-shot review](report.html) locally to compare four simulated beginner projects. Each production page opens offline. Select a shot in its table to see why it uses this method, where each asset belongs, which slots to leave empty and what to paste, record or edit. The copy buttons expose both the operator instruction and the timed directing record. Keep the example's folders together when moving it.
+Open the [Persian shot-by-shot review](report.html) locally to compare six simulated beginner projects. Each production page opens offline. Select a shot in its table to see why it uses this method, where each asset belongs, which slots to leave empty and what to paste, record or edit. The copy buttons expose both the operator instruction and the timed directing record. Keep the example's folders together when moving it.
+
+### Visual direction exercises
+
+| Exercise | Decision to test | Open locally |
+| --- | --- | --- |
+| Sharing an umbrella, 9 s | Reveal a person with a lateral move, then stage the offer before the response. | [Picture board](rain/board.html) · [Shot instructions](rain/production.html) · [Beginner exercise](rain/walkthrough.md) |
+| The crescent, 8 s | Reveal relief with moving light and use depth to guide attention back to a matched final product. | [Picture board](crescent/board.html) · [Shot instructions](crescent/production.html) · [Beginner exercise](crescent/walkthrough.md) |
+
+These original illustrations are planning material. Both exercises assume a control sheet supplied by a simulated filmmaker. No vendor capability or rendered motion is implied. To move one exercise, use the `--bundle` option shown below.
+
+### Original exercises
 
 | Project | Decision exercised | Open the work |
 | --- | --- | --- |
@@ -13,14 +24,14 @@ The [two-shot fiction revision](fiction/revision/production.html) repeats one ph
 
 ## Reproduce a handoff
 
-The four cases use original practice material. The conversations and approvals are role-play. Only the screen tutorial was recorded and edited to a finished video. Generated takes and observed trims in the other cases stay pending. Boards are illustrations, and the screen panels are captures of the working practice interface.
+The six cases use original practice material. The conversations and approvals are role-play. Only the screen tutorial was recorded and edited to a finished video. Generated takes and observed trims in the other cases stay pending. Boards are illustrations, and the screen panels are captures of the working practice interface.
 
-Open [two entrances to the waiting story](fiction/openings.html) with the adjacent art folders intact. Review one version before reading the comparison. The wide entrance is an experiment using existing art. All five current handoffs link an editable board revision through `storyboard_plan`. Keep the older example files for comparison.
+Open [two entrances to the waiting story](fiction/openings.html) with the adjacent art folders intact. Review one version before reading the comparison. The wide entrance is an experiment using existing art. All seven current handoffs link an editable board revision through `storyboard_plan`. Keep the older example files for comparison.
 
 From the repository root, using Python 3.10 or later:
 
 ```sh
-python video-directing/scripts/production.py examples/production-methods/fiction/production.json examples/production-methods/fiction/production.html
+python video-directing/scripts/production.py examples/production-methods/fiction/production.json examples/production-methods/fiction/production.html --bundle fiction.zip
 python video-directing/scripts/storyboard.py examples/production-methods/tutorial/board.json examples/production-methods/tutorial/storyboard.html
 python -m unittest discover -s tests
 ```

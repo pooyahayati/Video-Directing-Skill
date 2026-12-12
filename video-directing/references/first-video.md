@@ -29,3 +29,10 @@ If a file is private, describe the important part. Say which photo has the real 
 **If you are choosing between two results.** Say what you want the viewer to notice. “I need to see how her fingers tie the knot” gives the director enough to choose how close to go, what to keep sharp and which light makes the thread visible.
 
 **If you stop and come back.** Bring the last accepted script or shot IDs and the file you chose. Say what has changed and what you want next. For example, “Keep the opening. In the last shot the ring is hidden by the hand. Help me fix that shot.”
+
+## When you receive the project
+
+1. Extract the whole folder. Open `production.html` and pick the first shot in the table. Follow its first missing-input request or the next step. Keep the matching storyboard nearby. A picture marked for comparison stays in your folder.
+2. Use only the files under the named input slots. Copy the short prompt into the tool. Keep the expandable timing record for yourself. A model that accepts a start picture may have no independent end slot.
+3. Before generating more, compare the proposed cut with what you need people to understand. In a silent story, can a new viewer tell who made the first move and why? In a product shot, can they find the relevant feature at phone size?
+4. To revise one shot, send the director `production.json`, the shot ID and what changed. If you have footage, include the actual take and your chosen in/out. An example request is “I moved the cut earlier. Is the reason for the decision still visible?” Keep the full folder when changing devices.

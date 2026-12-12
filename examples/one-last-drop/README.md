@@ -8,7 +8,7 @@ A young viewer watches a yellow paper boat escape the rain by drifting under a g
 
 1. Read the [filmmaker and director's conversation in Persian](walkthrough.fa.md). The director offers a ladybird rescue, a duckling's shadow and the two-drop gag. The filmmaker chooses the gag, compares a garden puddle with a plant saucer, and separately approves the brief and its cut-paper look.
 2. Open the [illustrated storyboard](board-v1/storyboard.html) in a browser. The downloaded HTML opens offline with all eight pictures embedded. Read the three shots from right to left. The [hanging drop and point of impact](board-v1/landing.jpg) show the alignment that the filmmaker asked to see before approving the pictures.
-3. Open the [shot-by-shot handoff](production/guide.html). It shows which image goes in each slot, which English paragraph to paste, where to put the sound and how to judge the take. The [editable directing plan](production/production-plan.json) keeps these choices with the edit windows and continuity checks.
+3. Open the [current production page](production.html). Use [production.json](production.json) to revise the project. Its proposed source windows and beat timings are planning decisions, including a short settle before the second cut. No returned take is implied. The [original illustrated guide](production/guide.html) and its [legacy directing export](production/production-plan.json) remain available for comparison.
 
 ## Three shots for a twelve-second cut
 
@@ -45,6 +45,12 @@ Keep the shot IDs while changing the subject or timing. If a change moves the co
 
 ```sh
 python video-directing/scripts/storyboard.py examples/one-last-drop/board-v1/plan.json examples/one-last-drop/board-v1/storyboard.html
+```
+
+Rebuild the current operator page and create a new archive for another device:
+
+```sh
+python video-directing/scripts/production.py examples/one-last-drop/production.json examples/one-last-drop/production.html --bundle boat.zip
 ```
 
 The novice and director roles were exercised in separate turns using an isolated installation of the skill. The board and input images are original artwork produced for this sample. The trial ended at the shot handoff. Source in/out times, generated motion and the mixed soundtrack can be evaluated once footage is available.

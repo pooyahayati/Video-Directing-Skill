@@ -19,7 +19,10 @@
     {
       "id": "hand-object-contact",
       "name": "Hand and object contact",
-      "aliases": ["Grip and release", "Contact continuity"],
+      "aliases": [
+        "Grip and release",
+        "Contact continuity"
+      ],
       "meaning": "Stage the approach, contact, transfer of weight and release so the viewer can follow who moves an object.",
       "choose_when": "A demonstration depends on the exact grip, a character's hesitation carries the scene, or a weighted prop must move convincingly.",
       "switch_when": "If the deciding surface is hidden or unknown, shoot a clearer angle, use real footage, or test one contact before preparing the rest of the sequence.",
@@ -36,7 +39,8 @@
         "script": "The reader can tell who supported the object before release and where its weight goes next.",
         "still": "The fingers touch identifiable sides of the handle and the base remains on the surface.",
         "video": "Scrub the kept contact frame: the same fingers keep their grip and the contact shadow separates only after the load shifts.",
-        "board": "The panels distinguish touching the handle from carrying the mug."
+        "board": "The panels distinguish touching the handle from carrying the mug.",
+        "edit": "Pressure, finger identity and the release happen in the same order through the cut."
       }
     },
     {
@@ -88,12 +92,16 @@
       "cues": {
         "still": "The parallel edges of the bench lead from the near corner directly toward the marked latch.",
         "video": "Let the hand follow the bench edge toward the latch so motion and converging lines point to the same clue.",
-        "board": "Sketch the counter edge ending at the product face. Keep the brightest background sign away from this path."
+        "board": "Sketch the counter edge ending at the product face. Keep the brightest background sign away from this path.",
+        "script": "The line of umbrellas opens at a bare patch of pavement where one child is waiting.",
+        "edit": "Keep the convergence point close to the new target when cutting from the railing to the person at its end."
       },
       "checks": {
         "still": "Following the bench edges with the eye leads to the marked latch.",
         "video": "As the subject travels, the lines continue to lead to the intended point or reveal the next point at the planned moment.",
-        "board": "At thumbnail size the eye follows the edge to the product before it finds the sign."
+        "board": "At thumbnail size the eye follows the edge to the product before it finds the sign.",
+        "script": "The missing umbrella becomes a question the next action can answer.",
+        "edit": "A silent viewer finds the target without scanning back along the entire rail."
       }
     },
     {
@@ -253,11 +261,17 @@
       "check": "The physical arrangement is different because someone made a choice.",
       "cues": {
         "still": "The helper stands by the exit while the maker's body blocks the cabinet. Each position has a clear purpose.",
-        "video": "The maker steps aside, revealing the cabinet and clearing a direct path for the helper."
+        "video": "Hold a chest-height two-shot across the workshop aisle. As the helper reaches for the cabinet, the maker steps out of the doorway into shadow. Wait until the helper sees the cleared path, then let the helper cross the stripe of window light.",
+        "script": "She offers the stub. When the strip of light clears she draws the hand back and only then folds the corner.",
+        "board": "Separate the two sleeves against opposite values. The shared pencil crosses the empty strip between the desks.",
+        "edit": "Match where the second hand takes the weight. Let the first hand release only after that moment."
       },
       "checks": {
         "still": "The helper, maker, cabinet and exit have clearly distinguishable positions.",
-        "video": "At each significant move the performers' new positions clarify the relationship and preserve the critical sightline."
+        "video": "Watch without dialogue. The maker clears the way before the helper advances, both outlines stay separate and the revealed destination explains the move.",
+        "script": "The withdrawal has a visible cause before any line explains it.",
+        "board": "The exchange reads in silhouette without confusing the giver and receiver.",
+        "edit": "The object is never unsupported and the transfer happens once."
       }
     },
     {
@@ -294,13 +308,15 @@
         "script": "She turns toward the empty chair. On returning to her, let the glance drop and the shoulders settle.",
         "board": "Connect the direction of the look to a recognizable landmark beside the empty chair.",
         "still": "The seated child looks slightly up and to frame right toward the established adult position.",
-        "video": "Hold the child's glance up-right. In the reverse angle place the adult looking down-left at a compatible height."
+        "video": "Hold the child's glance up-right. In the reverse angle place the adult looking down-left at a compatible height.",
+        "edit": "Cut on the last settled look to the intended person at a credible height. Check both versions if two screen positions could fit."
       },
       "checks": {
         "script": "The subject of the look is identifiable before the reaction is interpreted.",
         "board": "Follow the eyes across the panels and check that they land on the intended subject.",
         "still": "The child's gaze would reach the established position and height of the offscreen adult.",
-        "video": "Compare the gaze at departure with the implied height and direction of its target in the answering view."
+        "video": "Compare the gaze at departure with the implied height and direction of its target in the answering view.",
+        "edit": "The receiving look answers the correct person and the horizon supports the relationship."
       }
     },
     {
@@ -318,13 +334,15 @@
         "script": "End the first description at the release. Start the new angle in the same phase with the ticket continuing down.",
         "board": "Repeat the release pose at the cut from the new angle and preserve the ticket's travel.",
         "still": "The blue ring is halfway over the marked peg, held between the same thumb and forefinger as the neighboring view.",
-        "video": "In the wide view the right thumb pushes the ring down the peg. Enter the new close angle halfway down, with the thumb still pushing in the same screen direction. Finish the slide once."
+        "video": "In the wide view the right thumb pushes the ring down the peg. Enter the new close angle halfway down, with the thumb still pushing in the same screen direction. Finish the slide once.",
+        "edit": "Mark the last visible angle of the doorknob and resume on its next degree of travel in the reverse view."
       },
       "checks": {
         "script": "Both action lines describe the same phase without repeating a completed release.",
         "board": "The hand and object keep consistent direction through the change of angle.",
         "still": "Compare the ring, gripping fingers and marked peg with the matching action phase in the other panel.",
-        "video": "Compare the last usable action phase with the next entry. Grip, contact, object state and direction match around the cut."
+        "video": "Compare the last usable action phase with the next entry. Grip, contact, object state and direction match around the cut.",
+        "edit": "The latch releases once. Neither a repeated reach nor a missing contact interrupts the action."
       }
     },
     {
@@ -342,13 +360,15 @@
         "script": "As the worker lifts the folder, the receipt hidden beneath it comes into view.",
         "board": "Pair the moment the wrapper hides the stamp with the moment the hand clears it. Keep the stamp in one screen area.",
         "still": "The cabinet is partly hidden by the subject's shoulder. Only the tip of its brass handle is visible.",
-        "video": "The subject shifts one step and the shoulder clears the cabinet, revealing the hidden handle."
+        "video": "The subject shifts one step and the shoulder clears the cabinet, revealing the hidden handle.",
+        "edit": "Find the last covered frame and the first identifiable detail. Keep that interval and the reaction that answers it."
       },
       "checks": {
         "script": "The reader can name the physical action that reveals the clue.",
         "board": "The identifying mark stays clear after the hand leaves. If it must be recognized at once, open with it uncovered.",
         "still": "Only the specified part of the handle is visible behind the foreground shoulder.",
-        "video": "The handle becomes readable because the shoulder clears it at the planned moment."
+        "video": "The handle becomes readable because the shoulder clears it at the planned moment.",
+        "edit": "There is no accidental early glimpse in a preceding shot or transition."
       }
     }
   ]

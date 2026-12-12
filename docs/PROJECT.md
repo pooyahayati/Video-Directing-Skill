@@ -1,6 +1,10 @@
 # Video Directing project guide
 
-Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. Version 0.5.0 includes the installable skill and two separate downloads with offline examples. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.5.0) · [Quick start](../README.md#get-started)
+Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. Version 0.6.0 includes the installable skill and two separate downloads with offline examples. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.6.0) · [Quick start](../README.md#get-started)
+
+## Visual direction and handoff
+
+The [visual direction guide](../video-directing/references/visual-direction.md) connects camera, light and performance to a change in audience understanding. Try the [two new illustration exercises](../examples/production-methods/README.md#visual-direction-exercises) with the pictures alone, then compare their operator pages. The [production record](../video-directing/references/production-record.md) describes the checks for cut changes, frame holds, input roles and board freshness, plus how to package a project for another device.
 
 ## What the filmmaker takes away
 
@@ -31,7 +35,7 @@ For work across chats, keep the confirmed choices, asset and shot IDs, open ques
 
 | Project material | Maintained location |
 | --- | --- |
-| Repeat the novice production trials | [Four project handoffs](../examples/production-methods/README.md) cover fiction, teaching a real interface, animation and a music-led edit. |
+| Repeat the novice production trials | [Six project handoffs](../examples/production-methods/README.md) cover fiction, screen recording, animation, music, a wordless encounter and a product reveal. |
 | Entry rules, stages and handoffs for the AI director | [Skill instructions](../video-directing/SKILL.md) |
 | Openings, rhythm, attention and comparison of the operator text with the board | [Creative review](../video-directing/references/creative-review.md) and [linked board check](../video-directing/references/production-record.md#compare-an-editable-board) |
 | Methods, asset roles, continuity and operator handoff | [Production decisions](../video-directing/references/production-handoff.md), [record format](../video-directing/references/production-record.md) and [offline HTML builder](../video-directing/scripts/production.py). Keep the skill's `assets/` directory when copying the skill. |
@@ -42,7 +46,7 @@ For work across chats, keep the confirmed choices, asset and shot IDs, open ques
 | Offline lookup and validation | [Bank browser](../video-directing/scripts/bank.py) |
 | Public presentation and attribution | The English [repository README](../README.md) shows the stages of AI filmmaking in an illustrated cover above the title. Its final **Author and license** section credits Pooya Hayati, links to his website and names the [MIT license](../LICENSE). |
 
-The installable unit is the entire `video-directing/` folder. Keep references used by the agent inside it so links still resolve when that folder is copied into another project. The skill archive includes the license and the [offline installation guide](INSTALL.md) as its README. One Last Drop and the four-project collection each have their own download.
+The installable unit is the entire `video-directing/` folder. Keep references used by the agent inside it so links still resolve when that folder is copied into another project. The skill archive includes the license and the [offline installation guide](INSTALL.md) as its README. One Last Drop and the six-project collection each have their own download.
 
 ## Working with companion skills
 

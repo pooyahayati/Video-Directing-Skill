@@ -234,11 +234,15 @@
       "check": "The change has a direction, a cause and a clear end state.",
       "cues": {
         "still": "A narrow band of passing headlight is caught midway across the kitchen wall. The rest of the room is dim.",
-        "video": "One headlight stripe enters low on the left wall, sweeps over the chair and exits right. The room settles back to its original level."
+        "video": "Keep the chair and dark kitchen window fixed. A narrow headlight stripe enters low from screen left, climbs the chair back and exposes the scarf draped over it. Let the stripe vanish to the right, returning the room to its earlier blue level.",
+        "board": "Pair the still room with a lit notebook on the left and the same room with the pool of light on the right. Keep the table edges registered.",
+        "capture": "Lock exposure, sweep a flag past the source and mark where its shadow reaches the seam. Rehearse the stop with the performer."
       },
       "checks": {
         "still": "In this frozen instant the headlight band occupies one plausible position on the wall.",
-        "video": "Watch one sweep from entrance through exit, followed by a return to the original ambient level."
+        "video": "The scarf is legible inside the lit interval. Only surfaces crossed by the light change. Inspect both sides of the sweep for an exposure jump.",
+        "board": "The darker first book and newly readable second book show that the same light moved.",
+        "capture": "Only the planned surfaces change. The wall does not pump in brightness as the shade enters."
       }
     },
     {
@@ -254,11 +258,15 @@
       "check": "The highlight bends with the form and leaves the important marking visible.",
       "cues": {
         "still": "A continuous white strip follows the curved metal edge, with a dark gap separating it from the readable label.",
-        "video": "Hold level with the bottle's shoulder. As the hand turns the glass, a strip of window reflection crosses the curve and stops short of the printed name. Hold the readable label through the cut."
+        "video": "Stay level with the bottle shoulder. A long soft reflection lies on its left edge. As the hand turns the glass a few degrees, the strip travels along the curvature, slows and stops just short of the printed name. Hold the dark reflection behind the letters.",
+        "board": "Show a bright vertical strip along the bottle flank with a dark lane behind the letters. Draw the farthest turn as a second state.",
+        "capture": "Watch the label through the taking lens while sliding a long white card around the bottle. Stop before the strip reaches the print."
       },
       "checks": {
         "still": "The strip describes the object's curvature and the required label stays legible.",
-        "video": "During the rotation a controlled highlight describes the curve and leaves the important marking legible at the landing."
+        "video": "Follow the highlight throughout the turn. It describes the glass without bleaching the name. The letter shapes and the bottle silhouette survive the movement.",
+        "board": "The strip never crosses the mark in the two extremes or the intervening reflection path.",
+        "capture": "The two edges still read as glass and all letters remain distinguishable on the intended display."
       }
     },
     {

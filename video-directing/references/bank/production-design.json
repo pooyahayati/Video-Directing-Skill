@@ -170,12 +170,14 @@
       "cues": {
         "board": "Show the handle at the same clock position on both sides of the action cut.",
         "still": "Close view of the closed lid, with the approved chip at the handle side and the stamp partly visible.",
-        "video": "The handle turns one quarter turn and stops at the chip. Preserve the mark on the same piece as the lid loosens."
+        "video": "The handle turns one quarter turn and stops at the chip. Preserve the mark on the same piece as the lid loosens.",
+        "review": "Compare the fastening side, scuff and orientation against the approved close view at both cuts. Record any intended change."
       },
       "checks": {
         "board": "The hand is on the same side of the handle at the join.",
         "still": "The chip and the stamp agree with the approved view.",
-        "video": "The chip travels with the lid through the turn and the object enters the next shot in its observed exit state."
+        "video": "The chip travels with the lid through the turn and the object enters the next shot in its observed exit state.",
+        "review": "The same distinguishing marks survive the angle change and no unrelated drawing was uploaded."
       }
     },
     {

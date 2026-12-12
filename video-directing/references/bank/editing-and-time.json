@@ -167,7 +167,8 @@
         "edit": "Freeze the outgoing frame for review. Place the dial pin over the drum center at the cut. Let the moving pointer distinguish the new space."
       },
       "checks": {
-        "edit": "At playback size the eye lands on the dial without a search. Both objects remain distinguishable."
+        "edit": "At playback size the eye lands on the dial without a search. Both objects remain distinguishable.",
+        "board": "The matched shape carries the eye while the second setting remains recognizable."
       }
     },
     {

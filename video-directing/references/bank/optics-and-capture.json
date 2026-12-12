@@ -232,11 +232,13 @@
       "check": "The shift lands on the intended subject at its cue and does not drift back.",
       "cues": {
         "still": "The foreground key is sharp. The reader's face at the far desk is present as a soft outline.",
-        "video": "Begin sharp on the key and shift once to the face behind it when the reader recognizes the sound."
+        "video": "Keep the foreground key sharp and the reader soft in the far doorway. At the click, let the reader lift their chin. Transfer focus once onto the eyes as the key softens. Hold the window catchlight and the framing steady through the reaction.",
+        "board": "Draw the keys crisp against a soft figure, then keep the keys in place as the familiar face resolves behind them."
       },
       "checks": {
         "still": "Only the starting focus state belongs to this image. The key is sharp and the far face is identifiable as a soft shape.",
-        "video": "Play through the transfer. Focus begins on the key and arrives on the far face at the intended recognition beat."
+        "video": "The correct face resolves on the cue, the key remains in place, and the gaze settles before the cut. Reject repeated focus hunting or a change in facial identity.",
+        "board": "The nearer edge stays in place. The second plane reveals a person the first panel did not identify."
       }
     },
     {
