@@ -1,4 +1,4 @@
-# Install Video Directing 0.3.0
+# Install Video Directing 0.4.0
 
 1. Extract the skill archive. Copy the entire `video-directing` folder into `.agents/skills/` inside the project where you will make your video. Create the parent folders if needed.
 2. Check that `.agents/skills/video-directing/SKILL.md` exists and that `agents/`, `assets/`, `references/` and `scripts/` sit beside that file.
@@ -8,11 +8,11 @@
 
 If you have no pictures, describe the subject. For a walkthrough you can read offline, open `video-directing/references/first-video.md` in the extracted folder.
 
-For a complete example, extract the sample archive and open `one-last-drop/board-v1/storyboard.html` in your browser. The pictures, input slots and English prompts for each shot are in `one-last-drop/production/guide.html`. [Download One Last Drop](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.3.0/one-last-drop-0.3.0.zip)
+For a complete example, extract the sample archive and open `one-last-drop/board-v1/storyboard.html` in your browser. The pictures, input slots and English prompts for each shot are in `one-last-drop/production/guide.html`. [Download One Last Drop](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.4.0/one-last-drop-0.4.0.zip)
 
 ## Compare different films
 
-Extract the four-project collection and open `production-methods/report.html`. Pick a shot to review its method, sources, timing and operator instructions. The examples can stay outside the installed skill. [Download the offline collection](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.3.0/production-methods-0.3.0.zip)
+Extract the four-project collection and open `production-methods/report.html`. Pick a shot to review its method, sources, timing and operator instructions. The examples can stay outside the installed skill. [Download the offline collection](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.4.0/production-methods-0.4.0.zip)
 
 ## Author and license
 

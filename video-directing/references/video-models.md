@@ -1,6 +1,6 @@
 # Video model field guide
 
-Use this directory when a filmmaker names a generator, needs help choosing one, or asks how to feed it images, motion, audio or JSON. Read the one matching profile. If the task is a comparison, open just the relevant alternatives. The profiles are written for the director; give the filmmaker the steps they need in their language.
+Use this directory when a filmmaker names a generator, needs help choosing one, or asks how to feed it images, motion, audio or JSON. Read the one matching profile. If the task is a comparison, open just the relevant alternatives. Use the profile to prepare instructions in the filmmaker's language. The filmmaker attaches files, submits requests and runs generation in their own tool.
 
 ## Identify the actual generator
 

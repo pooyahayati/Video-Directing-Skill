@@ -164,7 +164,15 @@
       "choose_when": "The audience needs to understand whose decisions to follow and why.",
       "switch_when": "If the subject's identity is intentionally delayed, give the viewer a clear substitute anchor such as a recurring hand or voice.",
       "direction": "Introduce the stage manager straightening a loose cable with one foot while quietly waving a nervous performer on with the other hand.",
-      "check": "The behavior reveals something specific about the person and advances the current situation."
+      "check": "The behavior reveals something specific about the person and advances the current situation.",
+      "cues": {
+        "script": "The newcomer leaves the front of the queue to steady another person's packages.",
+        "board": "Show the place she gives up and the person she approaches in the same geography."
+      },
+      "checks": {
+        "script": "Her first decision reveals a priority.",
+        "board": "The panels show what the character gives up and who benefits."
+      }
     },
     {
       "id": "scene-heading",
@@ -210,7 +218,15 @@
       "choose_when": "An instructional film, spot or voice-led piece needs precise alignment of evidence with words.",
       "switch_when": "For a dialogue drama whose performance should read naturally on the page, use scene action and dialogue blocks.",
       "direction": "During “flat side up,” show the flat and curved surfaces together. Move to the seating action only when the spoken instruction advances.",
-      "check": "Every required line has enough screen time and an image that supports its meaning."
+      "check": "Every required line has enough screen time and an image that supports its meaning.",
+      "cues": {
+        "script": "Pair testimony in the sound column with the available evidence in the picture column. Attribute the recording.",
+        "board": "Board the documented state beside the spoken line and leave room for the necessary source label."
+      },
+      "checks": {
+        "script": "Read the two columns together. A line with no supporting picture is identified as testimony or as a source to obtain.",
+        "board": "The panel for the claim gives the editor a legible place to present its evidence."
+      }
     },
     {
       "id": "dialogue-as-action",
@@ -247,7 +263,15 @@
       "choose_when": "A fact about a world or relationship matters now and could otherwise require a speech.",
       "switch_when": "For an exact procedural warning, a factual title or concise line may be clearer and more precise.",
       "direction": "Establish the workshop's long closure by making the key stick, then showing stacked return slips slide under the opening door.",
-      "check": "The viewer can infer the required fact with reasonable confidence before needing it."
+      "check": "The viewer can infer the required fact with reasonable confidence before needing it.",
+      "cues": {
+        "script": "Before choosing a seat, he lays two spoons out by habit, counts the places and puts one back.",
+        "board": "Make the extra spoon visible in relation to the empty place before it is removed."
+      },
+      "checks": {
+        "script": "A reader can infer the habit and the changed circumstance from the two actions.",
+        "board": "The empty place and extra setting are legible at the intended size."
+      }
     },
     {
       "id": "entering-late-and-leaving-early",
@@ -287,7 +311,15 @@
       "levels": [
         "scene",
         "shot"
-      ]
+      ],
+      "cues": {
+        "script": "She brings the letter to the slot, returns it to her coat, then buttons the pocket.",
+        "board": "Draw the gap between envelope and slot, then the closed pocket in a later panel."
+      },
+      "checks": {
+        "script": "A reader can tell what choice she made from what she does with the same object.",
+        "board": "The destination of the envelope can be traced across the pictures."
+      }
     },
     {
       "id": "entrance-and-exit-blocking",
@@ -303,7 +335,15 @@
       "levels": [
         "scene",
         "shot"
-      ]
+      ],
+      "cues": {
+        "script": "She has been answering from across the table. On hearing the name she comes around it and sits beside him.",
+        "board": "Establish the gap and the open path around the table. Show the two chairs together after the crossing."
+      },
+      "checks": {
+        "script": "The change in distance happens in response to a specific event.",
+        "board": "The viewer can follow the same character across the gap and locate both people afterward."
+      }
     },
     {
       "id": "silent-visual-payoff",
@@ -319,6 +359,10 @@
       "cues": {
         "script": "At first she watches the empty second chair. When the ticket slides underneath the door, her eyes find the chair again; she draws it closer to her own.",
         "board": "Show the empty chair in her eyeline, the arriving ticket, then the smaller gap between the chairs. Mark the gaze change before the cut."
+      },
+      "checks": {
+        "script": "Read the opening and closing actions with the dialogue covered. The second action answers or changes the question raised by the first.",
+        "board": "Cover the notes. A reader can point to the earlier setup and the later picture that gives it a new meaning."
       }
     },
     {
@@ -331,7 +375,15 @@
       "choose_when": "The film makes a factual claim whose evidence can be viewed or attributed.",
       "switch_when": "If no source establishes the claim, attribute it as a participant's account, mark a reconstruction or narrow what the scene asserts.",
       "direction": "Show the dated ledger entry. Then hear the keeper explain why the page matters in her own words. Identify a reconstructed memory if one is introduced.",
-      "check": "The viewer can tell what was recorded, who claims what, and where the film interprets it."
+      "check": "The viewer can tell what was recorded, who claims what, and where the film interprets it.",
+      "cues": {
+        "script": "Write the source of the claim and the visible detail or recorded observation that supports it. Mark any missing evidence for the filmmaker.",
+        "board": "Draw the observed object and its legible identifying detail. Mark proposed reconstructions as such."
+      },
+      "checks": {
+        "script": "The reader can distinguish observed evidence from the speaker's interpretation.",
+        "board": "The detail is identifiable and the pictures retain the context needed to interpret it."
+      }
     },
     {
       "id": "thematic-echo",

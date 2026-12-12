@@ -122,6 +122,7 @@
         "video": "The near rim rises. The screw rolls out from the divider across the felt and stops at the opposite lip."
       },
       "checks": {
+        "script": "Remove the proposed set feature from the scene. The action must then change in an identifiable way.",
         "board": "The groove and the direction in which the screw can travel are both visible.",
         "still": "The divider touches the tray and leaves the blue screw partly visible.",
         "video": "The screw starts in the same groove, follows the downhill surface and stops against the physical lip."

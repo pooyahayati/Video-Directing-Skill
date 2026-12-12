@@ -6,6 +6,8 @@ Start with the change the audience needs to notice. For a first visit to a works
 
 When a named generator will make the shot, carry the selected card's observable cue and check into the [video model field guide](video-models.md). For example, a small change in reflection can be directed in the motion text while the model's real image slot supplies the opening composition.
 
+For a request such as “show hesitation without dialogue”, search the filmmaker's own words. [Scene questions](scene-questions.json) maps common English and Persian phrasing to different directing choices. Read the eligible cards for the requested destination. Describe two concrete ways the actual subject could behave, explain what the audience would learn from each, and recommend one with an observable check. For other wording or languages, restate the intended effect in simple English and try the relevant book. Preserve creative constraints such as silence or a fixed camera.
+
 1. Locate the decision in the tables below. Open the relevant book or use the offline browser. Each book starts with guidance that applies to its cards.
 2. Read the card's meaning, reason to choose it, circumstances for switching, sample direction and observable check. Use its stable ID in working notes. An established name or alias also works for lookup.
 3. Match the recommendation to this moment, available assets and the user's explicit direction. Put the result in the screenplay, storyboard, image prompt, motion prompt, physical capture notes, edit or sound sheet according to its targets. Rewrite the sample with the actual subject, environment and action. One well-specified cue can carry a shot.
@@ -25,6 +27,8 @@ python scripts/bank.py show butterfly-lighting --target still
 python scripts/bank.py show butterfly-lighting --target video
 python scripts/bank.py show j-cut --target edit
 python scripts/bank.py search "reaction" --target script
+python scripts/bank.py search "show a character hesitating without speaking" --target script
+python scripts/bank.py show prop-business --target board
 ```
 
 A combined term can point to more than one choice. Read the listed IDs and select the intended effect. On Windows, an installed Python launcher can run these examples with `py -3` in place of `python`. Without Python, open the linked JSON book as text and search its names and aliases. The [coverage index](bank-scope.json) maps vocabulary, including compound terms, to card IDs. The skill and its bank work offline.

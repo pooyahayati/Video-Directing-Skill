@@ -2,11 +2,11 @@
 
 # Video Directing Skill
 
-Turn an idea, a photo, a voice recording or an existing script into a plan you can film or generate. This Codex skill guides you in your language. It helps you choose a story, plan each shot and write separate prompts for still images and video. You can also ask for help with just one shot, a music cue or a dub.
+Turn an idea, a photo, a voice recording or an existing script into a plan you can film or generate. This Codex skill acts as your writer, visual designer and director. You make the clips in your video tool. The skill guides you in your language. It helps you choose a story, plan each shot and write separate prompts for still images and video. You can also ask for help with just one shot, a music cue or a dub.
 
 ## Get started
 
-1. Download and extract the [Video Directing 0.3.0 skill archive](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.3.0/video-directing-0.3.0.zip).
+1. Download and extract the [Video Directing 0.4.0 skill archive](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.4.0/video-directing-0.4.0.zip).
 2. In your video project, create `.agents/skills/` if needed. Copy the entire `video-directing` folder into it, including `SKILL.md`, `agents/`, `assets/`, `references/` and `scripts/`. [Codex skill locations](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 3. Open that project in Codex and start a chat. Try the message below in your own language.
 
@@ -14,9 +14,9 @@ Turn an idea, a photo, a voice recording or an existing script into a plan you c
 
 With this message, expect the director to ask for the photo and clip, or for a short description of each. Tell it which moment your friend should see. If the clip shows the potter shaping the rim, that real action can become the middle of the film and the photo can show the result.
 
-To try this checkout directly, open it in Codex and ask it to use `video-directing/SKILL.md` for your project.
+In the storyboard, start with Pictures only to review the sequence. Switch to Director’s notes to see each shot’s purpose and which images belong in the video tool. Open the production page when you are ready to set up a shot.
 
-Version 0.3.0 includes the [video model field guide](video-directing/references/video-models.md) and [offline production handoff](video-directing/references/production-handoff.md). Use them to decide what to upload, what to paste and which moment to inspect in each shot.
+Use the [video model field guide](video-directing/references/video-models.md) to check which inputs your tool accepts. The [offline production handoff](video-directing/references/production-handoff.md) lists the files, settings, prompt or recording steps, and the moment to inspect for each shot.
 
 ## Make your first video
 
@@ -28,17 +28,17 @@ Tell the director who will watch, what you want them to see or feel, and what yo
 
 ## Look up a technique
 
-Ask a practical question such as “How do I light clear glass against a dark background?” or “Give me a still prompt and a motion prompt for a face turning toward a window.” This checkout contains 615 techniques in 25 collections across the filmmaking workflow. Of these, 364 include a shot-specific motion cue and a check for the resulting clip. Each card explains when to use its technique, when to switch and what to check in its intended output.
+You can describe a scene problem in everyday words, such as “Show hesitation without dialogue.” The director compares ways to make the decision visible and adapts one to your scene. You can also ask a practical question such as “How do I light clear glass against a dark background?” or “Give me a still prompt and a motion prompt for a face turning toward a window.” The bank contains 615 techniques in 25 collections across the filmmaking workflow. Of these, 364 include a shot-specific motion cue and a check for the resulting clip. Each card explains when to use its technique, when to switch and what to check in its intended output.
 
 ## Documentation
 
 | What you want to do | Guide |
 | --- | --- |
-| Compare the method, required inputs and actual operator text in different kinds of films | [Four beginner projects](examples/production-methods/README.md) with picture boards, editable records and per-shot production pages. [Download the offline collection](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.3.0/production-methods-0.3.0.zip) |
+| Compare the method, required inputs and actual operator text in different kinds of films | [Four beginner projects](examples/production-methods/README.md) with picture boards, editable records and per-shot production pages. [Download the offline collection](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.4.0/production-methods-0.4.0.zip) |
 | Know what to send and what happens next | [Your first video, step by step](video-directing/references/first-video.md) |
 | Go from approved pictures to the operator's next step | [Production handoff](video-directing/references/production-handoff.md) · [Editable record and offline page builder](video-directing/references/production-record.md). Each shot shows its method, necessary files, tool settings, editable timing, prompt or recording/edit instruction, and a visible check. |
 | Know where a reference goes and what to paste in a particular video tool | [Video model field guide](video-directing/references/video-models.md). For example, ask “I use HappyWan in Runway and have one product photo. How do I set up this shot?” |
-| Follow one film from three ideas to a visual board and prompts | [One Last Drop, a worked beginner project](examples/one-last-drop/README.md) · [Download the offline example](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.3.0/one-last-drop-0.3.0.zip) |
+| Follow one film from three ideas to a visual board and prompts | [One Last Drop, a worked beginner project](examples/one-last-drop/README.md) · [Download the offline example](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.4.0/one-last-drop-0.4.0.zip) |
 | Write a scene and turn it into shots and prompts | [Story and staging](video-directing/references/story-and-staging.md) · [Storyboards and shot prompts](video-directing/references/shot-packets.md) |
 | Design a missing location and deliver a board with actual pictures | [Production design](video-directing/references/production-design.md) · [Visual storyboard](video-directing/references/visual-storyboard.md) |
 | Choose a camera, lighting, performance or editing technique | [Directing with the technique bank](video-directing/references/bank-guide.md) |

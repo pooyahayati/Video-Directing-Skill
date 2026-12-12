@@ -26,12 +26,14 @@
       "direction": "Frame the near hand and the mug handle. The thumb and first finger close before the mug moves; the base leaves the table last.",
       "check": "At pickup, the grip stays on the same part and the object leaves its support only after contact. At release, the support takes the weight first.",
       "cues": {
+        "script": "The fingers open. The ticket stays on the counter as the hand pulls back, leaving a clear gap.",
         "still": "The thumb and forefinger touch opposite sides of the hooked handle while the mug base still meets its shadow on the table.",
         "video": "Hold level with the tabletop. The fingers close, take the weight, then lift. A slit of window light appears beneath the base; keep the handle sharp as the wrist turns.",
         "board": "Show the grip before lift and the first visible gap beneath the base. One starting picture may supply the generation input for both moments.",
         "edit": "At a cut to the hand insert, match the grip and whether the base still bears weight."
       },
       "checks": {
+        "script": "The reader can tell who supported the object before release and where its weight goes next.",
         "still": "The fingers touch identifiable sides of the handle and the base remains on the surface.",
         "video": "Scrub the kept contact frame: the same fingers keep their grip and the contact shadow separates only after the load shifts.",
         "board": "The panels distinguish touching the handle from carrying the mug."
@@ -285,10 +287,14 @@
       "direction": "Cut from the upward rightward glance to the object above that side of the door.",
       "check": "Gaze height and direction point to the object shown.",
       "cues": {
+        "script": "She turns toward the empty chair. On returning to her, let the glance drop and the shoulders settle.",
+        "board": "Connect the direction of the look to a recognizable landmark beside the empty chair.",
         "still": "The seated child looks slightly up and to frame right toward the established adult position.",
         "video": "Hold the child's glance up-right. In the reverse angle place the adult looking down-left at a compatible height."
       },
       "checks": {
+        "script": "The subject of the look is identifiable before the reaction is interpreted.",
+        "board": "Follow the eyes across the panels and check that they land on the intended subject.",
         "still": "The child's gaze would reach the established position and height of the offscreen adult.",
         "video": "Compare the gaze at departure with the implied height and direction of its target in the answering view."
       }
@@ -305,10 +311,14 @@
       "direction": "Leave the wide view as the right hand reaches the fold and enter the insert on the same reach.",
       "check": "There is no duplicated contact, reversed hand or magically reset object.",
       "cues": {
+        "script": "End the first description at the release. Start the new angle in the same phase with the ticket continuing down.",
+        "board": "Repeat the release pose at the cut from the new angle and preserve the ticket's travel.",
         "still": "The blue ring is halfway over the marked peg, held between the same thumb and forefinger as the neighboring view.",
         "video": "In the wide view the right thumb pushes the ring down the peg. Enter the new close angle halfway down, with the thumb still pushing in the same screen direction. Finish the slide once."
       },
       "checks": {
+        "script": "Both action lines describe the same phase without repeating a completed release.",
+        "board": "The hand and object keep consistent direction through the change of angle.",
         "still": "Compare the ring, gripping fingers and marked peg with the matching action phase in the other panel.",
         "video": "Compare the last usable action phase with the next entry. Grip, contact, object state and direction match around the cut."
       }
@@ -325,10 +335,14 @@
       "direction": "Let the departing guest uncover the empty hook behind their coat.",
       "check": "The reveal has a physical cause and the newly visible detail is credible.",
       "cues": {
+        "script": "As the worker lifts the folder, the receipt hidden beneath it comes into view.",
+        "board": "Keep the receipt in one position. Draw what covers it and the hand clearing the sightline.",
         "still": "The cabinet is partly hidden by the subject's shoulder. Only the tip of its brass handle is visible.",
         "video": "The subject shifts one step and the shoulder clears the cabinet, revealing the hidden handle."
       },
       "checks": {
+        "script": "The reader can name the physical action that reveals the clue.",
+        "board": "Without the caption, the reader can locate the previously covered area in both panels.",
         "still": "Only the specified part of the handle is visible behind the foreground shoulder.",
         "video": "The handle becomes readable because the shoulder clears it at the planned moment."
       }

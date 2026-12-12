@@ -118,6 +118,10 @@
       "cues": {
         "script": "She smooths the torn invitation against the table and slides the intact corner toward her guest.",
         "board": "Frame the hands and both corners at the instant she chooses which side to present."
+      },
+      "checks": {
+        "script": "Cover emotion words. An actor can perform the intended motion and change of mind as written.",
+        "board": "Cover the caption. The position of the hand, body or gaze makes the action readable."
       }
     },
     {
@@ -131,6 +135,10 @@
       "cues": {
         "script": "She recognizes her own handwriting. Her fingers stop above the signature before she turns the page back.",
         "board": "Give the pause its own readable panel with the gaze directed toward the signature."
+      },
+      "checks": {
+        "script": "The pause follows a specific stimulus and changes the next action or reply.",
+        "board": "The viewer can identify who received the stimulus and what visible behavior changed."
       }
     },
     {
@@ -157,6 +165,10 @@
       "cues": {
         "script": "The reader misses the envelope under the chair. We see its corner lift in the draft as he leaves.",
         "board": "Place the envelope where the audience can see it but the departing reader plausibly cannot."
+      },
+      "checks": {
+        "script": "Mark where the audience learns the fact and the later line where the character could first know it.",
+        "board": "From the character's position the clue is plausibly hidden, while the audience can locate it."
       }
     },
     {
@@ -215,6 +227,10 @@
       "cues": {
         "script": "Set the blue ring on the peg, repeat the same pull used in the failed test, and show that the ring stays seated.",
         "board": "Keep the load and camera position comparable across the two tests. Isolate the contact edge in a final panel."
+      },
+      "checks": {
+        "script": "The learner can name the action and the observation that distinguishes success from failure.",
+        "board": "The before and after panels keep the relevant condition comparable and show the actual result."
       }
     },
     {
@@ -228,6 +244,10 @@
       "cues": {
         "script": "A single metal click comes from the hallway. The two workers at the table look toward the closed door.",
         "board": "Show the workers' shared gaze and the door. Mark the unseen click as a sound cue beside the panel."
+      },
+      "checks": {
+        "script": "The cue has an identifiable consequence in the scene. A silent brief needs a visual clue instead.",
+        "board": "With notes visible the sound cue is attached to a particular response. With pictures alone only the visible response is implied."
       }
     }
   ]

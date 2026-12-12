@@ -213,7 +213,16 @@
       "choose_when": "Viewers need to choose or understand tradeoffs.",
       "switch_when": "When conditions differ in essential ways, declare the differences or show each case separately.",
       "direction": "Show the same paper and ink on two blocks, then compare the edges of the impressions.",
-      "check": "The viewer can identify the comparison variable."
+      "check": "The viewer can identify the comparison variable.",
+      "targets": ["brief", "script", "board"],
+      "cues": {
+        "board": "Show the same part of the interface at the same scale before and after the action. Leave the changing indicator uncovered.",
+        "script": "Observe the same action before and after one changed setting. Name the visible indicator that differs."
+      },
+      "checks": {
+        "board": "A first-time viewer can point to exactly what changed and name the evidence of success from the two panels.",
+        "script": "The same test is applied twice and the changed condition is identifiable."
+      }
     },
     {
       "id": "voice-over",

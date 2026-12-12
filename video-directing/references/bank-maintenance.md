@@ -4,6 +4,8 @@ The source of truth for a technique is its card in [bank](bank/). The [coverage 
 
 ## Make the smallest useful addition
 
+For an everyday scene question, edit [scene-questions.json](scene-questions.json). Each word group supplies alternative whole words or phrases. A query must match one phrase from every group. Keep language-specific search terms here and write the choice guidance in English. Order the alternatives by usefulness and explain their different audience effects. Test a new paraphrase, an unrelated query and the applicable destinations. The bank check validates linked card IDs.
+
 1. Search for the concept and its likely synonyms. Add an alias if both labels describe the same decision. Add a separate card if the director must choose a different execution, observe a different result, or avoid a different failure. A dolly in and a dolly out have different story consequences and separate IDs.
 2. Place the card in the book that owns the decision. For a new topic, copy the version 1 book structure below, choose a descriptive filename, write book-level guidance and link it from the bank guide. Books are discovered automatically.
 3. Give the technique an original English definition, a positive use case, a reason to switch with a workable alternative, a scene-specific direction the user could act on, and an observable check. Describe who moves, what changes, where the shadow lands or which sound crosses which picture.

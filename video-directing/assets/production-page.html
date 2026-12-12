@@ -22,8 +22,16 @@ pre{font: .9rem/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflo
 <h2>$table_heading</h2><div class="table-wrap" tabindex="0"><table><thead><tr>$head</tr></thead><tbody>$rows</tbody></table></div>
 <h2>$cards_heading</h2>$cards</main>
 <script>
-function openHash(){const node=document.getElementById(location.hash.slice(1));if(node&&node.matches('details.shot'))node.open=true}
-addEventListener('hashchange',openHash);openHash();
+function openShot(hash){
+  const node=document.getElementById(hash.slice(1));
+  if(node&&node.matches('details.shot'))node.open=true;
+}
+addEventListener('hashchange',()=>openShot(location.hash));
+openShot(location.hash);
+document.querySelector('.table-wrap').addEventListener('click',event=>{
+  const link=event.target.closest('a[href^="#"]');
+  if(link)openShot(link.hash);
+});
 document.addEventListener('click',async event=>{
   const button=event.target.closest('button[data-copy]');if(!button)return;
   const block=document.getElementById(button.dataset.copy);
