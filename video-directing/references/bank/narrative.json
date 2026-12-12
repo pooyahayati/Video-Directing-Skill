@@ -201,7 +201,13 @@
       "choose_when": "Anticipation improves attention and the reveal repays it.",
       "switch_when": "For a learner who needs a reference result first, show a preview before the process.",
       "direction": "Keep the printed side hidden until the lifted corner turns toward us.",
-      "check": "The decisive detail becomes readable at the intended moment."
+      "check": "The decisive detail becomes readable at the intended moment.",
+      "cues": {
+        "script": "A second place is set. Only one person sits. The untouched cup is put back in its box at closing time."
+      },
+      "checks": {
+        "script": "The audience has a question before the explanation. The final object state supplies information the first view withheld."
+      }
     },
     {
       "id": "comparative-narrative",

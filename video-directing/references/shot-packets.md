@@ -8,6 +8,8 @@ Pick the proof shot first when identity, hand-object contact, a novel look or an
 
 ## Choose a method
 
+For the pivotal unsettled event, [compare two stagings](creative-review.md#stage-one-difficult-shot). Weigh what each reveals, the risk and any extra input. Use the selected staging alone in the final prompt. A locked shot can still change through performance, occlusion or a moving reflection.
+
 Use the [production handoff decisions](production-handoff.md) to record the reason, input inventory and cut dependency once. The [editable record](production-record.md) produces the full sequence table, timed JSON and copy-ready operator instructions after board approval.
 
 | Material and requirement | Use | Hand off |
@@ -84,6 +86,8 @@ Example of a valid tool-neutral plan with a supplied start image. Filenames are 
 ```
 
 A null still prompt here means the available frame already meets the need. If the user requested a full image and video prompt set, identify reused frames clearly and give optional reconstruction text if useful. If the required six seconds are unavailable in one supported generation, choose a longer supported duration with trim handles, divide the action at a motivated cut, use a real pickup or revise the edit timing with the user. Never enlarge an observed source interval by relabeling it.
+
+Before sending a packet, [read the operator text independently](creative-review.md#compare-the-handoff) and find the exact event in the kept interval. Resolve missing or conflicting actions before the user spends a generation.
 
 ## Review a take
 

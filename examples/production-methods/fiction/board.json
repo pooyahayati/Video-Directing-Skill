@@ -7,6 +7,27 @@
   "shots": [
     {
       "shot_id": "S01",
+      "attention": {
+        "first": "چشم‌ها، پیش از چرخش چانه.",
+        "competes": "حرکت شانه‌ها یا جابه‌جایی نوار روشن پشت سر.",
+        "next": "نگاه در سمت راست متوقف می‌شود. در قاب بعد خط روشن زیر در را پیدا کن."
+      },
+      "action_cues": [
+        [
+          "eyes shift",
+          "gaze moves",
+          "eyes turn"
+        ],
+        [
+          "chin turns",
+          "head turns"
+        ],
+        [
+          "to the right",
+          "screen right",
+          "rightward"
+        ]
+      ],
       "edit_range_s": [
         0,
         3
@@ -33,6 +54,11 @@
     },
     {
       "shot_id": "S02",
+      "attention": {
+        "first": "دو تیرگی که نوار کهربایی را قطع می‌کنند.",
+        "competes": "دستگیرهٔ روشن بالا و راست باید ثابت بماند.",
+        "next": "خط دوباره یکپارچه می‌شود. رنگ گرم آن روی بلیت ادامه دارد."
+      },
       "edit_range_s": [
         3,
         7
@@ -64,6 +90,23 @@
     },
     {
       "shot_id": "S03",
+      "attention": {
+        "first": "شست و گوشهٔ چپ بلیت.",
+        "competes": "مهر گرد در راست تصویر نباید حرکت کند.",
+        "next": "وقتی شست کنار رفت، مثلث روشن را تا پایان ببین."
+      },
+      "action_cues": [
+        [
+          "thumb folds",
+          "thumb bends"
+        ],
+        [
+          "corner inward"
+        ],
+        [
+          "pale triangular flap"
+        ]
+      ],
       "edit_range_s": [
         7,
         10

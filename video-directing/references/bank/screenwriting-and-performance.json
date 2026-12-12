@@ -92,6 +92,9 @@
       "cues": {
         "script": "On entry she wedges the door with a folded receipt. On leaving with full hands, it opens at her touch.",
         "board": "Use the same door-edge landmark in the setup and return view so the receipt's function reads."
+      },
+      "checks": {
+        "script": "The planted object is identifiable before the final use. The payoff resolves the same problem without a new explanation."
       }
     },
     {
@@ -198,6 +201,9 @@
       "cues": {
         "script": "The bell is already ringing when the baker pulls one empty tray from the oven. Only then do we see the queue.",
         "board": "Open on the empty tray and listening hand before widening to establish the waiting customers."
+      },
+      "checks": {
+        "script": "The opening event raises a specific question. A later sight or sound answers it without restating the opening."
       }
     },
     {

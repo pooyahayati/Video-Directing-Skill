@@ -13,6 +13,8 @@ Use this when the approved concept needs a visual world, location or additional 
 
 ## Carry story choices into the pictures
 
+Compare [three story moments](creative-review.md#keep-the-look-connected) before commissioning references. Name the source of light, recurring accent, camera relation and one motivated change. Map the first read, its strongest competitor and where the viewer should look next. Reuse an existing panel whenever it answers the question.
+
 For a recurring character, keep a short design note beside the approved reference. Record what the character wants in this scene, the physical behavior that gives it away, and what changes when they make their choice. Name the silhouette, garment or object that must match and the reference that establishes it. Translate that note into one drawable instant for a panel or still, then into a separate action for the motion prompt.
 
 Give the location one job in that action. A table between two sisters makes them reach across a gap. When one walks around it and sits beside the other, the new positions show a change in their relationship. A wide panel can establish the table and both chairs. A later close view can reuse the same wardrobe and window direction. For a tutorial the equivalent is the work area, the demonstrator's hand path and the result that has to remain visible.

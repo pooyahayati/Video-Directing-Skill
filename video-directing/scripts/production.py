@@ -1,14 +1,15 @@
 """Validate an editable shot handoff and build its offline operator page."""
 import argparse
+import filecmp
 import json
 import math
 from pathlib import Path
 import re
 import sys
 
-from bank import load_bank, unique_object
+from bank import load_bank, normalized, unique_object
 from production_page import render
-from storyboard import write_html
+from storyboard import review_fields, write_html
 
 
 EDITOR_ROLES = {"source", "board", "check", "post"}
@@ -241,11 +242,89 @@ def shot_packet(shot, tools, assets, previous, delivery, techniques):
     if gen and kind == "match-action" and any(item["role"] == "first_frame" and item.get("from_shot") == prior for item in resolved):
         raise ValueError("a new angle needs its own composition; match the phase of action")
     packet = dict(shot)
+    if "attention" in packet:
+        review_fields(packet)
     packet["resources"] = resolved
     packet["operator_text"] = motion_text(shot, tool) if gen else words(shot, "instruction")
     packet["tool_profile"] = tool
     packet["empty_slots"] = [label for role, label in slots.items() if role not in roles]
     return packet
+
+
+def check_uploads(row, packet, board_dir, project_dir, output):
+    """Only panels explicitly assigned a tool slot promise the same input at handoff."""
+    panels = row.get("panels")
+    if not isinstance(panels, list) or not panels:
+        raise ValueError("linked board needs panel pictures")
+    for panel in panels:
+        if mapping(panel, "panel").get("use") != "upload":
+            continue
+        slot = words(panel, "slot")
+        picture = local_file(board_dir, words(panel, "file"), output)
+        options = [project_dir / item["file"] for item in packet["resources"]
+                   if item["slot"] == slot and item.get("file")]
+        if not any(picture == path.resolve() or filecmp.cmp(picture, path, shallow=False) for path in options):
+            raise ValueError(f"board upload {panel['file']} missing from {slot!r}. Check the file and tool slot")
+
+
+def check_board(path, delivery, packets, project_dir, output):
+    """Compare explicit facts. The filmmaker still judges meaning and any observed take."""
+    board = mapping(json.loads(path.read_text(encoding="utf-8-sig"), object_pairs_hook=unique_object), "board")
+    if words(board, "delivery_aspect") != delivery["aspect_ratio"]:
+        raise ValueError("board aspect differs from delivery; check the selected board revision")
+    rows = board.get("shots")
+    if not isinstance(rows, list):
+        raise ValueError("board needs a list of shots")
+    for row, sid in zip(rows, packets):
+        other = words(mapping(row, "board shot"), "shot_id")
+        if other != sid:
+            raise ValueError(f"{sid}: board has {other} here; check shot order and revision")
+        packet = packets[sid]
+        try:
+            times = interval(row.get("edit_range_s"), "board edit")
+            if any(not math.isclose(a, b, abs_tol=1e-6) for a, b in zip(times, packet["edit_range_s"])):
+                raise ValueError(f"board edit {times} differs from handoff {packet['edit_range_s']}; reconcile the cut")
+            review_fields(row)
+            check_uploads(row, packet, path.parent, project_dir, output)
+            check_wording(packet, row.get("action_cues", []))
+            if "attention" in row:
+                packet["attention"] = row["attention"]
+        except ValueError as exc:
+            raise ValueError(f"{sid}: {exc}") from exc
+    if len(rows) != len(packets):
+        raise ValueError("board and handoff must cover the same shots; use matching revisions")
+
+
+def check_wording(packet, groups):
+    """Flag explicit placeholders and missing locked phrases, never infer orientation from light or framing."""
+    def concrete(field, value):
+        if normalized(value) in {"", "cinematic", "beautiful", "nice", "looks great", "good", "perfect",
+                                 "great", "tbd", "todo", "زیبا", "عالی", "سینمایی", "خوب"}:
+            raise ValueError(f"{field} is a placeholder ({value!r}). Give an observable direction and recheck")
+
+    concrete("acceptance", packet["acceptance"])
+    if packet["method"] in GENERATED:
+        direction = packet["direction"]
+        for field in ("camera", "light"):
+            concrete(field, direction[field])
+        start, stop = packet["planned_source_range_s"]
+        actions = [b["action"] for b in direction["beats"]
+                   if b["raw_s"][0] < stop and b["raw_s"][1] > start]
+        where = f"one action overlapping planned raw {start:g}–{stop:g}s"
+    else:
+        actions = [packet["instruction"]]
+        where = "the operator instruction"
+    for action in actions:
+        concrete("action", action)
+    if not groups:
+        return
+    for action in actions:
+        text = f" {normalized(action)} "
+        if all(any(f" {normalized(phrase)} " in text for phrase in group) for group in groups):
+            return
+    expected = " + ".join(" / ".join(group) for group in groups)
+    raise ValueError(f"board cues missing together in {where}: {expected}. "
+                     "Review the event, restore the intended action or confirm equivalent wording, then rebuild.")
 
 
 def assemble(plan_path, output):
@@ -292,6 +371,9 @@ def assemble(plan_path, output):
             raise ValueError(f"{sid}: {error}") from error
         packets[sid] = packet
         last_start = packet["edit_range_s"][0]
+    if "storyboard_plan" in plan:
+        board_path = local_file(plan_path.parent, plan["storyboard_plan"], output)
+        check_board(board_path, delivery, packets, plan_path.parent, output)
     write_html(output, render(plan, list(packets.values()), plan_path.parent, output.parent))
 
 

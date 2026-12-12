@@ -11,6 +11,44 @@ import sys
 import tempfile
 import zlib
 
+from bank import normalized, unique_object
+
+
+def review_fields(shot):
+    """Only material beats need a gaze path or approved action wording."""
+    if "attention" in shot:
+        attention = shot["attention"]
+        keys = {"first", "competes", "next"}
+        if not isinstance(attention, dict) or set(attention) != keys:
+            raise ValueError("attention needs first, competes and next")
+        for key in keys:
+            wording(attention, key)
+    if "action_cues" in shot:
+        groups = shot["action_cues"]
+        if (not isinstance(groups, list) or not groups or
+                any(not isinstance(group, list) or not group or
+                    any(not isinstance(s, str) or not normalized(s) for s in group) for group in groups)):
+            raise ValueError("action_cues needs nonempty groups of alternative phrases")
+
+
+def motion_arrow(coords, aspect, shot_id):
+    """A notes-only vector overlay in delivery-frame coordinates, independent of reading direction."""
+    if (not isinstance(coords, list) or len(coords) != 4 or
+            not all(type(v) in (float, int) and 0 <= v <= 1 for v in coords) or coords[:2] == coords[2:]):
+        raise ValueError(f"{shot_id}: arrow needs two distinct [x1, y1, x2, y2] points in 0..1")
+    w, h = map(int, aspect.split(":"))
+    width, height = 1000*w/max(w, h), 1000*h/max(w, h)
+    x, y, end_x, end_y = coords
+    dx, dy = (end_x-x)*width, (end_y-y)*height
+    angle, length = math.degrees(math.atan2(dy, dx)), math.hypot(dx, dy)
+    head = min(29, length/2)
+    line = f"M0 0H{length:g}m{-head:g} {-head*.65:g}L{length:g} 0l{-head:g} {head*.65:g}"
+    return (f'<svg class="annotation arrow" aria-hidden="true" viewBox="0 0 {width:g} {height:g}">'
+            f'<g transform="translate({x*width:g} {y*height:g}) rotate({angle:g})" fill="none" '
+            'stroke-linecap="round" stroke-linejoin="round">'
+            f'<path d="{line}" stroke="#142233" stroke-width="21"/>'
+            f'<path d="{line}" stroke="#ffda59" stroke-width="11"/></g></svg>')
+
 
 def wording(record, key):
     value = record.get(key)
@@ -66,7 +104,7 @@ def panel_art(root, relative, cache):
 
 
 def compose(plan_path):
-    plan = json.loads(plan_path.read_text(encoding="utf-8-sig"))
+    plan = json.loads(plan_path.read_text(encoding="utf-8-sig"), object_pairs_hook=unique_object)
     if not isinstance(plan, dict):
         raise ValueError("expected a storyboard plan object")
     title = wording(plan, "title")
@@ -89,6 +127,10 @@ def compose(plan_path):
         if not isinstance(shot, dict):
             raise ValueError("expected a shot object")
         shot_id = wording(shot, "shot_id")
+        try:
+            review_fields(shot)
+        except ValueError as exc:
+            raise ValueError(f"{shot_id}: {exc}") from exc
         if shot_id in seen:
             raise ValueError(f"duplicate shot ID: {shot_id}")
         seen.add(shot_id)
@@ -114,12 +156,17 @@ def compose(plan_path):
             purpose = uses[use]
             if use == "upload":
                 purpose += f' · <bdi>{wording(panel, "slot")}</bdi>'
-            figures.append(f'<figure><button class="panel" type="button" aria-haspopup="dialog"><img src="{image}" alt="{alt}"></button>'
+            overlay = motion_arrow(panel["arrow"], aspect, shot_id) if "arrow" in panel else ""
+            figures.append(f'<figure><button class="panel" type="button" aria-haspopup="dialog"><img src="{image}" alt="{alt}">{overlay}</button>'
                            f'<figcaption class="annotation">{label} · {purpose}</figcaption></figure>')
         time = f"{start:g}–{end:g} s"
         if persian:
             time = f"{start:g} تا {end:g} ثانیه".translate(str.maketrans("0123456789.", "۰۱۲۳۴۵۶۷۸۹٫"))
         notes = [f'<p>{wording(shot, "action")}</p>']
+        if "attention" in shot:
+            labels = ("نگاه اول", "مزاحم", "نگاه بعدی") if persian else ("First look", "Distraction", "Next look")
+            for key, label in zip(("first", "competes", "next"), labels):
+                notes.append(f'<p><strong>{label}</strong> · {wording(shot["attention"], key)}</p>')
         for field in ("director_note", "sound_note", "join"):
             if shot.get(field):
                 notes.append(f'<p>{wording(shot, field)}</p>')
@@ -141,7 +188,9 @@ dialog header{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-bo
 figcaption{font-size:.92rem;margin:.25rem 0}p{margin:.45rem 0}code,bdi{unicode-bidi:isolate}
 .view-choice{accent-color:#296459}.view-choice+label{display:inline-block;padding-block:.3rem;cursor:pointer;margin-inline-end:1rem}
 .view-choice:focus-visible+label{outline:2px solid #ac5a20}.view-choice:checked+label{font-weight:bold}
+.panel{position:relative}.arrow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #pictures-only:checked~main .annotation,#pictures-only:checked~dialog .annotation{display:none}
+body:has(#pictures-only:checked) h1{display:none}
 #pictures-only:checked~main{align-items:start}
 #pictures-only:checked~main .panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr))}
 main{margin-block-start:1rem}

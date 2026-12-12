@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>دو شروع برای یک فیلم کوتاه</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0 auto;padding:clamp(16px,4vw,48px);max-width:1220px;background:#10242e;color:#f8f2e7;font:17px/1.85 Tahoma,Arial,sans-serif}
+    header{border-top:2px solid #e8ba59;padding:16px 0}
+    h1{margin:.15em 0;font-size:clamp(24px,4vw,40px);line-height:1.55}
+    h2{font-size:1.1rem;margin:0 0 .45rem;color:#ffe0a6}
+    p{margin:0 0 .85rem}
+    header small,figcaption{color:#c3d5d9}
+    input{position:absolute;opacity:0}
+    label,summary{cursor:pointer}
+    label{display:inline-block;padding:.38em 1.3em;border:1px solid #71919b;border-radius:4px;margin:0 0 .8rem .35em}
+    input:checked+label{background:#ffcf74;color:#172831;border-color:#ffcf74}
+    input:focus-visible+label,summary:focus-visible{outline:3px solid white;outline-offset:4px}
+    .strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 12px}
+    figure{margin:0;min-width:0}
+    img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:4px}
+    figcaption{font-size:.87rem;margin-top:.3em}
+    .wide,#b:checked~.strip .face{display:none}
+    #b:checked~.strip .wide{display:block}
+    details{background:#1b3540;border-radius:8px;margin:1.25rem 0;padding:1rem 1.25rem}
+    summary{color:#ffdc94;font-weight:bold}
+    details[open] summary{margin-bottom:1rem}
+    .read{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;border-block:1px solid #47616b;padding-top:1rem;margin-bottom:1rem}
+    ol{padding-inline-start:1.6em}
+    a{color:#ffdc94;text-underline-offset:.25em}
+    @media(max-width:680px){.strip{grid-template-columns:1fr 1fr;gap:12px 8px}.read{display:block}figcaption{font-size:.8rem}body{font-size:16px}}
+    @media(max-width:360px){.strip{grid-template-columns:1fr}}
+    @media print{body{background:white;color:black;padding:0}header small,h2,figcaption,summary,a{color:black}figure{break-inside:avoid}details{background:white}label{padding:0 .7em}}
+  </style>
+</head>
+<body>
+  <header>
+    <small>تمرین کارگردانی ‌ / ‌ ۱۰ ثانیه ‌ / ‌ بدون صدا</small>
+    <h1>دو شروع برای یک فیلم کوتاه</h1>
+    <p>یکی را ببین. قاب‌ها را از راست به چپ دنبال کن. قبل از دیدن شروع دیگر به سه پرسش پایین صفحه پاسخ بده.</p>
+  </header>
+  <main>
+    <input type="radio" name="opening" id="a" checked><label for="a">شروع الف</label>
+    <input type="radio" name="opening" id="b"><label for="b">شروع ب</label>
+    <div class="strip">
+      <figure class="face"><img src="inputs/portrait.png" alt="چهره از روبه‌رو"><figcaption>۱ · آغاز</figcaption></figure>
+      <figure class="face"><img src="art/face-turn-board.png" alt="چشم‌ها و چانه به راست می‌چرخند."><figcaption>۲ · پیش از برش اول</figcaption></figure>
+      <figure class="wide"><img src="revision/wide-opening.png" alt="شخصیت با بلیت زرد کنار در بسته ایستاده است."><figcaption>۱ · آغاز</figcaption></figure>
+      <figure class="wide"><img src="revision/wide-opening.png" alt="شخصیت هنوز بلیت را در دست دارد و در بسته است."><figcaption>۲ · پیش از برش اول</figcaption></figure>
+      <figure><img src="art/threshold-pause-board.png" alt="خط نور زیر در در دو نقطه تیره شده است."><figcaption>۳ · میانه</figcaption></figure>
+      <figure><img src="art/threshold.png" alt="نوار نور زیر در یکپارچه است."><figcaption>۴ · پیش از برش دوم</figcaption></figure>
+      <figure><img src="art/ticket-flat.png" alt="شست روی گوشهٔ صاف بلیت است."><figcaption>۵ · نمای آخر</figcaption></figure>
+      <figure><img src="art/ticket-fold.png" alt="گوشهٔ بلیت به شکل مثلثی روشن تا شده است."><figcaption>۶ · پایان</figcaption></figure>
+    </div>
+    <ol>
+      <li>اول از همه چه چیزی دیدی؟</li>
+      <li>فکر کردی بعدش چه اتفاقی می‌افتد؟</li>
+      <li>در پایان چه شد و از کجا فهمیدی؟</li>
+    </ol>
+    <details>
+      <summary>پس از پاسخ، دو شروع و پیشنهاد کارگردان را مقایسه کن</summary>
+      <div class="read">
+        <section>
+          <h2>الف · نگاه به بیرون قاب</h2>
+          <p>چشم‌ها زودتر از چانه به راست می‌روند. کسی نزدیک می‌شود؟ مکث سایه امید می‌دهد و نوار نور که دوباره یکپارچه می‌شود، رفتن او را نشان می‌دهد. بلیت را دیرتر می‌شناسیم.</p>
+        </section>
+        <section>
+          <h2>ب · انتظار در یک قاب باز</h2>
+          <p>شخصیت بلیت را نگه می‌دارد و در باز نمی‌شود. نوبتش می‌رسد؟ بلیت را از ابتدا می‌شناسیم، ولی چشم ممکن است بین در و بلیت سرگردان بماند. تکرار همان تصویر یعنی مکث در قاب.</p>
+        </section>
+      </div>
+      <p><strong>پیشنهاد برای «رد شد»</strong> ‌ · ‌ شروع الف را نگه دار. هدف این است که همراه شخصیت برای یک لحظه به آمدن کسی امیدوار شویم. اگر مخاطب تا شدن بلیت را نمی‌فهمد، شروع ب را با یک بینندهٔ تازه امتحان کن.</p>
+      <p>فقط سه ثانیهٔ نخست عوض می‌شود. در هر دو، از ثانیهٔ ۳ تا ۷ سایه می‌ایستد و می‌گذرد. در سه ثانیهٔ آخر، رنگ گرم آستانه به زردی بلیت می‌رسد و مثلث روشن زیر شست نمایان می‌شود.</p>
+      <p><strong>نتیجهٔ بازبینی آزمایشی</strong> ‌ · ‌ در دو خوانش جداگانه با هوش مصنوعی، نگاه اول از چهره به برگهٔ زرد تغییر کرد. هر دو انتظار باز شدن در را داشتند. هر دو تا خوردن کاغذ را دیدند، ولی از خود تصویر نفهمیدند برگه بلیت است یا چرا تا می‌خورد. هنوز واکنش تماشاگر واقعی سنجیده نشده است.</p>
+      <p>اگر شناخت بلیت برای روایت ضروری است، پیش از تغییر شروع، فقط طرح بلیت را با یک نشانهٔ آشنای بلیت مثل لبهٔ پرفراژ بازبینی کن. تغییر طرح به تأیید نیاز دارد. شروع ب از طرح موجود در بازنگری پایان استفاده می‌کند و هنوز پیشنهادی است.</p>
+      <a href="board.html">دیدن تابلوی اصلی و یادداشت‌ها</a> ‌ · ‌ <a href="production.html">برگهٔ اجرای سه نما</a>
+    </details>
+  </main>
+</body>
+</html>

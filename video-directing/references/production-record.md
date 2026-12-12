@@ -55,3 +55,19 @@ Create one UTF-8 JSON file in the film's folder. Keep reusable media under that 
 - Additional supported modes are `last-frame` for an end-only input and `keyframes` for a supported ordered sequence. Assign each ordered image to the `keyframe` slot. Add `at_s` on an input only when the interface accepts that time. A required last-frame slot still needs its endpoint reason. Record the selected mode's actual image count, order and transition limits in its settings.
 - All source and edit intervals use an inclusive start and exclusive end. In a three-second edit at 24 fps the last visible frame starts at 2.958 seconds. Place a required landing strictly before the out point and allow time to see it. For a ready same-view opening extracted from an earlier shot, record `source_time_s` from the reviewed take, or `timeline_time_s` when exporting the edited composite. Supply the take's `fps` or the delivery's `fps` respectively when known. A pending extraction remains a written request until it exists.
 - Run the page builder again after changing the record. A failed validation preserves the last good page. For older project files keep the approved originals, carry over their known decisions and references, and fill missing reasons or proposed times before using this format. Avoid inventing observed source ranges during migration.
+
+## Compare an editable board
+
+For a new full handoff made from the same editable board, put `"storyboard_plan": "board.json"` beside `"storyboard_file": "board.html"` at the top level. Keep both local to this project. Rebuild the board from that revision before the page. A different filename is fine. Use matching shot coverage for a partial revision. The HTML link alone opens the board. The JSON link enables the comparisons.
+
+The builder compares aspect, ordered shot IDs and edit intervals, imports any board attention notes into the operator's expandable notes, and flags a small set of explicit placeholders in camera, light, action or acceptance. Each board panel marked `upload` must reach its named slot as the same file or a byte-identical copy. Keep a sketch for a pending or reworked source in `story` or `compare` until the actual input is approved. A failure leaves the prior page intact. For legacy plans, a scanned board or a different scope, keep the old files and compare the selected shots manually.
+
+For a **specific locked event** where omission or reversal would waste a take, a board shot can declare optional `action_cues`. Use exact words from the chosen prompt language or local operator instruction. For example, a turn toward the door might use:
+
+```json
+{"action_cues": [["eyes shift", "eyes turn"], ["chin turns", "head turns"], ["to the right", "screen right", "rightward"]]}
+```
+
+All groups must match together in one action that overlaps the planned retained interval. Any phrase in a group works. Matching uses complete normalized words, ignoring case and punctuation. Left light, a camera move, a later hold or a discarded handle cannot supply a missing subject cue. For real footage and edit tasks the instruction is checked as one unit. Keep multiple consecutive events in separate beats and anchor just the crucial one. If a valid paraphrase fails, confirm the meaning against the board, then add an alternative. Avoid copying a changed prompt into the board as a shortcut.
+
+This is a wording check. Negation, a contradictory clause, a partly trimmed event, different viewpoints, missing micro-actions and actual takes need the [independent read](creative-review.md#compare-the-handoff). Inspect the visible board, copied text, input roles and actual selected frames. The check neither inspects the rendered HTML for freshness nor interprets image content.

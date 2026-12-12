@@ -5,6 +5,7 @@
   "language": "fa",
   "directionality": "rtl",
   "storyboard_file": "storyboard.html",
+  "storyboard_plan": "board.json",
   "delivery": {
     "aspect_ratio": "16:9",
     "size": "640 × 360",

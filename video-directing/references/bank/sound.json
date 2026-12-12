@@ -155,11 +155,11 @@
       "direction": "Leave the final held image completely silent after the door closes.",
       "check": "The intended interval contains no music, dialogue or ambient leakage.",
       "cues": {
-        "audio": "Leave all sound layers empty for the requested interval, including generated ambience and residual music.",
+        "audio": "For an approved full dropout, mark the last audible room sound before the light goes out and the first sound on return. If dialogue continues, dip only the competing layer.",
         "edit": "Mute or remove every track over the specified window and listen to the actual export for tails."
       },
       "checks": {
-        "audio": "Play the intended silent interval in the final mix and check the native clip track, music, effects and tails."
+        "audio": "Listen across both boundaries. Only the intended layers disappear and return, with no clipped words or accidental music restart."
       }
     },
     {
@@ -182,7 +182,13 @@
       "choose_when": "The shot moves from outside to inside or approaches a source.",
       "switch_when": "If an intimate voice-over is intentionally outside the scene, keep its perspective stable.",
       "direction": "Let the bell sound muffled behind the door, then clearer when the door opens.",
-      "check": "A listener can infer the change of distance or obstruction."
+      "check": "A listener can infer the change of distance or obstruction.",
+      "cues": {
+        "audio": "On the turn toward the speaker, let the crowd recede while the nearby voice and room tone stay present. Restore distance on the wider view."
+      },
+      "checks": {
+        "audio": "With the picture hidden, the shift suggests a listening position. Every required word survives the change."
+      }
     },
     {
       "id": "music-spotting",

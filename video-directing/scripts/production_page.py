@@ -17,6 +17,7 @@ LABELS = {
     "actual": ("Reviewed source in/out (s)", "بازهٔ بازبینی‌شده از منبع"),
     "edit": ("Length · timeline (s)", "مدت · جایگاه در تدوین"), "resources": ("Resources", "منابع"),
     "why": ("Why this method", "دلیل روش ساخت"), "join": ("Continuity", "اتصال نماها"),
+    "first": ("First look", "نگاه اول"), "competes": ("Distraction", "مزاحم"), "next_look": ("Next look", "نگاه بعدی"),
     "empty": ("Leave empty", "خالی بگذار"), "sound": ("Sound", "صدا"), "tool": ("Tool and settings", "ابزار و تنظیمات"),
     "checktake": ("Check the result", "معیار بازبینی"), "next": ("Your next step", "قدم بعدی"),
     "proof": ("First trial", "اولین آزمون"), "boardlink": ("Open the picture storyboard", "باز کردن استوری‌بورد تصویری"),
@@ -157,6 +158,9 @@ def render(plan, packets, root, output_dir):
         content.append('<div class="info">' + note("next", escape(shot["next"])) + '</div>')
         content.append(f'<details class="direction"><summary>{label("notes")}</summary>')
         content.extend([note("why", escape(shot["method_reason"])), note("join", escape(shot["join"]["note"]))])
+        if "attention" in shot:
+            for key, title_key in (("first", "first"), ("competes", "competes"), ("next", "next_look")):
+                content.append(note(title_key, escape(shot["attention"][key])))
         if shot.get("endpoint"):
             content.append(note("landing", num(shot["endpoint"]["at_s"]) + " · " + escape(shot["endpoint"]["reason"])))
         if shot.get("take"):

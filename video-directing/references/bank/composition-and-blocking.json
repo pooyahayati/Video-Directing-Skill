@@ -87,11 +87,13 @@
       "check": "The most salient lines terminate near the intended point.",
       "cues": {
         "still": "The parallel edges of the bench lead from the near corner directly toward the marked latch.",
-        "video": "Let the hand follow the bench edge toward the latch so motion and converging lines point to the same clue."
+        "video": "Let the hand follow the bench edge toward the latch so motion and converging lines point to the same clue.",
+        "board": "Sketch the counter edge ending at the product face. Keep the brightest background sign away from this path."
       },
       "checks": {
         "still": "Following the bench edges with the eye leads to the marked latch.",
-        "video": "As the subject travels, the lines continue to lead to the intended point or reveal the next point at the planned moment."
+        "video": "As the subject travels, the lines continue to lead to the intended point or reveal the next point at the planned moment.",
+        "board": "At thumbnail size the eye follows the edge to the product before it finds the sign."
       }
     },
     {
@@ -171,11 +173,13 @@
       "check": "Text remains clear in the final crop and never covers the action.",
       "cues": {
         "still": "The hands and tool occupy the lower left. A quiet area of wall remains clear for the planned title.",
-        "video": "Keep the title area clear through the full lift. The hand stays away from the editor's reserved region."
+        "video": "Keep the title area clear through the full lift. The hand stays away from the editor's reserved region.",
+        "board": "Draw the real interface safe area on a review copy. Keep the status beside the matching title, away from controls."
       },
       "checks": {
         "still": "The intended text area is clear at the actual crop and the hands fit their working area.",
-        "video": "Check the intended title area at both ends and during the widest gesture against the actual delivery crop."
+        "video": "Check the intended title area at both ends and during the widest gesture against the actual delivery crop.",
+        "board": "Hide the guide. At delivery size a viewer can read both the title and its status in the same row."
       }
     },
     {
@@ -336,13 +340,13 @@
       "check": "The reveal has a physical cause and the newly visible detail is credible.",
       "cues": {
         "script": "As the worker lifts the folder, the receipt hidden beneath it comes into view.",
-        "board": "Keep the receipt in one position. Draw what covers it and the hand clearing the sightline.",
+        "board": "Pair the moment the wrapper hides the stamp with the moment the hand clears it. Keep the stamp in one screen area.",
         "still": "The cabinet is partly hidden by the subject's shoulder. Only the tip of its brass handle is visible.",
         "video": "The subject shifts one step and the shoulder clears the cabinet, revealing the hidden handle."
       },
       "checks": {
         "script": "The reader can name the physical action that reveals the clue.",
-        "board": "Without the caption, the reader can locate the previously covered area in both panels.",
+        "board": "The identifying mark stays clear after the hand leaves. If it must be recognized at once, open with it uncovered.",
         "still": "Only the specified part of the handle is visible behind the foreground shoulder.",
         "video": "The handle becomes readable because the shoulder clears it at the planned moment."
       }

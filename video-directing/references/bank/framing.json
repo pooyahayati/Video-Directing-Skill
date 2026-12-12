@@ -49,11 +49,13 @@
       "check": "The audience can see the path, obstacle and destination.",
       "cues": {
         "still": "The whole workbench, maker and open door share the frame, with a clear path between them.",
-        "video": "Keep the maker and door in view throughout the walk so the distance traveled is apparent."
+        "video": "Keep the maker and door in view throughout the walk so the distance traveled is apparent.",
+        "board": "Replace the second face close-up with a view that includes the empty distance between the waiter and the closed door. Keep the door on the established side."
       },
       "checks": {
         "still": "The bench, door, maker and full route across the room are legible together.",
-        "video": "The path, important surroundings and subject are visible together at the decisive change of position."
+        "video": "The path, important surroundings and subject are visible together at the decisive change of position.",
+        "board": "The new frame answers where the character must go. If distance adds nothing, stay with the performance."
       }
     },
     {
@@ -436,11 +438,13 @@
       "check": "Prop state and hand position agree with adjacent shots.",
       "cues": {
         "still": "The notch on the blue ring and the matching mark on the base occupy the frame together.",
-        "video": "Hold close as the notch aligns with the base mark. Finish on the seated edge."
+        "video": "Hold close as the notch aligns with the base mark. Finish on the seated edge.",
+        "board": "At the change, enlarge the ticket corner and keep the round stamp as a locator. Hold the pale triangle clear of the thumb."
       },
       "checks": {
         "still": "Both the notch and its matching mark are clear enough to compare.",
-        "video": "Across entry, contact and release the detail reads clearly and matches the object state in adjoining coverage."
+        "video": "Across entry, contact and release the detail reads clearly and matches the object state in adjoining coverage.",
+        "board": "At playback size a viewer can identify the changed corner and the same ticket without a new caption."
       }
     },
     {

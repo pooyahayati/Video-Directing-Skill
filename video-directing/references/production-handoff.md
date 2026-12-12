@@ -28,6 +28,8 @@ Start from the viewer's question. Use the relevant bank cards to specify the pri
 
 For generated shots mark action beats on the raw take timeline, including the moment the edit must keep and any extra head/tail. Record the raw generation length, planned raw in/out, final timeline placement and reviewed source in/out separately. An edit time is never evidence that a take has been generated. If a shot changes, revisit its outgoing and incoming joins and any affected timing or sound.
 
+Use the [handoff comparison](creative-review.md#compare-the-handoff) before calling a shot ready. Where the editable board covers the same shots, link its plan in the [record](production-record.md#compare-an-editable-board). Keep conflicting shots pending and say which fact needs a decision. A technical pass still needs a read of the written instructions and pictures.
+
 ## Hand the next step to a beginner
 
 A full handoff consists of a picture storyboard for approval and, after approval or explicit delegation, an offline production page. If the filmmaker asks for an animatic, supply the panel order, hold lengths and sound cues for their editing tool. Deliver the sequence and shot table, then an expandable card with settings, upload slots, material for review/post, raw and edit timing, prompt and acceptance. Give edit or capture instructions for non-generated shots. End the chat turn with one action, the relevant file or missing input and what the filmmaker will check next.

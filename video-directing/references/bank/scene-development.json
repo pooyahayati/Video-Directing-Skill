@@ -142,7 +142,13 @@
       "choose_when": "A mystery can justify both the first reading and the later re-evaluation.",
       "switch_when": "If hiding a fact requires an implausible viewpoint or false documentary evidence, narrow the viewpoint or drop the misdirection.",
       "direction": "Let the wet footprint lead to the locked back door. Later reveal the leaky shelf above the boots and the dry soles of the person under suspicion.",
-      "check": "On a second viewing the first inference is understandable and the later evidence remains compatible."
+      "check": "On a second viewing the first inference is understandable and the later evidence remains compatible.",
+      "cues": {
+        "script": "The clerk slips a small key under a ledger beside the till. At closing she uses it to wind the stopped clock."
+      },
+      "checks": {
+        "script": "The clock and key were both visible before the reveal. Rewatching explains the first action without an invented fact."
+      }
     },
     {
       "id": "character-arc",
