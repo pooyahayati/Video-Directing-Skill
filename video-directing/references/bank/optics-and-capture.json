@@ -233,12 +233,14 @@
       "cues": {
         "still": "The foreground key is sharp. The reader's face at the far desk is present as a soft outline.",
         "video": "Keep the foreground key sharp and the reader soft in the far doorway. At the click, let the reader lift their chin. Transfer focus once onto the eyes as the key softens. Hold the window catchlight and the framing steady through the reaction.",
-        "board": "Draw the keys crisp against a soft figure, then keep the keys in place as the familiar face resolves behind them."
+        "board": "Draw the keys crisp against a soft figure, then keep the keys in place as the familiar face resolves behind them.",
+        "capture": "Mark two subject distances. Rehearse the pull at the actual cue and review the landing at delivery size."
       },
       "checks": {
         "still": "Only the starting focus state belongs to this image. The key is sharp and the far face is identifiable as a soft shape.",
         "video": "The correct face resolves on the cue, the key remains in place, and the gaze settles before the cut. Reject repeated focus hunting or a change in facial identity.",
-        "board": "The nearer edge stays in place. The second plane reveals a person the first panel did not identify."
+        "board": "The nearer edge stays in place. The second plane reveals a person the first panel did not identify.",
+        "capture": "The second target resolves once before the cut and breathing does not displace a critical edge."
       }
     },
     {

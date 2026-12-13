@@ -193,11 +193,13 @@
       "check": "The eyeline connects two sources of concern.",
       "cues": {
         "still": "A faint crease gathers between the brows as the gaze stays on the unsteady cup.",
-        "video": "The eyes follow the cup's wobble. The brow tightens and a steadying hand begins to reach."
+        "video": "The eyes follow the cup's wobble. The brow tightens and a steadying hand begins to reach.",
+        "board": "Show a first glance toward the risk and a shorter involuntary return while the mouth stays composed."
       },
       "checks": {
         "still": "The gaze and brow point toward the object that might fall.",
-        "video": "A specific tightening or glance develops after the cue and remains oriented toward the source of concern."
+        "video": "A specific tightening or glance develops after the cue and remains oriented toward the source of concern.",
+        "board": "Without a caption the gaze identifies the unresolved detail before the face changes."
       }
     },
     {

@@ -30,6 +30,12 @@ If a file is private, describe the important part. Say which photo has the real 
 
 **If you stop and come back.** Bring the last accepted script or shot IDs and the file you chose. Say what has changed and what you want next. For example, “Keep the opening. In the last shot the ring is hidden by the hand. Help me fix that shot.”
 
+## If a shot looks wrong
+
+Send the shot number, the moment you noticed, what you expected and one thing you need to keep. A description is enough to start. For example, “At the reveal I see the logo, but I cannot tell it stands proud of the cloth. Please keep the same photo and the camera fixed.”
+
+You will get a likely cause, a small change, what to keep and what to inspect next. If you have the take, share just the relevant piece for review. If the audience misunderstood a beat, include the version they saw, what you asked, how many answered as intended and how many were unsure. Do not send personal information. No audience test is needed to finish a plan.
+
 ## When you receive the project
 
 1. Extract the whole folder. Open `production.html` and pick the first shot in the table. Follow its first missing-input request or the next step. Keep the matching storyboard nearby. A picture marked for comparison stays in your folder.

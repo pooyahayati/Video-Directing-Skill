@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "patterns": {
+    "dynamic-lighting": {
+      "target": "video",
+      "alternative": "side-light",
+      "cue": "Keep {subject} and {anchor} still. As {trigger}, light crosses {surface} from {direction}. Stop when {witness} is visible.",
+      "check": "{witness} reads before the cut and {anchor} stays registered.",
+      "failure": "The whole frame brightens or the edge detaches.",
+      "repair": "Hold exposure and narrow the moving boundary. Use fixed side light if the reveal is optional."
+    },
+    "side-light": {
+      "target": "video",
+      "alternative": "grazing-light",
+      "cue": "Place the key on {side} of {subject}. As {event}, keep {feature} legible along the boundary of light and shade.",
+      "check": "{feature} retains its shape and the key stays on {side}.",
+      "failure": "The shadow swallows the feature.",
+      "repair": "Open the unlit side slightly. For shallow relief move the key closer to parallel."
+    },
+    "grazing-light": {
+      "target": "still",
+      "alternative": "side-light",
+      "cue": "Let a low source from {direction} skim {surface}. Give {detail} a fine attached shadow on {opposite_side}.",
+      "check": "The shadow beside {detail} follows its contour on {surface}.",
+      "failure": "The surface reads flat or several ridges collapse into one stripe.",
+      "repair": "Vary the source elevation before changing material. Lift the source for broader modelling."
+    },
+    "reflective-product-lighting": {
+      "target": "video",
+      "alternative": "negative-fill",
+      "cue": "Keep {mark} readable on {surface}. Move {reflection} along {edge} and stop short of the lettering.",
+      "check": "{mark} holds through the brightest pass and {edge} still defines the form.",
+      "failure": "The mark vanishes halfway through the move.",
+      "repair": "Change the reflected shape or add a dark gap. Keep the approved object pose."
+    },
+    "rack-focus": {
+      "target": "video",
+      "alternative": "shallow-depth-of-field",
+      "cue": "Start sharp on {near}. When {trigger}, transfer sharpness once to {far}. Keep {anchor} at the same frame edge and hold the landing.",
+      "check": "{far} resolves once while {near} softens and {anchor} stays registered.",
+      "failure": "The frame creeps or the lens hunts.",
+      "repair": "Separate the transfer from camera travel. If focus must stay fixed, move the detail into the sharp plane."
+    },
+    "locked-off-shot": {
+      "target": "video",
+      "alternative": "blocking",
+      "cue": "Fix {landmark} and {edge} in the frame. Let {action}. Hold on {result}.",
+      "check": "{landmark} and {edge} align at entry and exit. The audience can read {result}.",
+      "failure": "The frame drifts or nothing changes.",
+      "repair": "Preserve two anchors and make the gesture legible against clean negative space."
+    },
+    "truck-or-slide": {
+      "target": "video",
+      "alternative": "reveal-by-occlusion",
+      "cue": "Slide {direction} past {foreground}. Let the nearer edge clear {detail} before {action}. Settle against {anchor}.",
+      "check": "{detail} becomes legible before {action} and {anchor} holds at the end.",
+      "failure": "The move exposes an unverified side or clears the detail late.",
+      "repair": "Shorten travel or move the occluder in a fixed frame."
+    },
+    "reveal-by-occlusion": {
+      "target": "video",
+      "alternative": "blocking",
+      "cue": "Hold on {landmark}. At {trigger}, let {occluder} uncover {detail} and stop beyond its outline.",
+      "check": "{detail} is hidden first and fully separated from {occluder} before the cut.",
+      "failure": "An early gap spoils the reveal.",
+      "repair": "Change the overlap or stage the actor to clear the sightline."
+    },
+    "hand-object-contact": {
+      "target": "video",
+      "alternative": "action-continuity",
+      "cue": "Keep {grip} against {object}. At {trigger}, let {load} take the weight before release. Leave a clean gap after contact.",
+      "check": "{object} has visible support throughout the transfer from {grip} to {load}.",
+      "failure": "The object floats or changes hands without contact.",
+      "repair": "Hold the support phase longer and simplify the grip before changing angle."
+    },
+    "reaction-beat": {
+      "target": "board",
+      "alternative": "playable-action",
+      "cue": "Draw {initiator} starting {gesture} while {responder} stays at {mark}. In the next state show {response}.",
+      "check": "The first change belongs to {initiator}. {responder} has not yet left {mark} when it happens.",
+      "failure": "The action reads as simultaneous.",
+      "repair": "Separate the two poses on the board. Do not spend another upload slot."
+    },
+    "blocking": {
+      "target": "board",
+      "alternative": "reaction-beat",
+      "cue": "Place {left} on the left and {right} on the right. Show {first} before {response}. Keep {anchor} visible.",
+      "check": "The position of {anchor} makes the order of {first} and {response} unambiguous.",
+      "failure": "The viewer attributes both actions to one person.",
+      "repair": "Show the gap before the response and make the receiver wait."
+    },
+    "demonstration-with-evidence": {
+      "target": "script",
+      "alternative": "comparative-narrative",
+      "cue": "Begin with {state}. Let {actor} perform {action}. Keep {control} unchanged until {result} is visible.",
+      "check": "A learner can connect {action} to {result} while {control} remains unchanged.",
+      "failure": "A cut conceals the source of the result.",
+      "repair": "Keep the decisive action and indicator together, or match the comparison conditions."
+    },
+    "j-cut": {
+      "target": "edit",
+      "alternative": "sound-perspective",
+      "cue": "Start {incoming} under {outgoing}. Wait for {reaction} before cutting to {source}. Continue the same sound across the cut.",
+      "check": "{incoming} begins before {source} appears, with {reaction} still visible.",
+      "failure": "The sound restarts at the picture cut or announces too much.",
+      "repair": "Slide the entrance closer to the cut. For a single space change perceived distance instead."
+    },
+    "l-cut": {
+      "target": "edit",
+      "alternative": "j-cut",
+      "cue": "Carry {voice} across the cut from {speaker} to {listener}. End the line on {response}.",
+      "check": "{listener} is visible before {voice} finishes and {response} has time to register.",
+      "failure": "The end of the line obscures a new speaker.",
+      "repair": "Move the picture cut earlier. Reverse the overlap only if the arriving voice should lead."
+    },
+    "audio-ducking": {
+      "target": "audio",
+      "alternative": "music-spotting",
+      "cue": "Ease {bed} down just before {first_word}. Keep {voice} clear until {last_word}. Recover the bed in {pause}.",
+      "check": "Both {first_word} and {last_word} remain intelligible without pumping {bed}.",
+      "failure": "A syllable is masked or the score surges between words.",
+      "repair": "Slow the recovery or move the music entrance past the phrase."
+    },
+    "seamless-loop": {
+      "target": "edit",
+      "alternative": "match-cut",
+      "cue": "Bring {moving_part} back to {phase} against {anchor}. Cut to the equivalent opening phase at the same speed.",
+      "check": "Watch {moving_part} through two joins. {anchor} and direction stay stable.",
+      "failure": "There is a pause, repeated contact or an audio click.",
+      "repair": "Trim the duplicate frame. When the states cannot match, motivate a visible graphic restart."
+    },
+    "keyframe-animation": {
+      "target": "video",
+      "alternative": "hand-object-contact",
+      "cue": "Brace {actor} against {support}. Let {load} lag behind {effort}, then settle into {pose}.",
+      "check": "{support} stays planted until {load} leaves its rest position. The final {pose} carries the weight.",
+      "failure": "The object floats before the effort.",
+      "repair": "Hold the contact pose through the weight transfer and check the grip."
+    },
+    "complementary-palette": {
+      "target": "video",
+      "alternative": "desaturated-palette",
+      "cue": "Reserve {accent} for {subject} against {field}. Keep {protected_color} stable as {event}.",
+      "check": "The eye returns to {subject} and {protected_color} survives the change.",
+      "failure": "A brighter prop steals attention.",
+      "repair": "Mute competing patches before intensifying the accent."
+    }
+  }
+}

@@ -101,7 +101,13 @@
       "choose_when": "A supplied track or performance is the backbone of the piece.",
       "switch_when": "For a speech-led explanation, reserve musical space around words and important pauses.",
       "direction": "Map the phrase change before drawing shots. Reveal the completed print at the first return of the melody.",
-      "check": "The picture turn lands on a verified musical cue."
+      "check": "The picture turn lands on a verified musical cue.",
+      "cues": {
+        "audio": "Mark the actual phrase change in the supplied track and reserve it for the story turn. Keep a clean lead-in."
+      },
+      "checks": {
+        "audio": "On playback, the intended phrase change remains audible at the turn and the next line is clear."
+      }
     },
     {
       "id": "effects-led-structure",
@@ -159,10 +165,13 @@
       "check": "The intended interval contains no music, dialogue or ambient leakage.",
       "cues": {
         "audio": "For an approved full dropout, mark the last audible room sound before the light goes out and the first sound on return. If dialogue continues, dip only the competing layer.",
-        "edit": "Mute or remove every track over the specified window and listen to the actual export for tails."
+        "edit": "Mute or remove every track over the specified window and listen to the actual export for tails.",
+        "script": "Write what stops, who notices it and what they do before sound returns."
       },
       "checks": {
-        "audio": "Listen across both boundaries. Only the intended layers disappear and return, with no clipped words or accidental music restart."
+        "audio": "Listen across both boundaries. Only the intended layers disappear and return, with no clipped words or accidental music restart.",
+        "edit": "The absence starts on the intended beat. The return is deliberate and contains no clipped speech.",
+        "script": "The pause changes a choice or reveals a missing source. Nothing essential depends on unapproved speech."
       }
     },
     {
@@ -212,6 +221,9 @@
       "cues": {
         "audio": "Begin with a sparse pulse, leave room for the contact sound and let one sustained note enter on release.",
         "edit": "Anchor the cue's change to the actual release frame and adjust its entry or phrasing after the picture edit."
+      },
+      "checks": {
+        "audio": "Muting the score changes that beat for a reason. The strongest musical event leaves the key words clear."
       }
     },
     {
@@ -228,6 +240,10 @@
       "cues": {
         "audio": "Let the music recede smoothly under the quiet line and rise after the last word has cleared.",
         "edit": "Ride the music around the full phrase. Listen for the first consonant, the line ending and audible pumping."
+      },
+      "checks": {
+        "audio": "Check the quietest word on a phone speaker. The score does not pump between syllables.",
+        "edit": "At normal playback the first and last words clear the bed without an audible gain jump."
       }
     }
   ]

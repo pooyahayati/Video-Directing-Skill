@@ -93,6 +93,16 @@
           3.4
         ],
         "observation": "دو عنوان پس از فعال شدن فیلتر باقی می‌ماند."
+      },
+      "story_beat": {
+        "primary": "screen-recording",
+        "expectation": "Which books are shown?",
+        "change": "The filter restricts the result to available titles.",
+        "witness": "Two rows remain when the filter turns green.",
+        "question": "What changed in the list?",
+        "guard": "Keep the control and both rows in view.",
+        "payoff_s": 1.125,
+        "read_s": 1
       }
     },
     {
@@ -155,6 +165,16 @@
           2.4
         ],
         "observation": "با روشن بودن فیلتر، فهرست خالی است."
+      },
+      "story_beat": {
+        "primary": "screen-recording",
+        "expectation": "Why is the expected book missing?",
+        "change": "The full query and active filter yield no match.",
+        "witness": "The full title is visible beside an active filter with zero results.",
+        "question": "What conditions are active when the list is empty?",
+        "guard": "Show the complete query before moving the pointer.",
+        "payoff_s": 4.25,
+        "read_s": 0.85
       }
     },
     {
@@ -217,6 +237,16 @@
           5.2
         ],
         "observation": "نام کتاب و وضعیت امانت در یک ردیف دیده می‌شوند."
+      },
+      "story_beat": {
+        "primary": "screen-recording",
+        "expectation": "Was the book removed from the catalogue?",
+        "change": "Disabling only the filter reveals the borrowed title.",
+        "witness": "The title and loan status appear together while the query stays unchanged.",
+        "question": "What would you do to find this book, and why?",
+        "guard": "The search term must remain unchanged.",
+        "payoff_s": 6.17,
+        "read_s": 1.5
       }
     }
   ]

@@ -5,7 +5,10 @@ import re
 import sys
 import unicodedata
 from dataclasses import dataclass
+from functools import lru_cache
 from pathlib import Path
+
+from directing import bind, excluded, load_patterns, locks_in
 
 
 BANK = Path(__file__).resolve().parents[1] / "references" / "bank"
@@ -53,15 +56,25 @@ def scene_words(text):
     return normalized(text)
 
 
+@lru_cache(maxsize=8192)
+def signal_forms(phrase):
+    """Cache public vocabulary only. Keep free-form user queries out of this cache."""
+    text = scene_words(phrase)
+    last = text.split()[-1]
+    if re.search(r"[\u0600-\u06ff]", last):
+        suffixes = "م ت ش مان تان شان ی ها های هایم هایت هایش ه ن ان یه اش مون تون شون هام هاش هاشون هست".split()
+        return text, suffixes if len(last) >= 3 else ()
+    # Common plural and inflected forms. Limit this to whole words and keep exact IDs untouched.
+    return text, ("s", "ed", "ing") if len(last) >= 4 and last.isascii() else ()
+
+
 def has_signal(words, phrase):
-    phrase = scene_words(phrase)
-    if f" {phrase} " in words:
+    stem, endings = signal_forms(phrase)
+    if f" {stem} " in words:
         return True
-    if not re.search(r"[\u0600-\u06ff]", phrase) or len(phrase.split()[-1]) < 3:
+    if not endings or " " + stem not in words:
         return False
-    # Attached possession/plural endings and the colloquial copula (منتظره).
-    suffix = r"(?:م|ت|ش|مان|تان|شان|ی|ها|های|هایم|هایت|هایش|ه|ن|ان|یه|اش|مون|تون|شون)"
-    return re.search(r" " + re.escape(phrase) + suffix + " ", words) is not None
+    return any(f" {stem}{suffix} " in words for suffix in endings)
 
 
 def has_text(value):
@@ -217,11 +230,28 @@ def operational_query(words):
     ))
 
 
+def scene_text(query):
+    """Preserve art direction in a mixed file question without routing file-only requests."""
+    words = " " + scene_words(query) + " "
+    if not operational_query(words):
+        return words
+    clauses = re.split(r"[,،;؛.?!؟\n]|\b(?:and then|then|also|بعدش|سپس)\b", query, flags=re.I)
+    parts = [" " + scene_words(c) + " " for c in clauses]
+    # Keep a mixed clause if it describes actual picture or sound behavior.
+    evidence = (r"\b(?:reflection|glare|reflections|unreadable|shadow|shadows|rack focus|"
+                r"focus shift|synchronise|sync|flicker|highlight|texture|ambience|"
+                r"بازتاب|انعکاس|درخشش|فوکوس|سایه|خوانا|برق|سینک|نورپردازی|بافت)\b")
+    kept = [c.strip() for c in parts if not operational_query(c) or re.search(evidence, c)]
+    return " " + " ".join(kept) + " " if any(kept) else ""
+
+
 def scene_choices(query, questions, target=None):
     """Match at least one whole phrase in every meaning group; prefer more specific matches."""
-    words = " " + scene_words(query) + " "
-    if operational_query(words):
+    words = scene_text(query)
+    if not words:
         return {}
+    locks = locks_in(scene_words(query))
+    banned = excluded(locks)
     found = {}
     for row in questions:
         if any(has_signal(words, phrase) for phrase in row.get("exclude", [])):
@@ -234,8 +264,23 @@ def scene_choices(query, questions, target=None):
         preferred = target is not None and row.get("prefer") == target
         specificity = (preferred, len(sizes), sum(sizes))
         for order, (key, reason) in enumerate(row["choices"].items()):
+            if key in banned:
+                continue
             if key not in found or specificity > found[key][0]:
                 found[key] = (specificity, order, reason)
+    # Give a compound intention priority when short fragments also matched.
+    # A pause or a cut need not remove sound, and a focus change is distinct from framing.
+    if "incoming_sound" in locks and "audio" not in locks:
+        found.pop("l-cut", None)
+        found["j-cut"] = ((target in ("edit", "audio"), 4, 4), 0,
+                          "Let the next location announce itself over the current picture. Carry the source through the cut.")
+    if "focus" in locks:
+        # A negated shift should not summon its own alternatives above the real event.
+        found.pop("shallow-depth-of-field", None)
+    if "audio-ducking" in found and "music-spotting" in found:
+        found.pop("silence", None)
+    if "j-cut" in found or "l-cut" in found:
+        found.pop("silence", None)
     return found
 
 
@@ -269,6 +314,48 @@ def rank(query, entry):
     return 30 if content and content <= vocabulary else 0
 
 
+def search_rows(query, entries, questions, terms, target=None, group=None):
+    """One ranking for human-readable and compact machine output."""
+    clean = normalized(query)
+    choices = scene_choices(query, questions, target)
+    banned = excluded(locks_in(scene_words(query)))
+    candidates = []
+    for key, entry in entries.items():
+        if key in banned or group and entry.group != group or target and target not in entry.targets:
+            continue
+        score = 100 if key in terms.get(clean, []) else rank(clean, entry)
+        specificity, order, reason = choices.get(key, ((False, 0, 0), 0, ""))
+        if reason:
+            score = max(score, 90)
+        if score:
+            candidates.append((-score, tuple(-s for s in specificity), order, key, reason))
+    return [(entries[key], why) for _, _, _, key, why in sorted(candidates)]
+
+
+def menu(entries, target, query, group=None):
+    """Give the reasoning assistant an eligible, compact fallback without loading every example."""
+    choices = {}
+    if not scene_text(query):
+        return choices
+    banned = excluded(locks_in(scene_words(query)))
+    for key, entry in entries.items():
+        if target in entry.targets and key not in banned and (not group or group == entry.group):
+            choices.setdefault(entry.book, []).append(key)
+    return choices
+
+
+def suggestion(entry, books, target, reason):
+    card = entry.card
+    res = {"id": card["id"], "name": card["name"], "book": entry.book,
+           "why": reason or card["choose_when"], "switch": card["switch_when"]}
+    if target:
+        adapted = describe(entry, books, target)
+        for k in ("cue", "check"):
+            res[k] = adapted[k]
+            res[k + "_source"] = target if target in card.get(k + "s", {}) else "general"
+    return res
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--bank", type=Path, default=BANK, help="directory with version 1 JSON books")
@@ -280,6 +367,13 @@ def main():
     search.add_argument("--group", choices=sorted(GROUPS))
     search.add_argument("--target", choices=sorted(TARGETS))
     search.add_argument("--limit", type=int, default=12)
+    alternate = search.add_mutually_exclusive_group()
+    alternate.add_argument("--menu", action="store_true", help="include eligible IDs grouped by book")
+    alternate.add_argument("--consider", nargs="+", metavar="ID", help="check 1 to 3 assistant-selected IDs against the original request")
+    search.add_argument("--json", action="store_true", help="return compact reasons, checks and applicable locks")
+    adapt = subs.add_parser("bind", help="inspect a technique's roles or supply actual scene values")
+    adapt.add_argument("id")
+    adapt.add_argument("--set", dest="values", action="append", default=[], metavar="ROLE=TEXT")
     show = subs.add_parser("show", help="read a card or the choices for an indexed compound term")
     show.add_argument("term")
     show.add_argument("--target", choices=sorted(TARGETS), help="return only instructions applicable to this destination")
@@ -294,6 +388,7 @@ def main():
         raise CatalogError(f"coverage index does not exist: {scope_path}")
     if args.action == "check":
         load_questions(args.bank, entries)
+        load_patterns(args.bank, entries, unique_object)
         if args.motion_coverage:
             for entry in entries.values():
                 if "video" in entry.targets and any("video" not in entry.card.get(field, {}) for field in ("cues", "checks")):
@@ -319,6 +414,15 @@ def main():
     elif args.action == "topics":
         for key, book in books.items():
             print(f"{key} [{book['group']}] {book['title']} ({len(book['cards'])})\n  {book['guide']}")
+    elif args.action == "bind":
+        values = {}
+        for pair in args.values:
+            name, sep, value = pair.partition("=")
+            if not sep or name in values:
+                raise CatalogError("supply each --set ROLE=TEXT once")
+            values[name] = value.strip()
+        result = bind(load_patterns(args.bank, entries, unique_object), args.id, values)
+        print(json.dumps(result, indent=2, ensure_ascii=False))
     elif args.action == "show":
         term = normalized(args.term)
         direct = entries.get(args.term.strip())
@@ -346,25 +450,36 @@ def main():
         query = normalized(args.query)
         if not query or args.limit < 1:
             parser.error("search needs words and a positive limit")
-        choices = scene_choices(args.query, load_questions(args.bank, entries), args.target)
-        candidates = []
-        for e in entries.values():
-            if args.group and e.group != args.group or args.target and args.target not in e.targets:
-                continue
-            score = 100 if e.card["id"] in terms.get(query, []) else rank(query, e)
-            specificity, order, reason = choices.get(e.card["id"], ((False, 0, 0), 0, ""))
-            if reason:
-                score = max(score, 90)
-            if score:
-                candidates.append((-score, tuple(-s for s in specificity), order, e.card["id"], e, reason))
-        if not candidates:
-            if operational_query(" " + scene_words(args.query) + " "):
+        if (args.menu or args.consider) and not args.target:
+            parser.error("use --target with --menu or --consider")
+        if args.consider:
+            allowed = {key for keys in menu(entries, args.target, args.query, args.group).values() for key in keys}
+            if (len(args.consider) > 3 or len(set(args.consider)) != len(args.consider)
+                    or not set(args.consider) <= allowed):
+                raise CatalogError("choose one to three different eligible IDs from the menu for the original request")
+            rows = [(entries[key], "") for key in args.consider]
+        else:
+            rows = search_rows(args.query, entries, load_questions(args.bank, entries), terms,
+                               args.target, args.group)[:args.limit]
+        if args.json or args.menu or args.consider:
+            result = {"target": args.target, "locks": sorted(locks_in(scene_words(args.query))),
+                      "origin": "assistant" if args.consider else "search",
+                      "choices": [suggestion(e, books, args.target, why) for e, why in rows]}
+            if args.menu:
+                result["eligible"] = menu(entries, args.target, args.query, args.group)
+            if not rows:
+                result["next"] = ("Separate the file operation." if not scene_text(args.query) else
+                                  "Select the effect from the menu or try another short phrase. Keep the locks.")
+            print(json.dumps(result, ensure_ascii=False))
+            return 0 if rows or result.get("eligible") else 1
+        if not rows:
+            if not scene_text(args.query):
                 print("No scene suggestion. Check the tool or file operation separately.")
             else:
                 print("No matches. Describe one visible change, use a technique name or browse topics.")
             return 1
-        for _, _, _, key, e, reason in sorted(candidates)[:args.limit]:
-            print(f"{key} [{e.book}] {e.card['name']} — {reason or e.card['meaning']}")
+        for e, reason in rows:
+            print(f"{e.card['id']} [{e.book}] {e.card['name']} — {reason or e.card['meaning']}")
     return 0
 
 

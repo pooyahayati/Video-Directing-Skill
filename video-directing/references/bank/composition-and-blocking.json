@@ -114,11 +114,13 @@
       "check": "The space communicates a specific expectation.",
       "cues": {
         "still": "The waiting figure occupies the left side. The empty doorway and clear wall on the right have room for an arrival.",
-        "video": "Keep the right side empty for a beat, then let the visitor enter that space without reframing."
+        "video": "Keep the right side empty for a beat, then let the visitor enter that space without reframing.",
+        "board": "Stage the character looking into an unused part of the frame. Mark what could enter later."
       },
       "checks": {
         "still": "The open doorway space is immediately distinguishable from the occupied side.",
-        "video": "The reserved empty area remains readable until the action or reveal intentionally enters it."
+        "video": "The reserved empty area remains readable until the action or reveal intentionally enters it.",
+        "board": "The empty area has a narrative use and remains visible in the approved crop."
       }
     },
     {
@@ -182,12 +184,14 @@
       "cues": {
         "still": "The hands and tool occupy the lower left. A quiet area of wall remains clear for the planned title.",
         "video": "Keep the title area clear through the full lift. The hand stays away from the editor's reserved region.",
-        "board": "Draw the real interface safe area on a review copy. Keep the status beside the matching title, away from controls."
+        "board": "Draw the real interface safe area on a review copy. Keep the status beside the matching title, away from controls.",
+        "edit": "Overlay real controls and captions on the final crop at their busiest moment. Move the title before shifting the picture."
       },
       "checks": {
         "still": "The intended text area is clear at the actual crop and the hands fit their working area.",
         "video": "Check the intended title area at both ends and during the widest gesture against the actual delivery crop.",
-        "board": "Hide the guide. At delivery size a viewer can read both the title and its status in the same row."
+        "board": "Hide the guide. At delivery size a viewer can read both the title and its status in the same row.",
+        "edit": "The longest line clears the face, controls and essential action through the complete edit."
       }
     },
     {

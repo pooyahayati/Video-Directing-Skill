@@ -68,12 +68,14 @@
       "cues": {
         "still": "The cheek away from the window falls into a deep, clean shadow. The window-side eye remains bright.",
         "video": "Hold a three-quarter close view. The performer leans toward the dark wall as the reply ends. Let the far cheek fall into a deeper shadow while the near cheek keeps its window light. Settle before the eyes lift, retaining one small catchlight.",
-        "board": "Place the lit cheek against the quiet wall. Deepen the far cheek without losing the narrow eye catchlight."
+        "board": "Place the lit cheek against the quiet wall. Deepen the far cheek without losing the narrow eye catchlight.",
+        "capture": "Bring a dark surface toward the spill side until shape returns. Check the taking view and any reflective surfaces."
       },
       "checks": {
         "still": "The shadow cheek is deep while the near eye stays clear and the key retains its direction.",
         "video": "Only the far cheek loses reflected light. The expression remains readable without a change in overall exposure or skin colour.",
-        "board": "The face separates from the wall without a new bright outline."
+        "board": "The face separates from the wall without a new bright outline.",
+        "capture": "The dark side retains essential texture and no unintended edge intrudes on the frame."
       }
     },
     {
@@ -275,12 +277,14 @@
       "cues": {
         "still": "A visible doorway at right admits a long stripe of light over the worker's sleeve. Shadows point back toward its opening.",
         "video": "Start in a dim workshop with cool fill. As the door on screen right opens, its warm strip widens across the bench and catches the worker’s knuckles. The hand pauses. Keep the unlit wall at the same level as the door comes to rest.",
-        "board": "Show the passing bus masking the window and the matching band of shade on the desk. Leave the ceiling light unchanged."
+        "board": "Show the passing bus masking the window and the matching band of shade on the desk. Leave the ceiling light unchanged.",
+        "capture": "Check the visible source from each angle, then place the shaping light to preserve its direction."
       },
       "checks": {
         "still": "The sleeve highlight and cast shadows can be traced to the pictured or established doorway.",
         "video": "The change begins at the opening door, travels in the correct direction and ends when the door stops. The pause reads as a reaction to the new light.",
-        "board": "A viewer can point to the source of the change and one unaffected background area."
+        "board": "A viewer can point to the source of the change and one unaffected background area.",
+        "capture": "At both ends of the blocking the shadow points away from the established source."
       }
     },
     {
@@ -350,11 +354,13 @@
       "check": "Small bumps gain relief without long shadows hiding nearby details.",
       "cues": {
         "still": "Low light skims the embossed paper, leaving short shadows behind each raised letter.",
-        "video": "The paper slides beneath the fixed low source. Letters emerge in relief as they reach the bright strip."
+        "video": "The paper slides beneath the fixed low source. Letters emerge in relief as they reach the bright strip.",
+        "board": "Sketch the incoming direction, bright edge and narrow contact shadow beside one raised detail."
       },
       "checks": {
         "still": "Raised letter edges cast small consistent shadows on the paper.",
-        "video": "As the surface turns, small ridges gain thin, directional shadows. The reveal stays attached to the actual relief."
+        "video": "As the surface turns, small ridges gain thin, directional shadows. The reveal stays attached to the actual relief.",
+        "board": "The shadow hugs the relief and a flat painted mark would look different."
       }
     },
     {

@@ -4,6 +4,8 @@ Start with the change the audience needs to notice. For a first visit to a works
 
 ## How to consult the bank
 
+Use [shot decisions](shot-decisions.md) for a compact lookup, actual subject binding, conflicting constraints and a repair. Keep the retrieval reason, the operator cue and the check distinct. When reading a general fallback, write a check for the specific destination before handoff.
+
 When a named generator will make the shot, carry the selected card's observable cue and check into the [video model field guide](video-models.md). For example, a small change in reflection can be directed in the motion text while the model's real image slot supplies the opening composition.
 
 For a request such as “show hesitation without dialogue”, search the filmmaker's own words. [Scene questions](scene-questions.json) maps common English and Persian phrasing to different directing choices. Read the eligible cards for the requested destination. Describe two concrete ways the actual subject could behave, explain what the audience would learn from each, and recommend one with an observable check. For other wording or languages, restate the intended effect in simple English and try the relevant book. Preserve creative constraints such as silence or a fixed camera.

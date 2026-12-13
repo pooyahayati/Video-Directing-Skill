@@ -1,6 +1,6 @@
 # Development roadmap
 
-Version 0.6.0 adds visual direction exercises, portable projects and checks for changed cuts, frame holds and input roles. The next production test follows a first-time filmmaker and their returned footage through the edit. [Release 0.6.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.6.0) · [Project guide](PROJECT.md)
+Version 0.7.0 helps directors choose a technique for a scene, apply it to a shot and review the sequence against viewer observations. The next production test follows a first-time filmmaker and their returned footage through the edit. [Release 0.7.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.7.0) · [Project guide](PROJECT.md)
 
 Use the [creative review](../video-directing/references/creative-review.md) at the existing decision points. Compare two first events, test the rhythm of the middle, follow the eye across cuts, connect the look across the sequence, stage one difficult action two ways, search by audience problem and compare the selected action with the operator text. The [opening comparison](../examples/production-methods/fiction/openings.html) uses the same middle and ending. For a fair test give each new reader just one entrance first.
 
@@ -27,15 +27,21 @@ For the next review, bring actual selected takes, a project record that survives
 
 ## Which examples to improve first
 
-These figures describe the 0.6.0 bank. An **eligible card** lists the destination itself or inherits it from its book. A **dedicated example** is an explicit cue for that destination. Other eligible cards use their own general direction with the destination guidance. One card can serve several destinations.
+The 0.7.0 bank keeps the 615 existing IDs. Its 100 question groups point directly to 145 distinct cards across the 25 books. A menu can surface the other eligible IDs by destination when a question has no useful phrase match. A match does not establish that a shot works.
 
-| Destination | Eligible cards | Cards with a dedicated example |
-| --- | ---: | ---: |
-| Screenplay | 249 | 37 |
-| Storyboard | 467 | 67 |
-| Still image | 311 | 311 |
-| Video | 364 | 364 |
-| Audio | 19 | 9 |
-| Edit | 155 | 28 |
+| Destination | Eligible cards | Dedicated cue | Dedicated cue and check |
+| --- | ---: | ---: | ---: |
+| Brief | 227 | 17 | 12 |
+| Screenplay | 249 | 38 | 28 |
+| Storyboard | 467 | 74 | 62 |
+| Still image | 311 | 311 | 311 |
+| Video | 364 | 364 | 364 |
+| Capture | 196 | 8 | 7 |
+| Audio | 19 | 12 | 11 |
+| Edit | 155 | 32 | 25 |
+| Review | 79 | 3 | 2 |
+| Delivery | 26 | 2 | 2 |
 
-Choose additions where a different instruction changes what the filmmaker can write, draw, record or cut. Each still-image card already includes a check that can be judged from one frame. The [bank maintenance guide](../video-directing/references/bank-maintenance.md) explains how to add or refine a cue while preserving its existing ID.
+Eligibility can come from the parent book. A dedicated cue or check is a text written for that destination. Other cards can use the general instruction. A single ID may support several destinations. Prioritize a specific failure in a real shot, then retest with another subject and an unrelated request.
+
+Start a first human trial with the [existing exercises](../video-directing/references/audience-review.md). Record the cue that failed and any alternative explanation. With permission, test a single change on a new audience sample. Keep the exercise separate from model and audience evidence. The [bank maintenance guide](../video-directing/references/bank-maintenance.md) explains how to preserve names and existing destinations.

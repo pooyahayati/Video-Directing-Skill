@@ -69,6 +69,16 @@ pre{font: .9rem/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflo
     ],
     &quot;observation&quot;: &quot;دو عنوان پس از فعال شدن فیلتر باقی می‌ماند.&quot;
   },
+  &quot;story_beat&quot;: {
+    &quot;primary&quot;: &quot;screen-recording&quot;,
+    &quot;expectation&quot;: &quot;Which books are shown?&quot;,
+    &quot;change&quot;: &quot;The filter restricts the result to available titles.&quot;,
+    &quot;witness&quot;: &quot;Two rows remain when the filter turns green.&quot;,
+    &quot;question&quot;: &quot;What changed in the list?&quot;,
+    &quot;guard&quot;: &quot;Keep the control and both rows in view.&quot;,
+    &quot;payoff_s&quot;: 1.125,
+    &quot;read_s&quot;: 1
+  },
   &quot;resources&quot;: [
     {
       &quot;file&quot;: &quot;inputs/filter.mp4&quot;,
@@ -157,6 +167,16 @@ Paper
       2.4
     ],
     &quot;observation&quot;: &quot;با روشن بودن فیلتر، فهرست خالی است.&quot;
+  },
+  &quot;story_beat&quot;: {
+    &quot;primary&quot;: &quot;screen-recording&quot;,
+    &quot;expectation&quot;: &quot;Why is the expected book missing?&quot;,
+    &quot;change&quot;: &quot;The full query and active filter yield no match.&quot;,
+    &quot;witness&quot;: &quot;The full title is visible beside an active filter with zero results.&quot;,
+    &quot;question&quot;: &quot;What conditions are active when the list is empty?&quot;,
+    &quot;guard&quot;: &quot;Show the complete query before moving the pointer.&quot;,
+    &quot;payoff_s&quot;: 4.25,
+    &quot;read_s&quot;: 0.85
   },
   &quot;resources&quot;: [
     {
@@ -257,6 +277,16 @@ Paper
       5.2
     ],
     &quot;observation&quot;: &quot;نام کتاب و وضعیت امانت در یک ردیف دیده می‌شوند.&quot;
+  },
+  &quot;story_beat&quot;: {
+    &quot;primary&quot;: &quot;screen-recording&quot;,
+    &quot;expectation&quot;: &quot;Was the book removed from the catalogue?&quot;,
+    &quot;change&quot;: &quot;Disabling only the filter reveals the borrowed title.&quot;,
+    &quot;witness&quot;: &quot;The title and loan status appear together while the query stays unchanged.&quot;,
+    &quot;question&quot;: &quot;What would you do to find this book, and why?&quot;,
+    &quot;guard&quot;: &quot;The search term must remain unchanged.&quot;,
+    &quot;payoff_s&quot;: 6.17,
+    &quot;read_s&quot;: 1.5
   },
   &quot;resources&quot;: [
     {

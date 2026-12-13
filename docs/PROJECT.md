@@ -1,6 +1,19 @@
 # Video Directing project guide
 
-Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. Version 0.6.0 includes the installable skill and two separate downloads with offline examples. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.6.0) · [Quick start](../README.md#get-started)
+Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. Version 0.7.0 includes the installable skill and two separate downloads with offline examples. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.7.0) · [Quick start](../README.md#get-started)
+
+## From a scene question to a shot decision
+
+Version 0.7.0 adds [scene decisions](../video-directing/references/shot-decisions.md) and [audience review](../video-directing/references/audience-review.md). All tools below work offline with the Python standard library. The operator confirms the interface and runs their own video model.
+
+```text
+python video-directing/scripts/bank.py search "I want to hear the next room before I see it" --target edit --limit 3 --json
+python video-directing/scripts/bank.py bind grazing-light
+python video-directing/scripts/models.py --list
+python video-directing/scripts/review.py examples/production-methods/rain/production.json
+```
+
+A direct hit, a reasoned choice from the eligible menu, a structural pass and an audience response answer different questions. Record them separately when comparing versions.
 
 ## Visual direction and handoff
 

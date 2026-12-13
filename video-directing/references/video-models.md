@@ -2,6 +2,35 @@
 
 Use this directory when a filmmaker names a generator, needs help choosing one, or asks how to feed it images, motion, audio or JSON. Read the one matching profile. If the task is a comparison, open just the relevant alternatives. Use the profile to prepare instructions in the filmmaker's language. The filmmaker attaches files, submits requests and runs generation in their own tool.
 
+## Select the guide offline
+
+```text
+python scripts/models.py --list
+python scripts/models.py happywan
+```
+
+Select the exact ID after confirming the version and interface. The command reads the dated guide, decision, controls, steps and original links directly from the same document. Exclude recovery-only entries for new work. Confirm actual availability, permitted length, reference combinations, prompt format and sound support with the operator or the current official source. When evidence is missing, keep the setup provisional. Never copy a duration from a different host, mode or example.
+
+For confirmed jobs put a `binding` inside the particular `tools` entry in [the editable record](production-record.md). Use one tool entry per verified mode and sound setup. This example illustrates the field names. Replace every value with confirmed facts from the job.
+
+```json
+{
+  "binding": {
+    "profile": "veo",
+    "version": "confirmed model label",
+    "interface": "confirmed host and surface",
+    "checked_on": "2026-12-11",
+    "method": "image-to-video",
+    "audio_mode": "post",
+    "prompt_format": "plain"
+  }
+}
+```
+
+The existing `source`, `settings`, `slots`, `slot_limits` and `lengths_s` or `range_s` remain authoritative for that mode. Use `plain` with untimed text. Use `timed` only with verified timed text and `timed_text: true`. The timing JSON is a private working record. Build any verified API request separately from the model guide. The [cut review](audience-review.md) lists assigned assets, unused slots, kept interval and paste-ready words. For existing footage supply only the edit or capture instruction. Read the linked profile again when any control changes.
+
+When the confirmed host forbids combinations, add `"exclusive_roles": [["first_frame", "image_reference"], ["first_frame", "video_reference"]]` to the tool entry, using only pairs present in its slot map. Express all forbidden pairs in the selected mode. This is a format example. Do not infer this rule for a model or copy another host's limits.
+
 ## Identify the actual generator
 
 1. Reuse the model name, version and surface already in the brief. If one is missing and changes the answer, ask for the model picker or a screenshot of the available controls. “Flow” identifies a workspace. “Omni Flash 1.2 in Flow web” identifies the applicable operating guide. Likewise Runway can host HappyWan, and Firefly can host partner models.
