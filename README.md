@@ -34,6 +34,8 @@ Tell the director who will watch, what you want them to see or feel, and what yo
 
 You can describe a scene problem in everyday words, such as “Show hesitation without dialogue.” The director compares ways to make the decision visible and adapts one to your scene. You can also ask a practical question such as “How do I light clear glass against a dark background?” or “Give me a still prompt and a motion prompt for a face turning toward a window.” The bank contains 615 techniques in 25 collections across the filmmaking workflow. Of these, 364 include a shot-specific motion cue and a check for the resulting clip. Each card explains when to use its technique, when to switch and what to check in its intended output.
 
+In the development checkout, try “I want the audience to hear the next room before we see it, using only the two clips I have.” The director can match the question to a technique, preserve your constraints and tell you what to check. See [shot decisions](video-directing/references/shot-decisions.md) and [review a project](video-directing/references/audience-review.md) for worked examples. The download links above refer to the published release.
+
 ## Documentation
 
 | What you want to do | Guide |

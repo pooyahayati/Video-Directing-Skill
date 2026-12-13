@@ -204,7 +204,8 @@
         "board": "Open on the empty tray and listening hand before widening to establish the waiting customers."
       },
       "checks": {
-        "script": "The opening event raises a specific question. A later sight or sound answers it without restating the opening."
+        "script": "The opening event raises a specific question. A later sight or sound answers it without restating the opening.",
+        "board": "Cover the caption. Can a viewer name the question posed by the first action and recognize its answer later?"
       }
     },
     {

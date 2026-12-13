@@ -208,10 +208,12 @@
       "direction": "Hold the hand on the handle before setting the next key at the top of the lift.",
       "check": "Contact points stay put during holds and easing fits the intended weight.",
       "checks": {
-        "video": "The in-between path preserves the intended arc and acceleration. The final pose arrives without overshooting its cue."
+        "video": "The in-between path preserves the intended arc and acceleration. The final pose arrives without overshooting its cue.",
+        "board": "The load cannot move before the grip. The foot stays planted through the strongest effort."
       },
       "cues": {
-        "video": "Bring the dial from rest to its marked stop with a quick middle sweep and a slow settle."
+        "video": "Bring the dial from rest to its marked stop with a quick middle sweep and a slow settle.",
+        "board": "Draw brace, first load-bearing contact and final settle against one ground line."
       }
     },
     {

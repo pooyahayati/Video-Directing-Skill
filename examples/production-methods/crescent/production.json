@@ -118,7 +118,21 @@
       "audio_mode": "post",
       "audio": "فقط خش‌خش کوتاه کنار رفتن سایه‌بان در تدوین. صدا را پیش از مکث قطع کن.",
       "acceptance": "لبه و سایه هر دو پیش از برش دیده شوند. نقطه‌های لعاب جابه‌جا نشوند و ضخامت هلال عوض نشود.",
-      "next": "فقط نمای نزدیکِ تاریک را بارگذاری کن. در نتیجه، حرکت مرز سایه را از حرکت خود شیء تشخیص بده."
+      "next": "فقط نمای نزدیکِ تاریک را بارگذاری کن. در نتیجه، حرکت مرز سایه را از حرکت خود شیء تشخیص بده.",
+      "story_beat": {
+        "primary": "dynamic-lighting",
+        "expectation": "Could the gold shape be printed on the glaze?",
+        "change": "The changing edge of light reveals a raised crescent.",
+        "witness": "The bright bevel and the short attached shadow appear together.",
+        "question": "What do you remember about the gold detail and how could you tell?",
+        "guard": "The rim and blue speckles stay registered. The cup never rotates.",
+        "payoff_s": 2.25,
+        "read_s": 0.75
+      },
+      "locks": [
+        "camera",
+        "focus"
+      ]
     },
     {
       "shot_id": "S02",
@@ -198,7 +212,31 @@
       "audio_mode": "post",
       "audio": "صدای کوتاه عبور برگ در تدوین، سپس یک ثانیه آرامش. بدون موسیقی و گفتار.",
       "acceptance": "دسته در راست و هلال روی بدنه ثابت بمانند. ۲۴ فریم انتهایی باید کامل و واضح باشند. اگر ابزار فقط در آخرین قاب به طرح رسید، مکث را با تصویر مصوب در تدوین بساز.",
-      "next": "قاب چهارم را فقط در جایگاه پایان بگذار. تطابق را یک ثانیه پیش از خروج بررسی کن."
+      "next": "قاب چهارم را فقط در جایگاه پایان بگذار. تطابق را یک ثانیه پیش از خروج بررسی کن.",
+      "story_beat": {
+        "primary": "rack-focus",
+        "expectation": "What surface carries that raised detail?",
+        "change": "The detail belongs to a whole blue cup.",
+        "witness": "The leaf clears the gold before the crescent resolves. The handle sits on the right.",
+        "question": "What object did the detail belong to?",
+        "guard": "The sharp landing stays readable for the final 24 frames.",
+        "payoff_s": 7,
+        "read_s": 1
+      },
+      "technique_ranges_s": {
+        "truck-or-slide": [
+          3,
+          5
+        ],
+        "parallax": [
+          3,
+          5
+        ],
+        "rack-focus": [
+          5,
+          7
+        ]
+      }
     }
   ]
 }

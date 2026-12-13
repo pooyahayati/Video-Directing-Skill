@@ -144,10 +144,14 @@
       "direction": "Let the wet footprint lead to the locked back door. Later reveal the leaky shelf above the boots and the dry soles of the person under suspicion.",
       "check": "On a second viewing the first inference is understandable and the later evidence remains compatible.",
       "cues": {
-        "script": "The clerk slips a small key under a ledger beside the till. At closing she uses it to wind the stopped clock."
+        "script": "The clerk slips a small key under a ledger beside the till. At closing she uses it to wind the stopped clock.",
+        "board": "Put the clue in a readable secondary position during the apparent main action. Return to its exact shape in the reveal.",
+        "brief": "Name the clue, the fair initial interpretation and the action that will reframe it."
       },
       "checks": {
-        "script": "The clock and key were both visible before the reveal. Rewatching explains the first action without an invented fact."
+        "script": "The clock and key were both visible before the reveal. Rewatching explains the first action without an invented fact.",
+        "board": "On a second pass the same clue is visible before the reveal without the caption giving away its use.",
+        "brief": "The approved ending follows from something viewers can actually see earlier."
       }
     },
     {
@@ -173,11 +177,13 @@
       "check": "The behavior reveals something specific about the person and advances the current situation.",
       "cues": {
         "script": "The newcomer leaves the front of the queue to steady another person's packages.",
-        "board": "Show the place she gives up and the person she approaches in the same geography."
+        "board": "Show the place she gives up and the person she approaches in the same geography.",
+        "brief": "Name the first inference about this person and the act that could overturn it."
       },
       "checks": {
         "script": "Her first decision reveals a priority.",
-        "board": "The panels show what the character gives up and who benefits."
+        "board": "The panels show what the character gives up and who benefits.",
+        "brief": "A stranger can infer a trait from a proposed action without a biography."
       }
     },
     {
@@ -227,11 +233,13 @@
       "check": "Every required line has enough screen time and an image that supports its meaning.",
       "cues": {
         "script": "Pair testimony in the sound column with the available evidence in the picture column. Attribute the recording.",
-        "board": "Board the documented state beside the spoken line and leave room for the necessary source label."
+        "board": "Board the documented state beside the spoken line and leave room for the necessary source label.",
+        "brief": "Name the claim, what the picture alone must prove and what a voice or an effect may clarify."
       },
       "checks": {
         "script": "Read the two columns together. A line with no supporting picture is identified as testimony or as a source to obtain.",
-        "board": "The panel for the claim gives the editor a legible place to present its evidence."
+        "board": "The panel for the claim gives the editor a legible place to present its evidence.",
+        "brief": "The picture and sound have distinct jobs. Missing evidence is declared before scripting."
       }
     },
     {
@@ -272,11 +280,13 @@
       "check": "The viewer can infer the required fact with reasonable confidence before needing it.",
       "cues": {
         "script": "Before choosing a seat, he lays two spoons out by habit, counts the places and puts one back.",
-        "board": "Make the extra spoon visible in relation to the empty place before it is removed."
+        "board": "Make the extra spoon visible in relation to the empty place before it is removed.",
+        "brief": "Choose one detail the audience needs and an ordinary action that can convey it without a line."
       },
       "checks": {
         "script": "A reader can infer the habit and the changed circumstance from the two actions.",
-        "board": "The empty place and extra setting are legible at the intended size."
+        "board": "The empty place and extra setting are legible at the intended size.",
+        "brief": "A viewer could infer the needed fact without inventing a backstory."
       }
     },
     {
@@ -320,11 +330,13 @@
       ],
       "cues": {
         "script": "She brings the letter to the slot, returns it to her coat, then buttons the pocket.",
-        "board": "Draw the gap between envelope and slot, then the closed pocket in a later panel."
+        "board": "Draw the gap between envelope and slot, then the closed pocket in a later panel.",
+        "brief": "Choose one object the person can handle and the change in its use that reveals a decision."
       },
       "checks": {
         "script": "A reader can tell what choice she made from what she does with the same object.",
-        "board": "The destination of the envelope can be traced across the pictures."
+        "board": "The destination of the envelope can be traced across the pictures.",
+        "brief": "The object is available and the state change is large enough for the final viewing size."
       }
     },
     {
@@ -344,11 +356,13 @@
       ],
       "cues": {
         "script": "She has been answering from across the table. On hearing the name she comes around it and sits beside him.",
-        "board": "Establish the gap and the open path around the table. Show the two chairs together after the crossing."
+        "board": "Establish the gap and the open path around the table. Show the two chairs together after the crossing.",
+        "brief": "Define whose arrival changes the scene and which doorway or edge must be visible."
       },
       "checks": {
         "script": "The change in distance happens in response to a specific event.",
-        "board": "The viewer can follow the same character across the gap and locate both people afterward."
+        "board": "The viewer can follow the same character across the gap and locate both people afterward.",
+        "brief": "The proposed location includes the needed path and a visible consequence of entering."
       }
     },
     {
@@ -364,11 +378,13 @@
       "check": "The outcome can be identified with speech and music muted, and it answers the earlier setup.",
       "cues": {
         "script": "At first she watches the empty second chair. When the ticket slides underneath the door, her eyes find the chair again; she draws it closer to her own.",
-        "board": "Show the empty chair in her eyeline, the arriving ticket, then the smaller gap between the chairs. Mark the gaze change before the cut."
+        "board": "Show the empty chair in her eyeline, the arriving ticket, then the smaller gap between the chairs. Mark the gaze change before the cut.",
+        "brief": "State the ending as one visible change that answers the first image with all dialogue muted."
       },
       "checks": {
         "script": "Read the opening and closing actions with the dialogue covered. The second action answers or changes the question raised by the first.",
-        "board": "Cover the notes. A reader can point to the earlier setup and the later picture that gives it a new meaning."
+        "board": "Cover the notes. A reader can point to the earlier setup and the later picture that gives it a new meaning.",
+        "brief": "Someone unfamiliar with the premise could name the consequence without reading text."
       }
     },
     {
@@ -384,11 +400,13 @@
       "check": "The viewer can tell what was recorded, who claims what, and where the film interprets it.",
       "cues": {
         "script": "Write the source of the claim and the visible detail or recorded observation that supports it. Mark any missing evidence for the filmmaker.",
-        "board": "Draw the observed object and its legible identifying detail. Mark proposed reconstructions as such."
+        "board": "Draw the observed object and its legible identifying detail. Mark proposed reconstructions as such.",
+        "brief": "Pair one factual statement with the existing source image or recording and list what remains unverified."
       },
       "checks": {
         "script": "The reader can distinguish observed evidence from the speaker's interpretation.",
-        "board": "The detail is identifiable and the pictures retain the context needed to interpret it."
+        "board": "The detail is identifiable and the pictures retain the context needed to interpret it.",
+        "brief": "The claim fits the available evidence. Any reconstruction is identified separately."
       }
     },
     {

@@ -7,7 +7,9 @@ from pathlib import Path
 import re
 import sys
 
-from bank import load_bank, normalized, unique_object
+from bank import load_bank, normalized, scene_words, unique_object
+from directing import check_choices
+from models import check_binding
 from production_page import render
 from storyboard import compose, review_fields, write_html
 from shot_review import (check_audio, check_hold, check_locked_event, check_timeline,
@@ -181,6 +183,19 @@ def shot_packet(shot, tools, assets, previous, delivery, techniques):
     missing = set(ids) - techniques.keys()
     if missing:
         raise ValueError("unknown bank technique: " + ", ".join(sorted(missing)))
+    camera = mapping(shot["direction"], "direction").get("camera", "") if shot.get("direction") else ""
+    check_choices(shot, scene_words(camera) if isinstance(camera, str) else "", edit)
+    if "story_beat" in shot:
+        beat = mapping(shot["story_beat"], "story_beat")
+        for key in ("expectation", "change", "witness", "question", "guard"):
+            words(beat, key)
+        if words(beat, "primary") not in ids:
+            raise ValueError("story_beat primary must be a selected technique")
+        words(shot, "technique_reason")
+        if not number(beat.get("payoff_s")) or not edit[0] <= beat["payoff_s"] < edit[1]:
+            raise ValueError("place the story_beat payoff inside the final edit")
+        if not number(beat.get("read_s")) or beat["read_s"] <= 0:
+            raise ValueError("choose a positive read_s for this specific event")
     if "technique_reason" in shot:
         words(shot, "technique_reason")
     join = mapping(shot.get("join"), "join")
@@ -243,6 +258,7 @@ def shot_packet(shot, tools, assets, previous, delivery, techniques):
         raise ValueError("timed keyframes must appear in ascending order")
     check_method(method, roles, shot, planned)
     if gen:
+        check_binding(tool, shot, roles)
         for role, limit in tool.get("slot_limits", {}).items():
             if roles.count(role) > limit:
                 raise ValueError(f"{role} exceeds the selected slot limit of {limit}")
@@ -374,10 +390,13 @@ def check_wording(packet, groups, fps=None):
                      "Review the event, restore the intended action or confirm equivalent wording, then rebuild.")
 
 
-def assemble(plan_path, output, bundle=None):
-    plan_path, output = plan_path.resolve(), output.resolve()
-    if output.suffix.lower() not in {".htm", ".html"} or output == plan_path:
-        raise ValueError("choose a separate HTML output file")
+def verified_plan(plan_path, output=None):
+    """Resolve the same cut, storyboard, resource roles and rules for both deliverables."""
+    plan_path = plan_path.resolve()
+    if output is not None:
+        output = output.resolve()
+        if output.suffix.lower() not in {".htm", ".html"} or output == plan_path:
+            raise ValueError("choose a separate HTML output file")
     plan = mapping(json.loads(plan_path.read_text(encoding="utf-8-sig"), object_pairs_hook=unique_object), "plan")
     if plan.get("kind") != "shot_handoff" or type(plan.get("version")) is not int or plan["version"] != 1:
         if plan.get("kind") == "directing_plan":
@@ -446,6 +465,12 @@ def assemble(plan_path, output, bundle=None):
             linked = plan_path.parent / plan["storyboard_file"]
             if compose(board_path) != linked.read_text(encoding="utf-8-sig"):
                 raise ValueError("storyboard page is stale. Rebuild the linked page from this board before handoff")
+    return plan, ordered, board_path
+
+
+def assemble(plan_path, output, bundle=None):
+    plan_path, output = plan_path.resolve(), output.resolve()
+    plan, ordered, board_path = verified_plan(plan_path, output)
     page = render(plan, ordered, plan_path.parent, output.parent, plan_path.name)
     if bundle is not None:
         from project_bundle import pack

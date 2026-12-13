@@ -1,7 +1,7 @@
 [
   {
     "question": "How do I show hesitation without a line?",
-    "signals": [["hesitate", "hesitates", "hesitation", "hesitating", "second thoughts", "changes her mind", "changes his mind", "change their mind", "backs out", "unsure whether", "thinks twice", "تردید", "مکث دست", "دو دل", "دودل", "مردد", "منصرف", "پشیمان", "پشیمون", "دلش نمیاد", "دست دست"]],
+    "signals": [["hesitate", "hesitates", "hesitation", "hesitating", "second thoughts", "changes her mind", "changes his mind", "change their mind", "backs out", "unsure whether", "thinks twice", "تردید", "مکث دست", "دو دل", "دودل", "مردد", "منصرف", "پشیمان", "پشیمون", "دلش نمیاد", "دست دست", "reluctant", "uncertain", "hesitant", "wavers", "doubt", "hesitated", "cannot decide", "can't decide", "نمی دونه", "دو دل شده", "مردده", "دودلی", "تردیدش", "پشیمانی", "پشیمونی", "منصرفه", "میخواد منصرف"]],
     "choices": {
       "playable-action": "Keep the camera on a hand that starts a commitment, stops and withdraws. Choose this when the decision itself is the story.",
       "prop-business": "Let the character put the envelope back in a pocket or set a second cup away. Choose this when a changed object state should carry the consequence into the next shot.",
@@ -20,7 +20,7 @@
   },
   {
     "question": "How do I show a hand letting go of an object?",
-    "signals": [["hand", "finger", "grip", "دست", "انگشت"], ["let go", "lets go", "letting go", "releases", "release", "losing contact", "leaves", "رها", "ول", "جدا", "کنار می کشد"]],
+    "signals": [["hand", "finger", "grip", "دست", "انگشت", "fingers", "hands", "thumb", "palm", "fingertips", "کف دست", "شست", "نوک انگشت"], ["let go", "lets go", "letting go", "releases", "release", "losing contact", "leaves", "رها", "ول", "جدا", "کنار می کشد", "drops", "releasing", "drop", "hand over", "hands over", "passes", "pass", "handoff", "give", "away", "می ده", "تحویل", "رد کنه", "بده", "رها کنه", "از دست"]],
     "choices": {
       "hand-object-contact": "Hold one angle through the grip, release and first unsupported movement so the cause reads clearly.",
       "action-continuity": "For a change of angle, match the same release phase and object direction across the cut."
@@ -28,7 +28,7 @@
   },
   {
     "question": "How can I reveal a clue with a stationary camera?",
-    "signals": [["clue", "reveal", "uncover", "سرنخ", "آشکار", "کشف"], ["without moving", "camera still", "camera fixed", "camera stays", "static camera", "locked camera", "fixed camera", "stationary", "دوربین ثابت", "بدون حرکت دوربین", "تکان نخورد", "بدون حرکت دادن دوربین"]],
+    "signals": [["clue", "reveal", "uncover", "سرنخ", "آشکار", "کشف", "hidden", "secret", "emerge", "behind", "expose", "show up", "show", "object", "معلوم", "نمایان", "نشون", "پشت", "پیدا", "ببینیم"], ["without moving", "camera still", "camera fixed", "camera stays", "static camera", "locked camera", "fixed camera", "stationary", "دوربین ثابت", "بدون حرکت دوربین", "تکان نخورد", "بدون حرکت دادن دوربین", "no movement", "camera cannot move", "camera must stay", "camera doesn't move", "no camera move", "دوربین نباید تکون", "ثابت بمونه", "ثابت بماند", "دوربین رو تکون", "دوربین تکون نخوره", "قاب ثابت", "کادر ثابت", "locked off", "tripod", "doesn't move", "camera must not", "no camera", "fixed frame", "دوربین تکان", "بدون تکان", "حرکت نکنه"]],
     "choices": {
       "reveal-by-occlusion": "Have a foreground object move aside. Choose this when a person's action should uncover the clue.",
       "rack-focus": "Keep both depth planes in the composition and shift focus onto the clue. Choose this when attention changes while the objects stay still."
@@ -44,7 +44,7 @@
   },
   {
     "question": "How can a learner tell the action worked?",
-    "signals": [["show", "see", "tell", "prove", "verify", "check", "learner", "آموزش", "بفهم", "ببیند", "ببین", "نشان", "ثابت"], ["worked", "works", "succeeded", "result", "correctly", "نتیجه", "درست کار", "موفق", "درست شد"]],
+    "signals": [["show", "see", "tell", "prove", "verify", "check", "learner", "آموزش", "بفهم", "ببیند", "ببین", "نشان", "ثابت", "tell if", "know", "understand", "بفهمه", "بفهمیم", "بدونه", "بیننده", "هنرجو", "متوجه"], ["worked", "works", "succeeded", "result", "correctly", "نتیجه", "درست کار", "موفق", "درست شد", "success", "worked out", "done right", "did it right", "right result", "درست انجام", "درست شده", "درست بوده", "درست بود", "درست پیش", "جواب داد", "جواب داده", "درست انجام شده"]],
     "choices": {
       "demonstration-with-evidence": "Show the attempt and a readable success indicator in the same context. Use this when the viewer will repeat the steps.",
       "comparative-narrative": "Set the old and new states side by side under the same conditions. Use this when their difference is the lesson."
@@ -76,7 +76,7 @@
   },
   {
     "question": "How can light reveal a face or surface gradually?",
-    "signals": [["light", "shadow", "reflection", "نور", "سایه", "بازتاب"], ["slowly", "gradually", "moving across", "crosses", "کم کم", "آرام", "به تدریج"]],
+    "signals": [["light", "shadow", "reflection", "نور", "سایه", "بازتاب", "sunbeam", "sunlight", "shade", "نورش", "تابش", "آفتاب", "چراغ"], ["slowly", "gradually", "moving across", "crosses", "کم کم", "آرام", "به تدریج", "sweep", "sweeps", "travel", "travels", "drifts", "moves", "بگذره", "حرکت", "رد بشه", "جابه جا"]],
     "choices": {
       "reveal-by-occlusion": "Block the window with the actor's shoulder, then let its shadow retreat as they turn. Use a motivated change in light to disclose the detail.",
       "reflective-product-lighting": "For a reflective object, let a small tilt move the highlight until the engraving reads. Choose this when the hand motivates the changing light."
@@ -84,7 +84,7 @@
   },
   {
     "question": "How can I support a documentary claim?",
-    "signals": [["claim", "documentary", "observation", "مستند", "ادعا"], ["support", "evidence", "verify", "prove", "اثبات", "شاهد", "مدرک", "نشان"]],
+    "signals": [["claim", "documentary", "observation", "مستند", "ادعا", "interview", "statement", "fact", "account", "مصاحبه", "واقعیت", "گفته", "حرفش", "خبر"], ["support", "evidence", "verify", "prove", "اثبات", "شاهد", "مدرک", "نشان", "source", "back it up", "credible", "believable", "trust", "real", "سند", "منبع", "اعتماد", "بپذیره", "باور"]],
     "choices": {
       "evidence-led-documentary-beat": "Place a verifiable source and its observable detail beside the claim. Use this when the source establishes the fact.",
       "audiovisual-script": "Separate what we can show from what an identified person says. Use this when the recording and the picture carry different evidence."
@@ -93,7 +93,7 @@
   {
     "question": "How can the opening raise a question worth staying for?",
     "prefer": "script",
-    "signals": [["opening", "start", "beginning", "first shot", "first frame", "first few seconds", "first seconds", "first scene", "right away", "right from", "hook", "شروع", "همان اول", "همون اول", "اول فیلم", "اول ویدیو", "اول کار", "ابتدا", "افتتاحیه", "ثانیه اول", "ثانیه های اول", "نمای اول", "قاب اول", "از اول", "اولش", "opening scene", "intro", "first moment", "first moments", "first impression", "begin", "kick off", "اولین ثانیه", "شروع فیلم", "first minute", "early on", "hook the audience", "at first", "starts", "begins", "opening moments", "ابتدای کار", "اوایل", "اولین لحظه"], ["intriguing", "interest", "interested", "curiosity", "curious", "hook them", "slow", "flat", "bland", "dull", "boring", "grab", "grabs", "engaging", "engage", "wonder", "attention", "keep watching", "watching", "scroll", "skip", "suspense", "pull", "draw", "کنجکاو", "کنجکاوی", "کسل", "جذاب", "بی حال", "بی رمق", "خسته", "توجه", "نگه", "رد", "جذب", "هیجان", "میخکوب", "گیرایی", "گیراتر", "حوصله", "قلاب", "بگیره", "تعلیق", "بمونه", "ول نکنه", "جلب", "stick around", "want to know", "find out", "wondering", "care", "grip", "grabbed", "stay", "hook viewers", "bored", "lose", "skip past", "drawn in", "توی ذوق", "جذبشون", "ادامه", "رد نکنه", "distracted", "بعدش", "ببینه", "چه اتفاقی", "چی میشه", "بخواد", "چی می شه", "دلش بخواد", "پا به پای", "بماند", "دلسرد", "دنبالش", "منتظر", "keep them", "hooked", "want more", "wonder what", "unexpected", "lose them"]],
+    "signals": [["opening", "start", "beginning", "first shot", "first frame", "first few seconds", "first seconds", "first scene", "right away", "right from", "hook", "شروع", "همان اول", "همون اول", "اول فیلم", "اول ویدیو", "اول کار", "ابتدا", "افتتاحیه", "ثانیه اول", "ثانیه های اول", "نمای اول", "قاب اول", "از اول", "اولش", "opening scene", "intro", "first moment", "first moments", "first impression", "begin", "kick off", "اولین ثانیه", "شروع فیلم", "first minute", "early on", "hook the audience", "at first", "starts", "begins", "opening moments", "ابتدای کار", "اوایل", "اولین لحظه", "first image", "start of", "همون شروع", "همان شروع", "ابتدای فیلم", "ابتدای کلیپ"], ["intriguing", "interest", "interested", "curiosity", "curious", "hook them", "slow", "flat", "bland", "dull", "boring", "grab", "grabs", "engaging", "engage", "wonder", "attention", "keep watching", "watching", "scroll", "skip", "suspense", "pull", "draw", "کنجکاو", "کنجکاوی", "کسل", "جذاب", "بی حال", "بی رمق", "خسته", "توجه", "نگه", "رد", "جذب", "هیجان", "میخکوب", "گیرایی", "گیراتر", "حوصله", "قلاب", "بگیره", "تعلیق", "بمونه", "ول نکنه", "جلب", "stick around", "want to know", "find out", "wondering", "care", "grip", "grabbed", "stay", "hook viewers", "bored", "lose", "skip past", "drawn in", "توی ذوق", "جذبشون", "ادامه", "رد نکنه", "distracted", "بعدش", "ببینه", "چه اتفاقی", "چی میشه", "بخواد", "چی می شه", "دلش بخواد", "پا به پای", "بماند", "دلسرد", "دنبالش", "منتظر", "keep them", "hooked", "want more", "wonder what", "unexpected", "lose them", "scrolling", "lose interest", "watch till", "نگه داره", "رد نکنن", "نگه دارم", "قوی", "نگه داشتن", "نره"]],
     "choices": {
       "cold-open": "Start on an interrupted gesture. Delay its cause until the next cut when viewers can already see who might lose something.",
       "progressive-reveal": "Show an object before its owner. Choose this when a later view changes what the detail meant without hiding an essential step."
@@ -101,6 +101,7 @@
   },
   {
     "question": "How do I make the subject the first thing people notice?",
+    "exclude": ["focus", "sharp", "sharpness", "تار", "واضح", "فوکوس", "وضوح"],
     "prefer": "board",
     "signals": [["product", "item", "subject", "object", "bottle", "packaging", "hero", "foreground", "label", "brand", "main detail", "logo", "cup", "محصول", "سوژه", "کالا", "شیء", "شی", "بسته", "بطری", "برند", "نشان", "لوگو", "جعبه", "person", "character", "face", "child", "man", "woman", "actor", "figure", "person in", "people", "crowd", "main thing", "busy frame", "first thing", "first place", "first glance", "دختر", "پسر", "زن", "مرد", "آدم", "شخصیت", "بازیگر", "صورت", "چهره", "اول چشم", "اول نگاه", "اولین نگاه", "شلوغ", "جمعیت", "girl", "boy", "singer", "cast", "group", "team", "busy", "شخص", "چشم", "بچه", "وسط فیلم", "نفر"], ["first", "immediately", "straight", "stands out", "stand out", "draw", "direct", "focus", "attention", "notice", "eye", "eyes", "distracting", "lost", "pops", "distract", "before anything", "اول", "اولین", "مستقیم", "قبل از", "جلب", "مرکز توجه", "تمرکز", "برجسته", "به چشم", "دیده", "تو چشم", "حواس", "واضح تر", "گم", "first glance", "noticed", "immediate", "right away", "jumps out", "سریع", "قبل", "فورا", "زودتر", "جلوه", "بهش بیفته", "first to see", "see first", "دنبال کدوم", "دنبال کی", "نگاه کنه", "اول از همه"]],
     "choices": {
@@ -111,7 +112,7 @@
   {
     "question": "How can I restore momentum in the middle?",
     "prefer": "edit",
-    "signals": [["middle", "midway", "midpoint", "midsection", "halfway", "second act", "pace", "pacing", "rhythm", "وسط", "میانه", "نیمه", "ریتم", "اواسط", "وسطای", "بخش میانی", "پرده دوم", "میون", "میانی", "midway through", "center", "mid point", "mid way", "middle bit", "mid scene", "بخش دوم", "وسطش", "بخش وسط", "views", "close ups", "shot after shot", "framing choices", "setups", "perspective", "تصویرا", "نماهام", "کادرها", "صحنه ها", "sequence", "montage", "between", "section", "روال", "میون فیلم", "half", "halfway point", "نصفه", "نیمه راه", "بعد از شروع", "بخش وسطش", "نصف فیلم", "از یه جایی", "از یه جا"], ["drag", "drags", "dragging", "flat", "dies", "lost", "slow", "slows", "sags", "sag", "dull", "boring", "bored", "stalls", "long", "loses", "lose", "losing", "steam", "repetitive", "dead", "lags", "tighten", "stuck", "energy", "momentum", "attention", "کش", "افت", "می افته", "میافته", "می افتد", "کند", "طولانی", "خسته", "کسل", "حوصله", "ریزه", "خواب", "می خوابه", "میخوابه", "شل", "بی رمق", "بی حال", "تکراری", "انرژی", "هیجان", "حواس", "از دست", "running out", "wanders", "bogged", "falls off", "takes forever", "slack", "sleepy", "drops", "loses energy", "ریتمش افتاده", "می خوام کوتاه", "می بره", "حوصله سر بر", "طول میکشه", "افتاده", "monotonous", "visually varied", "خسته کننده", "یکسری", "خسته نشه", "forever", "too much", "too many", "takes ages", "cut down", "trim it", "کوتاه", "زیادی", "زیاده", "اضافی", "skip ahead", "fast forward", "lose patience", "lose people", "zoning out", "skip through", "بزنم جلو", "می زنن جلو", "جلو بزنم", "جلو می زنن", "رد کنم", "رد می کنن", "از ریتم", "از نفس", "کسل می شه", "بی حوصله", "کند می شه"]],
+    "signals": [["middle", "midway", "midpoint", "midsection", "halfway", "second act", "pace", "pacing", "rhythm", "وسط", "میانه", "نیمه", "ریتم", "اواسط", "وسطای", "بخش میانی", "پرده دوم", "میون", "میانی", "midway through", "center", "mid point", "mid way", "middle bit", "mid scene", "بخش دوم", "وسطش", "بخش وسط", "views", "close ups", "shot after shot", "framing choices", "setups", "perspective", "تصویرا", "نماهام", "کادرها", "صحنه ها", "sequence", "montage", "between", "section", "روال", "میون فیلم", "half", "halfway point", "نصفه", "نیمه راه", "بعد از شروع", "بخش وسطش", "نصف فیلم", "از یه جایی", "از یه جا"], ["drag", "drags", "dragging", "flat", "dies", "lost", "slow", "slows", "sags", "sag", "dull", "boring", "bored", "stalls", "long", "loses", "lose", "losing", "steam", "repetitive", "dead", "lags", "tighten", "stuck", "energy", "momentum", "attention", "کش", "افت", "می افته", "میافته", "می افتد", "کند", "طولانی", "خسته", "کسل", "حوصله", "ریزه", "خواب", "می خوابه", "میخوابه", "شل", "بی رمق", "بی حال", "تکراری", "انرژی", "هیجان", "حواس", "از دست", "running out", "wanders", "bogged", "falls off", "takes forever", "slack", "sleepy", "drops", "loses energy", "ریتمش افتاده", "می خوام کوتاه", "می بره", "حوصله سر بر", "طول میکشه", "افتاده", "monotonous", "visually varied", "خسته کننده", "یکسری", "خسته نشه", "forever", "too much", "too many", "takes ages", "cut down", "trim it", "کوتاه", "زیادی", "زیاده", "اضافی", "skip ahead", "fast forward", "lose patience", "lose people", "zoning out", "skip through", "بزنم جلو", "می زنن جلو", "جلو بزنم", "جلو می زنن", "رد کنم", "رد می کنن", "از ریتم", "از نفس", "کسل می شه", "بی حوصله", "کند می شه", "drags on", "too slow", "loses steam", "falls flat", "بیرون میره", "ریزش", "میفته", "یکنواخت", "خسته میشن"]],
     "choices": {
       "fast-paced-editing": "Try cutting the second view of an unchanged state. Compare at the same end cue and restore any missing cause.",
       "slow-paced-editing": "If the reversal goes unnoticed, shorten the setup and spend that time on one expectant pause. Leave when the expectation changes."
@@ -138,7 +139,7 @@
   {
     "question": "How can the eye find its next target across the cut?",
     "prefer": "edit",
-    "signals": [["cut", "cuts", "cutting", "edit", "transition", "next shot", "one shot to", "between shots", "next frame", "shot change", "shot to shot", "کات", "برش", "قطع تصویر", "نمای بعد", "قاب بعد", "عوض میشه", "تغییر نما", "بین دو نما", "تدوین", "پلان بعد", "بعدی", "از یه نما", "از یک نما", "switch shots", "angle change", "splice", "next image", "match to", "new angle", "تغییر قاب", "نمای دوم", "عوض شدن نما", "shots together", "two shots", "two views", "new shot", "join the shots", "second shot", "new frame", "when I switch", "from one frame", "دو تا نما", "دو نما", "دو قاب", "وصل", "نمای جدید", "از این نما", "نما به نما", "اتصال", "وقتی می رم", "از این قاب", "از نما", "two frames", "put together", "together", "join", "sequence", "connecting", "connect", "transitioning", "between angles", "following shot", "second frame", "two images", "from there", "after the switch", "تکه", "دو تیکه", "به هم", "دو تصویر", "تعویض", "دومی", "نمای تازه", "تغییر زاویه", "two clips", "other view", "switch to", "changing angles", "next clip", "cutting to", "comes next", "زاویه دوم", "پشتش", "دو تا فیلم", "دو تا تیکه", "نمای بعدی", "switch", "switching", "cut from", "go from", "change from", "one angle", "camera changes", "move from", "switching between", "second view", "تغییر می کنه", "عوض می کنم", "می پرم", "جابه جا", "از زاویه"], ["eye", "eyes", "eyeline", "gaze", "attention", "focus", "look", "looking", "follow", "lost", "track", "disoriented", "find", "چشم", "نگاه", "توجه", "گم", "دنبال", "حواس", "سرگردان", "تمرکز", "گیج", "ببینه", "رد سوژه", "tracking", "find it", "search", "direction of attention", "eyesight", "attention jumps", "سر در گم", "پیداش", "attention goes", "locate", "spot", "notice", "جستجو", "بگرده", "ردش", "takes a while", "catch", "get lost", "distracted", "distracting", "direction", "look for", "پیداش کنه", "جای سوژه", "گرده", "lose", "easy to spot", "کجا رو", "بگردی", "پیدا", "بفهمه", "داره برای کی", "کدوم طرف", "rehunt", "hunt", "keep up", "lose sight", "see where", "scan", "lost track", "pick out", "who is", "گمش", "پیدا کنم", "بگردم", "سردرگم", "کجا نگاه"]],
+    "signals": [["cut", "cuts", "cutting", "edit", "transition", "next shot", "one shot to", "between shots", "next frame", "shot change", "shot to shot", "کات", "برش", "قطع تصویر", "نمای بعد", "قاب بعد", "عوض میشه", "تغییر نما", "بین دو نما", "تدوین", "پلان بعد", "بعدی", "از یه نما", "از یک نما", "switch shots", "angle change", "splice", "next image", "match to", "new angle", "تغییر قاب", "نمای دوم", "عوض شدن نما", "shots together", "two shots", "two views", "new shot", "join the shots", "second shot", "new frame", "when I switch", "from one frame", "دو تا نما", "دو نما", "دو قاب", "وصل", "نمای جدید", "از این نما", "نما به نما", "اتصال", "وقتی می رم", "از این قاب", "از نما", "two frames", "put together", "together", "join", "sequence", "connecting", "connect", "transitioning", "between angles", "following shot", "second frame", "two images", "from there", "after the switch", "تکه", "دو تیکه", "به هم", "دو تصویر", "تعویض", "دومی", "نمای تازه", "تغییر زاویه", "two clips", "other view", "switch to", "changing angles", "next clip", "cutting to", "comes next", "زاویه دوم", "پشتش", "دو تا فیلم", "دو تا تیکه", "نمای بعدی", "switch", "switching", "cut from", "go from", "change from", "one angle", "camera changes", "move from", "switching between", "second view", "تغییر می کنه", "عوض می کنم", "می پرم", "جابه جا", "از زاویه"], ["eye", "eyes", "eyeline", "gaze", "attention", "focus", "look", "looking", "follow", "lost", "track", "disoriented", "find", "چشم", "نگاه", "توجه", "گم", "دنبال", "حواس", "سرگردان", "تمرکز", "گیج", "ببینه", "رد سوژه", "tracking", "find it", "search", "direction of attention", "eyesight", "attention jumps", "سر در گم", "پیداش", "attention goes", "locate", "spot", "notice", "جستجو", "بگرده", "ردش", "takes a while", "catch", "get lost", "distracted", "distracting", "direction", "look for", "پیداش کنه", "جای سوژه", "گرده", "lose", "easy to spot", "کجا رو", "بگردی", "بفهمه", "داره برای کی", "کدوم طرف", "rehunt", "hunt", "keep up", "lose sight", "see where", "scan", "lost track", "pick out", "who is", "گمش", "پیدا کنم", "بگردم", "سردرگم", "کجا نگاه"]],
     "choices": {
       "match-cut": "Mark the last fixation in the outgoing frame. Place the new clue there at the cut, keeping one recognizable shape or contrast boundary as the link.",
       "cut-on-action": "When motion pulls the eye, hand the gesture to the next angle in the same phase. Match its screen trajectory or motivate the reversal."
@@ -147,21 +148,7 @@
   {
     "question": "How do I keep a crucial detail legible at small size?",
     "prefer": "board",
-    "signals": [
-      [
-        "phone", "phones", "smartphone", "mobile", "small screen", "small screens", "tiny screen", "vertical feed",
-        "small display", "handset", "گوشی", "موبایل", "صفحه کوچک", "صفحه کوچیک", "صفحه ریز", "نمایشگر کوچک",
-        "تلفن", "mobile screen", "small format", "tiny display", "handheld screen", "صفحه گوشی", "موبایل ها"
-      ],
-      [
-        "readable", "legible", "read", "see", "clear", "visible", "tiny", "lost", "miss", "make out", "detail",
-        "details", "text", "label", "subtitle", "subtitles", "hard to spot", "جزییات", "جزئیات", "جزء", "نوشته",
-        "متن", "علامت", "ریز", "معلوم", "کوچیک", "خوانا", "خوانده", "خوند", "گم", "وضوح", "دیده", "واضح", "مشخص",
-        "بخونه", "پیدا", "ببین", "خوانایی", "recognize", "recognise", "tell which", "tell who", "tell apart", "make sure", "pick out", "identify", "از هم تشخیص", "بفهمه کدوم", "کوچک", "readability", "illegible", "unreadable",
-        "spot", "catch", "vanish", "distinguish", "درشت", "ریزتر", "بخواند", "ناخوانا", "بخونن", "خونده", "خواندن",
-        "متوجه", "تشخیص"
-      ]
-    ],
+    "signals": [["phone", "phones", "smartphone", "mobile", "small screen", "small screens", "tiny screen", "vertical feed", "small display", "handset", "گوشی", "موبایل", "صفحه کوچک", "صفحه کوچیک", "صفحه ریز", "نمایشگر کوچک", "تلفن", "mobile screen", "small format", "tiny display", "handheld screen", "صفحه گوشی", "موبایل ها"], ["readable", "legible", "read", "see", "clear", "visible", "tiny", "lost", "miss", "make out", "detail", "details", "text", "label", "subtitle", "subtitles", "hard to spot", "جزییات", "جزئیات", "جزء", "نوشته", "متن", "علامت", "ریز", "معلوم", "کوچیک", "خوانا", "خوانده", "خوند", "گم", "وضوح", "دیده", "واضح", "مشخص", "بخونه", "پیدا", "ببین", "خوانایی", "recognize", "recognise", "tell which", "tell who", "tell apart", "make sure", "pick out", "identify", "از هم تشخیص", "بفهمه کدوم", "کوچک", "readability", "illegible", "unreadable", "spot", "catch", "vanish", "distinguish", "درشت", "ریزتر", "بخواند", "ناخوانا", "بخونن", "خونده", "خواندن", "متوجه", "تشخیص"]],
     "choices": {
       "insert-shot": "Fill the frame with the changed detail while retaining one locating landmark. Check it at display size for the actual hold.",
       "text-safe-composition": "Reserve a clear region outside interface overlays. Test the final type size against the busiest frame when exact words matter."
@@ -169,6 +156,7 @@
   },
   {
     "question": "Where should the sound drop out for emphasis?",
+    "exclude": ["under speech", "under the voice", "speech", "dialogue", "narration", "voice", "words", "جمله", "دیالوگ", "کلمات", "گفتار", "گوینده", "راوی", "حرف", "before the picture", "before the cut", "قبل از دیدن"],
     "prefer": "audio",
     "signals": [["sound", "audio", "silence", "music", "silent", "mute", "noise", "ambience", "ambiance", "score", "soundtrack", "quiet", "صدا", "سکوت", "موسیقی", "آهنگ", "افکت", "موزیک", "صوت", "صدارو", "بی صدا", "sound effects", "atmosphere", "room tone", "background track", "سروصدا", "صدای", "صوتی", "sounds", "ambient sounds", "soundscape", "background music", "hub bub", "noises", "room noise", "effects", "همهمه", "سکوتی", "صداهارو", "سرو صدا", "go quiet", "goes quiet", "everything goes silent", "go silent", "all goes silent", "mute everything", "هیچ صدایی", "صداها", "صدایی"], ["drop", "drops", "cut", "remove", "stop", "go quiet", "go silent", "pull", "fade", "emphasis", "impact", "punch", "hit", "stronger", "dramatic", "punchier", "powerful", "tension", "emotion", "land", "pause", "قطع", "حذف", "ساکت", "کم", "خاموش", "مکث", "تاثیر", "تأثیر", "اثر", "سنگین", "ضربه", "اوج", "کجا", "قوی", "تکان", "تاکید", "تأکید", "goes quiet", "goes silent", "sudden", "take out", "lower", "dip", "thin out", "emphasize", "withhold", "drama", "more weight", "gone", "درام", "تاثیرگذار", "تأثیرگذار", "ببندم", "بردارم", "بخوابونم", "ضعیف", "بذارم", "بگذارم", "برداشتن", "quieter", "muted", "disappear", "disappears", "abruptly", "abrupt", "برداشت", "یهو", "افت", "تاثیرگذارتر", "drops out", "fades", "dips", "کمتر", "وقفه", "قطعش", "حذفش", "stops", "stopped", "cuts out", "falls silent", "fades away", "fade out", "turn off", "ساکتش", "خاموشش", "hurt more", "impactful", "emotionally", "دل بشینه", "تاثیرش"]],
     "choices": {
@@ -178,7 +166,7 @@
   },
   {
     "question": "How can the subject stay hidden until a physical reveal?",
-    "signals": [["hide", "hidden", "conceal", "concealed", "covered", "underneath", "out of sight", "پنهان", "مخفی", "زیر", "معلوم نشه", "لو نره", "دیده نشه"], ["uncover", "reveal", "unveil", "lift", "lifts", "lifting", "peel", "pull back", "برداشتن", "بلند", "آشکار", "کنار می رود", "کنار می ره", "نمایان", "برداره"]],
+    "signals": [["hide", "hidden", "conceal", "concealed", "covered", "underneath", "out of sight", "پنهان", "مخفی", "زیر", "معلوم نشه", "لو نره", "دیده نشه", "hiding", "behind", "block", "blocks", "occluded", "obscured", "می پوشونه", "پشت", "پوشیده"], ["uncover", "reveal", "unveil", "lift", "lifts", "lifting", "peel", "pull back", "برداشتن", "بلند", "آشکار", "کنار می رود", "کنار می ره", "نمایان", "برداره", "moves away", "slides", "removed", "clear", "see", "shows", "emerges", "کنار بره", "پیدا", "ببینم", "نشون", "ببینیم", "ظاهر"]],
     "choices": {
       "reveal-by-occlusion": "Put the covering object between the viewer and the clue. Show the instant its edge clears the first recognizable detail and preserve the uncovered result.",
       "progressive-reveal": "Show an incomplete trace, then the whole image. Use this when the audience should guess before the reveal.",
@@ -213,7 +201,7 @@
   },
   {
     "question": "How can glare leave the label readable?",
-    "signals": [["glass", "bottle", "label", "logo", "mirror", "packaging", "glossy", "شیشه", "عطر", "بطری", "اسم", "نوشته", "برچسب"], ["glare", "specular", "reflection", "reflections", "reflects", "highlight", "shine", "انعکاس", "بازتاب", "برق", "درخشش", "هایلایت"]],
+    "signals": [["glass", "bottle", "label", "logo", "mirror", "packaging", "glossy", "شیشه", "عطر", "بطری", "اسم", "نوشته", "برچسب"], ["glare", "specular", "reflection", "reflections", "reflects", "highlight", "shine", "انعکاس", "بازتاب", "برق", "درخشش", "هایلایت", "shiny", "speculars", "hotspot", "بازتابش", "می درخشه", "براق"]],
     "choices": {
       "reflective-product-lighting": "Move the bright reflected strip off the letters and onto the outer contour. Check both ends of a turn.",
       "negative-fill": "Use a dark reflected area to separate the print. Preserve enough lit glass edge to explain the shape."
@@ -231,7 +219,7 @@
   {
     "question": "How can I preserve a face or costume through different angles?",
     "prefer": "board",
-    "signals": [["same", "same character", "same face", "same person", "same coat", "same outfit", "consistent", "changes", "changed", "continuity", "across", "ثابت بمونه", "ثابت نگه", "ثابت باشه", "عوض", "تغییر", "یکسان", "تداوم"], ["identity", "character", "costume", "face", "wardrobe", "outfit", "coat", "چهره", "لباس", "صورت", "شخصیت", "کاراکتر"]],
+    "signals": [["same", "same character", "same face", "same person", "same coat", "same outfit", "consistent", "changes", "changed", "continuity", "across", "ثابت بمونه", "ثابت نگه", "ثابت باشه", "عوض", "تغییر", "یکسان", "تداوم"], ["identity", "character", "costume", "face", "wardrobe", "outfit", "coat", "چهره", "لباس", "صورت", "شخصیت", "کاراکتر", "consistent", "identical", "consistency", "hair", "hairstyle", "clothes", "jacket", "color", "قیافه", "مدل مو", "مو", "ثبات", "عوض", "لباسش"]],
     "choices": {
       "prop-continuity-reference": "Record the side of the fastening, silhouette and colour in the approved reference. Mark any intentional state change.",
       "blocking": "Stage the turn around a fixed actor and costume landmark, matching screen geography and scale across views."
@@ -254,6 +242,648 @@
     "choices": {
       "truck-or-slide": "Slide past a near edge until a hidden detail clears it. Stop before the subject leaves its position in the composition.",
       "dolly-in": "Close distance as the character makes a decision. Settle before the smallest reaction."
+    }
+  },
+  {
+    "question": "How do I lead with sound before showing the next place?",
+    "signals": [["sound", "soundtrack", "hear", "heard", "audio", "noise", "voice", "train", "footsteps", "bells", "wheels", "whistle", "music", "ringing", "صدا", "صدای", "بشنویم", "بشنوه", "بشنویمش", "شنیده", "سوت", "زنگ", "قدم", "آهنگ", "موسیقی", "siren", "ring", "beep", "timer", "bell", "horn", "بانگ", "بوق", "تلفن", "صوت"], ["before", "ahead", "early", "first", "precedes", "anticipate", "already hear", "از قبل", "زودتر", "پیش از", "قبل", "اول صدا", "اول صدای", "leads", "sooner", "starts first", "جلوتر", "زود", "پیشتر", "بشنویم بعد"], ["picture", "see", "show", "cut", "appears", "arrive", "image", "scene", "shot", "location", "room", "source", "reveal", "نتیجه برش", "ورود", "تصویر", "ببینیم", "کات", "نما", "برش", "صحنه", "دیدن", "نشون", "ببینم", "ببینن", "می بینیم", "seeing", "door", "change", "before we", "دیده", "نشون بدیم", "منبع"]],
+    "choices": {
+      "j-cut": "Bring in one recognizable cue from the next space under the current image. Cut only after the listener reacts.",
+      "sound-perspective": "When there is no following picture cut, bring a distant source closer before revealing it."
+    },
+    "prefer": "edit"
+  },
+  {
+    "question": "How can the departing voice linger over the next image?",
+    "signals": [["speech", "speaking", "sound", "line", "talking", "voice", "interview", "audio", "dialogue", "حرف", "صدای", "صدا", "گوینده", "مصاحبه", "گفتگو", "دیالوگ", "hear", "keep the sound", "ادامه صدا", "حرفاش"], ["continues", "keep hearing", "keep talking", "carry over", "carry on", "after", "linger", "last words", "over the next", "under the next", "still hear", "over the reaction", "ادامه", "روی تصویر", "بعد از", "بمونه", "کماکان", "هنوز", "تا نمای بعد", "روی نمای", "carry", "spills", "carries", "keep playing", "over the shot", "after we", "جلوتر", "بعد کات", "قطع نشه", "روی صورت"]],
+    "choices": {
+      "l-cut": "Keep the departing line over the new image. Land its last word on the listener or the consequence.",
+      "sound-perspective": "For a change within one space, carry the existing source across the changed listener position."
+    },
+    "prefer": "edit"
+  },
+  {
+    "question": "How can speech stay clear over the score?",
+    "signals": [["music", "background track", "song", "score", "soundtrack", "beat", "موزیک", "آهنگ", "موسیقی", "ساز", "پس زمینه", "tune", "band", "track", "melody", "ملودی", "صدای ساز"], ["speech", "word", "words", "talks", "talking", "voice", "dialog", "dialogue", "narration", "narrator", "speaking", "speaks", "interview", "voiceover", "voice over", "صدا", "راوی", "حرف", "دیالوگ", "کلام", "گوینده", "گفتار", "کلمات", "گفتگو", "گفت و گو", "مصاحبه", "نریشن", "جمله", "guide", "speaker", "talk", "voices", "dialogues", "کلمه", "کلمه ها", "راهنما", "مجری", "حرفاش", "صحبت", "دیالوگها", "خوانا"]],
+    "choices": {
+      "audio-ducking": "Ease the score down before the first consonant. Recover after the phrase in a pause that can take it.",
+      "music-spotting": "If the line needs uninterrupted attention, move the music entrance until after the last word."
+    },
+    "prefer": "audio"
+  },
+  {
+    "question": "How do I return to the beginning without a noticeable jump?",
+    "signals": [["loop", "repeat", "replay", "repeating", "repeats", "start again", "circle back", "back to the start", "first frame", "to the beginning", "لوپ", "چرخه", "تکرار", "از اول", "دوباره شروع", "به اول", "فریم اول"], ["loop", "end", "ending", "continuous", "smooth", "seamless", "jump", "notice", "beginning", "back", "first", "infinite", "again", "آخر", "انتهای", "پایان", "برگرده", "برگردد", "یکسره", "یکپارچه", "وقفه", "پرش", "معلوم", "محسوس", "پیوسته", "تکرار"]],
+    "choices": {
+      "seamless-loop": "Match motion phase, edge position and ambience from tail to head. Play across the join twice.",
+      "match-cut": "Let a similar outline at a new place announce a deliberate restart."
+    }
+  },
+  {
+    "question": "How do I shift sharpness between two details?",
+    "signals": [["sharp", "focus", "sharpness", "blur", "blurry", "blurs", "clear", "fuzzy", "soft focus", "in focus", "تار", "واضح", "واضحی", "فوکوس", "وضوح", "محو", "شارپ", "شفاف", "defocus", "out of focus", "تاری", "تار بشه"], ["then", "instead", "shift", "move", "moves", "from", "switch", "change", "become", "becomes", "gradually", "goes", "later", "to her", "to his", "pull", "بعد", "بعدش", "جابه جا", "جابجا", "انتقال", "تغییر", "بره", "بشه", "بیاد", "کم کم", "بتدریج", "از روی", "back", "front", "switches", "gets", "bring", "عوض", "لحظه", "تبدیل", "جا به جا"]],
+    "choices": {
+      "rack-focus": "Move sharpness once at the moment of discovery. Hold the second detail until its consequence registers.",
+      "shallow-depth-of-field": "If the focus stays fixed, let the next detail enter the same narrow plane."
+    },
+    "prefer": "video"
+  },
+  {
+    "question": "How can a raised texture be felt in a still?",
+    "signals": [["weave", "embroidery", "thread", "threads", "cloth", "grain", "fabric", "fur", "embossed", "embossing", "raised", "engraving", "texture", "relief", "ridges", "bumps", "carving", "leather", "woven", "wrinkles", "بافت", "تار و پود", "برجستگی", "برجسته", "پارچه", "دوخت", "چرم", "چروک", "نقش", "حکاکی", "پرز", "چوب", "بافتش", "stitches", "stitching", "emboss", "debossed", "stamp", "pressed", "creases", "lettering", "bricks", "برآمدگی", "نخ", "رگه", "معرق"], ["light", "lighting", "lit", "texture", "side", "shine", "stand out", "feel", "bring out", "show", "flat", "depth", "visible", "detail", "نور", "حس", "دیده", "ببینیم", "نشون", "نشان", "پیدا", "واضح", "تخت", "عمق", "معلوم", "پیداست", "lamp", "light source", "cast", "shadow", "stick out", "چراغ", "سایه", "مشخص"]],
+    "choices": {
+      "grazing-light": "Send light almost parallel to the surface. Keep thin contact shadows attached to the raised edges.",
+      "side-light": "Give the larger form a light side and a dark side when individual ridges would distract.",
+      "fabric-texture": "Resolve the weave where the garment folds. Keep the pattern attached through movement."
+    }
+  },
+  {
+    "question": "How can glass read against a dark background?",
+    "signals": [["glass", "bottle", "crystal", "transparent", "clear vase", "شیشه", "بطری", "لیوان", "جام", "شفاف", "ظرف"], ["dark", "black", "rim", "edge", "edges", "outline", "contour", "night", "مشکی", "سیاه", "تیره", "لبه", "حاشیه", "دورخط", "دورش", "خط دور", "تاریک"]],
+    "choices": {
+      "dark-field-glass": "Keep the field dark. Define the two glass rims with narrow bright reflections separated by a clear gap.",
+      "rim-light": "Choose a single outline against darkness if only the silhouette is needed."
+    }
+  },
+  {
+    "question": "How can glass read against white?",
+    "signals": [["glass", "bottle", "transparent", "clear vase", "شیشه", "بطری", "شفاف", "لیوان"], ["white background", "bright background", "white backdrop", "bright field", "white surface", "white table", "زمینه سفید", "پس زمینه روشن", "روی سفید", "روی زمینه روشن", "زمینه روشن", "بک گراند سفید"]],
+    "choices": {
+      "bright-field-glass": "Use the bright field through the glass and retain narrow dark outlines at its edges.",
+      "negative-fill": "Use a dark reflected shape on the weak flank if only one edge disappears."
+    }
+  },
+  {
+    "question": "How can the subject stand out against a similar background?",
+    "signals": [["subject", "hair", "person", "face", "coat", "clothes", "figure", "product", "dress", "actor", "سوژه", "مو", "چهره", "صورت", "لباس", "پالتو", "شخصیت", "آدم", "محصول"], ["background", "backdrop", "wall", "surroundings", "back wall", "زمینه", "بک گراند", "دیوار", "محیط", "پس زمینه"], ["blend", "blends", "merges", "disappears", "lost", "separate", "stands out", "stand out", "pop", "same color", "same colour", "dark on dark", "جدا", "یکی", "همرنگ", "هم رنگ", "گم", "محو", "متمایز", "تفکیک", "بچسبه", "چسبیده", "واضح", "قاتی"]],
+    "choices": {
+      "rim-light": "Trace one edge of the subject at the point where it merges. Keep the eye away from stray highlights.",
+      "background-light": "Create a patch of contrast behind the silhouette without changing the subject.",
+      "shallow-depth-of-field": "Soften only the distracting background if the foreground action can stay sharp."
+    }
+  },
+  {
+    "question": "How do I keep the near and far action readable together?",
+    "signals": [["foreground", "near", "front", "both", "everything", "foreground and background", "جلو", "هر دو", "همه", "پیش زمینه", "close", "objects", "two", "sharp", "همه چیز"], ["background", "distance", "far", "back", "everything", "عقب", "دور", "پشت", "پس زمینه", "زمینه", "کل کادر", "distant", "farther", "landscape", "room", "آدم پشت", "زمینه دور", "انتها", "پشتش"], ["clear", "sharp", "focus", "readable", "legible", "in focus", "واضح", "تار نشه", "فوکوس", "خوانا", "وضوح", "شارپ"]],
+    "choices": {
+      "deep-focus": "Keep the near gesture and distant response resolved in one frame. Separate them in time.",
+      "blocking": "Stage the second gesture only once the first has finished if the two planes compete."
+    }
+  },
+  {
+    "question": "How do I imply something beyond the edge?",
+    "signals": [["unseen", "without showing", "off screen", "offscreen", "outside", "out of frame", "hidden", "خارج", "بیرون", "بدون نمایش", "نشان ندهیم", "نشون ندم", "دیده نشه", "نبینیم"], ["danger", "person", "someone", "presence", "hear", "footsteps", "steps", "sound", "voice", "threat", "approach", "door", "frame", "scare", "خطر", "کسی", "نفر", "حضور", "شخص", "صدای", "قدم", "پا", "در", "پشت در", "ترس", "تهدید", "قاب", "کادر"]],
+    "choices": {
+      "offscreen-action": "Make a listener interrupt an action at the same instant the unseen cause intrudes.",
+      "sound-perspective": "Let distance and occlusion change before the source reaches the frame.",
+      "reaction-shot": "Hold the receiving face or hand while the unseen event changes the person."
+    }
+  },
+  {
+    "question": "How can an object have convincing weight in animation?",
+    "signals": [["weight", "heavy", "heavier", "weightless", "lightweight", "mass", "floaty", "weighty", "وزن", "سنگین", "سنگینی", "بی وزن", "سبکی", "سبک باشه", "شناور"], ["lift", "lifts", "lifting", "pick", "push", "move", "motion", "animation", "animate", "box", "suitcase", "object", "body", "drop", "fall", "landing", "character", "feet", "jumps", "ball", "انیمیشن", "جسم", "شیء", "بلند", "جعبه", "کاراکتر", "شخصیت", "حرکت", "افتادن", "توپ", "چمدان", "زمین", "فرود", "برداره", "برداشتن"]],
+    "choices": {
+      "keyframe-animation": "Mark the brace, the effort before movement and the settle after contact. Delay the load after the body leans.",
+      "hand-object-contact": "Preserve the grip and let the wrist take the load before the object leaves the floor.",
+      "simulation": "For a free object show acceleration, impact and a smaller rebound with fixed volume."
+    }
+  },
+  {
+    "question": "How can a small facial reaction betray the character?",
+    "signals": [["face", "eyes", "look", "expression", "smile", "mouth", "eyebrows", "reaction", "صورت", "چهره", "چشم", "نگاه", "لبخند", "ابرو", "واکنش"], ["worry", "worried", "nervous", "concern", "anxiety", "anxious", "fear", "afraid", "hides", "scared", "hiding", "uneasy", "tense", "نگرانی", "نگران", "ترس", "ترسیده", "اضطراب", "پنهان", "استرس", "دلشوره", "نگرانه", "بترسه"]],
+    "choices": {
+      "concern": "Let the eyes return to the unresolved detail while the public face stays composed.",
+      "reaction-shot": "Hold one beat after the news. Let the response arrive before cutting back.",
+      "subtext": "Give the reassuring line a contradictory physical action."
+    }
+  },
+  {
+    "question": "How do I convey isolation through space?",
+    "signals": [["alone", "lonely", "loneliness", "isolated", "isolation", "left out", "distance between", "estranged", "تنها", "تنهایی", "انزوا", "دور افتاده", "جدایی", "طرد", "فاصله عاطفی", "غریب"], ["room", "person", "frame", "place", "shot", "character", "crowd", "show", "feel", "space", "looks", "table", "empty", "landscape", "scene", "alone", "loneliness", "تنهایی", "قاب", "فضا", "محیط", "دیده", "نشان", "نشون", "صحنه", "میز", "خالی", "جمعیت", "اتاق", "آدم", "حس", "شخصیت"]],
+    "choices": {
+      "negative-space": "Leave a usable space where a companion could be. Let the character turn toward it once.",
+      "wide-shot": "Keep the figure small against an active location that continues without them.",
+      "action-led-set-dressing": "Make a second unused place setting reveal an absence."
+    }
+  },
+  {
+    "question": "How can color guide attention to a recurring detail?",
+    "signals": [["colour", "color", "red", "yellow", "accent", "palette", "warm", "cool", "رنگ", "قرمز", "زرد", "گرم", "سرد", "پالت"], ["attention", "draw", "eye", "stands out", "stand out", "contrast", "notice", "look", "pop", "isolate", "first", "muted", "grey", "gray", "repeated", "highlight", "جلب", "چشم", "جدا", "دیده", "توجه", "نگاه", "تضاد", "اول", "خاکستری", "برجسته", "متمایز", "تکرار"]],
+    "choices": {
+      "complementary-palette": "Separate the one story color from its surroundings. Reserve the strongest contrast for the reveal.",
+      "desaturated-palette": "Mute competing colors while keeping skin and the approved product faithful.",
+      "visual-motif": "Bring the same color back with a changed meaning later."
+    }
+  },
+  {
+    "question": "How can I keep words out of the platform controls?",
+    "exclude": ["glare", "reflection", "specular", "reflections", "انعکاس", "بازتاب", "درخشش", "برق"],
+    "signals": [["captions", "subtitles", "words", "text", "title", "logo", "buttons", "overlay", "product", "face", "label", "controls", "نوشته", "زیرنویس", "متن", "چهره", "لوگو", "دکمه", "حاشیه", "عنوان", "آیکون", "محصول", "title safe", "graphics", "icon", "حروف", "نوار", "آیکن"], ["covered", "cover", "crop", "cropped", "cut off", "hide", "overlap", "vertical", "controls", "platform", "interface", "phone", "bottom", "safe", "reels", "shorts", "instagram", "پایین", "پوشانده", "می پوشونه", "پوشیده", "پوشوند", "بپوشونه", "می افته", "نیفته", "برش می خوره", "بریده", "حاشیه", "گوشی", "موبایل", "عمودی", "اینستاگرام", "ریلز", "دکمه", "اینترفیس", "زیر", "رابط", "استوری", "interface buttons", "hidden", "safe area", "اپ", "پوشش", "زیرنویس", "قیچی"]],
+    "choices": {
+      "text-safe-composition": "Reserve an unoccupied band and verify the actual overlay in the intended crop before exporting.",
+      "portrait-9-16": "Recompose the subject for the approved upright frame and inspect controls on a device.",
+      "short-form-release": "Preview the published-size opening with captions and actual platform controls visible."
+    }
+  },
+  {
+    "question": "How do I keep screen direction consistent in a conversation?",
+    "signals": [["conversation", "speaking", "talking", "characters", "face each other", "interview", "person", "people", "eyeline", "dialogue", "looks", "گفتگو", "گفت و گو", "صحبت", "حرف", "نگاه", "مصاحبه", "دیالوگ", "نفر", "شخصیت"], ["direction", "opposite", "same side", "wrong way", "confusing", "across the cut", "each other", "looking at", "where to look", "side", "flipped", "reverse", "سمت", "جهت", "وارونه", "برعکس", "اشتباه", "همدیگه", "روبروی", "روبه روی", "محور", "عوض", "جا به جا"]],
+    "choices": {
+      "eyeline-match": "Set each gaze toward the partner at a matched height, then cut to what draws it.",
+      "screen-direction": "Keep both singles on the chosen side of the line until a wider view reorients the audience.",
+      "two-shot": "Show both people and their eyelines before isolating either face."
+    }
+  },
+  {
+    "question": "How can the camera follow a walking person smoothly?",
+    "signals": [["walk", "walking", "running", "runs", "cyclist", "person", "actor", "runner", "paces", "steps", "moving subject", "قدم", "راه میره", "راه می ره", "راه رفتن", "دنبال", "سوژه", "حرکت", "راه رفتنش", "دونده", "دویدن"], ["follow", "alongside", "keep up", "track", "tracking", "smooth", "beside", "shake", "from behind", "دنبال", "نرم", "روان", "همراه", "بدون لرزش", "تعقیب", "از پشت", "کنارش", "همقدم", "موازی"]],
+    "choices": {
+      "tracking-shot": "Match pace and hold the distance until the subject stops or turns.",
+      "gimbal-tracking": "Choose a smooth pass through tight space when the background must remain legible."
+    }
+  },
+  {
+    "question": "How can I circle a product while keeping it legible?",
+    "signals": [["around", "circle", "circles", "rotate around", "orbit", "دور", "بچرخه", "چرخش", "گردش", "مدار"], ["camera", "viewpoint", "lens", "دوربین", "زاویه دید"], ["subject", "product", "face", "person", "statue", "object", "shoe", "room", "item", "سوژه", "محصول", "صورت", "شخصیت", "کالا", "مجسمه", "جسم", "شیء", "کفش"]],
+    "choices": {
+      "orbit-shot": "Keep one centre and constant distance. Stop as soon as the hidden side becomes legible.",
+      "truck-or-slide": "Choose a short lateral reveal if the unseen side is unverified."
+    }
+  },
+  {
+    "question": "How do I see a city wake up in seconds?",
+    "signals": [["hours", "clouds", "sunset", "day to night", "sunrise", "days", "time passing", "passing of time", "process", "construction", "bloom", "years", "ساعت", "ابر", "غروب", "طلوع", "گذر زمان", "روز به شب", "سال", "رشد", "روزها", "ساخت و ساز", "hours of", "whole day", "minutes", "sun", "all day", "growth", "دقیقه", "چند روز", "روز تا شب"], ["seconds", "quickly", "speed up", "speed it up", "compress", "shorten", "faster", "fast", "quick", "show time", "ثانیه", "سریع", "کوتاه", "تند", "فشرده", "شتاب", "in seconds", "condense", "summarize", "خلاصه", "زود"]],
+    "choices": {
+      "time-lapse": "Hold one spatial anchor through a long change that fits one view.",
+      "montage": "Compress the process into only the milestones that explain its outcome."
+    }
+  },
+  {
+    "question": "How can the film feel like an old memory?",
+    "signals": [["memory", "flashback", "past", "nostalgic", "nostalgia", "childhood", "dream", "vintage", "old film", "گذشته", "خاطره", "نوستالژی", "قدیمی", "کودکی", "رویا", "خواب", "فلش بک"], ["look", "feel", "image", "scene", "visual", "colour", "color", "film", "show", "style", "childhood", "grain", "حس", "شکل", "تصویر", "نما", "صحنه", "فیلم", "رنگ", "نشان", "نشون", "سبک", "خاطره", "فضا"]],
+    "choices": {
+      "super-8-look": "Use restrained grain and an imperfect frame only on the recalled moment.",
+      "desaturated-palette": "Separate the memory by reduced color while a familiar object bridges both times.",
+      "flashback": "Use a current sensory trigger to enter the specific past event and a changed action to return."
+    }
+  },
+  {
+    "question": "How do I soften harsh shadows on a face?",
+    "signals": [["face", "nose", "eyes", "portrait", "skin", "forehead", "چهره", "صورت", "پرتره", "چشم", "پوست", "بینی"], ["shadow", "shadows", "sunlight", "harsh", "hard", "contrast", "dark", "softer", "soften", "سایه", "کنتراست", "آفتاب", "خشن", "تند", "تاریک", "نرم"]],
+    "choices": {
+      "soft-light": "Broaden the transition across the cheek while keeping a readable jaw.",
+      "diffusion": "Place a broad transmitting surface between the key and subject when the original direction must remain.",
+      "fill-light": "Lift only the dark eye socket if the shape of the existing shadow is useful."
+    }
+  },
+  {
+    "question": "How do I draw a silhouette without exposing the face?",
+    "signals": [["silhouette", "outline", "faceless", "anonymous", "identity", "چهره", "صورت", "هویت", "ضدنور", "ضد نور", "سیلوئت", "سایه نما"], ["silhouette", "unrecognizable", "backlit", "backlight", "hidden", "hide", "outline", "anonymous", "ضد نور", "ضدنور", "سیلوئت", "سایه نما", "مشخص نباشه", "ناشناس", "دیده نشه", "معلوم نشه", "پنهان"]],
+    "choices": {
+      "silhouette-lighting": "Place a readable profile against a brighter field and check internal detail remains suppressed.",
+      "backlight": "Separate the moving outline from the setting. Review identifying cues separately."
+    }
+  },
+  {
+    "question": "How can a place reveal who lives here?",
+    "signals": [["room", "home", "workspace", "house", "desk", "place", "bedroom", "apartment", "خانه", "اتاق", "خونه", "فضا", "محل کار", "میز", "آپارتمان"], ["tell", "show", "reveal", "suggest", "without", "who lives", "character", "history", "past", "owner", "job", "personality", "شخصیت", "کی", "صاحب", "گذشته", "شغل", "معرفی", "بدون", "نشون", "نشان", "زندگی"]],
+    "choices": {
+      "action-led-set-dressing": "Let one used object and an untouched area imply a routine the next action will disturb.",
+      "location-treatment": "Choose a surface, one source of light and a route of movement that tell the same story.",
+      "exposition-through-behavior": "Show one habitual interaction with the place before giving biographical information."
+    }
+  },
+  {
+    "question": "How do I prove the product changed something?",
+    "exclude": ["upload", "آپلود", "before the picture", "before the image"],
+    "signals": [["product", "demonstration", "tutorial", "fix", "feature", "difference", "before", "comparison", "after", "نتیجه", "قبل", "مقایسه", "تفاوت", "محصول", "ویژگی", "عملکرد", "تغییر", "how it works", "ad", "commercial", "proof", "features", "کالا", "تبلیغ", "مزیت", "کارکرد"], ["after", "comparison", "difference", "works", "benefit", "improvement", "proof", "obvious", "understand", "compare", "تاثیر", "تأثیر", "تغییر", "بعد", "مقایسه", "فهمیده", "فهم", "نتیجه", "نشان", "ثابت", "فرق", "مشخص", "بفهمه", "عملکرد", "test", "proven", "clearly", "اعتماد", "واضح", "نشان بدم"]],
+    "choices": {
+      "demonstration-with-evidence": "Keep a stable indicator beside the action that changes it.",
+      "before-and-after": "Show the same sample and scale before and after the operation under matching light.",
+      "product-demo": "Connect one real use to one user-visible benefit."
+    }
+  },
+  {
+    "question": "How do I direct a silent scene through one gesture?",
+    "exclude": ["hesitate", "hesitates", "hesitation", "hesitating", "second thoughts", "changes her mind", "changes his mind", "change their mind", "backs out", "unsure whether", "thinks twice", "تردید", "مکث دست", "دو دل", "دودل", "مردد", "منصرف", "پشیمان", "پشیمون", "دلش نمیاد", "دست دست", "reluctant", "uncertain", "hesitant", "wavers", "doubt", "hesitated", "cannot decide", "can't decide", "نمی دونه", "دو دل شده", "مردده", "دودلی", "تردیدش", "پشیمانی", "پشیمونی", "منصرفه", "میخواد منصرف", "waiting", "keeps waiting", "still waits", "waits for", "منتظر", "انتظار"],
+    "signals": [["without dialogue", "no dialogue", "without words", "silent", "without talking", "without speaking", "no speech", "no words", "without saying", "بی کلام", "بی دیالوگ", "بدون حرف", "بدون دیالوگ", "بدون کلام", "بدون اینکه حرف", "بدون صحبت", "حرف نزنه"], ["show", "tell", "gesture", "relationship", "change", "feels", "feeling", "decision", "realize", "understand", "regret", "refuses", "نشان", "نشون", "بفهمیم", "بفهمه", "تصمیم", "فهمیده", "حس", "حالت", "رابطه", "احساس", "متوجه"]],
+    "choices": {
+      "playable-action": "Give the performer a visible commitment followed by a changed choice.",
+      "silent-visual-payoff": "Let the altered state of a previously seen object answer the question.",
+      "reaction-shot": "Wait for a specific change in gaze or grip and cut on its consequence."
+    }
+  },
+  {
+    "question": "How can an unseen sound place us in a real environment?",
+    "signals": [["place", "street", "market", "city", "kitchen", "space", "outside", "room", "forest", "busy", "environment", "rain", "background", "atmosphere", "town", "محیط", "فضا", "خانه", "شهر", "جنگل", "اتاق", "بازار", "خیابان", "باران", "بیرون", "پس زمینه"], ["hear", "audio", "sound", "ambience", "soundscape", "realistic sound", "صدا", "صدای", "افکت", "بشنویم", "صداها", "شنیده", "فضاسازی صوتی"]],
+    "choices": {
+      "ambience": "Build one continuous local bed with one intermittent source tied to the place.",
+      "sound-perspective": "Change the balance of close and distant cues when the listener changes position."
+    }
+  },
+  {
+    "question": "How should I cut an image to a musical accent?",
+    "signals": [["beat", "rhythm", "drum", "beats", "music", "percussion", "lyrics", "موسیقی", "ضرب", "ریتم", "آهنگ", "موزیک"], ["cut", "cuts", "edit", "land", "sync", "match", "action", "movement", "hit", "کات", "تدوین", "برش", "هماهنگ", "حرکت", "سینک", "عوض"]],
+    "choices": {
+      "cut-to-the-beat": "Line up one change of image with the important accent. Let secondary beats pass without cutting.",
+      "music-led-structure": "Reserve the major visual reversal for a change of phrase."
+    }
+  },
+  {
+    "question": "How can I give the audience time to read a fast tutorial?",
+    "signals": [["tutorial", "how to", "steps", "screen", "button", "cursor", "screen recording", "click", "software", "آموزش", "مراحل", "مرحله", "صفحه", "دکمه", "کلیک", "نشانگر", "نرم افزار", "phone", "tap", "app", "learning", "learn", "گوشی", "موس"], ["read", "follow", "quick", "too fast", "miss", "easy", "understand", "lost", "where to click", "what changed", "بخونه", "بفهمه", "گم", "سریع", "جا می مونه", "کجا", "واضح", "خوانا", "متوجه", "repeat", "tap", "repeat it", "یاد", "انجام", "کلیک", "پیدا"]],
+    "choices": {
+      "demonstration-with-evidence": "Hold the cursor still over a state change the learner can verify.",
+      "screen-recording": "Keep the input, cursor and updated result within a stable screen crop.",
+      "slow-paced-editing": "Hold until the learner has found the result before the next operation."
+    }
+  },
+  {
+    "question": "How can I blend a cut inside a movement?",
+    "signals": [["cut", "transition", "edit", "join", "کات", "برش", "تدوین", "اتصال", "نما"], ["hide", "invisible", "hidden", "disguise", "mask", "seamless", "unnoticed", "notice", "پنهان", "مخفی", "محسوس نباشه", "معلوم نشه", "متوجه نشه", "نامرئی", "دیده نشه"], ["motion", "action", "door", "passes", "walk", "frame", "movement", "wipe", "object", "across", "حرکت", "عبور", "رد شدن", "جلو", "قاب", "شیء", "چرخش"]],
+    "choices": {
+      "hidden-cut": "Cover the full frame with a motivated moving edge at the join and match the exit speed.",
+      "cut-on-action": "Join at the same physical phase when the gesture itself can carry the change."
+    }
+  },
+  {
+    "question": "How do I build time pressure without explaining it?",
+    "signals": [["deadline", "running late", "time running out", "time is running out", "time pressure", "hurry", "ticking", "urgency", "urgent", "countdown", "last minute", "وقت کم", "وقت نداره", "دیر شده", "عجله", "شمارش معکوس", "فشار زمان", "اضطراب زمان", "زمان داره تموم", "فرصت", "دیرش", "تاخیر"], ["show", "audience", "feel", "make", "story", "scene", "character", "viewer", "tension", "cuts", "editing", "before", "without", "اضطراب", "بیننده", "حس", "نشان", "نشون", "شخصیت", "مخاطب", "بدون", "صحنه", "فیلم", "بفهمه"]],
+    "choices": {
+      "time-pressure": "Show an opportunity closing each time the character attempts the same task.",
+      "cross-cutting": "Interleave the attempt with the approaching deadline, keeping both actions legible.",
+      "obstacle-and-stakes": "Name what is lost if the character fails."
+    }
+  },
+  {
+    "question": "How do I plant a small detail that matters later?",
+    "signals": [["echo", "repeat", "again", "motif", "object", "symbol", "prop", "detail", "opening", "اول", "ابتدا", "تکرار", "دوباره", "موتیف", "نماد", "شیء", "نشانه", "جزئیات"], ["later", "ending", "end", "return", "meaning", "recurs", "comes back", "payoff", "callback", "آخر", "پایان", "برگرده", "معنا", "معنی", "بعدا", "ربط", "بازگشت", "مهم میشه"]],
+    "choices": {
+      "visual-motif": "Return to the same shape after a choice and alter its use or ownership.",
+      "setup-and-payoff": "Make a specific earlier action necessary for the resolution.",
+      "thematic-echo": "Repeat a visual relationship in a different place when it now means something else."
+    }
+  },
+  {
+    "question": "How can the viewer infer an emotion from a small choice?",
+    "signals": [["sad", "loss", "grief", "misses", "heartbroken", "grieving", "longing", "sadness", "غم", "اندوه", "ناراحتی", "دلتنگ", "دلتنگی", "غمگین", "فقدان", "غصه", "دلتنگه"], ["tears", "cry", "crying", "show", "without", "subtle", "feel", "gesture", "eyes", "face", "بی حرف", "نشان", "نشون", "بی دیالوگ", "بفهمه", "بدون", "حس", "گریه", "نگاه", "صورت", "چهره"]],
+    "choices": {
+      "melancholy": "Let the eyes return to an absent person’s place and the shoulders release a moment later.",
+      "prop-business": "Start an ordinary two-person habit, then remove the second object.",
+      "reaction-shot": "Keep the receiving expression after the reminder has gone."
+    }
+  },
+  {
+    "question": "How do I carry one movement across a new angle?",
+    "signals": [["cut", "angle", "shot", "shots", "edit", "transition", "camera", "زاویه", "کات", "تدوین", "نما", "برش", "دوربین"], ["match the movement", "middle of", "during", "mid action", "same motion", "jumping", "jumps", "jump", "movement continues", "moves twice", "physical action", "same gesture", "same movement", "hand jumps", "حرکت ادامه", "وسط حرکت", "حین حرکت", "حرکت دست", "پرش", "بپره", "می پره", "ادامه حرکت", "یک حرکت", "حرکت یکسان"]],
+    "choices": {
+      "cut-on-action": "Join the outgoing action to its next phase before the effort ends.",
+      "action-continuity": "Use the same grip and screen direction in the next angle.",
+      "continuity-editing": "Inspect both sides of the cut at speed for a skipped or repeated gesture."
+    }
+  },
+  {
+    "question": "How can a tiny object fill the picture?",
+    "signals": [["tiny", "small", "insect", "drop", "stitch", "ring", "engraved", "jewellery", "jewelry", "miniature", "ریز", "کوچک", "کوچیک", "حشره", "قطره", "حلقه", "نقش", "زیورآلات", "انگشتر"], ["up close", "close", "frame", "fill", "detail", "big", "larger", "magnify", "وضوح", "جزئیات", "بزرگ", "نزدیک", "قاب", "کلوز", "کادر", "واضح", "خوانا"]],
+    "choices": {
+      "macro-lens": "Fill the frame with the physical detail and hold the necessary plane sharp.",
+      "extreme-close-up": "Isolate only the part that proves the observation.",
+      "insert-shot": "Cut to the decisive detail and return to the action it explains."
+    }
+  },
+  {
+    "question": "How do I animate one approved photo without inventing a last picture?",
+    "signals": [["photo", "image", "picture", "still", "عکس", "تصویر", "فریم"], ["only one", "one photo", "one picture", "single image", "only have", "animate it", "animate a", "animate this", "bring to life", "just one", "یکی دارم", "فقط یک", "فقط یه", "تک عکس", "جان بگیره", "متحرک کنم", "حرکت بدم", "جون بدم"]],
+    "choices": {
+      "image-to-video": "Use the actual opening as the only input. Choose motion that the visible geometry can support.",
+      "ken-burns-effect": "For an editorial move over a photograph, use available resolution and a deliberate crop.",
+      "locked-off-shot": "Keep the camera fixed if the small subject motion is the point."
+    }
+  },
+  {
+    "question": "How can I make a warm room feel uneasy?",
+    "signals": [["uneasy", "tension", "suspense", "threat", "suspicious", "mysterious", "ominous", "ترسناک", "دلهره", "دلهره آور", "مرموز", "تعلیق", "ناامن", "تنش", "اضطراب"], ["room", "street", "hallway", "scene", "light", "lighting", "shadow", "doorway", "shot", "film", "space", "setting", "شب", "نور", "سایه", "اتاق", "خیابان", "کوچه", "خانه", "راهرو", "فضا", "محیط", "صحنه"]],
+    "choices": {
+      "low-key-lighting": "Leave one readable path through darkness and delay revealing what lies beyond it.",
+      "practical-light": "Use a visible source whose reach stops just short of the question.",
+      "offscreen-action": "Give the person a reason to interrupt an ordinary task and check the unseen area."
+    }
+  },
+  {
+    "question": "How should I treat someone's true account on camera?",
+    "signals": [["interview", "testimonial", "documentary", "witness", "مصاحبه", "مستند", "شهادت", "روایت واقعی"], ["honest", "natural", "sincere", "real", "trust", "authentic", "emotion", "trustworthy", "مدرک", "طبیعی", "باور", "اعتماد", "واقعی", "صادق", "احساس", "بی واسطه"]],
+    "choices": {
+      "single-subject-interview": "Preserve the respondent’s phrasing and pauses. Choose a stable line of sight.",
+      "evidence-led-documentary-beat": "Support one verifiable claim with a source that actually shows it.",
+      "documentary-portrait": "Show a present-day action that gives context without staging evidence."
+    }
+  },
+  {
+    "question": "How can a single location short have a clear turn?",
+    "signals": [["short story", "short film", "one room", "single location", "one location", "one place", "micro drama", "فیلم کوتاه", "داستان کوتاه", "یک مکان", "تک لوکیشن", "یک لوکیشن", "یه اتاق"], ["story", "idea", "plot", "turn", "change", "dramatic", "twist", "constraint", "conflict", "ایده", "طرح", "قصه", "داستان", "تغییر", "اتفاق", "کشمکش", "چرخش"]],
+    "choices": {
+      "micro-short": "Build the entire film around one visible choice and an irreversible consequence.",
+      "beat-and-reversal": "Change who has control of the same situation through one action.",
+      "scene-objective": "Make the person want something they can attempt right here."
+    }
+  },
+  {
+    "question": "How do I turn a song into a visual story?",
+    "signals": [["song", "lyrics", "music video", "chorus", "track", "آهنگ", "موزیک ویدیو", "ترانه", "کلیپ موسیقی", "خواننده"], ["story", "idea", "concept", "narrative", "style", "film", "visuals", "ایده", "روایت", "داستان", "کانسپت", "سبک", "تصویر", "قصه"]],
+    "choices": {
+      "narrative-music-video": "Let the chorus return to a character whose choice has changed.",
+      "concept-music-video": "Evolve one physical rule with the shape of the track.",
+      "music-led-structure": "Assign the central reversal to a musical change before planning individual cuts."
+    }
+  },
+  {
+    "question": "How do I retain place as well as a readable portrait?",
+    "signals": [["portrait", "person", "face", "subject", "character", "پرتره", "صورت", "سوژه", "آدم", "شخصیت", "چهره"], ["surroundings", "location", "environment", "workplace", "workshop", "room behind", "place around", "محل کار", "محیط", "محل زندگی", "فضای پشت", "کارگاه", "مکان"], ["lens", "show", "see", "include", "readable", "visible", "also", "both", "لنز", "نشان", "نشون", "ببینیم", "دیده", "هم", "معلوم", "واضح"]],
+    "choices": {
+      "environmental-portrait-lens-choice": "Keep working distance natural and preserve one environmental detail that explains the person.",
+      "medium-wide-shot": "Keep the hands and the defining workstation in frame.",
+      "deep-focus": "Hold both planes sharp when the far action changes the meaning."
+    }
+  },
+  {
+    "question": "How can the product feel premium without looking artificial?",
+    "signals": [["product", "jewelry", "bottle", "object", "packaging", "ad", "watch", "perfume", "معرفی", "تبلیغ", "کالا", "محصول", "جواهر", "عطر", "ساعت", "بسته بندی"], ["premium", "luxury", "luxurious", "expensive", "high end", "elegant", "minimal", "لوکس", "لاکچری", "گران", "شیک", "مینیمال", "با ارزش", "ارزشمند"]],
+    "choices": {
+      "luxury-look": "Let material response and a quiet surrounding field establish value. Protect the true finish.",
+      "minimalist-style": "Remove competing shapes and let the one important contour carry the composition.",
+      "polished-commercial-style": "Choose an even product read when the message depends on identifying the exact variant."
+    }
+  },
+  {
+    "question": "How do I keep a live moment from feeling staged?",
+    "signals": [["footage", "portrait", "street", "scene", "interview", "person", "camera", "people", "film", "صحنه", "خیابان", "آدم", "دوربین", "فیلم", "مصاحبه"], ["staged", "candid", "unstaged", "observational", "unposed", "real life", "natural look", "artificial", "تصنعی", "مصنوعی", "بی هوا", "مستندگونه", "طبیعی باشه", "واقعی به نظر"]],
+    "choices": {
+      "documentary-look": "Keep the action in its working space and allow the framing to respond to it. Identify any reconstruction.",
+      "naturalistic-style": "Let the existing sources motivate the light and preserve an unforced gesture.",
+      "lifestyle-look": "For a planned demonstration, retain signs of everyday use without pretending the staging was candid."
+    }
+  },
+  {
+    "question": "How can an illustrated world retain a handmade surface?",
+    "signals": [["paper", "paperwork", "handmade", "craft", "watercolour", "watercolor", "painted", "collage", "کاغذ", "کاغذی", "دست ساز", "مقوا", "آبرنگ", "نقاشی", "کلاژ"], ["style", "look", "texture", "world", "layers", "feel", "edges", "drawn", "animate", "تصویر", "سبک", "بافت", "حس", "ظاهر", "لبه", "جهان", "لایه", "حرکت", "انیمیشن"]],
+    "choices": {
+      "paper-craft-look": "Use cut edges, cast shadows and small changes in plane to show actual layers.",
+      "watercolor": "Use transparent washes with a stable paper grain when the surface should feel flat.",
+      "paper-cutout-animation": "Pin the joints of articulated shapes and keep their overlap order through motion."
+    }
+  },
+  {
+    "question": "How do I preserve two competing versions of one event?",
+    "prefer": "script",
+    "signals": [["versions", "accounts", "memories", "witnesses", "retell", "points of view", "stories", "differently", "disagree", "contradict", "روایت", "تعریف", "خاطره", "ماجرا", "اختلاف", "نظر", "دیدگاه"], ["different", "both", "two", "each", "sides", "same event", "same incident", "conflicting", "each other", "دوتا", "دو", "دو تا", "متفاوت", "هرکس", "هر کسی", "هرکدوم", "هر کدوم", "هرکدام", "هر کدام", "طرف", "جور"]],
+    "choices": {
+      "multiple-perspectives": "Let each account return to the same event with one shared physical fact and a different detail.",
+      "frame-narrative": "Keep the present teller visible at the return to each account."
+    }
+  },
+  {
+    "question": "How do I place the audience ahead of a character?",
+    "signals": [["we know", "us to know", "we see", "we can see", "we already", "viewer", "viewers", "audience", "spectator", "we understand", "we learn", "ما بدونیم", "می دونیم", "می بینیم", "ما بفهمیم", "ما می دانیم", "می فهمیم", "بیننده", "مخاطب", "تماشاگر"], ["doesn't know", "still", "unaware", "keeps", "looking for", "searching", "can't see", "while", "before", "doesn't see", "behind her", "behind him", "بی خبر", "نمیدونه", "نمی دونه", "نمی داند", "خبر نداره", "هنوز", "دنبال", "نمی بینه", "حواسش", "زودتر"]],
+    "choices": {
+      "dramatic-irony": "Place the answer in clear view while the character pursues the wrong possibility.",
+      "insert-shot": "Give the hidden fact its own frame before returning to the search."
+    }
+  },
+  {
+    "question": "How do I make behavior contradict a polite line?",
+    "prefer": "script",
+    "signals": [["says", "said", "tells", "thanks", "pretend", "pretends", "lie", "smiles", "smiling", "words", "line", "claims", "می گه", "میگه", "گفت", "حرف", "تشکر", "تظاهر", "دروغ", "وانمود", "لبخند"], ["but", "actually", "really", "opposite", "hides", "feelings", "truth", "means", "hates", "secretly", "doesn't mean", "while", "ولی", "اما", "برعکس", "واقعیت", "خلاف", "اصلا", "مخالف", "در واقع", "پنهان", "معلوم"]],
+    "choices": {
+      "subtext": "Keep the social line intact while a private choice contradicts it.",
+      "prop-business": "Give the object the treatment her words deny.",
+      "playable-action": "Direct one attempted action followed by a deliberate reversal."
+    }
+  },
+  {
+    "question": "How can a departure change the relationship in the frame?",
+    "prefer": "board",
+    "signals": [["leaves", "leaving", "leave", "exit", "walks away", "walk out", "enters", "arrives", "walk away", "walk off", "move away", "goes away", "رفتن", "خروج", "خارج", "میره", "می ره", "می رود", "وارد", "ورود", "دور شدن", "ترک"], ["where", "stand", "direction", "frame", "space", "distance", "alone", "room", "walk", "position", "place", "gap", "stand still", "کجا", "سمت", "طرف", "راه", "فاصله", "تنها", "تنهایی", "قاب", "مسیر", "وایسه", "بایستد"]],
+    "choices": {
+      "entrance-and-exit-blocking": "Show who stays, the exit path and the gap left behind. Keep the remaining person still for a beat.",
+      "blocking": "Change the space between players before changing camera position.",
+      "negative-space": "Keep the vacated region visible until its emotional consequence registers."
+    }
+  },
+  {
+    "question": "How do separately filmed speakers appear to face one another?",
+    "prefer": "board",
+    "signals": [["individual", "separate", "separately", "singles", "conversation", "talking", "listening", "interview", "two people", "speakers", "جدا", "مصاحبه", "گفتگو", "گفت و گو", "صحبت", "حرف", "طرف مقابل"], ["look", "looking", "looks", "eyes", "gaze", "line of sight", "which side", "face each other", "direction", "نگاه", "چشم", "جهت", "سمت", "ببینه"]],
+    "choices": {
+      "eyeline-match": "Place the unseen partner on opposite sides in matched singles. Check height as well as side.",
+      "screen-direction": "Establish one shared axis and stay on its chosen side during the exchange."
+    }
+  },
+  {
+    "question": "Which part of the near and far image should turn sharp?",
+    "prefer": "video",
+    "signals": [["blurry", "blurred", "blur", "soft", "out of focus", "fuzzy", "تار", "محو", "ناواضح"], ["sharp", "clear", "sharply", "resolve", "comes into focus", "in focus", "واضح", "شارپ", "شفاف", "وضوح", "فوکوس"]],
+    "choices": {
+      "rack-focus": "Trade sharpness between planes on the decisive cue. Let the receiving detail settle once.",
+      "shallow-depth-of-field": "If there is no focus move, place the subject against a soft distant plane."
+    }
+  },
+  {
+    "question": "How do I connect two heights in one take?",
+    "prefer": "video",
+    "signals": [["floor", "ground", "feet", "shoes", "base", "bottom", "low", "table", "below", "زمین", "کف", "پایین", "پا", "کفش", "میز"], ["sky", "ceiling", "roof", "upward", "up to", "above", "top", "high", "tower", "head", "face", "treetop", "بالا", "آسمان", "سقف", "سر", "صورت", "بام"], ["one shot", "one go", "tripod", "camera", "one take", "move", "follow", "single shot", "without cutting", "دوربین", "پایه", "یکسره", "بدون کات", "بدون برش", "بالا بره", "حرکت", "یه نما"]],
+    "choices": {
+      "tilt": "Rotate up or down from a fixed point, following a physical connection. Hold the source at the end.",
+      "wide-shot": "When all camera movement is prohibited show both heights and let the action carry the eye."
+    }
+  },
+  {
+    "question": "How do I draw a narrow edge around hair?",
+    "prefer": "still",
+    "signals": [["hair", "curls", "head", "braid", "hat", "shoulder", "silhouette", "مو", "موها", "موهای", "سر", "شانه", "شونه", "روسری"], ["rim", "edge", "dark", "black", "separation", "separate", "outline", "disappear", "background", "against", "تاریک", "تیره", "مشکی", "سیاه", "جدا", "دور", "پشت", "گم", "نور"]],
+    "choices": {
+      "hair-light": "Pick out a few strands along the rear edge without lifting the whole background.",
+      "rim-light": "Continue a restrained separation along the shoulder if the jaw or hair merges."
+    }
+  },
+  {
+    "question": "How can real objects move a small step at a time?",
+    "signals": [["pictures", "take photos", "photos", "stills", "photographs", "frame by frame", "each frame", "frame at a time", "عکس", "عکسها", "فریم به فریم", "تک فریم", "هر فریم"], ["on its own", "themselves", "on their own", "come alive", "come to life", "animate", "animation", "move", "objects", "real", "crawl", "walk", "خودش", "خودشون", "انیمیشن", "زنده", "حرکت", "واقعی", "راه بره", "جون", "جنبش"]],
+    "choices": {
+      "stop-motion": "Keep viewpoint and exposure fixed, then shift the object between photographs in unequal steps that ease in and out.",
+      "object-animation": "Give a real object a specific effort, pause and recovery. Preserve floor contact."
+    }
+  },
+  {
+    "question": "How do I create depth from separate artwork?",
+    "prefer": "video",
+    "signals": [["layers", "foreground", "background", "near and far", "drawing", "drawings", "drawn", "drew", "illustration", "cutouts", "paintings", "planes", "لایه", "جدا جدا", "کشیدم", "نقاشی", "تصویرسازی", "جلو و عقب", "پیش زمینه"], ["depth", "distance", "move", "moving", "passing", "pass by", "going past", "travel", "sliding", "train", "through", "speed", "closer", "3d", "3 d", "عمق", "رد می", "کنار", "قطار", "حرکت", "دور و نزدیک", "عبور", "سرعت", "سه بعدی"]],
+    "choices": {
+      "parallax": "Translate the closest plane fastest, middle slower and distant horizon least. Keep each layer solid.",
+      "2-5d-animation": "Separate the drawing into depth planes and restrict travel to covered areas."
+    }
+  },
+  {
+    "question": "How do I let the viewer judge a real benefit?",
+    "prefer": "script",
+    "signals": [["test", "experiment", "prove", "proof", "try it", "does it work", "demonstrate", "trial", "evidence", "for themselves", "آزمایش", "تست", "امتحان", "ثابت", "نشان بدم", "خودشون ببینن", "اثبات"], ["film", "on camera", "people", "show", "viewers", "sell", "selling", "customers", "benefit", "result", "buyers", "product", "see", "تبلیغ", "می فروشیم", "خریدار", "فیلم", "مردم", "محصول", "ببینن", "دوربین", "نتیجه", "مشتری"]],
+    "choices": {
+      "demonstration-with-evidence": "Keep the critical operation and the first visible result in the same context. Record a failure honestly.",
+      "product-demo": "Show a normal use at the stated conditions and let the evidence decide the claim."
+    }
+  },
+  {
+    "question": "What format lets a beginner repeat a digital task?",
+    "signals": [["screen", "phone", "device", "tap", "click", "app", "computer", "software", "button", "laptop", "گوشی", "موبایل", "برنامه", "دکمه", "اپلیکیشن", "صفحه", "کلیک", "رایانه", "نرم افزار"], ["teach", "tutorial", "learn", "beginners", "steps", "show how", "walkthrough", "explain", "follow", "how to", "repeat", "try it", "یاد", "آموزش", "مبتدی", "انجام بدن", "یادگیری", "مراحل", "قدم به قدم", "نحوه"]],
+    "choices": {
+      "screencast": "Keep the relevant part of the actual interface readable while the cursor or tap shows the action.",
+      "tutorial": "Give a small task, show a correct completion and pause for the viewer to repeat it.",
+      "screen-recording": "Use the real screen at a legible scale rather than recreating interface labels."
+    }
+  },
+  {
+    "question": "How can I compare actions at the same instant?",
+    "prefer": "edit",
+    "signals": [["both", "two", "together", "takes", "side by side", "each other", "simultaneous", "two views", "دو", "دوتا", "دو تا", "هردو", "هر دو", "کنار هم", "مقایسه"], ["simultaneously", "simultaneous", "same time", "at once", "side by side", "next to each other", "compare", "simultaneous views", "کنار هم", "همزمان", "هم زمان", "هم موقع", "توی یک قاب", "یه قاب", "جفتشون"]],
+    "choices": {
+      "split-screen": "Align the same event in two views at equal scale. Keep both decisive details visible.",
+      "picture-in-picture": "Make one view the reference and the other a small inset only if both details remain readable."
+    }
+  },
+  {
+    "question": "How does an unseen source sound nearer or farther away?",
+    "prefer": "audio",
+    "signals": [["hear", "sound", "voice", "music", "listening", "steps", "distance", "volume", "echo", "audio", "صدا", "صدای", "می شنویم", "بشنویم", "شنیده", "صداش", "آهنگ", "شنیدن", "موسیقی"], ["closer", "nearer", "approach", "approaching", "farther", "further", "distant", "away", "coming near", "far away", "distance", "نزدیک", "دورتر", "فاصله", "دور شدن", "نزدیکتر", "نزدیک تر", "دور می"]],
+    "choices": {
+      "sound-perspective": "Move from muffled and reflected to direct and detailed as the listener approaches. Preserve source identity.",
+      "spatial-audio": "Place the source relative to the listener when the playback format supports direction."
+    }
+  },
+  {
+    "question": "Which shape fills a phone held upright?",
+    "prefer": "delivery",
+    "signals": [["vertical", "upright", "tall", "portrait", "standing up", "عمودی", "قدی", "ایستاده", "بلند"], ["screen", "phone", "device", "ratio", "shape", "bars", "crop", "frame", "fill", "display", "platform", "smartphone", "گوشی", "موبایل", "نسبت", "قاب", "نمایش", "صفحه", "سیاه", "ویدیو", "ویدئو", "فیلم"]],
+    "choices": {
+      "portrait-9-16": "Plan a full-height phone composition and verify the actual device crop before committing artwork.",
+      "portrait-4-5": "Use a shorter upright crop only when the destination feed calls for it."
+    }
+  },
+  {
+    "question": "How can I keep a frame quiet until a face reacts?",
+    "prefer": "board",
+    "signals": [["reaction", "expression", "realises", "realizes", "surprise", "shocked", "news", "listens", "suddenly", "واکنش", "تعجب", "شوکه", "خبر", "متوجه", "حالت چهره"], ["close", "face", "eyes", "wait", "cut", "how long", "hold", "change", "before", "after", "نگاه", "صورت", "چشم", "مکث", "کات", "تغییر", "بعد", "قبل"]],
+    "choices": {
+      "reaction-shot": "Stay with the receiver through the first visible shift and cut after its consequence.",
+      "reaction-beat": "Specify the hesitation, then let the next action reveal what the news meant.",
+      "surprise": "Let recognition arrive through one brief change before a larger response."
+    }
+  },
+  {
+    "question": "How do I keep one character recognizable in every view?",
+    "signals": [["each", "every", "another", "across", "different", "between", "same", "هر", "نماها", "بعدی", "مختلف", "یکی", "ثابت"], ["hair", "outfit", "clothing", "face", "glasses", "costume", "appearance", "identity", "jacket", "clothes", "character", "لباس", "قیافه", "چهره", "شخصیت", "ظاهر", "مو", "عینک", "کت"], ["consistent", "recognizable", "same", "keep", "drift", "change", "changes", "match", "identical", "ثابت", "حفظ", "یکسان", "تغییر", "عوض", "فرق", "یکی", "مثل هم"]],
+    "choices": {
+      "prop-continuity-reference": "Choose identity anchors visible in the approved angle and compare them at each cut.",
+      "multi-reference-generation": "Use only inspected and allowed identity views if the chosen mode supports references."
+    }
+  },
+  {
+    "question": "How should I choose between places for the same action?",
+    "prefer": "brief",
+    "signals": [["place", "setting", "location", "environment", "room", "space", "where to film", "film in", "محل", "محیط", "فضا", "مکان", "لوکیشن", "کجا", "جای", "جا"], ["choose", "choice", "pick", "between", "which", "prefer", "options", "either", "or", "harder", "decide", "best", "انتخاب", "بهتر", "کدوم", "کدام", "بین", "سخت تر", "یا"]],
+    "choices": {
+      "location-treatment": "Stage the same action in each candidate. Compare how proximity, light and who can see it affect the cost of the decision.",
+      "location-breakdown": "Map entrances, movement, sightlines and available light when physical feasibility determines the location."
+    }
+  },
+  {
+    "question": "How can the dialogue identify each speaker?",
+    "prefer": "script",
+    "signals": [["dialogue", "dialog", "lines", "voices", "speaking", "talking", "characters", "دیالوگ", "حرف", "صحبت", "جمله", "گفت و گو", "شخصیت"], ["rewrite", "distinct", "sound alike", "same voice", "tell which", "names", "who says", "who is speaking", "tell who", "different voices", "بازنویسی", "اسم", "نوشته", "بنویسم", "لحن", "معلوم نیست", "شبیه", "تشخیص"]],
+    "choices": {
+      "distinct-character-voice": "Give each speaker a different tactic, rhythm and word choice. Cover the names and read the exchange aloud.",
+      "dialogue-as-action": "Make the speakers want different results from the same conversation."
+    }
+  },
+  {
+    "question": "How can a visible action explain the ending without speech?",
+    "prefer": "script",
+    "signals": [["ending", "end", "last shot", "final", "payoff", "finish", "finally", "آخر", "آخرش", "پایان", "نهایت", "تمام"], ["cannot speak", "no one speaks", "nobody", "wordless", "silent", "no speech", "no words", "no dialogue", "without words", "can't speak", "no writing", "no text", "without speaking", "بدون دیالوگ", "نباید حرف", "بدون حرف", "بی کلام", "صامت", "بدون نوشته", "دیالوگ نداریم"]],
+    "choices": {
+      "silent-visual-payoff": "Show the earlier object changing hands or function, then hold the effect on its new owner.",
+      "setup-and-payoff": "Make an earlier repeated choice essential to the final reveal."
+    }
+  },
+  {
+    "question": "How do I uncover something when a person clears the frame?",
+    "prefer": "video",
+    "signals": [["steps away", "moves aside", "walks away", "moves out", "walks past", "steps aside", "moves away", "passes by", "walks out", "behind", "blocking", "کنار می ره", "کنار میره", "دور میشه", "رد میشه", "پشت", "کنار بره", "عبور", "کنار می رود"], ["reveal", "see", "hidden", "uncover", "notice", "visible", "appears", "only when", "camera", "پیدا", "نمایان", "دیده", "ببینیم", "معلوم", "بفهمیم", "دوربین"]],
+    "choices": {
+      "reveal-by-occlusion": "Hide the evidence behind the person, then wait for the silhouette to clear its outline without moving the camera.",
+      "blocking": "Give the person a reason to clear the foreground and hold the newly visible detail."
+    }
+  },
+  {
+    "question": "How can I teach a digital process the viewer must repeat?",
+    "prefer": "script",
+    "signals": [["click", "clicks", "screen", "phone", "online", "website", "app", "button", "browser", "tap", "کلیک", "صفحه", "گوشی", "سایت", "سامانه", "برنامه", "دکمه"], ["teach", "learn", "repeat", "step", "first time", "themselves", "on their own", "beginner", "beginners", "do it", "follow", "use it", "خودشون", "خودشان", "بتونن", "اولین بار", "بار اول", "مبتدی", "یاد", "آموزش", "مرحله"]],
+    "choices": {
+      "screencast": "Keep the real interface legible at delivery size and show input and result together.",
+      "tutorial": "Set a realistic independent task and show the cue that proves completion.",
+      "microlearning": "Isolate one operation with one observable outcome."
+    }
+  },
+  {
+    "question": "What view keeps the whole work surface visible?",
+    "prefer": "board",
+    "signals": [["hand", "hands", "paper", "table", "corners", "fold", "ingredients", "tools", "workspace", "board", "desk", "دست", "کاغذ", "میز", "گوشه", "ورق", "مواد", "ابزار", "تا کردن"], ["all", "together", "above", "view", "angle", "overlap", "top down", "from above", "see it from", "visible", "both", "هر دو", "هر دو تا", "همه", "از بالا", "از کجا", "زاویه", "پیدا", "مشخص", "کل", "دیده", "معلوم"]],
+    "choices": {
+      "overhead-shot": "Look down squarely at the work plane with the operator at the bottom edge. Keep every corner and both hands inside the crop.",
+      "high-angle": "Lift the camera over the near edge when the height of contact matters.",
+      "hand-object-contact": "Keep the active fingertip visible and show exactly which layer crosses the other."
+    }
+  },
+  {
+    "question": "How can I restore a missing action sound?",
+    "prefer": "audio",
+    "signals": [["recorder", "sound", "noise", "audio", "rustle", "footsteps", "effect", "صدای", "صدا", "صداش", "افکت", "ضبط"], ["missing", "lost", "missed", "again", "replace", "recreate", "make myself", "record myself", "rebuild", "create", "match", "fit", "in sync", "sync it", "ضبط نشده", "ضبط نشد", "ندارم", "دوباره", "خودم", "بسازم", "هماهنگ", "جایگزین", "در بیارم"]],
+    "choices": {
+      "foley": "Reperform the action with matching materials. Align first contact and release in the retained shot.",
+      "sound-design": "Build a designed layer only if a real matching sound cannot convey the intended scale."
+    }
+  },
+  {
+    "question": "How does an obstruction change the apparent source?",
+    "prefer": "audio",
+    "signals": [["sound", "music", "voice", "hear", "heard", "singing", "playing", "صدا", "صدای", "شنیده", "می شنویم", "موسیقی", "ساز"], ["wall", "door", "doorway", "hallway", "next room", "outside", "upstairs", "indoors", "behind", "room next", "glass", "barrier", "دیوار", "در", "راهرو", "بیرون", "پشت", "اتاق بغلی", "داخل", "پنجره", "طبقه"]],
+    "choices": {
+      "sound-perspective": "Follow the listener. Reduce direct detail when the barrier closes while the source continues in time.",
+      "ambience": "Keep the receiving room present so the change feels spatial."
+    }
+  },
+  {
+    "question": "How can I stay with the listener while the outgoing words finish?",
+    "prefer": "edit",
+    "signals": [["last words", "last few words", "last line", "voice", "speaker", "words", "line", "finishing", "keep hearing", "dialogue", "جمله", "کلمه", "کلمات", "حرف", "دیالوگ", "صدا", "صدای"], ["listener", "face", "reaction", "already looking", "over the next", "continue", "still hearing", "keep hearing", "another shot", "other person", "while", "چهره", "صورت", "واکنش", "بعد", "گیرنده", "ادامه", "روی تصویر", "نگاه"]],
+    "choices": {
+      "l-cut": "Cut to the receiver before the outgoing words finish. End that sound against the reaction.",
+      "sound-perspective": "For a change of position, keep the same speaker audible from the receiving side."
+    }
+  },
+  {
+    "question": "How can I build suspense from actions happening at once?",
+    "prefer": "edit",
+    "signals": [["two", "both", "second", "another", "parallel", "alternating", "together", "while", "همزمان", "هم زمان", "دو", "هردو", "هر دو", "همدیگه", "موازی", "کنار هم"], ["order", "interleave", "cut", "at once", "simultaneous", "race", "in time", "worry", "happening", "deadline", "tension", "edit", "same time", "ترتیب", "تدوین", "نگران", "نرسه", "برسه", "همزمان", "هم زمان", "یک زمان", "زمان", "تعلیق", "کات"]],
+    "choices": {
+      "cross-cutting": "Alternate between two progressing actions. Mark the narrowing opportunity in each location before their paths meet.",
+      "split-screen": "Synchronize both actions on one screen when comparison matters more than suspense."
+    }
+  },
+  {
+    "question": "Where do I hide a playback restart?",
+    "prefer": "edit",
+    "signals": [["plays", "repeats", "over and over", "playing", "continuous", "every time", "repeat", "دوباره", "مدام", "پخش", "اولش", "تکرار", "از اول"], ["trim", "again", "starting", "end", "beginning", "restart", "seam", "loop", "notice", "smooth", "jump", "cut", "سر و ته", "شروع", "اول", "پرش", "ببرم", "برش", "وصل", "انتهای", "معلوم نشه"]],
+    "choices": {
+      "seamless-loop": "Choose two matching phases within the existing take. Test the return in repeated playback.",
+      "match-cut": "Match a shape or direction across the end if the original moment cannot repeat."
     }
   }
 ]

@@ -216,10 +216,14 @@
       "direction": "Record the real setting being changed and preserve the before and after states on screen.",
       "check": "The visible controls, text and resulting state match the cited version.",
       "checks": {
-        "video": "Cursor, control state and resulting screen change appear in the right order with time to read the response."
+        "video": "Cursor, control state and resulting screen change appear in the right order with time to read the response.",
+        "board": "The viewer can identify the single operation by comparing the before and after panels.",
+        "edit": "At actual speed the indicator changes before the pointer leaves and the decisive label survives the crop."
       },
       "cues": {
-        "video": "Record the cursor selecting the blue layer, pausing while its properties open, then dragging the single handle."
+        "video": "Record the cursor selecting the blue layer, pausing while its properties open, then dragging the single handle.",
+        "board": "Keep the selected control and resulting count in one crop. Mark the unchanged query on both sides.",
+        "edit": "Preserve the click, state change and enough time to read the new result. Remove unrelated cursor travel."
       }
     },
     {
@@ -510,13 +514,15 @@
         "video": "Compare the assigned speaker's visible closure and release on a marked syllable against the approved recording at normal speed.",
         "audio": "The marked closure in the visible speaker agrees with the approved syllable and the next pause stays clear.",
         "board": "The mouth remains visible during the anchor sound. The response belongs to the listener.",
-        "edit": "The visible mouth is closed at the pause and the full approved line is audible exactly once."
+        "edit": "The visible mouth is closed at the pause and the full approved line is audible exactly once.",
+        "review": "The three cues agree in the kept range and the last sound is present. Log where any drift begins."
       },
       "cues": {
         "video": "Start the visible response on the recorded intake of breath, meet the lips on the marked consonant and keep the pause after the final word.",
         "audio": "Identify the visible speaker, approved line, language, performance or recording, sync window and a distinct closure. Choose native audio, performance transfer or post according to the tool.",
         "board": "Mark the visible speaker, the first open mouth and one closing consonant against the recorded line. Keep the listener distinct.",
-        "edit": "Align the first mouth opening, stressed vowel and closure to the approved recording. Move a cutaway onto any unfixable tail only if permitted."
+        "edit": "Align the first mouth opening, stressed vowel and closure to the approved recording. Move a cutaway onto any unfixable tail only if permitted.",
+        "review": "Check a visible closure, a stressed opening and a final closure against the approved recording after trimming."
       }
     },
     {

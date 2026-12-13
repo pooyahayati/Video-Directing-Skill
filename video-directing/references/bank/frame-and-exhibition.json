@@ -57,7 +57,8 @@
         "still": "In a tall phone frame, stack the hands and spool in depth and leave room above for a lift.",
         "video": "Keep the lift inside the tall frame from the low resting spool to the final raised hand.",
         "brief": "Confirm an upright target and delivery dimensions before designing location plates, board images or generation keyframes. Check whether a second crop is needed.",
-        "board": "Draw the full range of the lift in the intended upright canvas and show where the hands end."
+        "board": "Draw the full range of the lift in the intended upright canvas and show where the hands end.",
+        "delivery": "Check the upright master in the destination preview. Compare the first frame and the most crowded frame."
       },
       "targets": [
         "brief",
@@ -69,7 +70,8 @@
       "checks": {
         "still": "Check the hands, spool and intended headroom inside the actual 9:16 crop.",
         "video": "Play the widest hand gesture and final hold in the upright crop. Neither the action nor its target loses a critical edge.",
-        "board": "The start and landing panels preserve the object, hand and any reserved delivery-safe area."
+        "board": "The start and landing panels preserve the object, hand and any reserved delivery-safe area.",
+        "delivery": "The key action and final landing clear the active crop and overlays throughout playback."
       }
     },
     {
@@ -195,7 +197,13 @@
       "choose_when": "One idea or action should work in a brief viewing session.",
       "switch_when": "If the story needs context the short cannot supply, narrow the claim or identify a longer companion.",
       "direction": "Open on the practical problem and reserve the last clear hold for its visible result.",
-      "check": "A viewer can understand the point within the agreed duration."
+      "check": "A viewer can understand the point within the agreed duration.",
+      "cues": {
+        "delivery": "Preview the first action and the result in the actual vertical feed with its overlays and intended sound state."
+      },
+      "checks": {
+        "delivery": "The action, proof and any essential words each clear the controls on the chosen surface."
+      }
     },
     {
       "id": "long-form-release",

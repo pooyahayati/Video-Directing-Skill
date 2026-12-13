@@ -2,7 +2,7 @@
 name: video-directing
 description: Develop film ideas, screenplays, character and location designs, picture storyboards and shot instructions for a filmmaker's chosen video tool. Use for creative direction, still and motion prompts, tool setup or feedback on supplied footage.
 metadata:
-  version: "0.6.0"
+  version: "0.7.0"
 ---
 
 # Video Directing
@@ -31,6 +31,10 @@ For an open decision use the relevant part of [creative direction and review](re
 6. **Sound, edit and handoff.** Use [sound and edit](references/sound-and-edit.md). For a full plan, deliver one offline production page from the [editable shot records](references/production-record.md), with sequence table, duration to generate, edit and trim times, resource slots, timed JSON and operator prompts. Before delivery, compare board, final operator text, retained action, references and audio for each shot. Resolve discrepancies or mark the affected shot pending. Give the beginner one concrete next action. Offer a [portable project](references/production-record.md#move-or-reopen-a-project) with its editable source. Recheck the visible event and dependent joins whenever the take or trim changes. For an animated preview, supply panel order and hold times for the filmmaker's editor. For focused tasks, follow the requested output.
 
 ## Make technique decisions
+
+For a concrete directing problem follow the [shot decision workflow](references/shot-decisions.md). Search the effect at its intended destination. Separate file handling from art direction. Persist locks even when rephrasing. Assign one primary change, adapt the cue **and its check** to the real materials, then eliminate competing changes. If a technique has a shot pattern, fill its roles before final wording. Check that the artist's example has left no foreign props or movements in the shot.
+
+On pivotal beats record the expected interpretation, change, witness, a neutral question, protected fact and planned reading time in [project review](references/audience-review.md). Trace outgoing and incoming attention across the cut. For a full handoff run the review or perform its checks manually. Include only decisions the operator needs. Keep observations empty unless real aggregate counts were supplied.
 
 Use the destination-specific examples when a card offers them. The same light on a turning face has a particular shadow in one image and a changing pattern in a clip. The offline browser accepts `show butterfly-lighting --target still` and `show butterfly-lighting --target video`. A sound bridge belongs on the edit or sound sheet.
 

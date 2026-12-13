@@ -16,6 +16,14 @@ Keep general language separate from the test set. Try a new English and Persian 
 6. If a change depends on an external tool, check the owning model or interface documentation and record the edition or link in the relevant guide. Keep evergreen film technique separate from time-sensitive controls. Review sources on demand when editing that area. Keep directions and examples original.
 7. Run the checks below. Have a fresh reader try a brief in which the choice helps and one in which it would fail. Verify the proposed direction can be followed and that the check can be applied to the intended artifact. Update the version in the skill header when distributing a new revision.
 
+## Preserve discoverability and test transfer
+
+For each new scene question require a viewer change, alternatives that differ in outcome and separate tests with nearby false positives. Check the first result and the first three, plus any forbidden suggestion. Keep previous wording as regression evidence after tuning. Reserve a fresh set for generalization. Test a file-only request beside a mixed file and directing request. Compare the raw first pass separately from assistant-selected IDs in the compact menu.
+
+For the optional [shot patterns](shot-patterns.json), key each entry by an existing card ID. Supply one eligible target, a cue with simple named roles, a check using at least one of those roles, a plausible failure, one repair and a different eligible alternative. Never interpolate arbitrary expressions. Try two unrelated subjects and no stray demonstration object. The main bank check validates these links. Confirm the full [decision workflow](shot-decisions.md) still works with a general card that lacks a pattern.
+
+Keep model instructions in the original dated profile, including its scope, route, controls, operator steps and official links. Use the Lifecycle heading only for a recovery guide. Run `python scripts/models.py --list` after editing. Keep project examples and any aggregate audience evidence separate from bank definitions.
+
 ## Version 1 book and card
 
 This illustrative book shows the complete data shape. Check the relevant book for an existing technique before adding a card. Save books as UTF-8 JSON, one object per file. Use full English sentences in the five directing fields.

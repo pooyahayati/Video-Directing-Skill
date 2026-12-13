@@ -130,11 +130,13 @@
       "check": "Foreground shifts relative to background as the distance decreases.",
       "checks": {
         "video": "The turn reveals the stamp before the camera closes the distance. Near edges shift against the background and every ray remains visible through the stop.",
-        "board": "The larger face reveals a reaction and the remaining door edge preserves direction."
+        "board": "The larger face reveals a reaction and the remaining door edge preserves direction.",
+        "capture": "At the landing, eyes remain sharp and the move settles before the reaction ends."
       },
       "cues": {
         "video": "Begin at hand height with the cup and the maker in one frame. As the hand finishes its turn, ease forward on the newly exposed stamp. Let the rim widen against the soft background. Stop with every ray of the stamp inside the frame and hold the side-lit impression.",
-        "board": "Keep the child on one eye line. Mark the change from both shoulders and the door to just the face, settling before the blink."
+        "board": "Keep the child on one eye line. Mark the change from both shoulders and the door to just the face, settling before the blink.",
+        "capture": "Walk the move at rehearsal speed. Mark the start, the decision that triggers travel and a final distance that keeps the gesture in frame."
       }
     },
     {

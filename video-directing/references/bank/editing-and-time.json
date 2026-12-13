@@ -24,6 +24,10 @@
       "cues": {
         "board": "Match hand, direction of travel and position of the tool across both panels.",
         "edit": "Join the wide and close views on compatible action phases and confirm the tool stays on the same side of the hands."
+      },
+      "checks": {
+        "board": "The cut preserves which hand bears the weight and where the subject is looking.",
+        "edit": "Play through at speed. Grip, eyeline and direction survive without a repeated or missing action."
       }
     },
     {
@@ -107,7 +111,8 @@
         "edit": "Try omitting the second empty stretch of pavement. Cut from the missed signal to the runner at the gate. Retain the train departure cue."
       },
       "checks": {
-        "edit": "The audience can still say why the runner is late and which obstacle changed the outcome."
+        "edit": "The audience can still say why the runner is late and which obstacle changed the outcome.",
+        "board": "The smallest panel still communicates what changed. The last state is distinct from the opening."
       }
     },
     {
@@ -126,7 +131,8 @@
         "edit": "Hold the dry boat under the leaf until it looks sheltered. Let the next drop enter after the hull settles. Borrow time from the approach if needed."
       },
       "checks": {
-        "edit": "The viewer can register relief before the next threat. End the pause if nothing more could change their expectation."
+        "edit": "The viewer can register relief before the next threat. End the pause if nothing more could change their expectation.",
+        "board": "The two endpoints differ in behavior, light or knowledge. The middle panel explains why the hold matters."
       }
     },
     {
@@ -210,7 +216,13 @@
       "check": "The incoming source is identifiable and the picture cut still has a purpose.",
       "cues": {
         "board": "Panel A still shows the waiting worker. Mark the new speaker's first sound underneath that picture. Panel B reveals the speaker.",
-        "edit": "Start the next speaker's actual reply before the picture changes. Keep the current reaction on screen, then cut to the incoming speaker with their words in sync."
+        "edit": "Start the next speaker's actual reply before the picture changes. Keep the current reaction on screen, then cut to the incoming speaker with their words in sync.",
+        "audio": "Mark the incoming sound entrance before the next picture. Keep the listener audible if their breath is the response."
+      },
+      "checks": {
+        "audio": "The new source is identifiable under the old view and continues without restarting.",
+        "edit": "The incoming cue precedes the picture cut and continues across it once. The reaction survives the trim.",
+        "board": "The sound arrow starts before the first image of its source."
       }
     },
     {
@@ -232,7 +244,13 @@
       "check": "The tail is intelligible and the new shot gains meaning from it.",
       "cues": {
         "board": "Draw the incoming reaction panel and mark the previous speaker's remaining words underneath it.",
-        "edit": "Cut the picture to the listener before the speaker finishes. Continue the existing voice until the phrase resolves."
+        "edit": "Cut the picture to the listener before the speaker finishes. Continue the existing voice until the phrase resolves.",
+        "audio": "Carry the end of the departing line under the arriving room tone. Choose where the new space takes over."
+      },
+      "checks": {
+        "audio": "The outgoing syllable remains clear and the next speaker has space to enter.",
+        "board": "The receiving face is visible during the last consequential word.",
+        "edit": "Speech crosses the cut in the outgoing direction and a new line never masks the ending."
       }
     },
     {
@@ -275,7 +293,13 @@
       "choose_when": "Two takes must appear to form one continuous move.",
       "switch_when": "If speed or texture mismatch exposes the join, use a deliberate visible cut.",
       "direction": "Pass close behind the dark coat in both takes and cut while it fills the frame.",
-      "check": "Frame stepping and normal playback show compatible motion at the join."
+      "check": "Frame stepping and normal playback show compatible motion at the join.",
+      "cues": {
+        "edit": "Cut within a fully covered frame and match the leading edge speed on either side."
+      },
+      "checks": {
+        "edit": "There is no visible flash, edge reversal or unexpected audio restart at the join."
+      }
     },
     {
       "id": "long-take",
@@ -373,7 +397,15 @@
       "choose_when": "An ambient display or looping short should sustain attention across repeats.",
       "switch_when": "If a character undergoes irreversible change, create a narrative return or use a clear ending.",
       "direction": "Start and end on the same empty swing position with matching direction and speed.",
-      "check": "Repeated playback has no visible jump or unexpected audio click."
+      "check": "Repeated playback has no visible jump or unexpected audio click.",
+      "cues": {
+        "edit": "Join matching movement phases. Trim the duplicated pose and bridge any ambience through the join.",
+        "board": "Place the terminal action beside the opening pose and trace the motion vector across the return."
+      },
+      "checks": {
+        "edit": "Watch two repetitions at speed. The cadence and motion direction continue without a doubled contact or click.",
+        "board": "The same landmark, scale and movement phase line up when the board is read twice."
+      }
     },
     {
       "id": "split-screen",

@@ -118,7 +118,17 @@
       "audio_mode": "silent",
       "audio": "سکوت کامل در سراسر این نما.",
       "acceptance": "در برش پیشنهادی شال کاملاً از ستون جداست، باران به نفر چپ می‌رسد و هنوز هیچ قدمی برداشته نشده.",
-      "next": "فقط تصویر دوم را در جایگاه مرجع ظاهر انتخاب کن. اگر ابزار قاب اول می‌خواهد، روش جایگزین را بخوان."
+      "next": "فقط تصویر دوم را در جایگاه مرجع ظاهر انتخاب کن. اگر ابزار قاب اول می‌خواهد، روش جایگزین را بخوان.",
+      "story_beat": {
+        "primary": "reveal-by-occlusion",
+        "expectation": "Who is outside the pool of shelter?",
+        "change": "A second person is waiting in the rain.",
+        "witness": "The amber scarf clears the foreground post before either person steps.",
+        "question": "Who is in the rain at the end of the move?",
+        "guard": "Keep the railing level and both sets of feet planted.",
+        "payoff_s": 2.75,
+        "read_s": 0.65
+      }
     },
     {
       "shot_id": "S02",
@@ -193,7 +203,21 @@
       "audio_mode": "silent",
       "audio": "بدون دیالوگ، موسیقی و افکت. صدای خروجی را خاموش کن.",
       "acceptance": "بدون یادداشت مشخص باشد که صاحب چتر ابتدا آن را پیشنهاد داده و نفر دوم بعد از او حرکت کرده است. جای دست روی میله نپرد.",
-      "next": "تصویر سوم را به ابزار بده. اگر حرکت دو نفر هم‌زمان شد، مکث نفر دوم را بیشتر کن و همان قاب را نگه دار."
+      "next": "تصویر سوم را به ابزار بده. اگر حرکت دو نفر هم‌زمان شد، مکث نفر دوم را بیشتر کن و همان قاب را نگه دار.",
+      "story_beat": {
+        "primary": "blocking",
+        "expectation": "Will the two people stay apart?",
+        "change": "The holder offers shelter and the other person accepts it.",
+        "witness": "The red canopy crosses the gap while the feet below the amber scarf are still.",
+        "question": "What made the two people move closer?",
+        "guard": "Do not reverse the initiative or change the grip.",
+        "payoff_s": 7.75,
+        "read_s": 1
+      },
+      "locks": [
+        "camera",
+        "audio"
+      ]
     }
   ]
 }
