@@ -51,7 +51,26 @@ Create one UTF-8 JSON file in the film's folder. Keep reusable media under that 
 - Each tool entry describes **one model, interface and mode**. Give a label, settings, documentation or user-confirmed evidence (`source`), its accepted slot names, and either discrete `lengths_s` or inclusive `range_s`. Example slots: `{"first_frame":"Start","last_frame":"End"}`. Use separate profiles for incompatible modes. List only the controls confirmed for this project. Replace settings if the user switches tool, then update dependent records.
 - Generated methods are `text-to-video`, `image-to-video`, `first-last`, `reference-to-video`, `video-edit` and `extend`. Record a tool ID, raw duration, planned raw interval, and `direction` with camera, light and contiguous timed beats over the raw take. The complete motion text is built from those fields. Include the opening scene for text-to-video; describe change for image-to-video. Use the actual interface reference tags inside the relevant direction. Add `direction.native_audio` for requested native sound. A tool with `timed_text: true` exports explicit time ranges into its prompt; use chronological prose otherwise and describe an important clock cue in the action when needed. Each beat and its timing remain available in the JSON.
 - `first-last` also needs `endpoint` with `reason` and `at_s` (when the landing must be readable inside the kept raw range). If the landing is earlier than the raw end, direct the hold through the remaining time. Record the actual result after review.
-- Other methods are `footage`, `capture` and `edit`. Give the person a copyable `instruction` for the editor or camera operator. Use an input with role `source` for existing footage. An editor may work from a title card, an audio file or an empty canvas. Omit generation fields on these shots. For a selected take set `take` to a ready asset ID and `source_range_s` to its observed in/out, measured from that file. Keep that range null or absent until observed. A planned raw interval is optional for non-generated work. For a retime explain the mapping in `retime_note`. For overlapping timelines note the transition in the join.
+- Other methods are `footage`, `capture`, `edit` and `animation`. Give the person a copyable `instruction` for the editor or camera operator. Use an input with role `source` for existing footage. An editor may work from a title card, an audio file or an empty canvas. Omit generation fields on these shots. For a selected take set `take` to a ready asset ID and `source_range_s` to its observed in/out, measured from that file. Keep that range null or absent until observed. A planned raw interval is optional for non-generated work. For a retime explain the mapping in `retime_note`. For overlapping timelines note the transition in the join.
+- For a locally animated shot include an editable `performance` object. Use seconds on the finished timeline for `cue_s`. Give the trigger and its distinct observable response. Keep the instruction executable in the chosen scene. Supply the actual source files as project assets. An asset link does not automatically package transitive dependencies. Include external assets explicitly and verify them after extraction.
+
+```json
+{
+  "method": "animation",
+  "instruction": "Raise the hull on the crest, then tilt the mast as the stern settles.",
+  "performance": {
+    "engine": "Local canvas composition",
+    "subject": "Hull and mast",
+    "trigger": "The crest passes under the bow",
+    "response": "The stern rises a moment later and the mast tips forward",
+    "camera": "Track at the waterline with space ahead",
+    "light": "Let a warm glint travel across the sail",
+    "cue_s": 1.5
+  }
+}
+```
+
+This fragment belongs inside a complete shot covering 1.5 s. A planned performance does not establish a rendered take. Inspect, bind and [assemble the movie](local-production.md#direct-cut-interchange) separately.
 - `join` records the incoming transition or the first shot's editorial context: `kind` is `cut`, `match-action`, `same-view`, or `independent`, and `note` explains what the viewer sees. For a linked join include the earlier shot ID as `from`. For a generated same-view continuation assign the derived asset to the start slot (or the trimmed source video to extension). A different camera angle uses its own opening or reference and a named phase/eyeline match. Keep a loop's final target and its intended use in the endpoint reason.
 - Use bank IDs that exist in the installed catalog. Use `technique_reason` to tell the beginner why the selected camera, light or editorial choice draws attention to this shot's event. Translate it into visible behavior in the prompt or operator instruction.
 - Additional supported modes are `last-frame` for an end-only input and `keyframes` for a supported ordered sequence. Assign each ordered image to the `keyframe` slot. Add `at_s` on an input only when the interface accepts that time. A required last-frame slot still needs its endpoint reason. Record the selected mode's actual image count, order and transition limits in its settings.

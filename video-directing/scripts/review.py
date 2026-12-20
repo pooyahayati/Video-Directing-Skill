@@ -46,7 +46,10 @@ def observations(path, revision, shots):
 def route(packet):
     tool = packet.get("tool_profile")
     if not tool:
-        return {"method": packet["method"], "operator": packet["operator_text"]}
+        result = {"method": packet["method"], "operator": packet["operator_text"]}
+        if packet["method"] == "animation":
+            result["performance"] = packet["performance"]
+        return result
     binding = tool.get("binding")
     guide = profile(binding["profile"]) if binding else None
     status = "operator-confirmed settings" if guide else "check current version, interface and mode"

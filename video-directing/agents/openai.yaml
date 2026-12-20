@@ -1,4 +1,4 @@
 interface:
   display_name: "Video Directing"
-  short_description: "Plan stories, design frames and direct each shot"
-  default_prompt: "Use $video-directing to turn my idea and references into a visual storyboard and shot instructions for my video tool."
+  short_description: "Plan shots, analyze reference films or render video"
+  default_prompt: "Use $video-directing to develop my idea or reference into an original film. Check whether I need a finished video or a shot plan for my tool."

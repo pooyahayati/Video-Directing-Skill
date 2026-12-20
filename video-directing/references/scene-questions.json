@@ -885,5 +885,50 @@
       "seamless-loop": "Choose two matching phases within the existing take. Test the return in repeated playback.",
       "match-cut": "Match a shape or direction across the end if the original moment cannot repeat."
     }
+  },
+  {
+    "question": "How can I make something happen inside the frame instead of panning across slides?",
+    "prefer": "video",
+    "signals": [["no slideshow", "no slide show", "not a slideshow", "not a slide show", "avoid a slideshow", "no slides", "looks like a slideshow", "no ken burns", "without a slideshow", "اسلایدی نباشه", "اسلایدی نشه", "اسلایدی نمیخوام", "اسلایدی نمی خوام", "نه اسلایدی", "اسلایدی نباشد", "اسلاید شو نمی خوام", "نه فقط متحرک سازی اسلایدی", "پاورپوینتی نباشه"]],
+    "choices": {
+      "keyframe-animation": "Choose a visible action with anticipation, a decisive contact and a different end state. Test with the camera fixed.",
+      "procedural-animation": "When a single cause affects many parts, delay their responses by distance and preserve the anchor."
+    }
+  },
+  {
+    "question": "How do several objects respond to one moving cause?",
+    "prefer": "video",
+    "signals": [["one after another", "in sequence", "stagger", "staggered", "passing through", "travels across", "از یک طرف", "به ترتیب", "پشت سر هم", "یکی یکی", "با تأخیر", "با تاخیر"], ["react", "wave", "lights", "ripple", "dominoes", "movement", "respond", "چراغ", "موج", "دومینو", "واکنش", "حرکت", "روشن"]],
+    "choices": {
+      "procedural-animation": "Compute when the disturbance reaches each item. Let near and far elements respond at different times.",
+      "keyframe-animation": "For a short chain, mark each impact frame and delay the next reaction until actual contact."
+    }
+  },
+  {
+    "question": "How do I keep a joint attached as a drawn character moves?",
+    "prefer": "video",
+    "signals": [["elbow", "joint", "wing", "hinge", "puppet", "arm", "مفصل", "بال", "لولا", "دست", "آرنج", "عروسک"], ["pivot", "flap", "bend", "fold", "bending", "flapping", "attached", "pivoting", "خم", "بچرخد", "بال زدن", "بال بزنه", "بال زدنش", "باز و بسته", "جدا نشه"]],
+    "choices": {
+      "2d-rigged-animation": "Pin the joint to its parent, drive the main rotation and let a smaller part lag.",
+      "3d-animation": "When a turn exposes the far side, use a supported volume and a joint in depth."
+    }
+  },
+  {
+    "question": "How should cloth catch the wind?",
+    "prefer": "video",
+    "signals": [["fabric", "cloth", "sail", "cape", "flag", "curtain", "scarf", "پارچه", "پرچم", "بادبان", "پرده", "روسری"], ["billow", "fold", "gust", "flutter", "wave", "wind", "ripples", "fluttering", "باد", "چین", "تکان", "جنبیدن", "موج"]],
+    "choices": {
+      "cloth-simulation": "Hold the fastenings and let the gust travel toward the free edge.",
+      "keyframe-animation": "For a graphic effect with a precise stop, draw a few controlled silhouettes around the fixed point."
+    }
+  },
+  {
+    "question": "How does a wake or splash follow contact with water?",
+    "prefer": "video",
+    "signals": [["water", "liquid", "sea", "ocean", "stream", "pour", "waves", "wave", "آب", "مایع", "دریا", "موج"], ["wake", "splash", "splashes", "collision", "hits", "hit", "impact", "hull", "ripples", "boat", "splashing", "برخورد", "پاشش", "بپاشه", "بپاشد", "پشت قایق", "بدنه قایق", "قطره"]],
+    "choices": {
+      "fluid-simulation": "Let the water reach the object first, separate around its outline, then trail and settle.",
+      "procedural-animation": "For a stylized sea, drive the hull and spray from the same traveling wave and vary the lifetime of the droplets."
+    }
   }
 ]

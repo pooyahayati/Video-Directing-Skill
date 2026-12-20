@@ -12,7 +12,7 @@
     "video",
     "edit"
   ],
-  "guide": "Choose a process separately from the rendered look. Describe what moves, what stays registered, how the material bears weight and how frames are timed. Mark an AI emulation as an emulation if the user cares how the work was made. Set exact typography, data values and logos from authoritative assets.",
+  "guide": "Choose a process separately from the rendered look. Describe what moves, what stays registered, how the material bears weight and how frames are timed. Mark an AI emulation as an emulation if the user cares how the work was made. For a locally authored movie test one event at real speed. Scrub across the cause, contact, response and settle with the camera held. If only the frame moves, restage the subject or reveal actual depth. Set exact typography, data values and logos from authoritative assets.",
   "cards": [
     {
       "id": "2d-animation",
@@ -157,6 +157,7 @@
       "check": "The joint chain preserves form and the pose stays recognizable.",
       "cues": {
         "still": "The character's elbow and hand lie on a clean articulated silhouette ready to grasp the handle.",
+        "board": "Mark parent and pivot on the wing, its folded pose and the extension at the stroke.",
         "video": "Bend the arm through the established joints, ending on contact without stretching the hand off model."
       },
       "targets": [
@@ -168,6 +169,7 @@
       ],
       "checks": {
         "still": "The posed elbow bends coherently and the hand can plausibly reach the handle.",
+        "board": "The joint stays attached as the silhouette changes.",
         "video": "Watch the joints through the full bend and return. The deformation remains attached to the same body part."
       }
     },
@@ -185,6 +187,7 @@
       "check": "Silhouette, scale and moving joints stay coherent in changing views.",
       "cues": {
         "still": "A solid character is lit from one side, with its feet grounded and a clear separation between hand and latch.",
+        "board": "Draw the near edge before the move and mark which verified surface becomes visible at the far angle.",
         "video": "Animate a weight shift from the rear foot forward, then let the hand meet the latch with coherent volume."
       },
       "targets": [
@@ -196,6 +199,7 @@
       ],
       "checks": {
         "still": "The feet contact the ground and the gap between hand and latch remains visible.",
+        "board": "The new view has evidence for the revealed surface.",
         "video": "The object keeps its volume through rotation. Contact, shadows and the final settle agree with the ground plane."
       }
     },
@@ -258,9 +262,11 @@
       "direction": "Let the paper strips bend more near the gust source and settle at slightly different times.",
       "check": "Variation follows a common cause without identical looping.",
       "checks": {
+        "board": "An earlier element has begun to recover while a later element starts moving.",
         "video": "Repeated elements follow the intended rule with coherent variation as the triggering event moves through them."
       },
       "cues": {
+        "board": "Mark three moments as the disturbance passes from the first element to the last.",
         "video": "Let each row of paper tabs rise when the travelling ball reaches it, then return after it passes."
       }
     },
@@ -797,9 +803,11 @@
       "direction": "Pour a narrow stream into a tilted clear cup. Let the pool rise against its lower rim before a small overflow.",
       "check": "Liquid stays inside the cup until it reaches the rim. The overflow follows the tilt and continues across adjacent frames.",
       "checks": {
+        "board": "No droplet precedes impact and the wake follows the direction of travel.",
         "video": "Check the boundary at impact and the following flow. The liquid moves away from contact and respects the vessel."
       },
       "cues": {
+        "board": "Draw the contact line before placing spray and the trailing wake.",
         "video": "Pour the stream against the inside wall of the cup, let the surface rise and settle after the pour stops."
       }
     },
@@ -815,9 +823,11 @@
       "direction": "Pin the flag only at the two ties on its left edge. One gust lifts the free corner, sends a fold back along the fabric, then subsides.",
       "check": "The tied points stay fixed, folds travel coherently and fabric does not pass through its support.",
       "checks": {
+        "board": "The seam stays registered across the changing outlines.",
         "video": "The attachment points stay put while folds travel away from the impulse and lose energy."
       },
       "cues": {
+        "board": "Mark the fixed seam, first tension line, delayed movement at the hem and settled shape.",
         "video": "Pull the near corner of the cloth once and let the folds pass across the table toward the free edge."
       }
     },
