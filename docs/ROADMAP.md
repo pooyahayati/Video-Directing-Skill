@@ -1,6 +1,6 @@
 # Development roadmap
 
-Version 0.7.0 helps directors choose a technique for a scene, apply it to a shot and review the sequence against viewer observations. The next production test follows a first-time filmmaker and their returned footage through the edit. [Release 0.7.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.7.0) · [Project guide](PROJECT.md)
+Version 0.8.0 helps directors study reference footage, stage real movement and deliver a local film or an external handoff. The next production test follows a first-time filmmaker and their returned footage through the edit. [Release 0.8.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.8.0) · [Project guide](PROJECT.md)
 
 Use the [creative review](../video-directing/references/creative-review.md) at the existing decision points. Compare two first events, test the rhythm of the middle, follow the eye across cuts, connect the look across the sequence, stage one difficult action two ways, search by audience problem and compare the selected action with the operator text. The [opening comparison](../examples/production-methods/fiction/openings.html) uses the same middle and ending. For a fair test give each new reader just one entrance first.
 
@@ -29,11 +29,13 @@ For the next review, bring actual selected takes, a project record that survives
 
 The 0.7.0 bank keeps the 615 existing IDs. Its 100 question groups point directly to 145 distinct cards across the 25 books. A menu can surface the other eligible IDs by destination when a question has no useful phrase match. A match does not establish that a shot works.
 
+Version 0.8.0 expands this to 105 question groups, 150 directly linked cards and 23 shot patterns. Test the animated subject with the camera stabilized and inspect the timing of the response. The table below counts dedicated examples in this release.
+
 | Destination | Eligible cards | Dedicated cue | Dedicated cue and check |
 | --- | ---: | ---: | ---: |
 | Brief | 227 | 17 | 12 |
 | Screenplay | 249 | 38 | 28 |
-| Storyboard | 467 | 74 | 62 |
+| Storyboard | 467 | 79 | 67 |
 | Still image | 311 | 311 | 311 |
 | Video | 364 | 364 | 364 |
 | Capture | 196 | 8 | 7 |

@@ -20,7 +20,7 @@ EDITOR_ROLES = {"source", "board", "check", "post"}
 SLOTS = {"first_frame", "last_frame", "image_reference", "video_reference", "audio_reference", "video_input", "keyframe"}
 REFERENCES = {"image_reference", "video_reference", "audio_reference"}
 GENERATED = {"text-to-video", "image-to-video", "first-last", "last-frame", "keyframes", "reference-to-video", "video-edit", "extend"}
-LOCAL = {"footage", "capture", "edit"}
+LOCAL = {"footage", "capture", "edit", "animation"}
 
 
 def mapping(value, name):
@@ -183,7 +183,8 @@ def shot_packet(shot, tools, assets, previous, delivery, techniques):
     missing = set(ids) - techniques.keys()
     if missing:
         raise ValueError("unknown bank technique: " + ", ".join(sorted(missing)))
-    camera = mapping(shot["direction"], "direction").get("camera", "") if shot.get("direction") else ""
+    field = "performance" if method == "animation" else "direction"
+    camera = mapping(shot.get(field), field).get("camera", "") if shot.get(field) else ""
     check_choices(shot, scene_words(camera) if isinstance(camera, str) else "", edit)
     if "story_beat" in shot:
         beat = mapping(shot["story_beat"], "story_beat")
@@ -206,6 +207,17 @@ def shot_packet(shot, tools, assets, previous, delivery, techniques):
     prior = join.get("from")
     if (prior is not None or kind in {"match-action", "same-view"}) and prior not in previous:
         raise ValueError("the join needs a preceding shot")
+    if method == "animation":
+        motion = mapping(shot.get("performance"), "performance")
+        for field in ("engine", "subject", "trigger", "response", "camera", "light"):
+            words(motion, field)
+        if words(motion, "trigger").casefold() == words(motion, "response").casefold():
+            raise ValueError("name the visible response to the trigger")
+        cue = motion.get("cue_s")
+        if not number(cue) or not edit[0] <= cue < edit[1]:
+            raise ValueError("place the performance cue inside the final shot")
+    elif "performance" in shot:
+        raise ValueError("performance belongs to an animation shot")
     gen = method in GENERATED
     if gen and not any("video" in techniques[key].targets for key in ids):
         raise ValueError("include a video technique for the motion direction. Keep sound and edit choices alongside it")
@@ -213,7 +225,7 @@ def shot_packet(shot, tools, assets, previous, delivery, techniques):
     raw = shot.get("generation_duration_s")
     slots = validate_tool(tool, raw) if gen else {}
     if not gen and any(shot.get(f) is not None for f in ("tool", "generation_duration_s", "direction")):
-        raise ValueError("real footage, capture and edit take operator instructions")
+        raise ValueError("local shots take instructions without generator settings")
     planned = shot.get("planned_source_range_s")
     actual = shot.get("source_range_s")
     take = shot.get("take")

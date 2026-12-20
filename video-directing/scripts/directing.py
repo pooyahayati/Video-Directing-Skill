@@ -10,7 +10,8 @@ truck-or-slide tracking-shot orbit-shot crane-shot dolly-zoom whip-pan""".split(
 SCORE = frozenset({"audio-ducking", "music-spotting", "cut-to-the-beat", "music-led-structure"})
 SOUND = SCORE | {"j-cut", "l-cut", "ambience", "sound-perspective", "foley", "room-tone",
                  "production-sound", "sound-design", "voice-over", "dubbing", "lip-sync", "spatial-audio"}
-EXCLUDES = {"camera": TRAVEL, "focus": {"rack-focus", "dolly-zoom"}, "music": SCORE, "audio": SOUND}
+EXCLUDES = {"camera": TRAVEL, "focus": {"rack-focus", "dolly-zoom"}, "music": SCORE, "audio": SOUND,
+            "no_slideshow": {"ken-burns-effect"}}
 # Positive locks, not isolated words such as "still", "silent character" or "focus".
 SEARCH_EXCLUDES = {**EXCLUDES, "no_audio_lead": {"j-cut"}, "simultaneous_views": {"cross-cutting"},
                    "shared_frame": {"split-screen", "picture-in-picture"}, "incoming_sound": {"l-cut"},
@@ -27,6 +28,10 @@ def locks_in(words):
     result = {k for k, pattern in LOCKS.items() if re.search(r"\b(?:" + pattern + r")\b", words)}
     if re.search(r"\b(?:no camera (?:or|and) focus (?:movement|change)|دوربین و فوکوس ثابت)\b", words):
         result.update(("camera", "focus"))
+    if re.search(r"\b(?:no (?:slides|slide ?show|ken burns)|(?:not a|without a|avoid a|looks like a) slide ?show|"
+                 r"اسلایدی (?:نباشه|نشه|نباشد|نمی ?خوام)|نه (?:فقط متحرک سازی )?اسلایدی|"
+                 r"اسلاید شو نمی خوام|پاورپوینتی نباشه)\b", words):
+        result.add("no_slideshow")
     # Do not let a negated incoming sound become a J-cut recommendation.
     if re.search(r"\b(?:do not|don t|without|must not|mustn t|never|نباید|نمی خوام)\b.{0,65}"
                  r"\b(?:ahead|early|before|زودتر|پیش از|قبل از)\b", words):
@@ -78,7 +83,7 @@ def check_choices(shot, camera, cut):
             raise ValueError("place each technique range inside the final shot")
     locks = shot.get("locks", [])
     if not isinstance(locks, list) or any(not isinstance(x, str) or x not in EXCLUDES for x in locks):
-        raise ValueError("locks accepts camera, focus, music and audio")
+        raise ValueError("locks accepts camera, focus, music, audio and no_slideshow")
     conflicts = excluded(locks) & set(ids)
     if conflicts:
         raise ValueError("technique conflicts with approved lock: " + ", ".join(sorted(conflicts)))

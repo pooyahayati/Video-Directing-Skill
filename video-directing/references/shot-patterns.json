@@ -144,6 +144,46 @@
       "check": "The eye returns to {subject} and {protected_color} survives the change.",
       "failure": "A brighter prop steals attention.",
       "repair": "Mute competing patches before intensifying the accent."
+    },
+    "procedural-animation": {
+      "target": "video",
+      "alternative": "keyframe-animation",
+      "cue": "As {trigger} moves through {subjects}, let the nearest respond first. Vary {property} with distance from {anchor}. End at {settle}.",
+      "check": "The response travels across {subjects} and {anchor} stays registered.",
+      "failure": "The same loop starts everywhere or the whole frame rocks.",
+      "repair": "Delay each local response from the arrival of the trigger. Cache a repeatable result."
+    },
+    "2d-rigged-animation": {
+      "target": "video",
+      "alternative": "hand-drawn-animation",
+      "cue": "Plant {anchor}. Turn {joint} to carry {part} toward {contact}. Let {secondary} catch up after contact.",
+      "check": "{part} meets {contact} while {anchor} stays planted.",
+      "failure": "A pinned limb stretches or slips.",
+      "repair": "Adjust the pivot, redraw the hidden side and test the contact three frames in a row."
+    },
+    "3d-animation": {
+      "target": "video",
+      "alternative": "orbit-shot",
+      "cue": "Build {volume} from {reference}. Place {occluder} in front. Move {camera} until {feature} appears around the edge.",
+      "check": "{feature} becomes visible at the edge of {occluder} while {volume} keeps its proportions.",
+      "failure": "A painted face stretches or a hidden surface is guessed.",
+      "repair": "Obtain the missing view or restrict the arc to documented surfaces."
+    },
+    "cloth-simulation": {
+      "target": "video",
+      "alternative": "keyframe-animation",
+      "cue": "Hold {attachment}. As {force} arrives at {surface}, let folds cross toward {edge}. Settle after {stop}.",
+      "check": "{attachment} stays fixed and {edge} reacts after the force reaches {surface}.",
+      "failure": "The whole cloth translates as a rigid panel or stretches at the pin.",
+      "repair": "Lock the anchor, reduce stretch and move the free edge later."
+    },
+    "fluid-simulation": {
+      "target": "video",
+      "alternative": "procedural-animation",
+      "cue": "Drive {flow} from {source} toward {obstacle}. Show a deflection at {contact}, then let {wake} decay.",
+      "check": "{flow} diverts around {obstacle} and {wake} trails the impact at {contact}.",
+      "failure": "Liquid passes through the object or starts splashing before contact.",
+      "repair": "Align the collision surface and time the secondary spray from the first impact."
     }
   }
 }

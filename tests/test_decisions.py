@@ -29,6 +29,25 @@ class Decisions(unittest.TestCase):
         return [e.card["id"] for e, _ in
                 bank.search_rows(query, self.cards, self.questions, {}, target)][:3]
 
+    def test_scene_motion_with_and_without_slide_constraint(self):
+        for phrase in ("I have one photo but no slideshow", "فقط یک عکس دارم و اسلایدی نباشه"):
+            self.assertNotIn("ken-burns-effect", self.results(phrase, "edit"))
+            self.assertIn("keyframe-animation", self.results(phrase, "video"))
+        for phrase, target in [
+            ("How can the flag flutter in a gust?", "cloth-simulation"),
+            ("باد روی بادبان چه اثری دارد؟", "cloth-simulation"),
+            ("How can the water splash against the boat?", "fluid-simulation"),
+            ("پاشش آب بعد از برخورد با سنگ", "fluid-simulation"),
+            ("The puppet needs to bend at the elbow", "2d-rigged-animation"),
+            ("بال پروانه باز و بسته بشه", "2d-rigged-animation"),
+            ("The lights react one after another", "procedural-animation"),
+            ("چراغ‌ها یکی یکی روشن بشن", "procedural-animation"),
+        ]:
+            with self.subTest(phrase=phrase):
+                self.assertEqual(self.results(phrase, "video")[0], target)
+        self.assertNotIn("cloth-simulation", self.results("how to upload the flag image", "video"))
+        self.assertIn("ken-burns-effect", self.results("animate one photo", "edit"))
+
     def test_art_after_file_operation_and_unrelated_questions(self):
         for phrase in ("After uploading this picture, glare on the label hides the name",
                        "بعد از آپلود عکس بازتاب روی بطری نمی ذاره نوشته رو ببینیم"):

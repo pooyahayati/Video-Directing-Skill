@@ -1,10 +1,14 @@
 # Video Directing project guide
 
-Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. Version 0.7.0 includes the installable skill and two separate downloads with offline examples. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.7.0) · [Quick start](../README.md#get-started)
+Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. Version 0.8.0 includes the installable skill and two separate downloads with offline examples. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.8.0) · [Quick start](../README.md#get-started)
+
+## Produce a local movie
+
+Version 0.8.0 supports an [agent-built film](../video-directing/references/local-production.md) and a [timed reference analysis](../video-directing/references/reference-video.md). The director owns the creative decisions and reviewed cut. The [companion library 0.5.0](https://github.com/pooyahayati/Video-Library-Skills/releases/tag/v0.5.0) checks prerequisites and supports sampling, direct assembly and technical inspection. An agent needs actual file and execution access.
 
 ## From a scene question to a shot decision
 
-Version 0.7.0 adds [scene decisions](../video-directing/references/shot-decisions.md) and [audience review](../video-directing/references/audience-review.md). All tools below work offline with the Python standard library. The operator confirms the interface and runs their own video model.
+Try [scene decisions](../video-directing/references/shot-decisions.md) and [audience review](../video-directing/references/audience-review.md). All tools below work offline with the Python standard library. For an external handoff, the operator confirms the interface and runs the chosen video model.
 
 ```text
 python video-directing/scripts/bank.py search "I want to hear the next room before I see it" --target edit --limit 3 --json

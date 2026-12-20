@@ -54,6 +54,15 @@ LABELS = {
     "keyframes": ("Guided keyframes", "هدایت با قاب‌های کلیدی"), "reference-to-video": ("Generate with references", "تولید با مرجع"),
     "video-edit": ("Transform a source clip", "تغییر برداشت موجود"), "extend": ("Extend a clip", "ادامهٔ برداشت"),
     "footage": ("Use existing footage", "استفاده از ویدیوی موجود"), "capture": ("Record a pickup", "ضبط نمای تکمیلی"),
+    "animation": ("Animate a scene", "پویانمایی صحنه"),
+    "motion_instruction": ("Build and render", "ساخت و رندر"),
+    "engine": ("Engine", "موتور"),
+    "subject": ("Moving subject", "سوژهٔ متحرک"),
+    "trigger": ("Trigger", "محرک"),
+    "response": ("Visible response", "واکنش دیدنی"),
+    "cue_s": ("Moment in the cut", "لحظه در تدوین"),
+    "camera_move": ("Camera", "دوربین"),
+    "light_change": ("Light", "نور"),
     "edit_method": ("Edit or composite", "تدوین یا ترکیب تصویر"), "seconds": ("seconds", "ثانیه"),
 }
 
@@ -159,6 +168,13 @@ def render(plan, packets, root, output_dir, source=None):
             requests = " · ".join(escape(item["request"]) for item in missing)
             content.append('<div class="info pending">' + note("waiting", requests) + '</div>')
         text_label = "instruction"
+        if shot["method"] == "animation":
+            text_label = "motion_instruction"
+            motion = shot["performance"]
+            for field in ("engine", "subject", "trigger", "response", "camera", "light"):
+                key = {"camera": "camera_move", "light": "light_change"}.get(field, field)
+                content.append(note(key, escape(motion[field])))
+            content.append(note("cue_s", num(motion["cue_s"]) + " " + label("seconds")))
         if tool:
             text_label = "draft_prompt" if missing else "prompt"
             content.append(note("settings", f'<bdi>{escape(tool["label"])}</bdi> · {escape(tool["settings"])}'))
