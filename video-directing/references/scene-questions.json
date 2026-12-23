@@ -930,5 +930,636 @@
       "fluid-simulation": "Let the water reach the object first, separate around its outline, then trail and settle.",
       "procedural-animation": "For a stylized sea, drive the hull and spray from the same traveling wave and vary the lifetime of the droplets."
     }
+  },
+  {
+    "question": "Why do the hooves slide during the gallop?",
+    "signals": [
+      [
+        "horse",
+        "hooves",
+        "hoof",
+        "gallop",
+        "اسب",
+        "سم",
+        "سم‌ها"
+      ],
+      [
+        "slide",
+        "sliding",
+        "skating",
+        "slip",
+        "gallop",
+        "galloping",
+        "float",
+        "تاخت",
+        "می‌لغزه",
+        "لیز",
+        "سر میخوره",
+        "مصنوعی",
+        "معلق"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "gallop-flight": "Select a lead from a side-on gallop. Mark each hoof's strike and release, the last forelimb leaving and the next hind contact. Solve forward travel from stride length and period. Place sound from observed strikes.",
+      "planted-foot": "Mark heel strike, weight acceptance, roll and toe-off. Move the pelvis through a reachable arc before changing feet.",
+      "impact-wake": "Mark the first touching frame. Displace material from that patch along the outgoing force. Keep the mark in world space as the camera passes."
+    }
+  },
+  {
+    "question": "Why does the rider bounce like a statue?",
+    "signals": [
+      [
+        "rider",
+        "saddle",
+        "سوار",
+        "سوارکار",
+        "زین"
+      ],
+      [
+        "bounces",
+        "bounce",
+        "stiff",
+        "rigid",
+        "glued",
+        "statue",
+        "خشک",
+        "مصنوعی",
+        "می‌پرد",
+        "بالا پایین"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "rider-counterbalance": "Follow pelvis and stirrups from the mount. Flex knees through rise and fall, delay the shoulders slightly, stabilize gaze and solve each hand against its task.",
+      "protective-reflex": "Establish the valued object, lock its grip and reserve one free action. Fold the torso between it and the threat while preserving sight of the escape.",
+      "secondary-drag": "Anchor the fastening. Send the bend outward with decreasing energy. Keep wind consistent across loose objects and clear the protected object."
+    }
+  },
+  {
+    "question": "How do I stop the running feet sliding?",
+    "signals": [
+      [
+        "foot",
+        "feet",
+        "paws",
+        "boots",
+        "پا",
+        "پاها",
+        "کفش"
+      ],
+      [
+        "slide",
+        "sliding",
+        "skate",
+        "slip",
+        "سر میخوره",
+        "لیز",
+        "سُر",
+        "می‌لغزد"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "planted-foot": "Mark heel strike, weight acceptance, roll and toe-off. Move the pelvis through a reachable arc before changing feet.",
+      "landing-compression": "Lower the center before launch, keep the flight arc smooth, meet the surface with the leading contact and absorb the remaining travel before rising."
+    }
+  },
+  {
+    "question": "How do I make the landing feel heavy?",
+    "signals": [
+      [
+        "jump",
+        "landing",
+        "lands",
+        "پرش",
+        "فرود"
+      ],
+      [
+        "floaty",
+        "heavy",
+        "weight",
+        "weightless",
+        "وزن",
+        "سنگین",
+        "سبک",
+        "مصنوعی"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "landing-compression": "Lower the center before launch, keep the flight arc smooth, meet the surface with the leading contact and absorb the remaining travel before rising.",
+      "impact-wake": "Mark the first touching frame. Displace material from that patch along the outgoing force. Keep the mark in world space as the camera passes."
+    }
+  },
+  {
+    "question": "Why do the wolves run in sync?",
+    "signals": [
+      [
+        "pack",
+        "wolves",
+        "hounds",
+        "herd",
+        "گرگ",
+        "گرگ‌ها",
+        "گله"
+      ],
+      [
+        "sync",
+        "together",
+        "identical",
+        "merge",
+        "same",
+        "یکسان",
+        "هماهنگ",
+        "شبیه هم",
+        "همزمان"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "pack-interception": "Give each pursuer a lane, distinct landmark and crossing time. Let one cut the corner while the others follow through, with individual paw phases and clear exits.",
+      "occlusion-reacquire": "Record entry side, speed, outline and the far edge. Predict the exit from the hidden distance, then preserve costume and grip through the pass."
+    }
+  },
+  {
+    "question": "How should a cape follow a turn?",
+    "signals": [
+      [
+        "cape",
+        "scarf",
+        "hem",
+        "شنل",
+        "شال"
+      ],
+      [
+        "turn",
+        "follow",
+        "moves",
+        "drag",
+        "wind",
+        "چرخش",
+        "باد",
+        "حرکت",
+        "خشک"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "secondary-drag": "Anchor the fastening. Send the bend outward with decreasing energy. Keep wind consistent across loose objects and clear the protected object.",
+      "rider-counterbalance": "Follow pelvis and stirrups from the mount. Flex knees through rise and fall, delay the shoulders slightly, stabilize gaze and solve each hand against its task."
+    }
+  },
+  {
+    "question": "Why does the bird flap mechanically?",
+    "signals": [
+      [
+        "bird",
+        "wings",
+        "پرنده",
+        "بال"
+      ],
+      [
+        "flight",
+        "glide",
+        "flap",
+        "flying",
+        "پرواز",
+        "مکانیکی",
+        "بال زدن"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "wing-load": "Choose a species reference. Open the wing on the driving stroke, recover it with a narrower outline and carry the torso's path across the transition.",
+      "secondary-drag": "Anchor the fastening. Send the bend outward with decreasing energy. Keep wind consistent across loose objects and clear the protected object."
+    }
+  },
+  {
+    "question": "How do I show recognition before the head turns?",
+    "signals": [
+      [
+        "eyes",
+        "glance",
+        "gaze",
+        "head",
+        "نگاه",
+        "چشم",
+        "سر"
+      ],
+      [
+        "turn",
+        "turns",
+        "first",
+        "react",
+        "reaction",
+        "before",
+        "واکنش",
+        "اول",
+        "برگرداند",
+        "برمیگرده",
+        "قبل"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "gaze-before-turn": "Establish the current task. At the cue, redirect eyes to one set mark, delay the chin, then decide whether the torso follows. Hold the destination.",
+      "listening-turn": "Keep the speaker's axis. Delay the listener's shift until the decisive word. Break a shared routine to show who understood first."
+    }
+  },
+  {
+    "question": "How can the actor hide grief silently?",
+    "signals": [
+      [
+        "actor",
+        "actress",
+        "listener",
+        "character",
+        "بازیگر",
+        "شخصیت",
+        "دختر",
+        "پسر"
+      ],
+      [
+        "grief",
+        "sadness",
+        "hold back",
+        "hide emotion",
+        "fake",
+        "wooden",
+        "بغض",
+        "غم",
+        "احساس",
+        "مصنوعی"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "withheld-response": "Give the character a task with a clear finish. Interrupt it at the news, hold a near completion and let the next action betray the decision.",
+      "breath-release": "Place a single held breath before the choice. Ease a tense grip during the exhale, then make the irreversible move.",
+      "listening-turn": "Keep the speaker's axis. Delay the listener's shift until the decisive word. Break a shared routine to show who understood first."
+    }
+  },
+  {
+    "question": "How can a character shield a valued prop?",
+    "signals": [
+      [
+        "shield",
+        "protect",
+        "guards",
+        "محافظت",
+        "حفاظت"
+      ],
+      [
+        "hands",
+        "object",
+        "parcel",
+        "fruit",
+        "شیء",
+        "دست",
+        "انار"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "protective-reflex": "Establish the valued object, lock its grip and reserve one free action. Fold the torso between it and the threat while preserving sight of the escape.",
+      "gaze-before-turn": "Establish the current task. At the cue, redirect eyes to one set mark, delay the chin, then decide whether the torso follows. Hold the destination."
+    }
+  },
+  {
+    "question": "How do I rise from the ground to reveal the chase?",
+    "signals": [
+      [
+        "rise",
+        "rises",
+        "low",
+        "ground",
+        "زمین",
+        "پایین",
+        "بالا بیاد"
+      ],
+      [
+        "pursuit",
+        "chase",
+        "reveal",
+        "تعقیب",
+        "آشکار",
+        "نمایان"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "low-rise-reveal": "Match travel near the ground. Rise after one clear strike, bend away from the lead and settle where silhouettes separate. Keep the horizon stable.",
+      "pursuit-lag": "Choose two position markers. Let the runner gain frame space on push-off, catch up under control and leave room for the next turn."
+    }
+  },
+  {
+    "question": "Why does the chase look like a moving background?",
+    "signals": [
+      [
+        "chase",
+        "pursuit",
+        "tracking",
+        "تعقیب",
+        "دوربین"
+      ],
+      [
+        "lag",
+        "background",
+        "acceleration",
+        "speed",
+        "شتاب",
+        "سرعت",
+        "پس زمینه"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "pursuit-lag": "Choose two position markers. Let the runner gain frame space on push-off, catch up under control and leave room for the next turn.",
+      "low-rise-reveal": "Match travel near the ground. Rise after one clear strike, bend away from the lead and settle where silhouettes separate. Keep the horizon stable."
+    }
+  },
+  {
+    "question": "How can the camera stop on the hallmark?",
+    "signals": [
+      [
+        "camera",
+        "lens",
+        "دوربین"
+      ],
+      [
+        "settle",
+        "stop",
+        "brake",
+        "بایستد",
+        "توقف",
+        "مکث"
+      ],
+      [
+        "detail",
+        "hallmark",
+        "label",
+        "حکاکی",
+        "نوشته",
+        "نگین"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "brake-on-detail": "Mark the last readable scale, ease velocity to zero before the event, hold through the change and cut only after recognition.",
+      "matched-target-frame": "Choose the clearest decisive moment. Apply a single verified angle to its silhouette. Match crop, hand, lens perspective, light side, scale and occluding edge."
+    }
+  },
+  {
+    "question": "How do I rehearse without making final characters?",
+    "signals": [
+      [
+        "previs",
+        "blockout",
+        "stand-in",
+        "proxy",
+        "مدل ساده",
+        "پیش نمایش"
+      ],
+      [
+        "motion",
+        "camera",
+        "blocking",
+        "3d",
+        "movement",
+        "حرکت",
+        "سه بعدی",
+        "دوربین"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "articulated-blockout": "Build primitive articulated shapes at plausible scale. Assign one flat color per subject and distinct prop silhouettes. Lock camera, floor and timing. Review at speed without hair, face, costume textures or a character sheet.",
+      "pilot-contact-review": "Choose the hardest crossing. Compare entry, impact, temporary concealment and exit between motion, target and actual output at matching times. Watch at normal speed and step through contact."
+    }
+  },
+  {
+    "question": "How do I keep the character when a post hides them?",
+    "signals": [
+      [
+        "identity",
+        "character",
+        "face",
+        "هویت",
+        "کاراکتر",
+        "چهره"
+      ],
+      [
+        "occlusion",
+        "occluded",
+        "behind",
+        "hidden",
+        "changes",
+        "پشت",
+        "عوض میشه",
+        "پنهان"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "occlusion-reacquire": "Record entry side, speed, outline and the far edge. Predict the exit from the hidden distance, then preserve costume and grip through the pass.",
+      "pilot-contact-review": "Choose the hardest crossing. Compare entry, impact, temporary concealment and exit between motion, target and actual output at matching times. Watch at normal speed and step through contact.",
+      "matched-target-frame": "Choose the clearest decisive moment. Apply a single verified angle to its silhouette. Match crop, hand, lens perspective, light side, scale and occluding edge."
+    }
+  },
+  {
+    "question": "How do I preserve movement while changing the look?",
+    "signals": [
+      [
+        "transfer",
+        "video to video",
+        "تبدیل",
+        "ویدیو به ویدیو"
+      ],
+      [
+        "look",
+        "motion",
+        "appearance",
+        "identity",
+        "حرکت",
+        "ظاهر",
+        "چهره"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "matched-target-frame": "Choose the clearest decisive moment. Apply a single verified angle to its silhouette. Match crop, hand, lens perspective, light side, scale and occluding edge.",
+      "pilot-contact-review": "Choose the hardest crossing. Compare entry, impact, temporary concealment and exit between motion, target and actual output at matching times. Watch at normal speed and step through contact."
+    }
+  },
+  {
+    "question": "How do I prevent foreground and background mixing?",
+    "signals": [
+      [
+        "depth",
+        "foreground",
+        "mask",
+        "عمق",
+        "ماسک",
+        "پیش زمینه"
+      ],
+      [
+        "overlap",
+        "bleed",
+        "mix",
+        "merge",
+        "edges",
+        "ادغام",
+        "قاطی",
+        "لبه",
+        "همپوشانی"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "depth-order-guide": "Verify near/far polarity, normalization, crop, camera and clock. Keep a stable range over the cut and identical handles for the control and input.",
+      "isolation-guide": "Follow the true moving contour through occlusion. Verify mask polarity and motion blur on both sides of the boundary. Keep protected regions outside the change."
+    }
+  },
+  {
+    "question": "How do I hide a clue until the right time?",
+    "signals": [
+      [
+        "reveal",
+        "effect",
+        "clue",
+        "spoiler",
+        "سرنخ",
+        "جلوه",
+        "لو میره",
+        "رد نور"
+      ],
+      [
+        "too early",
+        "before",
+        "later",
+        "زود",
+        "قبل",
+        "زودتر"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "reveal-window": "Record the first visible frame and the last protected frame. Use a clean reference before the trigger and separate the change into its own beat.",
+      "matched-target-frame": "Choose the clearest decisive moment. Apply a single verified angle to its silhouette. Match crop, hand, lens perspective, light side, scale and occluding edge."
+    }
+  },
+  {
+    "question": "How does a mount contact the ground in a chase?",
+    "signals": [
+      [
+        "horse",
+        "steed",
+        "mount",
+        "hoof",
+        "hooves",
+        "اسب",
+        "سم",
+        "سوارکار"
+      ],
+      [
+        "chase",
+        "pursuit",
+        "gallop",
+        "running",
+        "تعقیب",
+        "دویدن",
+        "تاخت"
+      ],
+      [
+        "ground",
+        "snow",
+        "path",
+        "contact",
+        "camera",
+        "زمین",
+        "برف",
+        "مسیر",
+        "دوربین"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "gallop-flight": "Mark each contact and the gathered flight against the ground. Keep the camera stable for the first check.",
+      "low-rise-reveal": "Follow the low contact with a motivated rise that separates the pursuers.",
+      "rider-counterbalance": "Let the rider absorb the support motion without changing grip."
+    }
+  },
+  {
+    "question": "Can one product view preserve a hallmark?",
+    "signals": [
+      [
+        "pendant",
+        "necklace",
+        "gold",
+        "jewelry",
+        "metal",
+        "گردنبند",
+        "طلای",
+        "جواهر",
+        "فلز"
+      ],
+      [
+        "engraving",
+        "hallmark",
+        "letters",
+        "detail",
+        "حکاکی",
+        "نوشته",
+        "نگین",
+        "جزئیات"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "reflective-product-lighting": "Sweep the reflection only along the visible rim. Keep the actual marks protected in the original plate.",
+      "isolation-guide": "When a local composite or the verified interface supports it, exclude the inscription from the change."
+    }
+  },
+  {
+    "question": "Does the identity survive a temporary obstruction?",
+    "signals": [
+      [
+        "actor",
+        "face",
+        "lead",
+        "reader",
+        "identity",
+        "صورت",
+        "چهره",
+        "هویت",
+        "بازیگر"
+      ],
+      [
+        "pillar",
+        "column",
+        "behind",
+        "occlusion",
+        "ستون",
+        "پشت",
+        "مانع",
+        "پنهان"
+      ],
+      [
+        "change",
+        "changed",
+        "different",
+        "shifts",
+        "عوض",
+        "تغییر",
+        "فرق"
+      ]
+    ],
+    "prefer": "video",
+    "choices": {
+      "occlusion-reacquire": "Match entry, hidden distance, exit, costume and grip against one view.",
+      "pilot-contact-review": "Hold the batch while a test changes identity. Recheck the repaired exit at normal speed and frame by frame.",
+      "withheld-response": "Anchor the reaction in a visible unfinished gesture so the cut can avoid a long disappearance."
+    }
   }
 ]

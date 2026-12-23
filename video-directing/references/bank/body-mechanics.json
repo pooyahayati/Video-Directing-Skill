@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "group": "production",
+  "title": "Weight, contact and secondary motion",
+  "levels": [
+    "shot",
+    "scene"
+  ],
+  "targets": [
+    "board",
+    "video",
+    "review"
+  ],
+  "guide": "Read the action against one fixed part of the world. Watch once with the camera still and once with the intended lens. Match a reference of the actual species, gait, load and surface before choosing timing.",
+  "cards": [
+    {
+      "id": "planted-foot",
+      "name": "Weight over a planted foot",
+      "meaning": "A supporting limb holds its world contact while the body travels.",
+      "choose_when": "Use for skating feet, a slipping paw or a stride that floats on level ground.",
+      "switch_when": "Let contact move with a belt, giving way on ice or a deliberately unstable landing.",
+      "direction": "Mark heel strike, weight acceptance, roll and toe-off. Move the pelvis through a reachable arc before changing feet.",
+      "check": "The contact patch stays registered to the same ground feature until release. The knee never snaps straight.",
+      "cues": {
+        "board": "Draw three positions of the hip over a single chalk scuff. Circle the planted heel.",
+        "video": "Pin the boot beside the crack, roll the shin forward, lift the heel and release the toe last."
+      },
+      "checks": {
+        "video": "The contact patch stays registered to the same ground feature until release. The knee never snaps straight."
+      }
+    },
+    {
+      "id": "gallop-flight",
+      "name": "Gallop contacts and suspension",
+      "meaning": "An asymmetric stride gathers, pushes off, suspends and accepts the next load.",
+      "choose_when": "Use for a horse at a gallop where viewers can see the feet.",
+      "switch_when": "Use the observed walk, trot or canter pattern at lower speeds. A wolf needs its own reference.",
+      "direction": "Select a lead from a side-on gallop. Mark each hoof's strike and release, the last forelimb leaving and the next hind contact. Solve forward travel from stride length and period. Place sound from observed strikes.",
+      "check": "At the selected gallop phase all four hooves clear the ground. Stance matches terrain speed and the head follows the stride without popping.",
+      "cues": {
+        "board": "Draw last support, folded flight and first landing over the same ground ruler. Label the leading leg.",
+        "video": "Push off the packed track, gather all four hooves clear beneath the body, receive on the next hind contact, then stretch into the next stride."
+      },
+      "checks": {
+        "video": "At the selected gallop phase all four hooves clear the ground. Stance matches terrain speed and the head follows the stride without popping."
+      }
+    },
+    {
+      "id": "rider-counterbalance",
+      "name": "Rider counterbalance",
+      "meaning": "The passenger absorbs the mount's impulse while independently aiming the upper body.",
+      "choose_when": "Use when a rider is glued to a saddle or bounces out of it.",
+      "switch_when": "For a rigid load, preserve attachment and animate only slack.",
+      "direction": "Follow pelvis and stirrups from the mount. Flex knees through rise and fall, delay the shoulders slightly, stabilize gaze and solve each hand against its task.",
+      "check": "The pelvis keeps plausible support, the horizon moves relative to the shoulders and neither hand changes jobs.",
+      "cues": {
+        "board": "Overlay the rider's spine at push and landing. Mark both grips and the seat.",
+        "video": "As the saddle rises, soften both knees. Let the chest recover just after the saddle settles while the rider looks ahead."
+      },
+      "checks": {
+        "video": "The pelvis keeps plausible support, the horizon moves relative to the shoulders and neither hand changes jobs."
+      }
+    },
+    {
+      "id": "landing-compression",
+      "name": "Anticipation, landing and recovery",
+      "meaning": "A visible change of support carries momentum through a jump or abrupt stop.",
+      "choose_when": "Use for a weightless jump, sudden brake or implausibly instant recovery.",
+      "switch_when": "For underwater drift or free fall, use the actual resistance and support.",
+      "direction": "Lower the center before launch, keep the flight arc smooth, meet the surface with the leading contact and absorb the remaining travel before rising.",
+      "check": "Compression follows contact. The center continues down briefly after the extremity meets the surface.",
+      "cues": {
+        "board": "Mark launch edge, apex, first contact, lowest compression and recovery.",
+        "video": "Brace at the curb, clear the gap, land toes first, let the knees fold, then regain balance without a second jump."
+      },
+      "checks": {
+        "video": "Compression follows contact. The center continues down briefly after the extremity meets the surface."
+      }
+    },
+    {
+      "id": "pack-interception",
+      "name": "Pack spacing and interception",
+      "meaning": "Independent paths and different strides make a pursuit legible.",
+      "choose_when": "Use for repeated creatures moving in mechanical unison.",
+      "switch_when": "Keep concerted timing for a deliberate formation or choreographed drill.",
+      "direction": "Give each pursuer a lane, distinct landmark and crossing time. Let one cut the corner while the others follow through, with individual paw phases and clear exits.",
+      "check": "Count the same bodies before and after the crossing. No two share a footprint, cadence or impossible acceleration.",
+      "cues": {
+        "board": "Sketch each route overhead, then frame the first moment each silhouette separates.",
+        "video": "One hound cuts across the bend while the trailing pair take the long line. Separate their strides before they reappear."
+      },
+      "checks": {
+        "video": "Count the same bodies before and after the crossing. No two share a footprint, cadence or impossible acceleration."
+      }
+    },
+    {
+      "id": "secondary-drag",
+      "name": "Delayed drag and settling",
+      "meaning": "A flexible part follows its moving attachment, overshoots, then settles.",
+      "choose_when": "Use for a cape, strap, chain or hair that feels rigid or weightless.",
+      "switch_when": "Preserve a rigid product silhouette or shorten the move when a critical mark is covered.",
+      "direction": "Anchor the fastening. Send the bend outward with decreasing energy. Keep wind consistent across loose objects and clear the protected object.",
+      "check": "Fastening remains attached. The free end reverses after the body and settles before the next readable beat.",
+      "cues": {
+        "board": "Draw anchor and free tip at rest, reversal and recovery beside the protected silhouette.",
+        "video": "The shoulder stops at the door. The hem sweeps past, curls in the draft and drops clear of the latch."
+      },
+      "checks": {
+        "video": "Fastening remains attached. The free end reverses after the body and settles before the next readable beat."
+      }
+    },
+    {
+      "id": "impact-wake",
+      "name": "Surface response to contact",
+      "meaning": "The environment records the timing, direction and strength of an impulse.",
+      "choose_when": "Use for contact on snow, dust, loose gravel or shallow water.",
+      "switch_when": "Use a small shadow and sound on an unyielding clean floor.",
+      "direction": "Mark the first touching frame. Displace material from that patch along the outgoing force. Keep the mark in world space as the camera passes.",
+      "check": "No spray precedes contact. The print remains behind while loose grains fall back under gravity.",
+      "cues": {
+        "board": "Line up the foot, contact patch and trailing cloud on a ground grid.",
+        "video": "The heel cuts powder. A narrow fan leaves the rim and falls behind, exposing a compact dark print."
+      },
+      "checks": {
+        "video": "No spray precedes contact. The print remains behind while loose grains fall back under gravity."
+      }
+    },
+    {
+      "id": "wing-load",
+      "name": "Wing loading and glide",
+      "meaning": "A wing stroke loads a body and recovers into the next supported glide.",
+      "choose_when": "Use for birds or other flying creatures visibly changing altitude.",
+      "switch_when": "For straight distant glides rely on a banking silhouette and measured parallax.",
+      "direction": "Choose a species reference. Open the wing on the driving stroke, recover it with a narrower outline and carry the torso's path across the transition.",
+      "check": "The body follows a smooth path through the glide. The two wings remain attached and avoid clipping during the fold.",
+      "cues": {
+        "board": "Mark spread, recovery and a gliding bank with the same leading shoulder.",
+        "video": "A gull beats twice above the water, narrows its wings on each return and banks into a low uninterrupted glide."
+      },
+      "checks": {
+        "video": "The body follows a smooth path through the glide. The two wings remain attached and avoid clipping during the fold."
+      }
+    }
+  ]
+}

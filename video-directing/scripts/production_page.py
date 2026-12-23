@@ -8,10 +8,19 @@ from string import Template
 from urllib.parse import quote
 
 from shot_review import formatted_time
+from workflow import fingerprint
 
 
 # One dictionary keeps operator labels together for a new translation.
 LABELS = {
+    "mark_protection": ("Original detail to preserve", "جزئیات اصلی که باید حفظ شود"),
+    "verdict": ("Take decision", "نتیجهٔ بازبینی"),
+    "accepted": ("Accepted", "پذیرفته شده"),
+    "revise": ("Needs changes", "نیازمند اصلاح"),
+    "rejected": ("Rejected", "رد شده"),
+    "preserve": ("Keep in transfer", "هنگام تبدیل حفظ شود"),
+    "change": ("Replace in transfer", "هنگام تبدیل تغییر کند"),
+    "evidence": ("Contact, occlusion, exit", "تماس، پوشیدگی و خروج"),
     "manual_board": ("Compare this board manually. No editable board is linked.", "این طرح را دستی مقایسه کن. دادهٔ قابل ویرایش استوری‌بورد پیوند ندارد."),
     "project": ("Editable project · reopen this file", "پروندهٔ قابل ویرایش پروژه را از اینجا باز کن"),
     "move": ("Move the whole project folder or extract its ZIP first. Each shot record describes one shot only.", "برای انتقال، کل پوشه را بردار یا بسته را از حالت فشرده خارج کن. دادهٔ هر نما فقط برای همان نماست."),
@@ -122,6 +131,7 @@ def render(plan, packets, root, output_dir, source=None):
         return '<ul class="assets">' + ''.join(f'<li>{resource(item, True)}</li>' for item in items) + '</ul>'
 
     rows, cards = [], []
+    review_cache = {}
     columns = ("sequence", "shot", "method", "raw", "planned", "actual", "edit", "resources")
     intro = []
     if plan.get("brief"):
@@ -150,6 +160,14 @@ def render(plan, packets, root, output_dir, source=None):
         notices = []
         if shot.get("review_status") in ("recheck", "unverified"):
             notices.append(label(shot["review_status"]))
+        if "workflow" in plan:
+            verdict = shot.get("take_review", {}).get("verdict")
+            if verdict == "accepted" and shot.get("review_status") == "observed":
+                current = fingerprint(plan, shot, root, review_cache, True)
+                if current != shot["take_review"].get("review_key"):
+                    notices.append(label("verdict") + " · " + label("recheck"))
+            if verdict != "accepted":
+                notices.append(label("verdict") + " · " + label(verdict if verdict in ("revise", "rejected") else "pending"))
         if shot.get("recheck_join"):
             notices.append(label("recheck_join"))
         caution = " · ".join(notices)
@@ -160,6 +178,12 @@ def render(plan, packets, root, output_dir, source=None):
                span(shot.get("planned_source_range_s")), reviewed, placed, short]
         rows.append('<tr>'+''.join(f'<td>{cell}</td>' for cell in row)+'</tr>')
         content = []
+        if "exact_marks" in shot.get("locks", []):
+            content.append(note("mark_protection", escape(shot["mark_protection"])))
+        if tr := shot.get("transfer"):
+            for name in ("preserve", "change"):
+                content.append(note(name, escape(tr[name])))
+            content.append(note("evidence", " · ".join(escape(tr[k]) for k in ("contact", "occlusion", "exit"))))
         if caution:
             content.append('<div class="info pending">' + caution + '</div>')
         if shot.get("review_status") == "observed":

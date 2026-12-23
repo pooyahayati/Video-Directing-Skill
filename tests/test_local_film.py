@@ -9,6 +9,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "video-directing/scripts"))
 import film
+import workflow
 import production
 import review
 
@@ -70,7 +71,60 @@ class LocalFilmTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "generator settings"):
             production.verified_plan(self.save())
 
+    def approve_fixture(self):
+        ok = {"state": "approved", "evidence": "Simulated decision for this local test"}
+        self.plan["workflow"] = {"scope": "film", "decisions": dict.fromkeys(workflow.STAGES, ok),
+                                 "allow": {"assemble": dict(ok, sound="silent")}}
+        for shot in self.plan["shots"]:
+            self.plan["assets"][shot["take"]]["asset_role"] = "final_take"
+            shot["take_review"]["verdict"] = "accepted"
+            shot["take_review"]["review_key"] = workflow.fingerprint(self.plan, shot, self.root, {}, True)
+
+    def test_old_plan_can_be_read_but_not_silently_finished(self):
+        production.verified_plan(self.save())
+        with self.assertRaisesRegex(ValueError, "scope"):
+            film.cut_list(self.path, "silent")
+
+    def test_bad_release_cannot_pass_as_observed(self):
+        from copy import deepcopy
+        self.approve_fixture()
+        baseline = deepcopy(self.plan)
+        for label in ("pending", "preview", "temporary", "rejected", "revise", "new criteria", "reworded",
+                      "different sound", "board changed", "limited", "no evidence", "changed source", "alias"):
+            self.plan = deepcopy(baseline)
+            w = self.plan["workflow"]
+            shot = self.plan["shots"][0]
+            asset = self.plan["assets"][shot["take"]]
+            if label == "pending":
+                w["decisions"]["board"] = {"state": "pending"}
+            elif label == "preview":
+                w["scope"] = "preview"
+            elif label == "temporary":
+                asset["asset_role"] = "motion"
+            elif label in {"rejected", "revise"}:
+                shot["take_review"]["verdict"] = label
+                shot["take_review"]["review_key"] = workflow.fingerprint(self.plan, shot, self.root, {}, True)
+            elif label == "new criteria":
+                shot["acceptance"] = "A gold key must appear in frame."
+            elif label == "reworded":
+                shot["take_review"]["observation"] = "Rejected. The action is missing."
+            elif label == "different sound":
+                w["allow"]["assemble"]["sound"] = "mix"
+            elif label == "board changed":
+                w["board_revision"] = "v2"
+            elif label == "limited":
+                w["allow"]["assemble"]["shots"] = ["S01"]
+            elif label == "no evidence":
+                w["allow"]["assemble"]["evidence"] = ""
+            elif label == "changed source":
+                asset["allowed_for_final"] = False
+            elif label == "alias":
+                self.plan["assets"]["standin"] = dict(asset, asset_role="motion")
+            with self.subTest(label=label), self.assertRaises(ValueError):
+                film.cut_list(self.save(), "silent")
+
     def test_reviewed_real_takes_and_evidence_translate_to_edit_time(self):
+        self.approve_fixture()
         result = film.cut_list(self.save(), "silent")
         self.assertEqual([s["frames"] for s in result["shots"]], [[0, 66], [66, 126], [126, 192]])
         self.assertEqual(result["shots"][0]["source_range_s"], [0.75, 3.5])

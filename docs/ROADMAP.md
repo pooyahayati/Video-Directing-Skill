@@ -1,6 +1,6 @@
 # Development roadmap
 
-Version 0.8.0 helps directors study reference footage, stage real movement and deliver a local film or an external handoff. The next production test follows a first-time filmmaker and their returned footage through the edit. [Release 0.8.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.8.0) · [Project guide](PROJECT.md)
+Version 0.9.0 helps directors study reference footage, stage real movement and deliver a local film or an external handoff. The next production test follows a first-time filmmaker and their returned footage through the edit. [Release 0.9.0](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.9.0) · [Project guide](PROJECT.md)
 
 Use the [creative review](../video-directing/references/creative-review.md) at the existing decision points. Compare two first events, test the rhythm of the middle, follow the eye across cuts, connect the look across the sequence, stage one difficult action two ways, search by audience problem and compare the selected action with the operator text. The [opening comparison](../examples/production-methods/fiction/openings.html) uses the same middle and ending. For a fair test give each new reader just one entrance first.
 
@@ -29,19 +29,19 @@ For the next review, bring actual selected takes, a project record that survives
 
 The 0.7.0 bank keeps the 615 existing IDs. Its 100 question groups point directly to 145 distinct cards across the 25 books. A menu can surface the other eligible IDs by destination when a question has no useful phrase match. A match does not establish that a shot works.
 
-Version 0.8.0 expands this to 105 question groups, 150 directly linked cards and 23 shot patterns. Test the animated subject with the camera stabilized and inspect the timing of the response. The table below counts dedicated examples in this release.
+Version 0.9.0 includes 638 techniques in 29 books, 126 question groups, 173 directly linked cards and 38 shot patterns. Test the animated subject with the camera stabilized and inspect the timing of the response. The table below counts dedicated examples in this release.
 
 | Destination | Eligible cards | Dedicated cue | Dedicated cue and check |
 | --- | ---: | ---: | ---: |
 | Brief | 227 | 17 | 12 |
 | Screenplay | 249 | 38 | 28 |
-| Storyboard | 467 | 79 | 67 |
+| Storyboard | 490 | 102 | 67 |
 | Still image | 311 | 311 | 311 |
-| Video | 364 | 364 | 364 |
+| Video | 387 | 387 | 387 |
 | Capture | 196 | 8 | 7 |
 | Audio | 19 | 12 | 11 |
 | Edit | 155 | 32 | 25 |
-| Review | 79 | 3 | 2 |
+| Review | 102 | 3 | 2 |
 | Delivery | 26 | 2 | 2 |
 
 Eligibility can come from the parent book. A dedicated cue or check is a text written for that destination. Other cards can use the general instruction. A single ID may support several destinations. Prioritize a specific failure in a real shot, then retest with another subject and an unrelated request.

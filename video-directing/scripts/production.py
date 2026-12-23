@@ -8,6 +8,7 @@ import re
 import sys
 
 from bank import load_bank, normalized, scene_words, unique_object
+from workflow import MAPS, validate_resources
 from directing import check_choices
 from models import check_binding
 from production_page import render
@@ -17,7 +18,7 @@ from shot_review import (check_audio, check_hold, check_locked_event, check_time
 
 
 EDITOR_ROLES = {"source", "board", "check", "post"}
-SLOTS = {"first_frame", "last_frame", "image_reference", "video_reference", "audio_reference", "video_input", "keyframe"}
+SLOTS = MAPS | {"first_frame", "last_frame", "image_reference", "video_reference", "audio_reference", "video_input", "keyframe"}
 REFERENCES = {"image_reference", "video_reference", "audio_reference"}
 GENERATED = {"text-to-video", "image-to-video", "first-last", "last-frame", "keyframes", "reference-to-video", "video-edit", "extend"}
 LOCAL = {"footage", "capture", "edit", "animation"}
@@ -418,6 +419,8 @@ def verified_plan(plan_path, output=None):
     for field in ("brief", "proof"):
         if field in plan:
             words(plan, field)
+    if "workflow" in plan:
+        mapping(plan["workflow"], "workflow")
     delivery = mapping(plan.get("delivery"), "delivery")
     if not re.fullmatch(r"[1-9]\d*:[1-9]\d*", words(delivery, "aspect_ratio")):
         raise ValueError("invalid aspect ratio")
@@ -441,6 +444,12 @@ def verified_plan(plan_path, output=None):
     shots = plan.get("shots")
     if not isinstance(shots, list) or not shots:
         raise ValueError("supply at least one shot")
+    known = {s.get("shot_id") for s in shots if isinstance(s, dict)}
+    for fact, rule in mapping(plan.get("continuity", {}), "continuity").items():
+        mapping(rule, fact)
+        words(rule, "value")
+        if not isinstance(rule.get("required_in", []), list) or set(rule.get("required_in", [])) - known:
+            raise ValueError(f"{fact}: unknown required shot in continuity")
     _, techniques = load_bank(Path(__file__).resolve().parents[1] / "references" / "bank")
     packets = {}
     hashes = {}
@@ -451,6 +460,7 @@ def verified_plan(plan_path, output=None):
             raise ValueError(f"duplicate shot ID {sid}")
         try:
             packet = shot_packet(shot, tools, assets, packets, delivery, techniques)
+            validate_resources(plan, packet, packet["tool_profile"])
             review_take(packet, assets, plan_path.parent, hashes)
             if packet["method"] in LOCAL:
                 packet["operator_text"] = cut_instruction(packet["instruction"], packet.get("source_range_s"),

@@ -1775,6 +1775,83 @@
       "Matched-frame handoff": [
         "matched-frame-handoff"
       ]
+    },
+    "Weight, contact and secondary motion": {
+      "Weight over a planted foot": [
+        "planted-foot"
+      ],
+      "Gallop contacts and suspension": [
+        "gallop-flight"
+      ],
+      "Rider counterbalance": [
+        "rider-counterbalance"
+      ],
+      "Anticipation, landing and recovery": [
+        "landing-compression"
+      ],
+      "Pack spacing and interception": [
+        "pack-interception"
+      ],
+      "Delayed drag and settling": [
+        "secondary-drag"
+      ],
+      "Surface response to contact": [
+        "impact-wake"
+      ],
+      "Wing loading and glide": [
+        "wing-load"
+      ]
+    },
+    "Playable choices in close performance": {
+      "Gaze before a turn": [
+        "gaze-before-turn"
+      ],
+      "Withheld response": [
+        "withheld-response"
+      ],
+      "Protective reflex": [
+        "protective-reflex"
+      ],
+      "Release after a decision": [
+        "breath-release"
+      ],
+      "Listening at a distance": [
+        "listening-turn"
+      ]
+    },
+    "Camera paths with narrative landings": {
+      "Ground pursuit into a reveal": [
+        "low-rise-reveal"
+      ],
+      "Pursuit with controlled lag": [
+        "pursuit-lag"
+      ],
+      "Brake on a detail": [
+        "brake-on-detail"
+      ],
+      "Reacquire after occlusion": [
+        "occlusion-reacquire"
+      ]
+    },
+    "Blocking, structural guides and identity transfer": {
+      "Articulated motion blockout": [
+        "articulated-blockout"
+      ],
+      "Pose-matched appearance target": [
+        "matched-target-frame"
+      ],
+      "Depth order guide": [
+        "depth-order-guide"
+      ],
+      "Subject isolation guide": [
+        "isolation-guide"
+      ],
+      "Contact and identity pilot": [
+        "pilot-contact-review"
+      ],
+      "Protected reveal window": [
+        "reveal-window"
+      ]
     }
   }
 }

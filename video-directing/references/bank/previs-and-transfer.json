@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "group": "production",
+  "title": "Blocking, structural guides and identity transfer",
+  "levels": [
+    "shot",
+    "scene"
+  ],
+  "targets": [
+    "board",
+    "video",
+    "review"
+  ],
+  "guide": "Start from the event that would invalidate the shot. Preserve its timing and spatial witness through the cheapest compatible route. Keep review guides out of provider slots unless the exact interface supports them.",
+  "cards": [
+    {
+      "id": "articulated-blockout",
+      "name": "Articulated motion blockout",
+      "meaning": "A simplified 3D rehearsal resolves travel, volume and contact before appearance.",
+      "choose_when": "Use for crowded crossings, tricky camera paths, shadows or physical contact.",
+      "switch_when": "Edit available footage or use one picture for a simple known view.",
+      "direction": "Build primitive articulated shapes at plausible scale. Assign one flat color per subject and distinct prop silhouettes. Lock camera, floor and timing. Review at speed without hair, face, costume textures or a character sheet.",
+      "check": "The action, identity by silhouette, weight and camera path read at delivery size without surface detail.",
+      "cues": {
+        "board": "Draw floor marks, moving volumes and timed contact poses in the camera frustum.",
+        "video": "Slide the blue stand-in behind the low wall, let the red block touch the ledge and clear the landing as the camera rises."
+      },
+      "checks": {
+        "video": "The action, identity by silhouette, weight and camera path read at delivery size without surface detail."
+      }
+    },
+    {
+      "id": "matched-target-frame",
+      "name": "Pose-matched appearance target",
+      "meaning": "One chosen frame shows what a motion rehearsal should look like in the final shot.",
+      "choose_when": "Use when a moving proxy needs the lead's approved appearance or an object must keep a precise outline.",
+      "switch_when": "Skip a new target when approved footage already supplies identity, surfaces and motion.",
+      "direction": "Choose the clearest decisive moment. Apply a single verified angle to its silhouette. Match crop, hand, lens perspective, light side, scale and occluding edge.",
+      "check": "The same corners, gesture and grip align when alternating the target and motion frame. No later reveal is visible.",
+      "cues": {
+        "board": "Overlay contact points, silhouette and negative space on the reference pose.",
+        "video": "Keep the hand planted at the same seam as the sleeve takes its final texture. Hold the cuff edge through the turn."
+      },
+      "checks": {
+        "video": "The same corners, gesture and grip align when alternating the target and motion frame. No later reveal is visible."
+      }
+    },
+    {
+      "id": "depth-order-guide",
+      "name": "Depth order guide",
+      "meaning": "An aligned distance pass preserves front-to-back relations as subjects cross.",
+      "choose_when": "Use for a verified depth input when groups collapse in projection.",
+      "switch_when": "Use a clean silhouette or a shorter crossing if no matching input exists.",
+      "direction": "Verify near/far polarity, normalization, crop, camera and clock. Keep a stable range over the cut and identical handles for the control and input.",
+      "check": "Foreground hides the correct subject. No inverted depth or range pumping occurs at the crossing.",
+      "cues": {
+        "board": "Shade foreground, subject and background in three ordered values.",
+        "video": "As the cart crosses the lane keep its near wheel in front of the runner until the axle clears the figure."
+      },
+      "checks": {
+        "video": "Foreground hides the correct subject. No inverted depth or range pumping occurs at the crossing."
+      }
+    },
+    {
+      "id": "isolation-guide",
+      "name": "Subject isolation guide",
+      "meaning": "An aligned mask restricts an appearance change to the intended region.",
+      "choose_when": "Use when a model supports a mask and adjacent lettering, hands or faces must stay intact.",
+      "switch_when": "Switch to a different angle if the edge repeatedly merges into the protected shape.",
+      "direction": "Follow the true moving contour through occlusion. Verify mask polarity and motion blur on both sides of the boundary. Keep protected regions outside the change.",
+      "check": "The edited edge stays attached through contact and no neighboring feature bleeds into the mask.",
+      "cues": {
+        "board": "Mark the moving boundary and name the region that must remain unchanged.",
+        "video": "Change the sleeve while the wrist passes the dial. Keep every numeral still and the hand in front."
+      },
+      "checks": {
+        "video": "The edited edge stays attached through contact and no neighboring feature bleeds into the mask."
+      }
+    },
+    {
+      "id": "pilot-contact-review",
+      "name": "Contact and identity pilot",
+      "meaning": "A representative hard shot tests whether motion survives appearance transfer.",
+      "choose_when": "Use before multiplying an uncertain technique across related shots.",
+      "switch_when": "Skip a new pilot for an unchanged, verified direct cut.",
+      "direction": "Choose the hardest crossing. Compare entry, impact, temporary concealment and exit between motion, target and actual output at matching times. Watch at normal speed and step through contact.",
+      "check": "The right subject acts at the right moment. Contact, grip, screen side, count and identity survive the pass.",
+      "cues": {
+        "board": "Mark entry, impact, concealment and exit on one time ruler.",
+        "video": "Keep the lead's hand on the rail as the crowd passes, then reveal the same cuff and grip beyond the last shoulder."
+      },
+      "checks": {
+        "video": "The right subject acts at the right moment. Contact, grip, screen side, count and identity survive the pass."
+      }
+    },
+    {
+      "id": "reveal-window",
+      "name": "Protected reveal window",
+      "meaning": "A visible state belongs to a specific interval of the story.",
+      "choose_when": "Use when a reference contains an effect, result or prop from a later beat.",
+      "switch_when": "For a deliberate flash-forward, give it a separate time window and return cue.",
+      "direction": "Record the first visible frame and the last protected frame. Use a clean reference before the trigger and separate the change into its own beat.",
+      "check": "The clue is absent before its cause and visible in the promised interval. The control image does not disclose the ending.",
+      "cues": {
+        "board": "Pair the last clean frame with the first frame showing the change.",
+        "video": "Keep the panel dark until the switch connects. Only then let one green dot light up and remain visible."
+      },
+      "checks": {
+        "video": "The clue is absent before its cause and visible in the promised interval. The control image does not disclose the ending."
+      }
+    }
+  ]
+}

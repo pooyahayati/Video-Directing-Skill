@@ -7,9 +7,12 @@ import re
 import sys
 
 from production import verified_plan, words
+import workflow
 
 
 def cut_list(path, sound):
+    path = path.resolve()
+    before = workflow.file_hash(path)
     plan, shots, _ = verified_plan(path)
     delivery = plan["delivery"]
     size = re.fullmatch(r"\s*(\d+)\s*[xX×]\s*(\d+)\s*", words(delivery, "size"))
@@ -42,13 +45,23 @@ def cut_list(path, sound):
             if not a <= cue < b:
                 raise ValueError(f"{sid}: inspect the performance cue inside the selected take")
         source = plan["assets"][shot["take"]]
-        cuts.append({"shot_id": sid, "file": source["file"], "sha256": review["sha256"],
+        cuts.append({"shot_id": sid, "take": shot["take"], "review_key": review.get("review_key"), "file": source["file"], "sha256": review["sha256"],
                      "source_range_s": shot["source_range_s"], "frames": [cursor, stop],
                      "inspect_s": [start + t - shot["source_range_s"][0] for t in review["evidence_s"]],
                      "check": shot["acceptance"], "observation": review["observation"]})
         cursor = stop
-    return {"kind": "directed_cut", "version": 1, "width": int(size[1]), "height": int(size[2]),
-            "fps": fps, "frames": cursor, "sound": sound, "shots": cuts}
+    workflow.check(plan, shots, path.parent, "assemble")
+    if plan["workflow"]["allow"]["assemble"].get("sound") != sound:
+        raise ValueError("use the approved assembly sound mode")
+    if sound == "mix" and not re.fullmatch(r"[a-f0-9]{64}", plan["workflow"]["allow"]["assemble"].get("mix_sha256", "")):
+        raise ValueError("record the approved audio mix digest")
+    if workflow.file_hash(path) != before:
+        raise ValueError("the plan changed during review")
+    doc = {"kind": "directed_cut", "version": 2, "plan": path.name, "plan_sha256": before,
+           "width": int(size[1]), "height": int(size[2]), "fps": fps, "frames": cursor,
+           "sound": sound, "shots": cuts}
+    doc["cut_sha256"] = workflow.digest(doc)
+    return doc
 
 
 def main():

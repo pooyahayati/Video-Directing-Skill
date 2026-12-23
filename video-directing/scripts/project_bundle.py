@@ -12,6 +12,9 @@ def pack(destination, source, plan, shots, board):
         raise ValueError("choose a new ZIP path for the portable project")
     used = {item["asset"] for shot in shots for item in shot["resources"]}
     used.update(shot["take"] for shot in shots if shot.get("take"))
+    groups = {s.get("transfer", {}).get("pilot_group") or s.get("pilot_group") for s in shots}
+    used.update(p["asset"] for group, p in plan.get("workflow", {}).get("pilots", {}).items()
+                if group in groups and p.get("asset"))
     assets = {k: v for k, v in plan.get("assets", {}).items() if k in used}
     files = {}
 

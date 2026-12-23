@@ -95,6 +95,8 @@ This is a wording check. Negation, a contradictory clause, a partly trimmed even
 
 ## Keep the cut and evidence together
 
+Before any execution follow [the workflow fields and verdicts](production-gates.md). A legacy review proves an observation only. Old production pages and drafts remain readable. Record current decisions and classify real final takes before generating a new cut. Never backfill approval from a previously exported movie.
+
 - Default `timeline_scope` is `full`. Cover the delivery from zero to the end. For a selected range of an existing film use `partial` and retain its original edit times. In either case, explain deliberate internal gaps or overlaps in the incoming `join.note` and declare the exact positive `gap_s` or `overlap_s` there as a sibling of `note`. Include black at the end as an edit shot.
 - Use numeric `source_range_s` as the single source for the reviewed trim. In local instructions write “Use {trim} from the pickup.” The builder inserts the actual interval in the project language (English or Persian). If omitted, it appends the interval. Keep source numbers out of the prose. An edit made from a still uses a source or post input. Reserve `take` for actual timed media. Check the real type and duration yourself.
 - Set `audio_mode` on new shots to `silent`, `post`, `native` or `mixed`. Include `direction.native_audio` only for native or mixed generation and only if supported. Put post-production cues in `audio`. Never insert a spoken line into a silent prompt. Give `slot_limits` on a tool as a map of exact role to maximum positive count when known, for example `{"image_reference":1}`. An absent limit is unknown.

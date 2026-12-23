@@ -1,10 +1,14 @@
 # Video Directing project guide
 
-Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. Version 0.8.0 includes the installable skill and two separate downloads with offline examples. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.8.0) · [Quick start](../README.md#get-started)
+Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. Version 0.9.0 includes the installable skill and two separate downloads with offline examples. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.9.0) · [Quick start](../README.md#get-started)
 
 ## Produce a local movie
 
-Version 0.8.0 supports an [agent-built film](../video-directing/references/local-production.md) and a [timed reference analysis](../video-directing/references/reference-video.md). The director owns the creative decisions and reviewed cut. The [companion library 0.5.0](https://github.com/pooyahayati/Video-Library-Skills/releases/tag/v0.5.0) checks prerequisites and supports sampling, direct assembly and technical inspection. An agent needs actual file and execution access.
+Use the [approval and transfer guide](../video-directing/references/production-gates.md) to choose between a scoped edit, an articulated rehearsal and production. Keep the scope of each approval with the shot. Compare one high-risk action against a matched appearance target before spending on the rest. The library checks v2 cut lists against the approved plan before running the edit.
+
+The local four-project exercise checks pursuit continuity, a protected hallmark, identity after an obstruction and a silent screen edit. To repeat the comparison, run `python tests/compare_workflows.py PATH_TO_0_8_0_SOURCE PATH_TO_LIBRARY_SOURCE NEW_OUTPUT_FOLDER` from this repository with FFmpeg and FFprobe installed. Use fresh output outside both repositories. The script uses simulated decisions and the bundled tutorial footage. It measures workflow behavior, without scoring the creative quality of a generated film.
+
+Version 0.9.0 supports an [agent-built film](../video-directing/references/local-production.md) and a [timed reference analysis](../video-directing/references/reference-video.md). The director owns the creative decisions and reviewed cut. The [companion library 0.6.0](https://github.com/pooyahayati/Video-Library-Skills/releases/tag/v0.6.0) checks prerequisites and supports sampling, direct assembly and technical inspection. An agent needs actual file and execution access.
 
 ## From a scene question to a shot decision
 
