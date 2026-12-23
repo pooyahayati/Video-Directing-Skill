@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "group": "narrative",
+  "title": "Playable choices in close performance",
+  "levels": [
+    "shot",
+    "scene"
+  ],
+  "targets": [
+    "board",
+    "video",
+    "review"
+  ],
+  "guide": "Name the stimulus, what the actor notices, the private decision and a visible consequence. Test the beat silently and at delivery size. In a blockout show aim and weight only. Leave fine expression to the approved lead.",
+  "cards": [
+    {
+      "id": "gaze-before-turn",
+      "name": "Gaze before a turn",
+      "meaning": "A listener locates a stimulus before committing the head and shoulders.",
+      "choose_when": "Use when a character looks posed or reacts to a threat that the audience cannot locate.",
+      "switch_when": "Let the shoulders lead a reflexive full-body escape or use a cut if eyes are too small.",
+      "direction": "Establish the current task. At the cue, redirect eyes to one set mark, delay the chin, then decide whether the torso follows. Hold the destination.",
+      "check": "The glance starts after the stimulus, reaches the same screen side as its source and precedes the large turn.",
+      "cues": {
+        "board": "Draw the first eyeline and the next target on the reverse angle.",
+        "video": "At the latch click, her eyes find the doorway. Her chin follows while both hands remain on the letter."
+      },
+      "checks": {
+        "video": "The glance starts after the stimulus, reaches the same screen side as its source and precedes the large turn."
+      }
+    },
+    {
+      "id": "withheld-response",
+      "name": "Withheld response",
+      "meaning": "A small failed action reveals a feeling the performer tries to conceal.",
+      "choose_when": "Use for restrained regret, surprise or recognition without speech.",
+      "switch_when": "Choose a larger posture change when hands and face are distant.",
+      "direction": "Give the character a task with a clear finish. Interrupt it at the news, hold a near completion and let the next action betray the decision.",
+      "check": "A muted viewer can identify the interrupted action and the changed intention without an exaggerated grimace.",
+      "cues": {
+        "board": "Frame the fingertips just short of the contact that would finish the task.",
+        "video": "The pen almost meets the signature line. His breath catches, he caps it slowly and slides the page back."
+      },
+      "checks": {
+        "video": "A muted viewer can identify the interrupted action and the changed intention without an exaggerated grimace."
+      }
+    },
+    {
+      "id": "protective-reflex",
+      "name": "Protective reflex",
+      "meaning": "A threatened person chooses what to protect with a visible change of posture.",
+      "choose_when": "Use to explain what matters during pursuit or sudden impact.",
+      "switch_when": "When self-preservation drives the beat, let the escape line dominate.",
+      "direction": "Establish the valued object, lock its grip and reserve one free action. Fold the torso between it and the threat while preserving sight of the escape.",
+      "check": "The same hand retains the object. Its silhouette remains recognizable through the protective turn.",
+      "cues": {
+        "board": "Mark danger, shield and protected object on three separate depth planes.",
+        "video": "At the approaching shadow he tucks the parcel against his ribs, turns his shoulder toward danger and keeps the free hand on the rail."
+      },
+      "checks": {
+        "video": "The same hand retains the object. Its silhouette remains recognizable through the protective turn."
+      }
+    },
+    {
+      "id": "breath-release",
+      "name": "Release after a decision",
+      "meaning": "An exhale and settling shoulders mark a change in resolve.",
+      "choose_when": "Use when a held close-up feels static or a decision reads too abruptly.",
+      "switch_when": "Choose a wider action if the viewer cannot see the throat, shoulders or hands.",
+      "direction": "Place a single held breath before the choice. Ease a tense grip during the exhale, then make the irreversible move.",
+      "check": "The release and action occur in sequence. The expression stays identifiable across the transition.",
+      "cues": {
+        "board": "Show a tense thumb on the switch, then the relaxed joint just before pressing.",
+        "video": "She steadies the receiver, lets her shoulders fall on one breath, then presses the green button."
+      },
+      "checks": {
+        "video": "The release and action occur in sequence. The expression stays identifiable across the transition."
+      }
+    },
+    {
+      "id": "listening-turn",
+      "name": "Listening at a distance",
+      "meaning": "A second performer's change of orientation reveals how a line has landed.",
+      "choose_when": "Use for a scene where the speaker's words overpower the listener's choice.",
+      "switch_when": "Use an insert for a message that changes an object rather than a relationship.",
+      "direction": "Keep the speaker's axis. Delay the listener's shift until the decisive word. Break a shared routine to show who understood first.",
+      "check": "The listener responds to the actual word, maintains a consistent eyeline and does not mime the speaker's line.",
+      "cues": {
+        "board": "Put both hands on the shared task, then withdraw just one pair after the cue.",
+        "video": "As the name is spoken the listener stops folding the cloth. The speaker finishes a fold alone."
+      },
+      "checks": {
+        "video": "The listener responds to the actual word, maintains a consistent eyeline and does not mime the speaker's line."
+      }
+    }
+  ]
+}

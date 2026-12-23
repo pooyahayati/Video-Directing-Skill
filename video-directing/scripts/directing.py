@@ -6,21 +6,24 @@ import re
 from string import Formatter
 
 TRAVEL = frozenset("""handheld-camera gimbal-tracking steadicam-tracking pan tilt dolly-in dolly-out
-truck-or-slide tracking-shot orbit-shot crane-shot dolly-zoom whip-pan""".split())
+truck-or-slide tracking-shot orbit-shot crane-shot dolly-zoom whip-pan
+low-rise-reveal pursuit-lag brake-on-detail""".split())
 SCORE = frozenset({"audio-ducking", "music-spotting", "cut-to-the-beat", "music-led-structure"})
 SOUND = SCORE | {"j-cut", "l-cut", "ambience", "sound-perspective", "foley", "room-tone",
                  "production-sound", "sound-design", "voice-over", "dubbing", "lip-sync", "spatial-audio"}
 EXCLUDES = {"camera": TRAVEL, "focus": {"rack-focus", "dolly-zoom"}, "music": SCORE, "audio": SOUND,
-            "no_slideshow": {"ken-burns-effect"}}
+            "no_slideshow": {"ken-burns-effect"}, "exact_marks": set(), "free_only": set()}
 # Positive locks, not isolated words such as "still", "silent character" or "focus".
 SEARCH_EXCLUDES = {**EXCLUDES, "no_audio_lead": {"j-cut"}, "simultaneous_views": {"cross-cutting"},
                    "shared_frame": {"split-screen", "picture-in-picture"}, "incoming_sound": {"l-cut"},
                    "tall_screen": {"landscape-16-9", "square-1-1", "portrait-4-5"}}
 LOCKS = {
+    "exact_marks": r"(?:keep|preserve|protect) (?:the )?(?:engraving|hallmark|inscription) (?:exact|unchanged|intact)|(?:حکاکی|نوشته|نشان) (?:اصلا )?(?:عوض نشه|تغییر نکند|تغییر نکنه|دست نخورده بماند|ثابت بمونه)",
+    "free_only": r"free only|no paid tools|without paying|(?:ابزار|سرویس) پولی استفاده نکن|فقط (?:ابزار )?رایگان|بدون هزینه",
     "camera": r"fixed (?:frame|shot|camera)|camera (?:never moves|cannot move|should stay still)|stationary frame|no camera travel|بدون تکان دادن دوربین|دوربین رو تکون نده|دوربین نباید بچرخه|locked (?:off |overhead )?(?:camera|frame|shot|close up)|lock the (?:camera|close up|entire illustrated frame)|static (?:frame|camera|shot)|camera (?:is |stays |must stay )?(?:fixed|still|locked|static|stationary)|keep (?:the )?camera still|stationary camera|no camera (?:move|motion|movement)|without moving (?:the )?camera|camera (?:must not|mustn t|shouldn t|cannot|can t|doesn t) move|دوربین (?:اصلا )?(?:ثابت(?:ه|ی)?|تکون نخوره|تکان نخورد|نباید (?:حرکت|تکان|تکون))|قاب ثابت|کادر ثابت|بدون حرکت دوربین",
     "focus": r"(?:fixed|locked|constant) focus|no refocus|do not refocus|keep (?:the )?focus fixed|no (?:focus (?:change|shift|pull)|rack focus|change in focus)|without (?:changing|shifting|pulling) focus|focus (?:locked|stays fixed|must stay fixed|cannot change)|(?:فوکوس|وضوح) (?:ثابت|تغییر نکند|تغییر نکنه|عوض نشه|نباید تغییر)|بدون تغییر (?:فوکوس|وضوح)",
     "music": r"(?:no|without) (?:any )?(?:music|score)|بدون (?:موسیقی|آهنگ|موزیک)|موسیقی (?:نداشته|نذار|نمی خوام)",
-    "audio": r"no (?:audio|sound(?: at all)?)|without (?:any )?(?:audio|sound)|completely silent|silent film|بی صدا|سکوت کامل|بدون (?:هیچ )?صدا",
+    "audio": r"no (?:audio|sound(?: at all)?)|without (?:any )?(?:audio|sound)|completely silent|silent film|بی صدا|سکوت کامل|با سکوت|صامت|بدون (?:هیچ )?صدا",
 }
 
 
@@ -83,7 +86,7 @@ def check_choices(shot, camera, cut):
             raise ValueError("place each technique range inside the final shot")
     locks = shot.get("locks", [])
     if not isinstance(locks, list) or any(not isinstance(x, str) or x not in EXCLUDES for x in locks):
-        raise ValueError("locks accepts camera, focus, music, audio and no_slideshow")
+        raise ValueError("locks accepts camera, focus, music, audio, no_slideshow, free_only and exact_marks")
     conflicts = excluded(locks) & set(ids)
     if conflicts:
         raise ValueError("technique conflicts with approved lock: " + ", ".join(sorted(conflicts)))

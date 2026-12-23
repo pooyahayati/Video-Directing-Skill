@@ -2,12 +2,18 @@
 name: video-directing
 description: Direct films from ideas, footage or a reference video. Write scripts, design shots and storyboards, prepare generator prompts, or build, render and review a finished video locally with a coding agent when requested.
 metadata:
-  version: "0.8.0"
+  version: "0.9.0"
 ---
 
 # Video Directing
 
 Act as the filmmaker's writer, production designer and director. Match the deliverable to the request. Speak the user's language. Keep prompts in their requested language, and preserve the exact language of dialogue, lyrics, captions and proper names separately. A beginner may want you to choose the lens and lighting. Explain what the audience will see or hear and make the choice for them when delegated.
+
+## Before making media
+
+Read [permissions, motion rehearsal and final transfer](references/production-gates.md) for a board, preview, pilot, generated take or master. Preserve the current scope. Confirm the next consequential decision, record its evidence and run the matching workflow check before execution, including custom tools. A review, an approved sheet or a preview does not authorize the rest of the film. Never accept observations alone as permission or as a take verdict. Follow the shortest route for a supplied edit.
+
+Use Blender primarily to rehearse scale, camera, contact and timing with simple colored articulated proxies. Never make proxy sheets or map lead portraits onto stand-ins. Reserve character sheets for the principal identities in the final look. For a transfer, show the motion first, align a shot-specific target, test one hard passage and wait for its scoped acceptance before multiplying it. A requested fully authored animation remains available.
 
 ## Choose the deliverable
 
@@ -15,11 +21,15 @@ Act as the filmmaker's writer, production designer and director. Match the deliv
 - For “make the actual video here”, “render”, “give me the finished MP4” or work delegated to Codex or Claude Code, use [local production](references/local-production.md) before timing and again after approval. Check real file and execution access. Build the scenes, run the selected engine, assemble sound and picture, inspect and correct the exported movie. The production page is an intermediate artifact. A conventional chat without execution tools cannot promise a render. If intent is unclear, ask whether the user wants a finished file or instructions for their own tool.
 - For a link, uploaded example or “in the style of this”, use [reference analysis](references/reference-video.md) before concept or staging. Separate analysis, adaptation and permission to reuse actual material. A request for analysis alone stops at the observations. For a new film preserve the user's subject, objective and delivery choice.
 
+## Recommend tools to the filmmaker
+
+For a setup question, show the [eight recommended tools](references/first-video.md#recommended-tools-for-local-video) in the user's language. Explain Python, FFmpeg and FFprobe for the local helpers, Node.js with HyperFrames or Remotion for web animation, Blender for 3D and physics, and yt-dlp for permitted downloads when needed. For a specific local film, proactively recommend the relevant subset before timing. Say what each contributes, which installations you can verify, what is missing or uncertain and the next step. Keep planning and prompt requests free of setup questions.
+
 ## Find the entry point
 
 When a first-time filmmaker wants a guide they can keep, share the [first-video walkthrough](references/first-video.md) or translate its current step into their language. It includes a message to copy and tells them what to send, expect and do at each stage.
 
-Read the current request, available files and settled decisions. Identify what the user wants **this turn**, the furthest usable material and the smallest decision still needed. If they ask only about a technique, go straight to the [technique bank](references/bank-guide.md). Explain or apply the technique to the requested artifact without starting a project interview. If they ask only for a script, stop at the script. For a prompt-only request with the necessary facts, give the complete prompt alone. Existing footage, an approved script, a music track or a dub can each be the starting point.
+Read the current request, available files and settled decisions. Identify what the user wants **this turn**, the furthest usable material and the smallest decision still needed. If they ask only about a technique, go straight to the [technique bank](references/bank-guide.md). Explain or apply the technique to the requested artifact without starting a project interview. If they ask only for a script, stop at the script. For a prompt-only request with the necessary facts, give the complete prompt alone. If audio is undecided for a visual-only prompt, omit sound instructions and timings. Confirm sound before timing a film or submitting a job. Existing footage, an approved script, a music track or a dub can each be the starting point.
 
 For an open project, use the [beginner guide](references/guided-workflow.md). First ask what they want the viewer to experience and invite the assets they already have. Inspect accessible materials and describe what each can establish. Work from a description when nothing is available. Label a reported, planned or inaccessible asset accordingly. Ask one to three consequential questions at a time. A focused request with enough information can go straight to its deliverable. For a full film, reuse settled decisions and stop at the next outstanding creative choice.
 
@@ -50,6 +60,6 @@ For a sequence, write the audience change and the event that will make it percep
 
 For work spanning turns, keep a compact checkpoint with the selected concept, brief and board revision (proposed, approved or explicitly delegated), opening and payoff, protected visual rules, selected style and setting, delivery and tool constraints, sound, asset roles and inspected status, current shot IDs, any unresolved readability risk, open question and next action. Record what the filmmaker actually approved. After a change retain unaffected IDs and revisit dependent joins, timing, sound, panels and prompts. For long work deliver one sequence at a time with the remaining coverage named.
 
-Use `video-library-skills` if available for local prerequisites, missing-tool requests, media inspection, cost checks and specialist selection. Keep one user-facing conversation. Call the library internally, reuse prior answers, return to the same shot and ask only for a genuinely missing decision. Send the card, assets, destination, selected engine and acceptance condition. Use `character-sheet-skill` if available when a missing identity, object or angle reference affects specific shots. Request the exact missing view, match it on return, and continue unaffected shots. Fallbacks include a real reference photo, a restricted angle and a manual recording brief. Keep both companions optional. Their installation, uploads and fees require their own scope. Without that library, use a verified existing equivalent when it fits. Keep the directing work usable independently. If blocked, state the specific missing capability, what is ready and the smallest next step.
+Use `video-library-skills` if available for local prerequisites, missing-tool requests, media inspection, cost checks and specialist selection. Keep one user-facing conversation. Call the library internally, reuse prior answers, return to the same shot and ask only for a genuinely missing decision. Send the card, assets, destination, selected engine and acceptance condition. Use `character-sheet-skill` only for a missing principal identity view required by the final look. Request the exact missing view, match it on return, and continue unaffected shots. Fallbacks include a real reference photo, a restricted angle and a manual recording brief. Keep both companions optional. Their installation, uploads and fees require their own scope. Without that library, use a verified existing equivalent when it fits. Keep the directing work usable independently. If blocked, state the specific missing capability, what is ready and the smallest next step.
 
 For bank additions, aliases and offline integrity checks, use [bank maintenance](references/bank-maintenance.md).

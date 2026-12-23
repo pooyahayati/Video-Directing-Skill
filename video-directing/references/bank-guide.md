@@ -84,6 +84,15 @@ Each card has a working level, such as a sequence, scene, shot or join between s
 | Camera language and shot design | [Framing](bank/framing.json), [movement and shutter](bank/movement-and-shutter.json), [optics and camera bodies](bank/optics-and-capture.json), [composition and blocking](bank/composition-and-blocking.json), [special viewpoints and optics](bank/special-views-and-media.json), [facial expression](bank/facial-expression.json) | Where is the viewer, what can they see, what moves, and where must their eye land by the last frame? |
 | Editing, time and sound | [Editing and time](bank/editing-and-time.json), [sound](bank/sound.json) | Which picture or sound leads the transition? How much screen time does comprehension or a reaction need? What carries across the join? |
 
+For shots with physical or identity risk, consult one of these books before specifying a tool.
+
+- [Weight and contact](bank/body-mechanics.json) for foot plant, hoof order, suspension, counterbalance, landings, pursuit, drag and surface impacts.
+- [Acting choices](bank/acting-beats.json) for eyeline, inhibited action, protective reflex, breath and listening.
+- [Camera paths](bank/camera-choreography.json) for a ground rise, pursuit lag, a stop on a detail or reacquisition after concealment.
+- [Rehearsal and transfer](bank/previs-and-transfer.json) for proxy staging, matching a target, depth, masks, pilot review and protected reveal timing.
+
+Use the actual contact point and the shot's visible witness in the cue and check. A rehearsal tests movement. The appearance pass tests identity as well.
+
 Two supporting decisions determine whether the approach is feasible. For a project's **format and purpose**, use [fiction and genres](bank/fiction-and-genres.json), [nonfiction and learning](bank/nonfiction-and-learning.json), [commercial and organizational formats](bank/commercial-and-organizational.json) or [social, events and arts](bank/social-events-and-art.json). For **how it can be made and seen**, use [capture and generation](bank/capture-and-generation.json), [animation and graphics](bank/animation-and-graphics.json), and [frame and exhibition](bank/frame-and-exhibition.json). A film can have a documentary format, a first-person narrative, an observational look and a vertical release at the same time. Choose each for the part of the decision it governs.
 
 ## Thirteen shot-design axes

@@ -184,6 +184,126 @@
       "check": "{flow} diverts around {obstacle} and {wake} trails the impact at {contact}.",
       "failure": "Liquid passes through the object or starts splashing before contact.",
       "repair": "Align the collision surface and time the secondary spray from the first impact."
+    },
+    "planted-foot": {
+      "target": "video",
+      "alternative": "landing-compression",
+      "cue": "Register {foot} against {landmark} while {body} passes above it. Release on {cue}.",
+      "check": "{foot} stays with {landmark} until {cue}.",
+      "failure": "A stretched limb buys extra travel.",
+      "repair": "Reduce root travel during stance and adjust swing speed."
+    },
+    "gallop-flight": {
+      "target": "video",
+      "alternative": "planted-foot",
+      "cue": "Track {mount} over {ground}. Leave on {last_support}, gather in {flight} and take the next load on {landing}.",
+      "check": "{mount} clears {ground} during {flight} and loads {landing} once.",
+      "failure": "The gallop repeats a two-leg shuffle or the ground outruns the stride.",
+      "repair": "Match individual strikes to a side reference. Retune travel or cadence before adding camera shake."
+    },
+    "rider-counterbalance": {
+      "target": "video",
+      "alternative": "gallop-flight",
+      "cue": "As {support} rises, {rider} yields at {joint}, protects {grip} and keeps sight of {target}.",
+      "check": "{grip} stays secure while {rider} absorbs the rise of {support}.",
+      "failure": "The entire passenger moves as a rigid extension of the mount.",
+      "repair": "Separate seat, shoulder and gaze timing. Solve contact before cloth."
+    },
+    "pack-interception": {
+      "target": "video",
+      "alternative": "planted-foot",
+      "cue": "Send {leader} across {shortcut} as {followers} remain on {outside}. Separate silhouettes at {landmark}.",
+      "check": "Count {followers} again at {landmark} behind {leader}.",
+      "failure": "Members merge or respawn after an occlusion.",
+      "repair": "Separate path lanes and reveal one at a time."
+    },
+    "secondary-drag": {
+      "target": "video",
+      "alternative": "landing-compression",
+      "cue": "Anchor {material} at {joint}. When {driver} brakes, let {tip} travel past it and settle clear of {detail}.",
+      "check": "{joint} stays attached and {detail} reads after {tip} settles.",
+      "failure": "The moving part crosses the body or hides the proof.",
+      "repair": "Shorten the free arc and hold the driver through recovery."
+    },
+    "gaze-before-turn": {
+      "target": "video",
+      "alternative": "withheld-response",
+      "cue": "As {cue} reaches {actor}, eyes leave {task} for {target}. The chin follows while {anchor} stays still.",
+      "check": "Eyes reach {target} after {cue} and {anchor} stays stable.",
+      "failure": "A head turn starts before the stimulus or faces the wrong exit.",
+      "repair": "Shift the gaze onset and verify the reverse angle."
+    },
+    "withheld-response": {
+      "target": "video",
+      "alternative": "gaze-before-turn",
+      "cue": "Let {actor} begin {task}. At {stimulus}, suspend {gesture} just before contact and choose {consequence}.",
+      "check": "{gesture} stalls once after {stimulus} and {consequence} is legible.",
+      "failure": "A face-only cue disappears at phone size.",
+      "repair": "Keep the hand and unfinished task in the same readable frame."
+    },
+    "protective-reflex": {
+      "target": "video",
+      "alternative": "gaze-before-turn",
+      "cue": "At {threat}, keep {object} in {hand}, turn {shield} toward danger and keep {task} active.",
+      "check": "{object} stays in {hand} through the turn and {task} continues.",
+      "failure": "The object switches hands or disappears behind the shield.",
+      "repair": "Expose the gripping silhouette at entry and exit. Reduce the turn."
+    },
+    "low-rise-reveal": {
+      "target": "video",
+      "alternative": "tracking-shot",
+      "cue": "Start at {height} beside {contact}. Match {subject} until {trigger}, rise past {edge} and settle on {reveal}.",
+      "check": "{contact} reads before {trigger}. The camera clears {edge} to show {reveal}.",
+      "failure": "The reveal arrives during an unreadable swing.",
+      "repair": "Shorten the rise and ease into a stable endpoint."
+    },
+    "pursuit-lag": {
+      "target": "video",
+      "alternative": "tracking-shot",
+      "cue": "Travel with {actor} past {marker}. Let {actor} gain ground on {push}, then match speed again at {finish}.",
+      "check": "{marker} slides behind while {actor} gains space once and settles by {finish}.",
+      "failure": "The camera overshoots or loses the subject.",
+      "repair": "Reduce catch-up acceleration. Keep lead room on the exit side."
+    },
+    "brake-on-detail": {
+      "target": "video",
+      "alternative": "dolly-in",
+      "cue": "Approach {feature} from {start}. Stop at {mark} before {event} and leave {hold} clear.",
+      "check": "{feature} stays registered at {mark} through {hold}.",
+      "failure": "The lens passes the evidence during the important change.",
+      "repair": "End travel earlier. Hold the detail at readable scale."
+    },
+    "occlusion-reacquire": {
+      "target": "video",
+      "alternative": "reveal-by-occlusion",
+      "cue": "Hide {actor} behind {cover} on {entry}. Reacquire at {exit} with {feature} intact.",
+      "check": "{actor} clears {exit} on time with {feature} unchanged.",
+      "failure": "The exit teleports or introduces a different character.",
+      "repair": "Reduce covered time and mark an invariant just before and after the crossing."
+    },
+    "articulated-blockout": {
+      "target": "video",
+      "alternative": "occlusion-reacquire",
+      "cue": "Block {subject} with simple volumes along {path}. Mark {contact} against {anchor} and stop at {landing}.",
+      "check": "{subject} reaches {contact} without crossing {anchor}, then holds {landing}.",
+      "failure": "A texture or close-up hides the staging problem.",
+      "repair": "Strip appearance, isolate moving parts and replay the missing contact."
+    },
+    "matched-target-frame": {
+      "target": "video",
+      "alternative": "occlusion-reacquire",
+      "cue": "Align {identity} to {pose} at {time}. Preserve {anchor} and replace only {surface}.",
+      "check": "{identity} still meets {anchor} at {time} after {surface} changes.",
+      "failure": "A portrait composition replaces the planned action.",
+      "repair": "Return to the exact motion frame and adapt only its appearance."
+    },
+    "pilot-contact-review": {
+      "target": "video",
+      "alternative": "occlusion-reacquire",
+      "cue": "Follow {subject} from {entry} into {contact}. Hide behind {edge}, then recover {identity} at {exit}.",
+      "check": "{identity} matches across {edge} and {contact} occurs before {exit}.",
+      "failure": "An attractive opening hides a swapped identity at the exit.",
+      "repair": "Restrict the change to one subject or shorten concealment and retry this shot only."
     }
   }
 }

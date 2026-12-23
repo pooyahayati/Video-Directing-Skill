@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "group": "camera",
+  "title": "Camera paths with narrative landings",
+  "levels": [
+    "shot",
+    "scene"
+  ],
+  "targets": [
+    "board",
+    "video",
+    "review"
+  ],
+  "guide": "Specify start and end landmarks, height, subject distance, lens, focus, speed, occlusion and cut. Rehearse without shake or blur. Respect a locked camera and move the subject instead.",
+  "cards": [
+    {
+      "id": "low-rise-reveal",
+      "name": "Ground pursuit into a reveal",
+      "meaning": "A traveling camera climbs from a contact point to reveal its cause or pursuer.",
+      "choose_when": "Use when an impact should be felt before the source becomes clear.",
+      "switch_when": "With a locked view, let a passing foreground object uncover the pursuit.",
+      "direction": "Match travel near the ground. Rise after one clear strike, bend away from the lead and settle where silhouettes separate. Keep the horizon stable.",
+      "check": "The impact reads first, the new subject appears on cue and the rise ends on an unobstructed view.",
+      "cues": {
+        "board": "Draw floor height, mid-rise obstruction and clear landing with one horizon guide.",
+        "video": "Skim beside the rolling wheel. At the puddle strike rise past the carrier and finish on two riders entering the lane."
+      },
+      "checks": {
+        "video": "The impact reads first, the new subject appears on cue and the rise ends on an unobstructed view."
+      }
+    },
+    {
+      "id": "pursuit-lag",
+      "name": "Pursuit with controlled lag",
+      "meaning": "A brief difference in camera and subject velocity reveals acceleration.",
+      "choose_when": "Use when tracking feels like a static figure on a moving backdrop.",
+      "switch_when": "Lock the distance for product geometry or a readable interface.",
+      "direction": "Choose two position markers. Let the runner gain frame space on push-off, catch up under control and leave room for the next turn.",
+      "check": "A fixed background mark passes in the expected direction. The subject gains ground once and remains in frame.",
+      "cues": {
+        "board": "Overlay beginning and ending headroom against the same corner post.",
+        "video": "Track beside the runner. Let her pull ahead at the corner, then catch her shoulder as she reaches the gate."
+      },
+      "checks": {
+        "video": "A fixed background mark passes in the expected direction. The subject gains ground once and remains in frame."
+      }
+    },
+    {
+      "id": "brake-on-detail",
+      "name": "Brake on a detail",
+      "meaning": "The camera spends its last movement settling on the evidence a viewer needs.",
+      "choose_when": "Use when a detail arrives too late to be read before a cut.",
+      "switch_when": "With an unverified rear view, stay inside the known frontal angle or move the light alone.",
+      "direction": "Mark the last readable scale, ease velocity to zero before the event, hold through the change and cut only after recognition.",
+      "check": "The evidence stays sharp and uncovered for the agreed reading interval. No final drift or digital zoom alters its shape.",
+      "cues": {
+        "board": "Box the final feature and leave an explicit interval between stopping and cutting.",
+        "video": "Glide down the stamped edge, slow beside the hallmark and settle while a narrow highlight passes to its side."
+      },
+      "checks": {
+        "video": "The evidence stays sharp and uncovered for the agreed reading interval. No final drift or digital zoom alters its shape."
+      }
+    },
+    {
+      "id": "occlusion-reacquire",
+      "name": "Reacquire after occlusion",
+      "meaning": "A stable landmark and velocity connect a moving subject across a temporary obstruction.",
+      "choose_when": "Use when a post, passerby or cloth briefly hides a moving identity.",
+      "switch_when": "For extended concealment or a critical handoff keep a second witness visible.",
+      "direction": "Record entry side, speed, outline and the far edge. Predict the exit from the hidden distance, then preserve costume and grip through the pass.",
+      "check": "The subject arrives on the expected side at the expected time. Identity and held objects persist.",
+      "cues": {
+        "board": "Project the hidden path as a dashed line behind the obstruction.",
+        "video": "The courier passes behind a column and returns on its far side at the same pace, the parcel still under the near arm."
+      },
+      "checks": {
+        "video": "The subject arrives on the expected side at the expected time. Identity and held objects persist."
+      }
+    }
+  ]
+}
