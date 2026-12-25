@@ -1,0 +1,274 @@
+{
+  "kind": "shot_handoff",
+  "version": 1,
+  "title": "بازبینی تدوین پیش از خروجی",
+  "language": "fa",
+  "directionality": "rtl",
+  "storyboard_file": "storyboard.html",
+  "storyboard_plan": "board.json",
+  "delivery": {
+    "aspect_ratio": "16:9",
+    "size": "640 × 360",
+    "duration_s": 8,
+    "fps": 24
+  },
+  "brief": "هر دو فایل آماده‌اند. فقط بررسی کن. تا زمانی که همین تدوین بی‌صدا را تأیید نکرده‌ام، خروجی نگیر.",
+  "proof": "در مرورگر، عبارت جست‌وجو با فیلتر فعال نتیجهٔ خالی داد. با خاموش شدن همان فیلتر یک ردیف با وضعیت امانت ظاهر شد. محل دکمه، اندازهٔ نوشته و جای نشانگر در آخرین فریم برداشت اول و اولین فریم ضبط تکمیلی مطابقت داشت.",
+  "assets": {
+    "filter-original": {
+      "file": "inputs/filter.mp4",
+      "duration_s": 6,
+      "fps": 24,
+      "asset_role": "final_take"
+    },
+    "library-page": {
+      "file": "inputs/library.html"
+    },
+    "filtered-cut": {
+      "file": "panels/available.png",
+      "from_shot": "S01"
+    },
+    "empty-panel": {
+      "file": "panels/no-match.png"
+    },
+    "loan-panel": {
+      "file": "panels/on-loan.png"
+    },
+    "pickup": {
+      "file": "takes/recovery.mp4",
+      "duration_s": 5.75,
+      "fps": 24,
+      "asset_role": "final_take"
+    },
+    "delivery-file": {
+      "file": "tutorial.mp4",
+      "duration_s": 8
+    }
+  },
+  "tools": {},
+  "shots": [
+    {
+      "shot_id": "S01",
+      "sequence_id": "SQ1",
+      "sequence_title": "نمایش کتاب‌های موجود",
+      "title": "روشن کردن فیلتر",
+      "method": "footage",
+      "method_reason": "کلیک و کاهش تعداد کتاب‌ها در فیلم ارسالی ثبت شده است. این برش، تغییر را در اندازه و رنگ واقعی صفحه نشان می‌دهد.",
+      "edit_range_s": [
+        0,
+        2.75
+      ],
+      "take": "filter-original",
+      "source_range_s": [
+        0.75,
+        3.5
+      ],
+      "inputs": [
+        {
+          "asset": "filter-original",
+          "role": "source",
+          "purpose": "منبع اصلی حرکت نشانگر و روشن شدن فیلتر."
+        }
+      ],
+      "instruction": "از فیلم ارسالی، {trim} را با سرعت عادی بردارید. قاب و روشنایی را حفظ کنید. ابتدا چهار عنوان و سپس کلیک روی دکمهٔ «فقط موجودها» دیده شود. روی دو نتیجه مکث کنید و با همان جای نشانگر به ضبط بعدی برسید.",
+      "join": {
+        "kind": "independent",
+        "note": "با فهرست چهارعنوانی باز کنید. دکمه، شمارنده و وضعیتِ سمت راست هر ردیف در قاب باشند."
+      },
+      "technique_ids": [
+        "screen-recording",
+        "locked-off-shot"
+      ],
+      "audio": "سکوت کامل. فایل ارسالی فقط تصویر دارد.",
+      "acceptance": "در ثانیهٔ ۱٫۱۲۵ِ فیلم نهایی، دکمه سبز می‌شود. از این لحظه فقط دو ردیف باقی می‌ماند و هر دو وضعیت «روی قفسه» دارند.",
+      "next": "جای نشانگر در آخرین قاب را با ابتدای برداشت دوم مقایسه کن.",
+      "technique_reason": "نمای ثابت از خود صفحه، جای دکمه و تغییر تعداد ردیف‌ها را قابل‌مقایسه می‌کند.",
+      "audio_mode": "silent",
+      "take_review": {
+        "take": "filter-original",
+        "source_range_s": [
+          0.75,
+          3.5
+        ],
+        "sha256": "0b390bcf560c54ec8b37b3e3b0fa43f05b9c00f3f87a582de5f91d22ded20497",
+        "evidence_s": [
+          2.9,
+          3.4
+        ],
+        "observation": "دو عنوان پس از فعال شدن فیلتر باقی می‌ماند.",
+        "verdict": "pending"
+      },
+      "story_beat": {
+        "primary": "screen-recording",
+        "expectation": "Which books are shown?",
+        "change": "The filter restricts the result to available titles.",
+        "witness": "Two rows remain when the filter turns green.",
+        "question": "What changed in the list?",
+        "guard": "Keep the control and both rows in view.",
+        "payoff_s": 1.125,
+        "read_s": 1
+      }
+    },
+    {
+      "shot_id": "S02",
+      "sequence_id": "SQ2",
+      "sequence_title": "پیدا کردن علت نتیجهٔ خالی",
+      "title": "جست‌وجو میان کتاب‌های موجود",
+      "method": "capture",
+      "method_reason": "برداشت تکمیلی در پوشه موجود است. حرکت نشانگر و پاسخ واقعی صفحه را از همان بخش بردار.",
+      "edit_range_s": [
+        2.75,
+        5.25
+      ],
+      "take": "pickup",
+      "source_range_s": [
+        0,
+        2.5
+      ],
+      "inputs": [
+        {
+          "asset": "library-page",
+          "role": "source",
+          "purpose": "صفحهٔ واقعی برای ضبط ورودی و پاسخ جست‌وجو."
+        },
+        {
+          "asset": "filtered-cut",
+          "role": "check",
+          "purpose": "محل دکمه و نشانگر و دو ردیف شروع را با فریم آخر نمای اول تطبیق دهید."
+        },
+        {
+          "asset": "empty-panel",
+          "role": "check",
+          "purpose": "شمارندهٔ صفر، عبارت جست‌وجو و پیام زیر آن را با این تصویر مقایسه کنید."
+        }
+      ],
+      "instruction": "از ضبط تکمیلی موجود، {trim} را ببین. فیلتر سبز بماند، عنوان کتاب کامل تایپ شود و شمارنده به صفر برسد. ضبط تازه لازم نیست.",
+      "join": {
+        "kind": "same-view",
+        "from": "S01",
+        "note": "در دو سوی برش، کادر جست‌وجو خالی است، دو کتاب دیده می‌شوند و نشانگر پایین دکمهٔ سبز قرار دارد."
+      },
+      "technique_ids": [
+        "screen-recording",
+        "locked-off-shot"
+      ],
+      "audio": "ضبط تصویر بدون میکروفن، صدای سیستم یا افکت.",
+      "acceptance": "در ثانیهٔ ۳٫۶۲۵ِ فیلم نهایی، تعداد نتیجه‌ها صفر می‌شود. در ثانیهٔ ۴٫۲۵ عبارت کامل در کادر دیده می‌شود و فیلتر هنوز سبز است.",
+      "next": "در تصویر نتیجهٔ خالی بررسی کنید که نشانگر روی متن پیام یا عبارت جست‌وجو را نپوشانده باشد.",
+      "technique_reason": "در همان قاب و اندازه، حرکت نشانگر و کلمهٔ جست‌وجو توضیح می‌دهند چرا فهرست خالی شده است.",
+      "audio_mode": "silent",
+      "take_review": {
+        "take": "pickup",
+        "source_range_s": [
+          0,
+          2.5
+        ],
+        "sha256": "f30a6a64f9c0b720e7bc726b8c88ca94f1b22b1f25105215ffdefd48bad85944",
+        "evidence_s": [
+          2.125,
+          2.4
+        ],
+        "observation": "با روشن بودن فیلتر، فهرست خالی است.",
+        "verdict": "pending"
+      },
+      "story_beat": {
+        "primary": "screen-recording",
+        "expectation": "Why is the expected book missing?",
+        "change": "The full query and active filter yield no match.",
+        "witness": "The full title is visible beside an active filter with zero results.",
+        "question": "What conditions are active when the list is empty?",
+        "guard": "Show the complete query before moving the pointer.",
+        "payoff_s": 4.25,
+        "read_s": 0.85
+      }
+    },
+    {
+      "shot_id": "S03",
+      "sequence_id": "SQ2",
+      "sequence_title": "پیدا کردن علت نتیجهٔ خالی",
+      "title": "برداشتن فیلتر و خواندن وضعیت",
+      "method": "footage",
+      "method_reason": "این اقدام در ادامهٔ همان ضبط تکمیلی ثبت شد. استفاده از فریم‌های پشت‌سرهم، عبارت جست‌وجو و جای نشانگر را هنگام تغییر فیلتر حفظ می‌کند.",
+      "edit_range_s": [
+        5.25,
+        8
+      ],
+      "take": "pickup",
+      "source_range_s": [
+        2.5,
+        5.25
+      ],
+      "inputs": [
+        {
+          "asset": "pickup",
+          "role": "source",
+          "purpose": "بخش دوم ضبط پیوسته، از پیام خالی تا ظاهر شدن ردیف امانت."
+        },
+        {
+          "asset": "loan-panel",
+          "role": "check",
+          "purpose": "عنوان و وضعیت امانت در ردیف پایانی را با این تصویر تطبیق دهید."
+        },
+        {
+          "asset": "delivery-file",
+          "role": "check",
+          "purpose": "صحت نتیجه و فرصت خواندن ردیف آخر را در فیلم تحویل بررسی کنید."
+        }
+      ],
+      "instruction": "از همان ضبط، {trim} را بدون تغییر سرعت بررسی کن. با برداشتن فیلتر، عنوان و وضعیت امانت خوانا بماند.",
+      "join": {
+        "kind": "same-view",
+        "from": "S02",
+        "note": "نمای دوم درست پیش از فریم ۶۰ِ ضبط تکمیلی تمام می‌شود. نمای سوم از همان فریم ۶۰ آغاز می‌شود. هیچ فریمی در اتصال تکرار یا حذف نمی‌شود."
+      },
+      "technique_ids": [
+        "screen-recording",
+        "locked-off-shot"
+      ],
+      "audio": "سکوت تا آخرین فریم. در خروجی فقط جریان تصویر نگه داشته شد.",
+      "acceptance": "از حدود ثانیهٔ ۶٫۱۷ تا پایان، عنوان «پیپر سیتی» و وضعیت «امانت‌داده‌شده» در یک ردیف دیده می‌شوند. دکمه روشن‌رنگ شده و عبارت جست‌وجو هنوز در کادر است.",
+      "next": "آخرین مکث را در اندازهٔ واقعی ببین. بررسی کن که خواندن وضعیت کتاب فرصت کافی دارد.",
+      "technique_reason": "در همان برداشت می‌مانیم تا مخاطب ببیند با خاموش شدن فیلتر، همان عنوان با وضعیت امانت برمی‌گردد.",
+      "audio_mode": "silent",
+      "take_review": {
+        "take": "pickup",
+        "source_range_s": [
+          2.5,
+          5.25
+        ],
+        "sha256": "f30a6a64f9c0b720e7bc726b8c88ca94f1b22b1f25105215ffdefd48bad85944",
+        "evidence_s": [
+          4.5,
+          5.2
+        ],
+        "observation": "نام کتاب و وضعیت امانت در یک ردیف دیده می‌شوند.",
+        "verdict": "pending"
+      },
+      "story_beat": {
+        "primary": "screen-recording",
+        "expectation": "Was the book removed from the catalogue?",
+        "change": "Disabling only the filter reveals the borrowed title.",
+        "witness": "The title and loan status appear together while the query stays unchanged.",
+        "question": "What would you do to find this book, and why?",
+        "guard": "The search term must remain unchanged.",
+        "payoff_s": 6.17,
+        "read_s": 1.5
+      }
+    }
+  ],
+  "workflow": {
+    "scope": "plan",
+    "path": "existing-edit",
+    "decisions": {
+      "edit": {
+        "state": "pending"
+      }
+    },
+    "allow": {
+      "assemble": {
+        "state": "pending",
+        "sound": "silent"
+      }
+    }
+  }
+}

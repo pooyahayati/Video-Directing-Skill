@@ -1,0 +1,58 @@
+name: Check directing and paired handoff
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      library_ref:
+        description: Full commit ID for the reviewed Video Library source
+        required: true
+        type: string
+permissions:
+  contents: read
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  directing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.13'
+      - run: python video-directing/scripts/bank.py check --motion-coverage
+      - run: python -m unittest discover -s tests -v
+  paired:
+    needs: directing
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Require immutable companion revision
+        env:
+          REF: ${{ inputs.library_ref }}
+        run: '[[ "$REF" =~ ^[0-9a-f]{40}$ ]]'
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: pooyahayati/Video-Library-Skills
+          ref: ${{ inputs.library_ref }}
+          path: companion
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.13'
+      - name: Prepare local media tools
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Verify the library and build the two runtime packages
+        run: |
+          python companion/skills/video-library-skills/scripts/library.py validate
+          python -B companion/scripts/package.py --out bundles
+          python -m zipfile -c bundles/directing.zip video-directing
+          python -m zipfile -e bundles/directing.zip unpacked
+          python -m zipfile -e bundles/video-library-skills-*.zip unpacked
+      - name: Check isolated handoffs from both unpacked skills
+        run: python -B tests/pair_check.py unpacked/video-directing unpacked/video-library-skills

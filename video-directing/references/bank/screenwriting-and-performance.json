@@ -36,6 +36,10 @@
       "cues": {
         "script": "The last parcel on the cart has no address. The driver stops the van and turns the parcel over.",
         "board": "Panel the instant the blank label comes into view and the parcel interrupts the routine."
+      },
+      "checks": {
+        "script": "The next action would be unnecessary without the disruption.",
+        "board": "The disturbance has a clear point of origin and the response visibly follows it."
       }
     },
     {
@@ -156,6 +160,10 @@
       "cues": {
         "script": "The brush touches a blank sign. Next morning, customers gather under its finished lettering.",
         "board": "Link the two times with the same sign shape and a visible change of light or use."
+      },
+      "checks": {
+        "script": "A reader can infer the missing action from the changed state without a time caption.",
+        "board": "The skipped interval reads from the trace even when captions are hidden."
       }
     },
     {

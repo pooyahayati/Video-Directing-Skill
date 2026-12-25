@@ -26,7 +26,8 @@
         "video": "At the latch click, her eyes find the doorway. Her chin follows while both hands remain on the letter."
       },
       "checks": {
-        "video": "The glance starts after the stimulus, reaches the same screen side as its source and precedes the large turn."
+        "video": "The glance starts after the stimulus, reaches the same screen side as its source and precedes the large turn.",
+        "board": "View the first pair without arrows. The target is anticipated before the face rotates."
       }
     },
     {
@@ -42,7 +43,8 @@
         "video": "The pen almost meets the signature line. His breath catches, he caps it slowly and slides the page back."
       },
       "checks": {
-        "video": "A muted viewer can identify the interrupted action and the changed intention without an exaggerated grimace."
+        "video": "A muted viewer can identify the interrupted action and the changed intention without an exaggerated grimace.",
+        "board": "Without dialogue the second panel reads as a choice to hold back, not a random pose change."
       }
     },
     {

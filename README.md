@@ -10,17 +10,19 @@ Turn an idea, a photo, a voice recording or an existing script into a plan or a 
 - **Learn from a reference.** “Study this video link. Keep the rhythm of its reveal, use my product and make a new film.” Share an accessible clip and your goal. The [reference guide](video-directing/references/reference-video.md) explains what the director can verify.
 - **Use your own generator.** Ask for a storyboard and shot prompts. You run the selected model.
 
-For [local production](video-directing/references/local-production.md), install the [Video Tools & Skills Library 0.6.0](https://github.com/pooyahayati/Video-Library-Skills/releases/tag/v0.6.0) alongside this skill. Start with `$video-directing`. The library checks your tools, helps inspect reference media and assembles reviewed shots. Storyboards and prompt handoffs work independently.
+For [local production](video-directing/references/local-production.md), install the [Video Tools & Skills Library 0.7.0](https://github.com/pooyahayati/Video-Library-Skills/releases/tag/v0.7.0) alongside this skill. Start with `$video-directing`. The library checks your tools, helps inspect reference media and assembles reviewed shots. Storyboards and prompt handoffs work independently.
 
 ## Approve a moving preview first
 
-Video Directing 0.9.0 adds [staged approvals and motion transfer](video-directing/references/production-gates.md). For direct assembly use Video Tools & Skills Library 0.6.0. Keep the approved plan next to the v2 cut. Re-export older cut lists after reviewing the selected takes.
+Video Directing 0.10.0 tracks the board, source take and trial for each shot. If you replace an image or reject a take, the director explains which shots need another look and which can continue. See [shot review and recovery](video-directing/references/revision-review.md) and [staged approvals](video-directing/references/production-gates.md).
+
+For direct assembly use Video Tools & Skills Library 0.7.0. Keep the approved plan, linked files and v2 cut together. Review affected shots and export a fresh cut to enable the new file and silence checks.
 
 Try “Show me the movement with simple models first. Keep my character photos for the final look. Stop after the preview.” The director checks what you approved, tests the camera and contact in Blender, and asks about the hardest shot before making the others. Existing footage can go straight to a scoped edit. An exact logo or hallmark can stay on the original plate while the reflection moves separately.
 
 ## Get started
 
-1. Download and extract the [Video Directing 0.9.0 skill archive](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.9.0/video-directing-0.9.0.zip).
+1. Download and extract the [Video Directing 0.10.0 skill archive](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.10.0/video-directing-0.10.0.zip).
 2. In your video project, create `.agents/skills/` if needed. Copy the entire `video-directing` folder into it, including `SKILL.md`, `agents/`, `assets/`, `references/` and `scripts/`. [Codex skill locations](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 3. Open that project in Codex and start a chat. Try the message below in your own language.
 
@@ -32,7 +34,7 @@ Open [the rainy-night reveal](examples/production-methods/rain/walkthrough.md) t
 
 In the storyboard, start with Pictures only to review the sequence. Switch to Director’s notes to see each shot’s purpose and which images belong in the video tool. Open the production page when you are ready to set up a shot. To move or revise the work, keep the full [portable project](video-directing/references/production-record.md#move-or-reopen-a-project) and reopen its editable `production.json`.
 
-Try “I like the story, but the opening is weak.” The director compares two ways to start the same story, traces what the viewer should notice and checks whether the shot instructions preserve the chosen action. To see the difference, open `production-methods/fiction/openings.html` in the [offline examples](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.9.0/production-methods-0.9.0.zip).
+Try “I like the story, but the opening is weak.” The director compares two ways to start the same story, traces what the viewer should notice and checks whether the shot instructions preserve the chosen action. To see the difference, open `production-methods/fiction/openings.html` in the [offline examples](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.10.0/production-methods-0.10.0.zip).
 
 Use the [video model field guide](video-directing/references/video-models.md) to check which inputs your tool accepts. The [offline production handoff](video-directing/references/production-handoff.md) lists the files, settings, prompt or recording steps, and the moment to inspect for each shot.
 
@@ -69,17 +71,19 @@ Try “I want the audience to hear the next room before we see it, using only th
 
 | What you want to do | Guide |
 | --- | --- |
-| Compare the method, required inputs and actual operator text in different kinds of films | [Six beginner projects](examples/production-methods/README.md) with picture boards, editable records and per-shot production pages. [Download the offline collection](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.9.0/production-methods-0.9.0.zip) |
+| Compare the method, required inputs and actual operator text in different kinds of films | [Six beginner projects](examples/production-methods/README.md) with picture boards, editable records and per-shot production pages. [Download the offline collection](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.10.0/production-methods-0.10.0.zip) |
 | Know what to send and what happens next | [Your first video, step by step](video-directing/references/first-video.md) |
 | Go from approved pictures to the operator's next step | [Production handoff](video-directing/references/production-handoff.md) · [Editable record and offline page builder](video-directing/references/production-record.md). Each shot shows its method, necessary files, tool settings, editable timing, prompt or recording/edit instruction, and a visible check. |
 | Know where a reference goes and what to paste in a particular video tool | [Video model field guide](video-directing/references/video-models.md). For example, ask “I use HappyWan in Runway and have one product photo. How do I set up this shot?” |
-| Follow one film from three ideas to a visual board and prompts | [One Last Drop, a worked beginner project](examples/one-last-drop/README.md) · [Download the offline example](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.9.0/one-last-drop-0.9.0.zip) |
+| Follow one film from three ideas to a visual board and prompts | [One Last Drop, a worked beginner project](examples/one-last-drop/README.md) · [Download the offline example](https://github.com/pooyahayati/Video-Directing-Skill/releases/download/v0.10.0/one-last-drop-0.10.0.zip) |
 | Write a scene and turn it into shots and prompts | [Story and staging](video-directing/references/story-and-staging.md) · [Storyboards and shot prompts](video-directing/references/shot-packets.md) |
 | Design a missing location and deliver a board with actual pictures | [Production design](video-directing/references/production-design.md) · [Visual storyboard](video-directing/references/visual-storyboard.md) |
 | Choose a camera, lighting, performance or editing technique | [Directing with the technique bank](video-directing/references/bank-guide.md) |
 | Place music and sound, record a dub or assemble the cut | [Sound, dubbing and editing](video-directing/references/sound-and-edit.md) |
 | Understand or extend the skill | [Project guide](docs/PROJECT.md) · [Maintaining the bank](video-directing/references/bank-maintenance.md) |
 | See the proposed improvements and how to assess them | [Development roadmap](docs/ROADMAP.md) |
+
+For an edit that must wait for your approval, try [the three-cut tutorial and a rejected transfer](examples/production-methods/decision-review/README.md). Both examples open on hold. The director keeps the technical record and asks only for the next visible decision.
 
 ## Author and license
 

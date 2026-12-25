@@ -263,11 +263,13 @@
       "check": "The subject stays soft and the curtain loses spill.",
       "cues": {
         "still": "Broad soft light models the face, but the adjacent wall receives little spill.",
-        "video": "The actor tips their chin within the soft beam. Preserve the dark wall beside them."
+        "video": "The actor tips their chin within the soft beam. Preserve the dark wall beside them.",
+        "capture": "Fit the grid close to the soft face and feather the beam across the actor's travel. Return to the monitor at each mark."
       },
       "checks": {
         "still": "The face has a broad soft key while the adjacent wall stays comparatively dark.",
-        "video": "Subject motion within the soft pool remains modeled while the background stays consistently protected from spill."
+        "video": "Subject motion within the soft pool remains modeled while the background stays consistently protected from spill.",
+        "capture": "The wall stays subdued and the near eye keeps exposure from mark to mark."
       }
     },
     {
@@ -317,11 +319,15 @@
       "check": "The ribbon stays continuous across curves and clear of the inscription.",
       "cues": {
         "still": "A long slender reflection outlines the curved metal bottle beside its darker central face.",
-        "video": "During a small product turn, the elongated reflection moves along the edge without swallowing the engraved mark."
+        "video": "During a small product turn, the elongated reflection moves along the edge without swallowing the engraved mark.",
+        "capture": "At a fixed lens position move the narrow luminous strip through the reflected family of angles, marking where it meets the lettering.",
+        "board": "Draw the bright strip in three positions on the same product contour. Keep its tail outside the type area."
       },
       "checks": {
         "still": "The narrow elongated highlight describes the curve and avoids the inscription.",
-        "video": "As the product rotates, the long reflection describes its edge without spreading across the protected label."
+        "video": "As the product rotates, the long reflection describes its edge without spreading across the protected label.",
+        "capture": "Scrub the brightest crossing. Reject clipping of any character stroke or a second uncontrolled stripe.",
+        "board": "The sweep describes the curve and the wordmark is identical in each drawing."
       }
     },
     {
@@ -519,11 +525,15 @@
       "check": "The shadow transition is gradual without flattening the far side.",
       "cues": {
         "still": "A large soft reflection spans the glossy cover, tapering gently into its dark edge.",
-        "video": "As the book tilts, a broad feathered highlight rolls across the cover while its embossed letters stay legible."
+        "video": "As the book tilts, a broad feathered highlight rolls across the cover while its embossed letters stay legible.",
+        "capture": "Bounce the key onto a broad white surface and pass its return through diffusion. Keep a dark side to the face.",
+        "board": "Shade one broad transition from temple to cheek. Leave a value step between the hair and the far wall."
       },
       "checks": {
         "still": "The smooth broad reflection reveals the cover's shape while its embossing stays readable.",
-        "video": "As the face or object turns, the large soft gradient remains continuous with no second hard shadow emerging."
+        "video": "As the face or object turns, the large soft gradient remains continuous with no second hard shadow emerging.",
+        "capture": "Compare cheek detail at the same exposure. A broad highlight should turn into a gentle gradient without erasing the jaw.",
+        "board": "At thumbnail size the lit cheek stays rounded and the wall still separates."
       }
     },
     {
@@ -539,11 +549,15 @@
       "check": "Flare falls while the useful edge light survives.",
       "cues": {
         "still": "The rim stays bright along the coat while the dark front of the frame remains clear of veiling glare.",
-        "video": "As the actor turns through the fixed backlight, retain the bright edge and a clear dark background."
+        "video": "As the actor turns through the fixed backlight, retain the bright edge and a clear dark background.",
+        "board": "Place the cutter outside the lens edge and sketch its shadow line across the reflected bright panel, away from both eyes.",
+        "capture": "Watch the eyeglass reflection from the taking lens while sliding a black card at the source edge. Test the entire head turn."
       },
       "checks": {
         "still": "The coat keeps its useful rim while the lens-facing dark area stays free of flare.",
-        "video": "The unwanted reflection or spill stays blocked across the required move without clipping the wanted highlight."
+        "video": "The unwanted reflection or spill stays blocked across the required move without clipping the wanted highlight.",
+        "board": "Compare the first and last gaze. The dark edge clears the pupil in both drawings.",
+        "capture": "Check the lenses at both extremes and midway. Keep a catchlight without a white rectangle over the iris."
       }
     },
     {
@@ -860,11 +874,13 @@
       "check": "The same neutral reference does not drift between cuts.",
       "cues": {
         "still": "The white instruction card reads neutral in the main window light while the rear practical looks warm.",
-        "video": "Keep the chosen white reference stable as the actor passes the warm practical and returns to the window."
+        "video": "Keep the chosen white reference stable as the actor passes the warm practical and returns to the window.",
+        "capture": "Record the same neutral card under the actual key on both cameras, then lock the agreed balance through the action."
       },
       "checks": {
         "still": "The chosen reference object appears neutral under the intended main source.",
-        "video": "A neutral reference keeps its intended appearance through the take unless a deliberate balance change is timed to the story."
+        "video": "A neutral reference keeps its intended appearance through the take unless a deliberate balance change is timed to the story.",
+        "capture": "Compare the neutral and skin in adjacent shots under one display transform. Preserve a deliberate warm rim."
       }
     },
     {
@@ -919,7 +935,13 @@
       "targets": [
         "capture",
         "review"
-      ]
+      ],
+      "cues": {
+        "capture": "Measure the key at face height at entry and exit, keeping the meter orientation constant. Record the change with the blocking marks."
+      },
+      "checks": {
+        "capture": "Rehearse the full path and compare the readings with facial detail in the actual recording."
+      }
     },
     {
       "id": "waveform-monitor",

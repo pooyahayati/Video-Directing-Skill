@@ -50,7 +50,15 @@
       "levels": [
         "project",
         "sequence"
-      ]
+      ],
+      "cues": {
+        "script": "Write the triggering loss, a costly failed answer and a final action that settles the original question. Give each transition a visible cause.",
+        "board": "Pick one image for the promise, one for the turning failure and one for the final consequence. Repeat a reference object across all three."
+      },
+      "checks": {
+        "script": "Removing the middle attempt changes what the character is able or willing to do at the end.",
+        "board": "Shuffling the images breaks the causal reading. The last picture answers the question raised by the first."
+      }
     },
     {
       "id": "in-medias-res",
@@ -118,7 +126,15 @@
       "choose_when": "A scene list feels like unrelated attractive images and needs connective action.",
       "switch_when": "For a lyrical association sequence, make the intended sensory or thematic relation explicit instead.",
       "direction": "The wet receipt sticks to the ledger. Pulling it free reveals a second name. The clerk turns the sign back to open and calls that person.",
-      "check": "A viewer can explain why the next event happens using something the film showed or established."
+      "check": "A viewer can explain why the next event happens using something the film showed or established.",
+      "cues": {
+        "script": "Connect each action to the evidence that makes the next decision possible. Replace unexplained coincidences with a choice or visible cue.",
+        "board": "Draw the stimulus, the character noticing it and the resulting action. Keep the source of the stimulus in the same spatial direction."
+      },
+      "checks": {
+        "script": "Hide the explanatory line and ask what prompted the reversal. The trigger must remain identifiable.",
+        "board": "Cover the middle panel. Restore it only if the connection would otherwise be lost."
+      }
     },
     {
       "id": "time-pressure",

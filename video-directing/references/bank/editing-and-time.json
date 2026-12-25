@@ -146,7 +146,13 @@
       "choose_when": "Clarity, contrast or a direct continuation is enough.",
       "switch_when": "If an unexplained time jump confuses the viewer, establish it with content or a transition.",
       "direction": "Cut directly from the closed fist to the empty palm on the table.",
-      "check": "The viewer immediately understands the relationship of the two images."
+      "check": "The viewer immediately understands the relationship of the two images.",
+      "cues": {
+        "edit": "Trim directly from the last frame proving the cause to the first legible consequence. Compare the cut one frame earlier and later."
+      },
+      "checks": {
+        "edit": "At speed the new shot reads on arrival without sacrificing the action that caused it."
+      }
     },
     {
       "id": "jump-cut",
@@ -272,7 +278,13 @@
       "choose_when": "Elapsed time, memory or related textures can coexist briefly.",
       "switch_when": "If overlapping faces or text become unreadable, shorten the overlap or cut cleanly.",
       "direction": "Let the empty morning room give way to the same room full at dusk.",
-      "check": "Mid-overlap reads deliberately and the total duration accounts for the shared frames."
+      "check": "Mid-overlap reads deliberately and the total duration accounts for the shared frames.",
+      "cues": {
+        "edit": "Place the middle of the overlap on a shared shape, then adjust the handles until the old texture gives way to the new one."
+      },
+      "checks": {
+        "edit": "Check the overlap at half strength. Faces and captions stay separate, and the implied time change is clear."
+      }
     },
     {
       "id": "wipe",
@@ -334,7 +346,13 @@
       "choose_when": "A brief event needs observation or emotional emphasis.",
       "switch_when": "If audio sync or true elapsed time matters, return to normal speed or cut to a detail.",
       "direction": "Stretch the instant the paper edge separates and hold the reveal at normal speed.",
-      "check": "Movement remains smooth and the lengthened interval fits the edit."
+      "check": "Movement remains smooth and the lengthened interval fits the edit.",
+      "cues": {
+        "edit": "Map the decisive contact to an edit frame first. Stretch the brief approach only as far as the acquired samples allow."
+      },
+      "checks": {
+        "edit": "Step through the fingertips and object edge. The slowed event has no duplicate impact or synthetic double contour."
+      }
     },
     {
       "id": "time-lapse",
@@ -364,7 +382,13 @@
       "choose_when": "A transition between travel and a crucial contact needs a timed emphasis.",
       "switch_when": "When abrupt interpolation damages motion or sync, cut between separate speeds.",
       "direction": "Move rapidly through the approach, ease toward real time just before the hands meet.",
-      "check": "The speed change lands before the action that must be read."
+      "check": "The speed change lands before the action that must be read.",
+      "cues": {
+        "edit": "Keep contact at readable speed and place acceleration on travel between events. Recalculate both trim handles and sound sync."
+      },
+      "checks": {
+        "edit": "At playback the impact lands once on its intended frame. Speed changes do not hide the cause."
+      }
     },
     {
       "id": "freeze-frame",
@@ -373,7 +397,13 @@
       "choose_when": "An annotation, memory or final gesture needs a readable hold.",
       "switch_when": "If subtle facial change carries the beat, keep the shot running.",
       "direction": "Hold the frame where both registration marks align and place the approved annotation in the margin.",
-      "check": "The chosen frame is sharp and lasts long enough to understand."
+      "check": "The chosen frame is sharp and lasts long enough to understand.",
+      "cues": {
+        "edit": "Hold a clean frame after the action resolves. Decide if the ambience continues through the pause and resume from the following frame."
+      },
+      "checks": {
+        "edit": "The reader has time for the protected detail. The restart neither repeats nor skips the action."
+      }
     },
     {
       "id": "reverse-motion",

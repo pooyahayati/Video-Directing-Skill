@@ -1,5 +1,7 @@
 # Choosing a technique for a scene or shot
 
+Before searching, retain explicit exclusions in the shot record. If the wording changes, apply the original locks again. Compare the chosen cue to the actual pasteable text using [shot review](revision-review.md).
+
 Start with the change the audience needs to notice. For a first visit to a workshop, that may be "find the maker in the space". For the next shot it may be "see why her hand stops". The first needs spatial information. The second needs a readable hand, obstruction and reaction. The two shots can share one look and use different coverage.
 
 ## How to consult the bank

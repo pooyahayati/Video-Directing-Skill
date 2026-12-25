@@ -35,6 +35,18 @@ def locks_in(words):
                  r"اسلایدی (?:نباشه|نشه|نباشد|نمی ?خوام)|نه (?:فقط متحرک سازی )?اسلایدی|"
                  r"اسلاید شو نمی خوام|پاورپوینتی نباشه)\b", words):
         result.add("no_slideshow")
+    alternatives = {
+        "camera": (r"دوربین (?:به هیچ وجه |اصلا )?(?:جابجا|جا به جا|جابه جا|حرکت) نشه|دوربین حرکت نکنه|"
+                   r"(?:دوربین|قاب|کادر) (?:را |رو |هم |حتما |کاملا |باید |بایستی |همچنان |اصلا |همون جا )*"
+                   r"(?:ثابت(?: نگه دار| بمونه| بماند)?|تکون نخوره|تکان نخورد|تکون نده|تکان نده|حرکت نده)|"
+                   r"بدون (?:حرکت|جابجایی|تغییر) (?:قاب|کادر|دوربین)"),
+        "audio": r"هیچ صدایی (?:نمی خوام|نباشه|نذار)|صدا (?:نمی خوام|نذار|قطع باشه)",
+        "music": r"هیچ (?:آهنگی|موزیکی|موسیقی ای) (?:نمی خوام|نباشه|نذار)|(?:آهنگ|موزیک) نذار",
+        "exact_marks": r"(?:لوگو|حکاکی|نوشته|نشان|آرم) (?:رو |را )?(?:دست نخوره|دست نزن|عوض نکن|تغییر نده|ثابت بمونه)",
+        "free_only": r"هیچ پولی نمی خوام بدم|پول نمی دم|رایگان باشه|هزینه نداشته باشه|بدون پرداخت",
+        "focus": r"فوکوس (?:جابه جا|جابجا|جا به جا|عوض) نشه",
+    }
+    result.update(k for k, rule in alternatives.items() if re.search(r"\b(?:" + rule + r")\b", words))
     # Do not let a negated incoming sound become a J-cut recommendation.
     if re.search(r"\b(?:do not|don t|without|must not|mustn t|never|نباید|نمی خوام)\b.{0,65}"
                  r"\b(?:ahead|early|before|زودتر|پیش از|قبل از)\b", words):
@@ -59,10 +71,10 @@ def sound_bridge(words, locks):
         return "outgoing"
     if re.search(r"\b(?:sound|voice|noise|applause|music|footsteps|hear|heard|audio|صدا|صدای|آهنگ|بشنویم|می شنویم)\b", words):
         if re.search(r"\b(?:sound of the next|next (?:scene|place|shot|location|room)|"
-                     r"upcoming scene|not yet see|haven t seen yet|صدا[ی]? (?:صحنه|نمای|محل) بعد|"
+                     r"next sound|next voice|next audio|upcoming scene|not yet see|haven t seen yet|صدا[ی]? (?:صحنه|نمای|محل) بعد|"
                      r"از صدای|هنوز تصویر)\b", words):
             if re.search(r"\b(?:tells|signals|before|foreshadows|still looking|still see|"
-                         r"not yet|anticipate|پیش از|قبل|زودتر|هنوز|بفهمیم|خبر بده)\b", words):
+                         r"previous picture|previous shot is still|not yet|anticipate|پیش از|قبل|زودتر|هنوز|بفهمیم|خبر بده)\b", words):
                 return "incoming"
     return None
 
@@ -113,6 +125,58 @@ def check_choices(shot, camera, cut):
     if shot.get("locks") or phases:
         if not str(shot.get("technique_reason") or "").strip():
             raise ValueError("explain the technique choice and its timing")
+
+
+def direction_issues(shot):
+    """Report concrete conflicts without interpreting every word of an artist's prose."""
+    direction = shot.get("direction") or shot.get("performance") or {}
+    locks = set(shot.get("locks", []))
+    text = " ".join((direction.get("camera", ""), shot["operator_text"]))
+    words = " " + re.sub(r"[^\w]+", " ", text.casefold()) + " "
+    # Protect negative instructions such as 'do not orbit' or 'never replace the logo'.
+    active = re.sub(r"\b(?:do not|don t|never|avoid|no|without)\s+(?:a |the )?"
+                    r"(?:camera )?(?:orbit|dolly|pan|track|tilt|move|replace|change|rotate|erase)"
+                    r"(?:ing|s|ed)?\b", " ", words)
+    if "camera" in locks and re.search(
+            r"\b(?:orbit(?:s|ing)?|dolly (?:in|out|toward|back)|truck left|whip pan|pan (?:left|right)|"
+            r"move the camera|camera (?:circles|rotates|pans|travels)|دوربین (?:می چرخد|را بچرخان|حرکت کند))\b",
+            active):
+        yield "camera lock conflicts with the requested move"
+    if "exact_marks" in locks and re.search(
+            r"\b(?:replace|redraw|change|alter|remove|erase|rewrite)\b.{0,34}"
+            r"\b(?:letters|mark|hallmark|logo|inscription|engraving|label|lettering)\b|"
+            r"(?:لوگو|حکاکی|نوشته) (?:را |رو )?(?:عوض کن|تغییر بده|جایگزین کن)", active):
+        yield "exact mark protection conflicts with the prompt"
+    if shot.get("audio_mode") == "silent" and re.search(
+            r"\b(?:add|include|play|hear)\b.{0,20}\b(?:narration|music|voiceover|dialogue|sound effects)\b", active):
+        yield "silent shot contains an explicit sound request"
+    transfer = shot.get("transfer") or {}
+    anchors = transfer.get("required_phrases", [])
+    if not isinstance(anchors, list) or not all(isinstance(s, str) and s.strip() for s in anchors):
+        yield "list each required transfer phrase as text"
+    else:
+        copy = " " + re.sub(r"[^\w]+", " ", shot["operator_text"].casefold()).strip() + " "
+        for phrase in anchors:
+            token = re.sub(r"[^\w]+", " ", phrase.casefold()).strip()
+            if not token or " " + token + " " not in copy:
+                yield f"restore the protected phrase in the transfer prompt ({phrase})"
+    yield from shot.get("technique_warnings", ())
+    if shot.get("direction"):
+        light = direction["light"].casefold()
+        generic = {"cinematic", "ultra", "realistic", "lighting", "film", "look", "8k", "4k",
+                   "beautiful", "quality", "high", "dramatic", "professional", "light", "نور", "سینمایی"}
+        if not set(re.findall(r"\w+", light)) - generic:
+            yield "name the light source, surface and visible change"
+    beat = shot.get("story_beat")
+    if beat and shot["edit_range_s"][1] - beat["payoff_s"] + 1e-6 < beat["read_s"]:
+        if not str(beat.get("short_hold_reason") or "").strip():
+            yield "reading window too short. Reveal earlier, trim later or explain a deliberate flash"
+    effect = shot.get("technique_effect")
+    if effect is not None:
+        if not isinstance(effect, dict) or effect.get("id") not in shot["technique_ids"]:
+            yield "bind the intended effect to a selected technique"
+        elif not all(isinstance(effect.get(k), str) and effect[k].strip() for k in ("cue", "witness")):
+            yield "give the technique a concrete operator cue and visible witness"
 
 
 def fields(template):

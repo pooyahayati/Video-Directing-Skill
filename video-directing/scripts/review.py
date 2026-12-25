@@ -4,9 +4,10 @@ import hashlib
 import json
 from pathlib import Path
 import sys
+from workflow import board_key, notices
 
 from bank import unique_object
-from models import profile
+from models import profile, mode_issue
 from production import mapping, verified_plan, words
 
 
@@ -52,9 +53,7 @@ def route(packet):
         return result
     binding = tool.get("binding")
     guide = profile(binding["profile"]) if binding else None
-    status = "operator-confirmed settings" if guide else "check current version, interface and mode"
-    if guide and binding["checked_on"] < guide["guide_date"]:
-        status = "recheck settings against the newer guide"
+    status = mode_issue(tool) or "operator-confirmed settings"
     return {"method": packet["method"], "tool": tool["label"], "binding": binding,
             "status": status, "guide": guide["file"] if guide else None,
             "settings": tool["settings"], "evidence": tool["source"],
@@ -73,7 +72,8 @@ def review(path, reads=None):
     plan, packets, board = verified_plan(path)
     # Bind evidence to the editable plan and linked board. A replaced external take
     # or separate cut also needs a fresh revision label from the filmmaker.
-    versions = [plan]
+    cache = {}
+    versions = [plan, [board_key(plan, p, path.parent, cache) for p in packets]]
     if board:
         versions.append(json.loads(board.read_text(encoding="utf-8-sig"), object_pairs_hook=unique_object))
     revision = hashlib.sha256(json.dumps(versions, sort_keys=True, allow_nan=False).encode()).hexdigest()
@@ -109,6 +109,7 @@ def review(path, reads=None):
                        "attention": path_in, "join": link, "story_beat": beat,
                        "planned_reading_room_s": hold, "check": p["acceptance"],
                        "route": route(p), "review_questions": questions, "human_reads": groups.get(sid)})
+        result[-1]["notices"] = notices(plan, packets, p, path.parent)
         previous = p
     return {"title": plan["title"], "revision": revision, "shots": result}
 

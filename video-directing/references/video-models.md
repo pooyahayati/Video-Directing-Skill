@@ -11,7 +11,7 @@ python scripts/models.py happywan
 
 Select the exact ID after confirming the version and interface. The command reads the dated guide, decision, controls, steps and original links directly from the same document. Exclude recovery-only entries for new work. Confirm actual availability, permitted length, reference combinations, prompt format and sound support with the operator or the current official source. When evidence is missing, keep the setup provisional. Never copy a duration from a different host, mode or example.
 
-For confirmed jobs put a `binding` inside the particular `tools` entry in [the editable record](production-record.md). Use one tool entry per verified mode and sound setup. This example illustrates the field names. Replace every value with confirmed facts from the job.
+For custom modes and changes see [operator evidence and recovery](revision-review.md). A provisional or outdated mode can be reviewed as a draft. Confirm the current controls before execution. For confirmed jobs put a `binding` inside the particular `tools` entry in [the editable record](production-record.md). Use one tool entry per verified mode and sound setup. This example illustrates the field names. Replace every value with confirmed facts from the job.
 
 ```json
 {

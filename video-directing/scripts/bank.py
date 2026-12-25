@@ -118,10 +118,12 @@ def read_book(path):
     required = {"id", "name", *FIELDS}
     for i, card in enumerate(book["cards"], start=1):
         try:
-            if not isinstance(card, dict) or not required <= card.keys() or card.keys() - (required | {"aliases", "targets", "levels", "cues", "checks"}):
+            if not isinstance(card, dict) or not required <= card.keys() or card.keys() - (required | {"aliases", "targets", "levels", "cues", "checks", "subject_terms"}):
                 raise CatalogError("missing or unexpected card fields")
             if not all(has_text(card[k]) for k in required) or not ID.fullmatch(card["id"]):
                 raise CatalogError("invalid ID or empty text field")
+            if "subject_terms" in card:
+                check_strings(card["subject_terms"])
             if "aliases" in card:
                 check_strings(card["aliases"])
             if "targets" in card:

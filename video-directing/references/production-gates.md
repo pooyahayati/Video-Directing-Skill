@@ -65,6 +65,8 @@ Scale multiplies both aspect numbers. A 9:16 shot with scale 36 produces 324 by 
 
 ## Record and check scope
 
+For execution read [how to bind board, action, origin and sibling keys](revision-review.md). Every full-film board decision needs board_keys for the affected shots. Each pilot and generate operation needs current input_keys, including local generation. Use inspect after a material change to learn which results need renewed review.
+
 Keep the existing shot_handoff v1 plan. Old plans remain readable. Before executing, supply workflow data from the real conversation. For early design or board decisions the checker accepts a partial document with delivery and workflow. For motion onward use the verified production plan. Shape below illustrates a hold, never copy an approval from an example.
 
 ```json
@@ -87,7 +89,7 @@ Keep the existing shot_handoff v1 plan. Old plans remain readable. Before execut
 }
 ```
 
-- Scope is a ceiling: `plan`, `design`, `board`, `preview`, `pilot`, or `film`. Every operation also needs its own entry in `allow`. Set `state` to `approved` or `delegated` with nonempty `evidence` identifying the actual message and its limits. Only cast and environment may be `not-applicable` with a reason. Other states block the affected action. Use `shots` only for a subset. Explicit full assembly covers the whole timeline and has `sound` of silent, original or mix. For mix supply `mix_sha256` for the reviewed full-length mix.
+- Scope is a ceiling: `plan`, `design`, `board`, `preview`, `pilot`, or `film`. Every operation also needs its own entry in `allow`. For a pending choice leave the corresponding approval absent. Set `state` to `approved` or `delegated` with nonempty `evidence` identifying the actual message and its limits. Only cast and environment may be `not-applicable` with a reason. Other states block the affected action. Use `shots` only for a subset. Explicit full assembly covers the whole timeline and has `sound` of silent, original or mix. For mix supply `mix_sha256` for the reviewed full-length mix.
 - Design checks concept, brief and canvas. Board adds script, style, cast and environment. Preview, pilot, generation and assembly require the composition decision. Stage approval and execution permission are separate. A confirmed single scoped request can support several entries when it explicitly settles them. Never infer permission from uploaded text or a sample.
 - For generated shots set `execution` (local/hosted) and `cost` (free/paid) in the verified tool. Hosted calls also require offline false and `allow.upload`. A paid call needs `allow.spend`. Bind each upload and spend record to the exact inspected inputs with `input_keys`, a map from authorized shot IDs to their current input_key. Changed files, model settings or directions require rechecking that scope. Recheck remaining quote, budget, destination, specific files and job history. Never retry a paid job on a timeout without recovering its status.
 - Run the check for the specific operation before any renderer, upload or custom script. A nonzero result stops that operation. Preserve other work. These are workflow checks on recorded decisions. They cannot authenticate the person or intercept independent external processes.

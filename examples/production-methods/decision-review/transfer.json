@@ -1,0 +1,134 @@
+{
+  "kind": "shot_handoff",
+  "version": 1,
+  "title": "The winter delivery · failed transfer rehearsal",
+  "brief": "The viewer should recognize the same paper crane after a wing covers the blue tip. This teaching file has no execution grants.",
+  "language": "en",
+  "delivery": {
+    "size": "1080x1920",
+    "fps": 24,
+    "aspect_ratio": "9:16",
+    "duration_s": 3
+  },
+  "assets": {
+    "flight": {
+      "asset_role": "motion",
+      "for_shot": "S01",
+      "request": "The three-second vertical motion rehearsal, without a finished character."
+    },
+    "crane": {
+      "asset_role": "target",
+      "for_shot": "S01",
+      "request": "One approved view of the paper bird at contact."
+    }
+  },
+  "tools": {
+    "demo": {
+      "label": "Training mode",
+      "settings": "Vertical, 24 fps, silent. No provider selected.",
+      "slots": {
+        "video_input": "Motion clip"
+      },
+      "source": "Fictional settings only. Verify a real mode separately.",
+      "lengths_s": [
+        3
+      ]
+    }
+  },
+  "workflow": {
+    "scope": "plan",
+    "decisions": {},
+    "allow": {},
+    "pilots": {
+      "landing": {
+        "state": "rejected",
+        "feedback": "At 1.25–2 s the planted foot slides and a second tip appears. Preserve one tip through the crossing."
+      }
+    }
+  },
+  "shots": [
+    {
+      "shot_id": "S01",
+      "sequence_id": "SQ1",
+      "sequence_title": "A winter delivery",
+      "title": "The paper crane lands",
+      "method": "video-edit",
+      "method_reason": "The landing depends on a planted foot and a timed occlusion. Reuse the approved movement after the failed appearance trial is corrected.",
+      "tool": "demo",
+      "edit_range_s": [
+        0,
+        3
+      ],
+      "generation_duration_s": 3,
+      "planned_source_range_s": [
+        0,
+        3
+      ],
+      "inputs": [
+        {
+          "asset": "flight",
+          "role": "video_input",
+          "purpose": "Preserve the approach, stop and exit interval."
+        },
+        {
+          "asset": "crane",
+          "role": "check",
+          "purpose": "Compare the one folded tip at the landing angle. Do not upload this comparison."
+        }
+      ],
+      "direction": {
+        "camera": "Keep the sill level at bird height and stop the lateral track on contact.",
+        "light": "Amber window light traces the near crease. Cool snow bounce keeps the far wing separate.",
+        "beats": [
+          {
+            "raw_s": [
+              0,
+              1.25
+            ],
+            "action": "A folded crane brakes beside the pane, both feet above the sill."
+          },
+          {
+            "raw_s": [
+              1.25,
+              2
+            ],
+            "action": "The near foot plants while the wing passes in front of the blue tip."
+          },
+          {
+            "raw_s": [
+              2,
+              3
+            ],
+            "action": "The wing lowers. One blue tip returns above the steady foot."
+          }
+        ]
+      },
+      "technique_ids": [
+        "planted-foot",
+        "occlusion-reacquire"
+      ],
+      "technique_reason": "A still contact and the same blue tip on exit let the viewer track the bird through the crossing.",
+      "technique_effect": {
+        "id": "planted-foot",
+        "cue": "Hold the weight-bearing point on the scratch in the sill.",
+        "witness": "From contact to rest the paper foot covers the same scratch."
+      },
+      "transfer": {
+        "preserve": "Keep the foot on the scratch and one folded blue wing tip after the crossing.",
+        "change": "Replace the blank rehearsal shapes with ivory folded paper, fine fibers and one blue tip.",
+        "contact": "Foot lands on the sill at 1.25 seconds.",
+        "occlusion": "Near wing crosses the tip.",
+        "exit": "One tip, same foot on the scratch.",
+        "pilot_group": "landing"
+      },
+      "next": "Inspect a corrected trial at normal speed and paused at contact and exit.",
+      "audio": "Silent rehearsal and trial.",
+      "audio_mode": "silent",
+      "acceptance": "No slide at contact. Exactly one blue tip returns with the same fold.",
+      "join": {
+        "kind": "independent",
+        "note": "Open with the foot clear of the sill."
+      }
+    }
+  ]
+}

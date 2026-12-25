@@ -24,7 +24,13 @@
       "choose_when": "A novice must follow a process or causal chain.",
       "switch_when": "For a mystery whose outcome is the hook, start at the discovery and orient the return.",
       "direction": "Follow the empty bowl through mixing, shaping and the first baked loaf.",
-      "check": "Every step gives the next step its reason to happen."
+      "check": "Every step gives the next step its reason to happen.",
+      "cues": {
+        "script": "Order the beats by what becomes knowable at each point. Give the consequence of each choice a place before the next decision."
+      },
+      "checks": {
+        "script": "A cold reader can put the events in order and name the first event that changes the plan."
+      }
     },
     {
       "id": "nonlinear-narrative",
@@ -144,7 +150,13 @@
       "choose_when": "The emotional change matters more than an external event.",
       "switch_when": "If the viewer needs a reproducible procedure, organize around the action steps.",
       "direction": "Let the apprentice notice the uneven print and choose to show it to the teacher.",
-      "check": "A visible choice changes what happens next."
+      "check": "A visible choice changes what happens next.",
+      "cues": {
+        "script": "Give two feasible responses to the same pressure. Commit to one through a physical action that costs the character something."
+      },
+      "checks": {
+        "script": "A different protagonist could reasonably have chosen differently. The consequence follows from this particular choice."
+      }
     },
     {
       "id": "plot-driven-story",
@@ -168,7 +180,13 @@
       "choose_when": "Viewers recognize a friction point and need proof of improvement.",
       "switch_when": "If no verified result exists, present an experiment with an open outcome.",
       "direction": "Show two sheets slipping, fit the paper guide, then repeat the same move.",
-      "check": "The comparison controls the condition that supposedly improved."
+      "check": "The comparison controls the condition that supposedly improved.",
+      "cues": {
+        "script": "Show the limitation during a real task, introduce one change, then repeat the same test under comparable conditions."
+      },
+      "checks": {
+        "script": "The outcome can be observed independently of the promise in the narration."
+      }
     },
     {
       "id": "question-and-answer",
@@ -278,7 +296,13 @@
       "choose_when": "A silent or multilingual audience must follow the progression.",
       "switch_when": "When a fact is invisible and essential, add a sourced caption or another visible demonstration.",
       "direction": "Show the seat reserved, the child waiting, then a stranger moving their bag.",
-      "check": "A viewer watching without sound can explain the change."
+      "check": "A viewer watching without sound can explain the change.",
+      "cues": {
+        "script": "Remove the explanation and write what the audience sees, including one changing object state and the action that causes it."
+      },
+      "checks": {
+        "script": "A silent read preserves the central question and payoff. Restore speech only for information the image cannot carry."
+      }
     },
     {
       "id": "text-led-narrative",

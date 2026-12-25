@@ -3,6 +3,8 @@ import json
 from pathlib import Path
 import sys
 import tempfile
+from datetime import date
+from unittest.mock import patch
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,6 +33,8 @@ def shot(plan, name, method, slot, kind, why, camera, light, action, acceptance,
     plan["assets"][aid] = dict(asset_role=kind, file=aid, for_shot=sid)
     plan["tools"][sid] = dict(label="Fixture", settings="Vertical, silent", source="Local test mode",
                               slots={slot: "Primary"}, lengths_s=[3, 4], execution="local", cost="free")
+    plan["tools"][sid]["mode_confirmation"] = dict(
+        interface="Unit test", version="1", checked_on=date.today().isoformat(), evidence="Fixture only.")
     row = dict(shot_id=sid, title=name, sequence_id="A", sequence_title="Test", method=method,
                method_reason=why, edit_range_s=[0, 3], tool=sid, generation_duration_s=3,
                planned_source_range_s=[0, 3], direction=dict(camera=camera, light=light,
@@ -91,12 +95,24 @@ class Workflow(unittest.TestCase):
         self.path = self.root / "production.json"
         self.p = project()
         self.w = self.p["workflow"]
+        # These fixtures contain names as bytes. Real decoding is exercised in pair_check.py.
+        probe = patch("workflow.check_inputs")
+        self.addCleanup(probe.stop)
+        probe.start()
 
     def verify(self):
         for asset in self.p["assets"].values():
             path = self.root / asset["file"]
             if not path.exists():
                 path.write_bytes(path.name.encode())
+        for row in self.p["shots"]:
+            if "board" in self.w["decisions"]:
+                self.w["decisions"]["board"].setdefault("board_keys", {}).setdefault(
+                    row["shot_id"], workflow.board_key(self.p, row, self.root, {}))
+            for op in ("generate", "pilot"):
+                if op in self.w["allow"]:
+                    self.w["allow"][op].setdefault("input_keys", {}).setdefault(
+                        row["shot_id"], workflow.fingerprint(self.p, row, self.root, {}))
         self.path.write_text(json.dumps(self.p))
         return production.verified_plan(self.path)[1]
 
@@ -163,7 +179,7 @@ class Workflow(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "pilot"):
             self.run_step("generate")
         row["direction"]["camera"] = "Track from the opposite side."
-        with self.assertRaisesRegex(ValueError, "inputs changed"):
+        with self.assertRaisesRegex(ValueError, "inputs changed|current inputs"):
             self.run_step("pilot")
 
     def test_pendant_one_photo_and_no_paid_upload_without_scope(self):

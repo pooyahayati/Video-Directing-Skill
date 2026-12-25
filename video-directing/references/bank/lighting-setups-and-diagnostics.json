@@ -204,11 +204,15 @@
       "check": "The key direction can be reconstructed from landmarks across the edit.",
       "cues": {
         "still": "Window-side light comes from the workbench end of the room and casts the handle shadow toward the books.",
-        "video": "Across successive positions in the scene, preserve the window's set location. Adjust how it appears as the viewpoint changes."
+        "video": "Across successive positions in the scene, preserve the window's set location. Adjust how it appears as the viewpoint changes.",
+        "board": "Put a small source arrow and a cheek shadow in each reverse. Label the same window on the floor plan.",
+        "capture": "Record lens height, white balance, key position and a still at the last played mark. Repeat the mark on the reverse before moving a lamp."
       },
       "checks": {
         "still": "Use the bench, window and books to identify the light's position relative to the set.",
-        "video": "Compare the indicated landmarks across the cut. The apparent frame side can change with the camera while the actual window position persists."
+        "video": "Compare the indicated landmarks across the cut. The apparent frame side can change with the camera while the actual window position persists.",
+        "board": "The projected screen side may reverse but the window stays on the same world side.",
+        "capture": "Intercut a blink at equal time. The key stays motivated and the forehead does not jump in value."
       }
     }
   ]

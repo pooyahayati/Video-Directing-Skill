@@ -75,6 +75,8 @@ class LocalFilmTests(unittest.TestCase):
         ok = {"state": "approved", "evidence": "Simulated decision for this local test"}
         self.plan["workflow"] = {"scope": "film", "decisions": dict.fromkeys(workflow.STAGES, ok),
                                  "allow": {"assemble": dict(ok, sound="silent")}}
+        self.plan["workflow"]["decisions"]["board"] = dict(ok, board_keys={
+            s["shot_id"]: workflow.board_key(self.plan, s, self.root, {}) for s in self.plan["shots"]})
         for shot in self.plan["shots"]:
             self.plan["assets"][shot["take"]]["asset_role"] = "final_take"
             shot["take_review"]["verdict"] = "accepted"
