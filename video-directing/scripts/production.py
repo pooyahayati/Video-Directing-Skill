@@ -7,7 +7,7 @@ from pathlib import Path
 import re
 import sys
 
-from bank import load_bank, normalized, scene_words, unique_object
+from bank import has_signal, load_bank, normalized, scene_words, unique_object
 from workflow import MAPS, validate_resources
 from directing import check_choices
 from models import check_binding
@@ -57,9 +57,11 @@ def local_file(root, relative, output):
     return path
 
 
-def read_assets(plan, root, output):
+def read_assets(plan, root, output, required=None):
     assets = mapping(plan.get("assets", {}), "assets")
     for key, asset in assets.items():
+        if required is not None and key not in required:
+            continue
         mapping(asset, key)
         if ("file" in asset) == ("request" in asset):
             raise ValueError(f"{key}: supply either a real file or a request for a missing asset")
@@ -100,7 +102,14 @@ def validate_tool(tool, raw):
 
 def motion_text(shot, tool):
     direction = mapping(shot.get("direction"), "direction")
-    lines = [words(direction, "camera"), words(direction, "light")]
+    lines = []
+    if shot.get("transfer"):
+        lines.extend(words(shot["transfer"], k) for k in ("preserve", "change"))
+    lines.extend((words(direction, "camera"), words(direction, "light")))
+    if shot.get("technique_effect"):
+        cue = words(shot["technique_effect"], "cue")
+        if not any(cue in line for line in lines):
+            lines.append(cue)
     beats = direction.get("beats")
     if not isinstance(beats, list) or not beats:
         raise ValueError("supply timed action beats")
@@ -206,7 +215,7 @@ def shot_packet(shot, tools, assets, previous, delivery, techniques):
     if kind not in {"cut", "match-action", "same-view", "independent"}:
         raise ValueError("invalid join kind")
     prior = join.get("from")
-    if (prior is not None or kind in {"match-action", "same-view"}) and prior not in previous:
+    if kind in {"match-action", "same-view"} and prior not in previous:
         raise ValueError("the join needs a preceding shot")
     if method == "animation":
         motion = mapping(shot.get("performance"), "performance")
@@ -282,12 +291,23 @@ def shot_packet(shot, tools, assets, previous, delivery, techniques):
     if gen and kind == "match-action" and any(item["role"] == "first_frame" and item.get("from_shot") == prior for item in resolved):
         raise ValueError("a new angle needs its own composition; match the phase of action")
     packet = dict(shot)
-    for key in ("review_status", "recheck_join", "locked_event"):
+    for key in ("review_status", "recheck_join", "locked_event", "technique_warnings"):
         packet.pop(key, None)
     if "attention" in packet:
         review_fields(packet)
     packet["resources"] = resolved
     packet["operator_text"] = motion_text(shot, tool) if gen else words(shot, "instruction")
+    if gen or method == "animation":
+        # Match the actual instruction, not the maker's private rationale or the card title.
+        acted = " " + scene_words(packet["operator_text"]) + " "
+        effect = packet.get("technique_effect") or {}
+        for key in ids:
+            terms = techniques[key].card.get("subject_terms")
+            if terms and not any(has_signal(acted, term) for term in terms):
+                if isinstance(effect, dict) and effect.get("id") == key:
+                    continue  # deliberate analogy with a cue and visible witness, validated below
+                packet.setdefault("technique_warnings", []).append(
+                    f"{key}: show the subject in the action, explain its visible effect or change technique")
     check_audio(packet)
     check_hold(packet, delivery)
     check_wording(packet, [])
@@ -330,7 +350,7 @@ def check_uploads(row, packet, board_dir, project_dir, output):
                 raise ValueError(f"confirm external input {item['asset']} with approved_reference or declare a board upload")
 
 
-def check_board(path, delivery, packets, project_dir, output):
+def check_board(path, delivery, packets, project_dir, output, selected=None):
     """Compare explicit facts. The filmmaker still judges meaning and any observed take."""
     board = mapping(json.loads(path.read_text(encoding="utf-8-sig"), object_pairs_hook=unique_object), "board")
     if words(board, "delivery_aspect") != delivery["aspect_ratio"]:
@@ -338,6 +358,8 @@ def check_board(path, delivery, packets, project_dir, output):
     rows = board.get("shots")
     if not isinstance(rows, list):
         raise ValueError("board needs a list of shots")
+    if selected is not None:
+        rows = [r for r in rows if r.get("shot_id") in selected]
     for row, sid in zip(rows, packets):
         other = words(mapping(row, "board shot"), "shot_id")
         if other != sid:
@@ -403,7 +425,39 @@ def check_wording(packet, groups, fps=None):
                      "Review the event, restore the intended action or confirm equivalent wording, then rebuild.")
 
 
-def verified_plan(plan_path, output=None):
+def dependencies(plan, sid):
+    """Select the causal closure for a single operation. Preserve the full edit clock."""
+    shots = {s["shot_id"]: s for s in plan["shots"]}
+    if sid not in shots or len(shots) != len(plan["shots"]):
+        raise ValueError("unknown or duplicate shot")
+    selected, files, todo = set(), set(), [sid]
+    while todo:
+        key = todo.pop()
+        if key in selected:
+            continue
+        selected.add(key)
+        shot = shots[key]
+        assets = {i["asset"] for i in shot["inputs"]}
+        if shot.get("take"):
+            assets.add(shot["take"])
+        group = shot.get("transfer", {}).get("pilot_group") or shot.get("pilot_group")
+        pilot = plan.get("workflow", {}).get("pilots", {}).get(group) or {}
+        if pilot.get("shot_id"):
+            todo.append(pilot["shot_id"])
+        if pilot.get("asset"):
+            assets.add(pilot["asset"])
+        files.update(assets)
+        for aid in assets:
+            origin = plan["assets"][aid].get("from_shot")
+            if origin:
+                todo.append(origin)
+        join = shot["join"]
+        if join.get("kind") in {"same-view", "match-action"} and join.get("from"):
+            todo.append(join["from"])
+    return selected, files
+
+
+def verified_plan(plan_path, output=None, *, sid=None):
     """Resolve the same cut, storyboard, resource roles and rules for both deliverables."""
     plan_path = plan_path.resolve()
     if output is not None:
@@ -439,7 +493,8 @@ def verified_plan(plan_path, output=None):
         mapping(plan["labels"], "labels")
     if plan.get("storyboard_file"):
         local_file(plan_path.parent, plan["storyboard_file"], output)
-    assets = read_assets(plan, plan_path.parent, output)
+    selected, required = dependencies(plan, sid) if sid else (None, None)
+    assets = read_assets(plan, plan_path.parent, output, required)
     tools = mapping(plan.get("tools", {}), "tools")
     shots = plan.get("shots")
     if not isinstance(shots, list) or not shots:
@@ -454,8 +509,15 @@ def verified_plan(plan_path, output=None):
     packets = {}
     hashes = {}
     last_start = -1
+    earlier = set()
     for shot in shots:
         sid = words(mapping(shot, "shot"), "shot_id")
+        if selected is not None and sid not in selected:
+            earlier.add(sid)
+            continue
+        if shot["join"].get("from") is not None and shot["join"]["from"] not in earlier:
+            raise ValueError(f"{sid}: the join needs a preceding shot")
+        earlier.add(sid)
         if sid in packets:
             raise ValueError(f"duplicate shot ID {sid}")
         try:
@@ -472,7 +534,8 @@ def verified_plan(plan_path, output=None):
         packets[sid] = packet
         last_start = packet["edit_range_s"][0]
     ordered = list(packets.values())
-    check_timeline(ordered, delivery, plan.get("timeline_scope", "full"))
+    if selected is None:
+        check_timeline(ordered, delivery, plan.get("timeline_scope", "full"))
     for i, current in enumerate(ordered):
         if current.get("review_status") == "recheck":
             for j, other in enumerate(ordered):
@@ -482,8 +545,8 @@ def verified_plan(plan_path, output=None):
     board_path = None
     if "storyboard_plan" in plan:
         board_path = local_file(plan_path.parent, plan["storyboard_plan"], output)
-        check_board(board_path, delivery, packets, plan_path.parent, output)
-        if plan.get("storyboard_file"):
+        check_board(board_path, delivery, packets, plan_path.parent, output, selected)
+        if selected is None and plan.get("storyboard_file"):
             linked = plan_path.parent / plan["storyboard_file"]
             if compose(board_path) != linked.read_text(encoding="utf-8-sig"):
                 raise ValueError("storyboard page is stale. Rebuild the linked page from this board before handoff")
@@ -511,6 +574,9 @@ def main():
 
 
 if __name__ == "__main__":
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     try:
         main()
     except (OSError, ValueError) as exc:

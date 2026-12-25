@@ -44,6 +44,37 @@ def profiles():
         yield {key: row[key] for key in ("id", "title", "scope", "guide_date", "recovery_only")}
 
 
+def mode_issue(tool):
+    """Use one readiness rule for the review, operator card and execution gate."""
+    binding = tool.get("binding")
+    if binding and tool.get("mode_confirmation"):
+        return "Use the packaged binding or a custom mode confirmation, not both."
+    if binding:
+        source = profile(binding["profile"])
+        if source["recovery_only"]:
+            return "Archived mode. Choose a current profile."
+        if binding["checked_on"] < source["guide_date"]:
+            return "Recheck mode settings against the newer guide."
+    else:
+        binding = tool.get("mode_confirmation")
+        label = " " + re.sub(r"[^a-z0-9]+", " ", str(tool.get("label", "")).lower()) + " "
+        for path in PROFILES.glob("*.md"):
+            name = path.stem.removesuffix("-archive").replace("-", " ")
+            if f" {name} " in label or name == "veo" and re.search(r" veo[0-9]", label):
+                return f"Confirm the {path.stem} guide binding before generation."
+        fields = ("interface", "version", "checked_on", "evidence")
+        if not isinstance(binding, dict) or not all(isinstance(binding.get(k), str)
+                                                   and binding[k].strip() for k in fields):
+            return "Confirm the model version, interface and mode before generation."
+    try:
+        checked = date.fromisoformat(binding["checked_on"])
+    except (ValueError, KeyError, TypeError):
+        return "Invalid mode check date."
+    if checked > date.today():
+        return "Mode check date is in the future."
+    return None
+
+
 def check_binding(tool, shot, roles):
     """The local overview is a research pointer. Actual limits come from a verified mode."""
     # Record mode-specific exclusions with the selected host, without hard-coding

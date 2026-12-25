@@ -26,7 +26,8 @@
         "video": "Skim beside the rolling wheel. At the puddle strike rise past the carrier and finish on two riders entering the lane."
       },
       "checks": {
-        "video": "The impact reads first, the new subject appears on cue and the rise ends on an unobstructed view."
+        "video": "The impact reads first, the new subject appears on cue and the rise ends on an unobstructed view.",
+        "board": "The clue is readable before the rise. The face enters clear of the border and the horizon settles before the cut."
       }
     },
     {
@@ -74,7 +75,8 @@
         "video": "The courier passes behind a column and returns on its far side at the same pace, the parcel still under the near arm."
       },
       "checks": {
-        "video": "The subject arrives on the expected side at the expected time. Identity and held objects persist."
+        "video": "The subject arrives on the expected side at the expected time. Identity and held objects persist.",
+        "board": "The outgoing speed and visible marker let the viewer recover the same subject before the next change."
       }
     }
   ]

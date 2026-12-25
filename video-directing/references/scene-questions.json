@@ -264,7 +264,7 @@
   },
   {
     "question": "How can speech stay clear over the score?",
-    "signals": [["music", "background track", "song", "score", "soundtrack", "beat", "موزیک", "آهنگ", "موسیقی", "ساز", "پس زمینه", "tune", "band", "track", "melody", "ملودی", "صدای ساز"], ["speech", "word", "words", "talks", "talking", "voice", "dialog", "dialogue", "narration", "narrator", "speaking", "speaks", "interview", "voiceover", "voice over", "صدا", "راوی", "حرف", "دیالوگ", "کلام", "گوینده", "گفتار", "کلمات", "گفتگو", "گفت و گو", "مصاحبه", "نریشن", "جمله", "guide", "speaker", "talk", "voices", "dialogues", "کلمه", "کلمه ها", "راهنما", "مجری", "حرفاش", "صحبت", "دیالوگها", "خوانا"]],
+    "signals": [["music", "background track", "song", "score", "soundtrack", "beat", "موزیک", "آهنگ", "موسیقی", "ساز", "پس زمینه", "tune", "band", "track", "melody", "ملودی", "صدای ساز", "piano", "orchestra", "guitar", "پیانو", "گیتار", "نوازنده"], ["speech", "word", "words", "talks", "talking", "voice", "dialog", "dialogue", "narration", "narrator", "speaking", "speaks", "interview", "voiceover", "voice over", "صدا", "راوی", "حرف", "دیالوگ", "کلام", "گوینده", "گفتار", "کلمات", "گفتگو", "گفت و گو", "مصاحبه", "نریشن", "جمله", "guide", "speaker", "talk", "voices", "dialogues", "کلمه", "کلمه ها", "راهنما", "مجری", "حرفاش", "صحبت", "دیالوگها", "خوانا", "commentary", "presenter", "گزارشگر", "مفسر"]],
     "choices": {
       "audio-ducking": "Ease the score down before the first consonant. Recover after the phrase in a pause that can take it.",
       "music-spotting": "If the line needs uninterrupted attention, move the music entrance until after the last word."
@@ -1560,6 +1560,164 @@
       "occlusion-reacquire": "Match entry, hidden distance, exit, costume and grip against one view.",
       "pilot-contact-review": "Hold the batch while a test changes identity. Recheck the repaired exit at normal speed and frame by frame.",
       "withheld-response": "Anchor the reaction in a visible unfinished gesture so the cut can avoid a long disappearance."
+    }
+  },
+  {
+    "question": "How can I stop a galloping hoof from skating across the ground?",
+    "signals": [["hoof", "hooves", "horse", "سم", "سم ها", "اسبه", "اسب"], ["slip", "sliding", "skate", "drifts", "سر می خوره", "سر می خورن", "سر خوردن", "لیز", "می لغزه", "می لغزن", "لغزش", "می لغزد", "سر می خورد", "کشیده می شه"]],
+    "choices": {
+      "gallop-flight": "Check the support order before altering speed. Compare landing, compression, suspension and the next contact against one track mark.",
+      "planted-foot": "When only one support skates, pin that point through the loaded frames and move the body over it."
+    }
+  },
+  {
+    "question": "How can a performer hold back tears without a line?",
+    "signals": [["crying", "cry", "tears", "گریه", "اشک", "بغض"], ["hold back", "suppress", "hide", "holding back", "avoid", "نگیره", "جلوی", "قورت", "پنهان", "مخفی", "لو نره", "نریزه", "نشون نده", "کنترل"]],
+    "choices": {
+      "withheld-response": "Interrupt an intended answer with a minute physical action that can be read on mute.",
+      "breath-release": "For a less visible reaction let the held breath escape after the other person turns away."
+    }
+  },
+  {
+    "question": "How can tracks on the ground introduce a pursuit?",
+    "signals": [["track marks", "tracks", "footprints", "ground", "رد پا", "ردپا", "سطح زمین", "از پایین"], ["chase", "pursuit", "تعقیب", "دنبال کردن", "دنبالش"]],
+    "choices": {
+      "low-rise-reveal": "Place the clue below the horizon first. Lift only when it points the viewer toward the pursuers.",
+      "pursuit-lag": "Stay slightly behind the runner when speed matters more than a change of height."
+    }
+  },
+  {
+    "question": "How do I keep the eyes legible behind reflective glasses?",
+    "prefer": "video",
+    "signals": [["glasses", "eyeglasses", "spectacles", "عینک"], ["reflection", "glare", "eyes", "بازتاب", "انعکاس", "نور", "چشم", "برق", "رفلکس"]],
+    "choices": {
+      "flag": "Track the reflected bright rectangle during the turn. Shade only its offending edge and keep the eye light.",
+      "softbox": "Move the broad source up and to one side until its reflection clears the pupil over the full head turn.",
+      "negative-fill": "If a bright wall fills the lens, replace its reflection with a dark surface outside the crop."
+    }
+  },
+  {
+    "question": "How do I continue a door movement from the other side?",
+    "signals": [["handle", "door", "دستگیره", "در رو", "درب"], ["other side", "reverse angle", "اون طرف", "طرف دیگه", "آن طرف", "اون ور", "سمت دیگه", "اون سمت", "از پشت", "قطع نشه", "یکسره", "continuous", "unbroken"], ["turn", "twist", "movement", "ادامه", "چرخ", "می چرخونه", "باز می کنه", "کات"]],
+    "choices": {
+      "cut-on-action": "Match the hand direction and angle of the handle at the cut. Switch sides while the grip is still travelling.",
+      "action-continuity": "Record the hand, hinge, opening direction and release frame when continuity matters more than pace."
+    }
+  },
+  {
+    "question": "How can I keep the pursuing group countable?",
+    "prefer": "video",
+    "signals": [["wolf", "wolves", "pursuers", "runners", "گرگ", "تعقیب کننده", "دونده"], ["overlap", "merge", "silhouette", "پوشونن", "می پوشونن", "یکی دیده", "روی هم", "قاطی", "پشت هم"]],
+    "choices": {
+      "pack-interception": "Stagger the lanes and reveal the last pursuer through the widest gap. Count bodies before any speed change.",
+      "silhouette-lighting": "Separate outlines with a cold edge when the lanes already read but values merge."
+    }
+  },
+  {
+    "question": "How do I move a highlight over jewelry?",
+    "prefer": "video",
+    "signals": [["necklace", "pendant", "jewelry", "metal", "گردنبند", "طلا", "حلقه", "فلز", "نگین", "انگشتر", "ring", "gemstone", "diamond", "bracelet", "silver", "cuff", "دستبند", "نقره"], ["reflection", "highlight", "glint", "برق نور", "بازتاب", "انعکاس", "نوار نور", "بدرخشه", "درخشش", "برق بزنه", "sparkle", "shimmer", "band of light", "strip of light", "streak of light", "خط نور"]],
+    "choices": {
+      "reflective-product-lighting": "Move the reflected strip along the contour. Keep inscriptions outside its brightest area.",
+      "stripbox": "Use a narrow luminous shape when a broad source flattens the curvature.",
+      "flag": "Cut a dark notch in the reflection to preserve a stamped letter or logo."
+    }
+  },
+  {
+    "question": "How do I earn attention before a viewer scrolls?",
+    "signals": [["first", "opening", "اول", "ابتدا"], ["scrolling", "scroll", "رد کنه", "رد نکنه", "مخاطب", "اسکرول", "چی بذارم", "نمی بینه", "کشش نداره", "skip", "lose interest", "lose viewers"]],
+    "choices": {
+      "cold-open": "Begin on a consequence that asks a precise question. Compare that promise to the last frame.",
+      "inciting-incident": "Show a disruption that forces an immediate choice if the opening needs a person to act."
+    }
+  },
+  {
+    "question": "How can I direct attention from one object to another?",
+    "signals": [["چشم", "نگاه", "اول به", "eye", "attention"], ["بیفته", "بره", "هدایت", "بعد به", "بعدش به", "lead", "guide", "direct"], ["از", "به", "from", "toward"]],
+    "choices": {
+      "leading-lines": "Follow the strongest edge to the first target. Make its exit point toward the second before the cut.",
+      "rack-focus": "Pull focus between depth planes only if the first object has been read and focus is unlocked."
+    }
+  },
+  {
+    "question": "How can a single view suggest depth without inventing a hidden surface?",
+    "prefer": "video",
+    "signals": [["single", "one", "یه", "یک"], ["photo", "image", "عکس", "تصویر"], ["invent", "depth", "hidden side", "عمق", "پشتش", "اون طرف"]],
+    "choices": {
+      "parallax": "Move a known foreground edge slightly against a verified background. Use the original crop as a hard boundary.",
+      "reflective-product-lighting": "For a single glossy object, move the light across its known surface without exposing any unseen side."
+    }
+  },
+  {
+    "question": "How can a window light a face against a dark background?",
+    "signals": [["face", "portrait", "صورت", "چهره"], ["window", "پنجره"], ["dark", "dim", "تاریک", "تاریکی", "سیاه", "شب", "شبانه", "روشن کنه", "at night", "after sunset"]],
+    "choices": {
+      "window-light": "Keep a readable near eye in the window reflection and turn the shadow side away from the back wall.",
+      "negative-fill": "Reduce the room bounce when the face and wall have similar values.",
+      "black-duvetyne": "Darken the opposite reflection while protecting a narrow line of hair separation."
+    }
+  },
+  {
+    "question": "How can I control a beam spilling onto the wall?",
+    "signals": [["spill", "hits the wall", "spills", "نشت نور", "نور می ریزه", "نور افتاده"], ["wall", "backdrop", "background", "دیوار", "پس زمینه", "بک گراند"]],
+    "choices": {
+      "eggcrate-grid": "Narrow the soft source spread while keeping the subject inside its usable cone.",
+      "barn-doors": "Trim a hard beam at the fixture if the wall can be protected without cutting the actor.",
+      "flag": "For a precise boundary place a cutter closer to the receiving wall."
+    }
+  },
+  {
+    "question": "How can I soften harsh facial shadows?",
+    "signals": [["skin", "cheek", "face", "پوست", "صورت", "گونه"], ["harsh", "hard shadow", "wrinkle", "خشن", "زمخت", "سایه تند", "چین و چروک"]],
+    "choices": {
+      "book-light": "Bounce into diffusion to retain shape under the cheek with a broad, quiet transition.",
+      "diffusion-frame": "Keep the diffusion evenly illuminated and closer to the face than the bare source.",
+      "white-reflector": "Return a little eye light from the shadow side without flattening the key."
+    }
+  },
+  {
+    "question": "How do I match skin tone between shots?",
+    "signals": [["two shots", "reverse", "after the cut", "بعد از کات", "دو نما", "نمای بعدی"], ["skin tone", "color shift", "white balance", "تغییر رنگ", "رنگ پوست", "رنگ نور", "نور عوض"]],
+    "choices": {
+      "light-continuity": "Mark key side and cheek contrast before moving the camera.",
+      "white-balance": "Use a common neutral surface to compare the casts under the actual lamps.",
+      "waveform-monitor": "Compare exposure on the same patch instead of matching the whole frame."
+    }
+  },
+  {
+    "question": "How do I show why a character changes their mind?",
+    "signals": [["why", "چرا", "علت", "دلیل"], ["decision", "changes her mind", "تغییر تصمیم", "تصمیمش", "منصرف", "نظرش"], ["unclear", "confusing", "معلوم نیست", "نامفهوم", "نمی فهمه", "نمی فهمیم"]],
+    "choices": {
+      "cause-and-effect-chain": "Place a readable trigger immediately before the changed behavior and test without explanation.",
+      "beat-and-reversal": "Show an interrupted intention, then a different committed action.",
+      "character-driven-story": "Let the protagonist pay for the change through a visible loss or sacrifice."
+    }
+  },
+  {
+    "question": "How do I clarify a confusing sequence of events?",
+    "signals": [["timeline", "order", "time jump", "گذشته", "ترتیب اتفاق", "زمان داستان"], ["confusing", "lost", "گم", "گیج", "نامفهوم"]],
+    "choices": {
+      "linear-narrative": "Reconstruct the events chronologically and preserve this order if suspense survives.",
+      "nonlinear-narrative": "Retain a jump only where the new context changes what an earlier event meant.",
+      "flashback": "Tie entry and return to one sensory anchor whose state changes between periods."
+    }
+  },
+  {
+    "question": "How do I show a verifiable change after an intervention?",
+    "signals": [["product", "result", "before and after", "نتیجه", "قبل و بعد", "محصول"], ["compare", "difference", "مقایسه", "تفاوت", "اثبات", "تغییر رو"]],
+    "choices": {
+      "comparative-narrative": "Change one condition under identical framing and let the viewer compare before the verdict.",
+      "demonstration-with-evidence": "Show the operation, then allow time for inspection of the resulting state.",
+      "problem-solution": "Demonstrate the problem as early as the setup allows and repeat the same test after the fix."
+    }
+  },
+  {
+    "question": "How can I give a children’s scene a tactile handmade look?",
+    "signals": [["style", "look", "استایل", "سبک"], ["child", "kids", "کودک", "بچه"], ["handmade", "handcrafted", "دست ساز", "کاغذی"]],
+    "choices": {
+      "paper-craft-look": "Let a paper fold become a working hinge. Hold the torn edge in silhouette during the turn.",
+      "clay-look": "Choose clay when thumb pressure, dents or weight communicate the event.",
+      "handcrafted-look": "Repeat scale and tool marks across foreground and set so new props belong."
     }
   }
 ]

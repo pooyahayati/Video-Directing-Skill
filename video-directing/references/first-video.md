@@ -80,6 +80,10 @@ Rough figures are placeholders. Send your main character's real references once 
 
 **If you stop and come back.** Bring the last accepted script or shot IDs and the file you chose. Say what has changed and what you want next. For example, “Keep the opening. In the last shot the ring is hidden by the hand. Help me fix that shot.”
 
+## Change one shot
+
+Say “Keep the rest. The third character disappears near the end of shot two.” The director checks the exact frame, explains which later shots use that result and gives one next action. Review the corrected movement before the new appearance. If a trial fails, keep the unaffected shots and repeat only the affected test after agreeing on it. “Draft” means you can read the words while an input or permission is still missing.
+
 ## If a shot looks wrong
 
 Send the shot number, the moment you noticed, what you expected and one thing you need to keep. A description is enough to start. For example, “At the reveal I see the logo, but I cannot tell it stands proud of the cloth. Please keep the same photo and the camera fixed.”

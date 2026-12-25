@@ -1,14 +1,14 @@
 # Video Directing project guide
 
-Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. Version 0.9.0 includes the installable skill and two separate downloads with offline examples. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.9.0) · [Quick start](../README.md#get-started)
+Video Directing helps first-time filmmakers decide what to show, what material to use and what to make next. Someone with an approved script, existing footage or a question about a single technique can enter at that point. Version 0.10.0 includes the installable skill and two separate downloads with offline examples. [Release downloads](https://github.com/pooyahayati/Video-Directing-Skill/releases/tag/v0.10.0) · [Quick start](../README.md#get-started)
 
 ## Produce a local movie
 
 Use the [approval and transfer guide](../video-directing/references/production-gates.md) to choose between a scoped edit, an articulated rehearsal and production. Keep the scope of each approval with the shot. Compare one high-risk action against a matched appearance target before spending on the rest. The library checks v2 cut lists against the approved plan before running the edit.
 
-The local four-project exercise checks pursuit continuity, a protected hallmark, identity after an obstruction and a silent screen edit. To repeat the comparison, run `python tests/compare_workflows.py PATH_TO_0_8_0_SOURCE PATH_TO_LIBRARY_SOURCE NEW_OUTPUT_FOLDER` from this repository with FFmpeg and FFprobe installed. Use fresh output outside both repositories. The script uses simulated decisions and the bundled tutorial footage. It measures workflow behavior, without scoring the creative quality of a generated film.
+The historical 0.8.0 comparison exercise checks pursuit continuity, a protected hallmark, identity after an obstruction and a silent screen edit. For the current release use [the paired check below](#verify-a-paired-release-candidate). To inspect the historical comparison, run `python tests/compare_workflows.py PATH_TO_0_8_0_SOURCE PATH_TO_LIBRARY_SOURCE NEW_OUTPUT_FOLDER` from this repository with FFmpeg and FFprobe installed. Use fresh output outside both repositories. The script uses simulated decisions and the bundled tutorial footage. It measures workflow behavior, without scoring the creative quality of a generated film.
 
-Version 0.9.0 supports an [agent-built film](../video-directing/references/local-production.md) and a [timed reference analysis](../video-directing/references/reference-video.md). The director owns the creative decisions and reviewed cut. The [companion library 0.6.0](https://github.com/pooyahayati/Video-Library-Skills/releases/tag/v0.6.0) checks prerequisites and supports sampling, direct assembly and technical inspection. An agent needs actual file and execution access.
+Version 0.10.0 supports an [agent-built film](../video-directing/references/local-production.md) and a [timed reference analysis](../video-directing/references/reference-video.md). The director owns the creative decisions and reviewed cut. The [companion library 0.7.0](https://github.com/pooyahayati/Video-Library-Skills/releases/tag/v0.7.0) checks prerequisites and supports sampling, direct assembly and technical inspection. An agent needs actual file and execution access.
 
 ## From a scene question to a shot decision
 
@@ -89,3 +89,17 @@ python video-directing/scripts/bank.py show butterfly-lighting --target video
 ```
 
 The first command checks the books, their indexed terms and explicit video cues and checks. The two lookups illustrate why the output destination matters. The still asks for a short shadow centered under the nose. The video starts in that pose and describes how the shadow moves when the face turns. To assess the creative result, compare the actual image or clip with the check returned for its destination.
+
+## Verify a paired release candidate
+
+Use the [held examples](../examples/production-methods/decision-review/README.md) to check what a beginner sees. The [revision guide](../video-directing/references/revision-review.md) explains how a decision follows only the matching material. Older approvals without current keys need an actual review.
+
+Before releasing either runtime, unpack the two **actual** candidate archives in separate clean folders. Use Python 3.10 or later, FFmpeg and FFprobe on PATH. From the directing repository run the checks below. Each skill path ends at the directory containing its own SKILL.md. The integrated test builds local media in temporary storage and never contacts a model.
+
+```sh
+python -B -m unittest discover -s tests -v
+python -B video-directing/scripts/bank.py check --motion-coverage
+python -B tests/pair_check.py DIRECTOR_SKILL_DIR LIBRARY_SKILL_DIR --output evidence.json
+```
+
+Record both revisions and package hashes. Use a fresh evidence filename. Require every boolean in the report to pass. Use `--observe` only when measuring a previous version. The [validation workflow](../.github/workflows/validate.yml) runs directing checks on pushes and pull requests. For the paired job, dispatch it with a reviewed full companion commit ID. It uses rebuilt test packages. Rerun against the exact release downloads before declaring them verified. These checks cover file, decision, cue, sound and routing behavior. They do not measure audience retention or prove that a provider will execute a prompt accurately.

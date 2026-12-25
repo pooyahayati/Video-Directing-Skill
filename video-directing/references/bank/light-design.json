@@ -247,6 +247,7 @@
     },
     {
       "id": "reflective-product-lighting",
+      "subject_terms": ["glint", "bevel", "bracelet", "band of light", "strip of light", "دستبند", "ring", "diamond", "gemstone", "نگین", "انگشتر", "reflection", "reflective", "highlight", "metal", "steel", "glass", "chrome", "jewelry", "jewellery", "necklace", "pendant", "gold", "brass", "silver", "specular", "glossy", "polished", "mirror", "بازتاب", "انعکاس", "فلز", "برق", "آینه", "براق", "گردنبند", "شیشه", "طلا", "جواهر", "نقره", "درخشش"],
       "name": "Reflective product lighting",
       "aliases": [
         "Specular shaping"

@@ -32,7 +32,7 @@ def parse_track(keys, width, count):
 def prepare(path, sid):
     from production import verified_plan
     from workflow import check
-    plan, shots, _ = verified_plan(path)
+    plan, shots, _ = verified_plan(path, sid=sid)
     check(plan, shots, path.resolve().parent, "preview", sid)
     shot = next(s for s in shots if s["shot_id"] == sid)
     data = shot["blockout"]

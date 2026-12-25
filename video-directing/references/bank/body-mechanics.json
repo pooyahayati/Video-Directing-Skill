@@ -26,11 +26,13 @@
         "video": "Pin the boot beside the crack, roll the shin forward, lift the heel and release the toe last."
       },
       "checks": {
-        "video": "The contact patch stays registered to the same ground feature until release. The knee never snaps straight."
+        "video": "The contact patch stays registered to the same ground feature until release. The knee never snaps straight.",
+        "board": "The ankle rolls over a stationary contact patch and releases only after the weight shifts."
       }
     },
     {
       "id": "gallop-flight",
+      "subject_terms": ["gallop", "galloping", "hoof", "hooves", "horse", "rider", "stride", "quadruped", "canter", "stallion", "اسبی", "اسب", "سوار", "سم", "تاخت", "چهارپا", "یورتمه"],
       "name": "Gallop contacts and suspension",
       "meaning": "An asymmetric stride gathers, pushes off, suspends and accepts the next load.",
       "choose_when": "Use for a horse at a gallop where viewers can see the feet.",
@@ -39,14 +41,18 @@
       "check": "At the selected gallop phase all four hooves clear the ground. Stance matches terrain speed and the head follows the stride without popping.",
       "cues": {
         "board": "Draw last support, folded flight and first landing over the same ground ruler. Label the leading leg.",
-        "video": "Push off the packed track, gather all four hooves clear beneath the body, receive on the next hind contact, then stretch into the next stride."
+        "video": "Push off the packed track, gather all four hooves clear beneath the body, receive on the next hind contact, then stretch into the next stride.",
+        "review": "Scrub the push-off, suspension and landing once in world space and once with the moving camera."
       },
       "checks": {
-        "video": "At the selected gallop phase all four hooves clear the ground. Stance matches terrain speed and the head follows the stride without popping."
+        "video": "At the selected gallop phase all four hooves clear the ground. Stance matches terrain speed and the head follows the stride without popping.",
+        "board": "During support the hoof keeps one world mark. At suspension the four hooves clear the ground and the spine continues forward.",
+        "review": "A planted hoof does not skate with the background. The first landing transfers load before the next release."
       }
     },
     {
       "id": "rider-counterbalance",
+      "subject_terms": ["rider", "riding", "saddle", "stirrup", "jockey", "horse", "horseback", "mounted", "cyclist", "سوار", "سوارکار", "زین", "رکاب", "اسب", "دوچرخه"],
       "name": "Rider counterbalance",
       "meaning": "The passenger absorbs the mount's impulse while independently aiming the upper body.",
       "choose_when": "Use when a rider is glued to a saddle or bounces out of it.",
@@ -58,7 +64,8 @@
         "video": "As the saddle rises, soften both knees. Let the chest recover just after the saddle settles while the rider looks ahead."
       },
       "checks": {
-        "video": "The pelvis keeps plausible support, the horizon moves relative to the shoulders and neither hand changes jobs."
+        "video": "The pelvis keeps plausible support, the horizon moves relative to the shoulders and neither hand changes jobs.",
+        "board": "The pelvis stays connected and the chest finishes its recovery after contact."
       }
     },
     {
@@ -79,6 +86,7 @@
     },
     {
       "id": "pack-interception",
+      "subject_terms": ["pack", "pursuers", "wolves", "dogs", "intercept", "interception", "hunters", "flank", "cut off", "chase", "گله", "تعقیب", "گرگ", "سگ", "محاصره", "گروه", "شکارچی"],
       "name": "Pack spacing and interception",
       "meaning": "Independent paths and different strides make a pursuit legible.",
       "choose_when": "Use for repeated creatures moving in mechanical unison.",
@@ -90,7 +98,8 @@
         "video": "One hound cuts across the bend while the trailing pair take the long line. Separate their strides before they reappear."
       },
       "checks": {
-        "video": "Count the same bodies before and after the crossing. No two share a footprint, cadence or impossible acceleration."
+        "video": "Count the same bodies before and after the crossing. No two share a footprint, cadence or impossible acceleration.",
+        "board": "Cover the labels and count the pursuers at the reveal. A merged body requires a new lane or a different reveal frame."
       }
     },
     {

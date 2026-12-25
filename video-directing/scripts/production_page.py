@@ -8,7 +8,7 @@ from string import Template
 from urllib.parse import quote
 
 from shot_review import formatted_time
-from workflow import fingerprint
+from workflow import fingerprint, notices as shot_notices
 
 
 # One dictionary keeps operator labels together for a new translation.
@@ -153,11 +153,13 @@ def render(plan, packets, root, output_dir, source=None):
         short = "<br>".join(resource(item, False) for item in resources) or label("none")
         tool = shot["tool_profile"]
         review_only = {"board", "check", "post"} if tool else {"board", "check"}
-        missing = [item for item in resources if "file" not in item and item["role"] not in review_only]
+        missing = [item for item in resources if "file" not in item and (item["role"] not in review_only
+                   or item.get("asset_role") == "target" and shot.get("transfer"))]
         edit = shot["edit_range_s"]
         placed = num(edit[1]-edit[0]) + " · " + span(edit)
         reviewed = span(shot.get("source_range_s")) if shot.get("source_range_s") is not None else label("unreviewed")
-        notices = []
+        issues = shot_notices(plan, packets, shot, root)
+        notices = [escape(row["fa" if fa else "message"]) for row in issues]
         if shot.get("review_status") in ("recheck", "unverified"):
             notices.append(label(shot["review_status"]))
         if "workflow" in plan:
@@ -184,8 +186,15 @@ def render(plan, packets, root, output_dir, source=None):
             for name in ("preserve", "change"):
                 content.append(note(name, escape(tr[name])))
             content.append(note("evidence", " · ".join(escape(tr[k]) for k in ("contact", "occlusion", "exit"))))
-        if caution:
-            content.append('<div class="info pending">' + caution + '</div>')
+        for issue in issues:
+            message = escape(issue["fa" if fa else "message"])
+            detail = ('<br><bdi dir="ltr">' + escape(issue["message"]) + '</bdi>') if fa and issue["kind"] in {"hold", "direction"} else ""
+            content.append(f'<div class="info pending" data-notice="{issue["kind"]}">{message}{detail}</div>')
+        if notices[len(issues):]:
+            content.append('<div class="info pending">' + " · ".join(notices[len(issues):]) + '</div>')
+        if effect := shot.get("technique_effect"):
+            if isinstance(effect, dict) and isinstance(effect.get("witness"), str):
+                content.append(note("checktake", escape(effect["witness"])))
         if shot.get("review_status") == "observed":
             content.append(note("observed", escape(shot["take_review"]["observation"])))
         if missing:
@@ -200,7 +209,7 @@ def render(plan, packets, root, output_dir, source=None):
                 content.append(note(key, escape(motion[field])))
             content.append(note("cue_s", num(motion["cue_s"]) + " " + label("seconds")))
         if tool:
-            text_label = "draft_prompt" if missing else "prompt"
+            text_label = "draft_prompt" if missing or issues else "prompt"
             content.append(note("settings", f'<bdi>{escape(tool["label"])}</bdi> · {escape(tool["settings"])}'))
             content.append(note("raw", num(shot["generation_duration_s"])))
         working = [item for item in resources if (item["slot"] if tool else item["role"] in {"source", "post"})]
@@ -219,12 +228,14 @@ def render(plan, packets, root, output_dir, source=None):
         content.append(note("sound", escape(shot["audio"])))
         if supporting:
             content.append(f'<h3>{label("support")}</h3>' + resource_list(supporting))
-        content.append('<div class="info">' + note("next", caution or escape(shot["next"])) + '</div>')
+        content.append('<div class="info">' + note("next", (notices[0] if notices else escape(shot["next"]))) + '</div>')
         content.append(f'<details class="direction"><summary>{label("notes")}</summary>')
         content.extend([note("why", escape(shot["method_reason"])), note("join", escape(shot["join"]["note"]))])
         if "attention" in shot:
             for key, title_key in (("first", "first"), ("competes", "competes"), ("next", "next_look")):
                 content.append(note(title_key, escape(shot["attention"][key])))
+        if shot.get("technique_effect", {}).get("witness"):
+            content.append(note("checktake", escape(shot["technique_effect"]["witness"])))
         if shot.get("endpoint"):
             content.append(note("landing", num(shot["endpoint"]["at_s"]) + " · " + escape(shot["endpoint"]["reason"])))
         if shot.get("take"):
